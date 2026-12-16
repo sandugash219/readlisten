@@ -1,0 +1,1242 @@
+[
+ {
+  "id": "b2-r-156",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The alien intelligence of the octopus",
+  "minutes": 11,
+  "text": [
+   "If you wanted to imagine an intelligent being as different from humans as possible, you could hardly do better than the octopus. It has three hearts, blue blood and no bones. It can change the colour and texture of its skin in a fraction of a second, squeeze its whole body through any gap larger than its beak, and taste with its suckers. Yet in many tests of problem-solving, it performs at a level that surprises even experienced researchers.",
+   "An average octopus has around 500 million neurons, a number comparable to that of a dog. What makes it extraordinary is where those neurons are located. Roughly two thirds of them are found not in the brain but in the eight arms. Each arm appears to have a considerable degree of independence: it can explore, grasp and even react to objects after being separated from the body. Scientists still debate how the central brain and the arms share control, but the arrangement is unlike anything in vertebrates.",
+   "Stories of octopus intelligence are numerous. In aquariums, octopuses have learned to unscrew jar lids to reach food, recognised individual keepers and even squirted water at people they apparently disliked. One famous octopus in New Zealand escaped from its tank at night, crossed the floor and slid down a drainpipe into the sea. In the wild, some octopuses collect coconut shells and carry them across the sea floor to use later as shelters, a behaviour that some researchers consider a form of tool use.",
+   "This intelligence is all the more puzzling because octopuses live remarkably short lives, typically only one or two years, and most never meet their parents. They cannot learn from older generations as many intelligent mammals and birds do. Some biologists suggest that their intelligence evolved because their ancestors lost their protective shells. Without armour, they needed to be clever: to hunt flexibly, hide effectively and escape from a wide range of predators.",
+   "The octopus's evolutionary path split from ours more than 500 million years ago, when our common ancestor was probably a simple worm-like creature. Intelligence therefore evolved independently in the two lineages. For philosophers and scientists interested in the nature of mind, this makes the octopus a uniquely valuable case: perhaps the closest we will come to meeting an alien.",
+   "Growing awareness of octopus intelligence has also raised ethical questions. In 2021, a UK government review concluded that octopuses are sentient, capable of experiencing pain and distress, and they were subsequently included in animal welfare law. Plans for the world's first commercial octopus farm have been strongly criticised by scientists who argue that such curious, solitary animals would suffer in captivity."
+  ],
+  "questions": [
+   {
+    "prompt": "Octopuses have blue blood and three hearts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Үш жүрек, көк қан.",
+    "evidence": "It has three hearts, blue blood"
+   },
+   {
+    "prompt": "What is unusual about the location of an octopus's neurons?",
+    "options": [
+     "They are all in the brain",
+     "About two thirds are in the arms",
+     "They are in the hearts",
+     "They are in the skin only"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Roughly two thirds of them are found not in the brain but in the eight arms",
+    "explain_kk": "Үштен екісі қолдарында."
+   },
+   {
+    "prompt": "An octopus arm can react to objects even after being separated from the body.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Денеден бөлінсе де.",
+    "evidence": "even react to objects after being separated from the body"
+   },
+   {
+    "prompt": "What did the New Zealand octopus do?",
+    "options": [
+     "Escaped to the sea through a drainpipe",
+     "Opened a jar",
+     "Attacked a keeper",
+     "Built a shelter"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "slid down a drainpipe into the sea",
+    "explain_kk": "Құбыр арқылы теңізге қашты."
+   },
+   {
+    "prompt": "Why is the use of coconut shells significant?",
+    "options": [
+     "It shows they eat coconuts",
+     "It proves they live on land",
+     "It helps them swim",
+     "Some researchers see it as tool use"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a behaviour that some researchers consider a form of tool use",
+    "explain_kk": "Құрал қолдану."
+   },
+   {
+    "prompt": "Why is octopus intelligence 'puzzling'?",
+    "options": [
+     "They have small brains",
+     "They live in groups",
+     "They live short lives and don't learn from parents",
+     "They sleep a lot"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "live remarkably short lives, typically only one or two years, and most never meet their parents",
+    "explain_kk": "Қысқа өмір, ата-анадан үйренбейді."
+   },
+   {
+    "prompt": "According to some biologists, why did octopus intelligence evolve?",
+    "options": [
+     "To build cities",
+     "Their ancestors lost protective shells",
+     "They lived on land",
+     "To communicate with humans"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "their ancestors lost their protective shells",
+    "explain_kk": "Қабыршағынан айырылған."
+   },
+   {
+    "prompt": "Octopus and human intelligence evolved from a common intelligent ancestor.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тәуелсіз дамыған.",
+    "evidence": "Intelligence therefore evolved independently in the two lineages"
+   },
+   {
+    "prompt": "Why is the octopus valuable to philosophers of mind?",
+    "options": [
+     "It shows intelligence evolving on a separate path",
+     "It can talk",
+     "It lives forever",
+     "It has a human brain"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "perhaps the closest we will come to meeting an alien",
+    "explain_kk": "Бөлек жолмен дамыған ақыл."
+   },
+   {
+    "prompt": "Octopus farming is already widespread around the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі алғашқысы ғана жоспарда.",
+    "evidence": "Plans for the world's first commercial octopus farm"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A UK review concluded that octopuses are ___, able to feel pain. (1 word)",
+    "accept": [
+     "sentient"
+    ],
+    "focus": "vocab",
+    "evidence": "concluded that octopuses are sentient",
+    "explain_kk": "sentient – сезінуге қабілетті."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Octopuses can change the colour and ___ of their skin. (1 word)",
+    "accept": [
+     "texture"
+    ],
+    "focus": "vocab",
+    "evidence": "change the colour and texture of its skin",
+    "explain_kk": "texture – бедер, құрылым."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "texture",
+    "ipa": "/ˈtekstʃə/",
+    "pos": "noun",
+    "kk": "бедер, құрылым",
+    "example": "Silk has a smooth texture."
+   },
+   {
+    "word": "suckers",
+    "ipa": "/ˈsʌkəz/",
+    "pos": "noun",
+    "kk": "сорғыштар",
+    "example": "The octopus has many suckers."
+   },
+   {
+    "word": "vertebrates",
+    "ipa": "/ˈvɜːtɪbrəts/",
+    "pos": "noun",
+    "kk": "омыртқалылар",
+    "example": "Fish are vertebrates."
+   },
+   {
+    "word": "unscrew",
+    "ipa": "/ʌnˈskruː/",
+    "pos": "verb",
+    "kk": "бұрап ашу",
+    "example": "Unscrew the lid."
+   },
+   {
+    "word": "squirted",
+    "ipa": "/skwɜːtɪd/",
+    "pos": "verb",
+    "kk": "шашыратты",
+    "example": "He squirted water at me."
+   },
+   {
+    "word": "shelters",
+    "ipa": "/ˈʃeltəz/",
+    "pos": "noun",
+    "kk": "баспаналар",
+    "example": "Animal shelters."
+   },
+   {
+    "word": "flexibly",
+    "ipa": "/ˈfleksəbli/",
+    "pos": "adverb",
+    "kk": "икемді түрде",
+    "example": "Work flexibly."
+   },
+   {
+    "word": "lineages",
+    "ipa": "/ˈlɪniɪdʒɪz/",
+    "pos": "noun",
+    "kk": "тегі, ұрпақ желісі",
+    "example": "Two separate lineages."
+   },
+   {
+    "word": "sentient",
+    "ipa": "/ˈsentiənt/",
+    "pos": "adjective",
+    "kk": "сезінуге қабілетті",
+    "example": "Sentient beings feel pain."
+   },
+   {
+    "word": "solitary",
+    "ipa": "/ˈsɒlətri/",
+    "pos": "adjective",
+    "kk": "жалғыз тіршілік ететін",
+    "example": "A solitary animal."
+   },
+   {
+    "word": "captivity",
+    "ipa": "/kæpˈtɪvəti/",
+    "pos": "noun",
+    "kk": "тұтқындық",
+    "example": "Animals in captivity."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-157",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "growth",
+  "title": "Gamification: can points make us learn?",
+  "minutes": 11,
+  "text": [
+   "Open a language-learning app and you will probably be greeted by points, badges, levels and a flame icon counting how many days in a row you have practised. These features are examples of gamification: the use of elements from games in activities that are not games, such as learning, exercise or work. Their aim is to make dull or difficult tasks feel rewarding, and they have spread rapidly through education, fitness and business.",
+   "There is some evidence that gamification can work. Streaks, for example, exploit a psychological tendency known as loss aversion: people dislike losing something they already have more than they enjoy gaining something new. A learner who has practised for fifty days in a row may sit down for five minutes on a busy evening simply to avoid breaking the chain. Leaderboards can motivate competitive people, and immediate feedback, a central feature of good games, helps learners see their progress.",
+   "Psychologists, however, warn of a potential trap. According to self-determination theory, developed by Edward Deci and Richard Ryan, people are most persistent when they are intrinsically motivated, that is, when they do something because it is interesting or meaningful in itself. External rewards can sometimes undermine this. In a classic 1973 study, preschool children who enjoyed drawing were promised a certificate for drawing with special pens. Later, when no reward was offered, they spent less time drawing than children who had never been rewarded. The reward appeared to turn play into work.",
+   "The danger for learners is that they start to chase the points rather than the skill. A student may choose the easiest exercises to protect a streak, or rush through lessons to climb a leaderboard, without actually remembering much. Some users report anxiety when a streak is threatened, and a sense of emptiness when it is broken, after which they abandon the app altogether.",
+   "Researchers suggest that gamification works best when it supports rather than replaces genuine interest. Features that give learners meaningful choices, show real progress in ability and create a sense of connection with others are more likely to sustain motivation than those that simply hand out points. Badges for completing difficult challenges may be more valuable than badges for logging in.",
+   "For individual learners, the practical lesson is to use game features as scaffolding, not as the goal. A streak is useful if it helps you build a habit of daily reading or listening. It becomes a problem when protecting the number matters more than what you are learning."
+  ],
+  "questions": [
+   {
+    "prompt": "What is gamification?",
+    "options": [
+     "Playing video games at school",
+     "Designing new games",
+     "Banning games in education",
+     "Using game elements in non-game activities"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "the use of elements from games in activities that are not games",
+    "explain_kk": "Ойын элементтерін қолдану."
+   },
+   {
+    "prompt": "How do streaks use loss aversion?",
+    "options": [
+     "People enjoy losing",
+     "People forget streaks",
+     "People hate losing something they already have",
+     "People prefer new things"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "people dislike losing something they already have more than they enjoy gaining something new",
+    "explain_kk": "Қолдағыны жоғалтқысы келмейді."
+   },
+   {
+    "prompt": "Immediate feedback is described as a central feature of good games.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жедел кері байланыс.",
+    "evidence": "immediate feedback, a central feature of good games"
+   },
+   {
+    "prompt": "What is intrinsic motivation?",
+    "options": [
+     "Doing something for a reward",
+     "Doing something because it is interesting or meaningful in itself",
+     "Being forced by a teacher",
+     "Competing with others"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "when they do something because it is interesting or meaningful in itself",
+    "explain_kk": "Ішкі мотивация."
+   },
+   {
+    "prompt": "What happened to the rewarded children in the 1973 study?",
+    "options": [
+     "They spent less time drawing when rewards stopped",
+     "They drew more later",
+     "They stopped liking pens",
+     "They won more certificates"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they spent less time drawing than children who had never been rewarded",
+    "explain_kk": "Аз сурет салды."
+   },
+   {
+    "prompt": "What does 'The reward appeared to turn play into work' suggest?",
+    "options": [
+     "Children wanted jobs",
+     "Drawing became harder",
+     "Teachers stopped playing",
+     "Rewards made drawing feel like an obligation"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "The reward appeared to turn play into work",
+    "explain_kk": "Ойын міндетке айналды."
+   },
+   {
+    "prompt": "Some students choose easy exercises just to protect their streak.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Оңай жаттығуды таңдайды.",
+    "evidence": "A student may choose the easiest exercises to protect a streak"
+   },
+   {
+    "prompt": "Losing a streak always makes users more motivated.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейде мүлде тастайды.",
+    "evidence": "after which they abandon the app altogether"
+   },
+   {
+    "prompt": "Which features are most likely to sustain motivation?",
+    "options": [
+     "Points for logging in",
+     "More leaderboards",
+     "Meaningful choices, real progress and connection",
+     "Bigger prizes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Features that give learners meaningful choices, show real progress in ability and create a sense of connection",
+    "explain_kk": "Таңдау, прогресс, байланыс."
+   },
+   {
+    "prompt": "Deci and Ryan designed a popular language app.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "External rewards can sometimes ___ intrinsic motivation. (1 word)",
+    "accept": [
+     "undermine"
+    ],
+    "focus": "vocab",
+    "evidence": "External rewards can sometimes undermine this",
+    "explain_kk": "undermine – әлсірету."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The writer advises using game features as ___, not as the goal. (1 word)",
+    "accept": [
+     "scaffolding"
+    ],
+    "focus": "vocab",
+    "evidence": "use game features as scaffolding",
+    "explain_kk": "scaffolding – тірек, көмекші құрылым."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "badges",
+    "ipa": "/ˈbædʒɪz/",
+    "pos": "noun",
+    "kk": "белгілер, төсбелгілер",
+    "example": "She earned three badges."
+   },
+   {
+    "word": "dull",
+    "ipa": "/dʌl/",
+    "pos": "adjective",
+    "kk": "іш пыстырарлық",
+    "example": "A dull lesson."
+   },
+   {
+    "word": "exploit",
+    "ipa": "/ɪkˈsplɔɪt/",
+    "pos": "verb",
+    "kk": "пайдалану",
+    "example": "Exploit an opportunity."
+   },
+   {
+    "word": "aversion",
+    "ipa": "/əˈvɜːʃn/",
+    "pos": "noun",
+    "kk": "жек көру, жиіркену",
+    "example": "An aversion to risk."
+   },
+   {
+    "word": "persistent",
+    "ipa": "/pəˈsɪstənt/",
+    "pos": "adjective",
+    "kk": "табанды",
+    "example": "A persistent student."
+   },
+   {
+    "word": "intrinsically",
+    "ipa": "/ɪnˈtrɪnsɪkli/",
+    "pos": "adverb",
+    "kk": "іштей, табиғатынан",
+    "example": "Intrinsically motivated."
+   },
+   {
+    "word": "undermine",
+    "ipa": "/ˌʌndəˈmaɪn/",
+    "pos": "verb",
+    "kk": "әлсірету",
+    "example": "Don't undermine her confidence."
+   },
+   {
+    "word": "chase",
+    "ipa": "/tʃeɪs/",
+    "pos": "verb",
+    "kk": "қуу",
+    "example": "Dogs chase cats."
+   },
+   {
+    "word": "abandon",
+    "ipa": "/əˈbændən/",
+    "pos": "verb",
+    "kk": "тастау",
+    "example": "Abandon a plan."
+   },
+   {
+    "word": "sustain",
+    "ipa": "/səˈsteɪn/",
+    "pos": "verb",
+    "kk": "ұстап тұру",
+    "example": "Sustain interest."
+   },
+   {
+    "word": "scaffolding",
+    "ipa": "/ˈskæfəldɪŋ/",
+    "pos": "noun",
+    "kk": "тірек құрылым",
+    "example": "Scaffolding around the building."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-158",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Al-Khwarizmi and the birth of algebra",
+  "minutes": 11,
+  "text": [
+   "Every time a computer runs an 'algorithm', it pays an unknowing tribute to a scholar who lived in Baghdad more than a thousand years ago. Muhammad ibn Musa al-Khwarizmi, born around 780, probably in the region of Khwarazm in Central Asia, was one of the most influential mathematicians in history. The word 'algorithm' comes from the Latin form of his name, and 'algebra' from the title of his most famous book.",
+   "Al-Khwarizmi worked at the House of Wisdom, a centre of learning supported by the Abbasid caliphs in Baghdad. Scholars there translated Greek, Persian and Indian works into Arabic and built on them. It was an environment in which knowledge from many civilisations met, and al-Khwarizmi made full use of it.",
+   "Around 820, he wrote a book whose title can be translated as 'The Compendious Book on Calculation by Completion and Balancing'. The Arabic word 'al-jabr', meaning completion or restoring, referred to the operation of moving a subtracted quantity to the other side of an equation. The book offered systematic methods for solving linear and quadratic equations. Remarkably, it used no symbols at all: every problem and solution was written out in words. Its purpose was practical, and many examples dealt with inheritance, trade and land measurement.",
+   "What made the work revolutionary was its generality. Earlier mathematicians had solved particular problems, often using geometry. Al-Khwarizmi presented algebra as an independent discipline with general procedures that could be applied to entire classes of problems. Many historians consider this the true beginning of algebra as a field.",
+   "His second great contribution concerned numbers. In another book, he explained the Indian system of numerals, including the use of zero and place value, in which the position of a digit determines its value. When this work was translated into Latin in the twelfth century, it helped spread what Europeans called 'Arabic numerals'. The Italian mathematician Fibonacci later promoted them in his 1202 book 'Liber Abaci', and they gradually replaced the clumsy Roman numerals.",
+   "Al-Khwarizmi also wrote on astronomy and geography, producing astronomical tables and a revised version of Ptolemy's map of the world. For Central Asians in particular, he is a source of pride, and monuments to him stand in Uzbekistan. His story is a reminder that modern science is not the product of a single culture, but of a long conversation across languages and centuries."
+  ],
+  "questions": [
+   {
+    "prompt": "The word 'algorithm' comes from al-Khwarizmi's name.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Есімінен шыққан.",
+    "evidence": "The word 'algorithm' comes from the Latin form of his name"
+   },
+   {
+    "prompt": "What was the House of Wisdom?",
+    "options": [
+     "A royal palace",
+     "A centre of learning in Baghdad",
+     "A mosque",
+     "A library in Spain"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a centre of learning supported by the Abbasid caliphs in Baghdad",
+    "explain_kk": "Бағдаттағы ғылым орталығы."
+   },
+   {
+    "prompt": "What happened at the House of Wisdom?",
+    "options": [
+     "Works from many cultures were translated and developed",
+     "Only religious texts were studied",
+     "Scholars built ships",
+     "Wars were planned"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "translated Greek, Persian and Indian works into Arabic and built on them",
+    "explain_kk": "Аударып, дамытқан."
+   },
+   {
+    "prompt": "What did 'al-jabr' originally refer to?",
+    "options": [
+     "Dividing numbers",
+     "Drawing circles",
+     "Counting money",
+     "Moving a subtracted quantity to the other side of an equation"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "moving a subtracted quantity to the other side of an equation",
+    "explain_kk": "Теңдеудің екінші жағына көшіру."
+   },
+   {
+    "prompt": "Al-Khwarizmi's algebra book used many symbols.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгілер жоқ, сөзбен жазылған.",
+    "evidence": "it used no symbols at all"
+   },
+   {
+    "prompt": "What were many examples in the book about?",
+    "options": [
+     "Astronomy",
+     "Music",
+     "Inheritance, trade and land measurement",
+     "Medicine"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "many examples dealt with inheritance, trade and land measurement",
+    "explain_kk": "Мұра, сауда, жер өлшеу."
+   },
+   {
+    "prompt": "Why was the work revolutionary?",
+    "options": [
+     "It was very long",
+     "It gave general procedures for whole classes of problems",
+     "It used geometry only",
+     "It was the first book in Arabic"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Al-Khwarizmi presented algebra as an independent discipline with general procedures",
+    "explain_kk": "Жалпы әдістер."
+   },
+   {
+    "prompt": "What is 'place value'?",
+    "options": [
+     "The position of a digit determines its value",
+     "The price of land",
+     "A type of fraction",
+     "Roman numerals"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "in which the position of a digit determines its value",
+    "explain_kk": "Цифрдың орны мәнін анықтайды."
+   },
+   {
+    "prompt": "Fibonacci helped spread the new numerals in Europe.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Фибоначчи.",
+    "evidence": "Fibonacci later promoted them in his 1202 book"
+   },
+   {
+    "prompt": "Al-Khwarizmi travelled to India to learn about zero.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The new numerals replaced the ___ Roman numerals. (1 word)",
+    "accept": [
+     "clumsy"
+    ],
+    "focus": "vocab",
+    "evidence": "replaced the clumsy Roman numerals",
+    "explain_kk": "clumsy – қолайсыз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Modern science is the product of a long ___ across languages and centuries. (1 word)",
+    "accept": [
+     "conversation"
+    ],
+    "focus": "vocab",
+    "evidence": "a long conversation across languages and centuries",
+    "explain_kk": "conversation – әңгіме, сұхбат."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tribute",
+    "ipa": "/ˈtrɪbjuːt/",
+    "pos": "noun",
+    "kk": "құрмет",
+    "example": "A tribute to the poet."
+   },
+   {
+    "word": "influential",
+    "ipa": "/ˌɪnfluˈenʃl/",
+    "pos": "adjective",
+    "kk": "ықпалды",
+    "example": "An influential writer."
+   },
+   {
+    "word": "caliphs",
+    "ipa": "/ˈkeɪlɪfs/",
+    "pos": "noun",
+    "kk": "халифтер",
+    "example": "The Abbasid caliphs."
+   },
+   {
+    "word": "civilisations",
+    "ipa": "/ˌsɪvəlaɪˈzeɪʃnz/",
+    "pos": "noun",
+    "kk": "өркениеттер",
+    "example": "Ancient civilisations."
+   },
+   {
+    "word": "equation",
+    "ipa": "/ɪˈkweɪʒn/",
+    "pos": "noun",
+    "kk": "теңдеу",
+    "example": "Solve the equation."
+   },
+   {
+    "word": "quadratic",
+    "ipa": "/kwɒˈdrætɪk/",
+    "pos": "adjective",
+    "kk": "квадраттық",
+    "example": "A quadratic equation."
+   },
+   {
+    "word": "generality",
+    "ipa": "/ˌdʒenəˈræləti/",
+    "pos": "noun",
+    "kk": "жалпылық",
+    "example": "The generality of the method."
+   },
+   {
+    "word": "discipline",
+    "ipa": "/ˈdɪsəplɪn/",
+    "pos": "noun",
+    "kk": "ғылым саласы",
+    "example": "Physics is a discipline."
+   },
+   {
+    "word": "numerals",
+    "ipa": "/ˈnjuːmərəlz/",
+    "pos": "noun",
+    "kk": "цифрлар",
+    "example": "Roman numerals."
+   },
+   {
+    "word": "clumsy",
+    "ipa": "/ˈklʌmzi/",
+    "pos": "adjective",
+    "kk": "қолайсыз, епсіз",
+    "example": "A clumsy system."
+   },
+   {
+    "word": "revised",
+    "ipa": "/rɪˈvaɪzd/",
+    "pos": "adjective",
+    "kk": "қайта қаралған",
+    "example": "A revised edition."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-159",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Should we bring extinct animals back?",
+  "minutes": 11,
+  "text": [
+   "For most of history, extinction was understood as final. Once the last dodo died in the seventeenth century, the species was gone forever. Advances in genetics are now challenging that certainty. Several research groups and companies are attempting what is called 'de-extinction': using DNA and modern biotechnology to recreate animals that have disappeared, or at least animals that closely resemble them.",
+   "The most publicised project aims to bring back something like the woolly mammoth. Because mammoth DNA recovered from frozen remains is fragmented, scientists cannot simply clone a mammoth. Instead, they plan to edit the genome of its closest living relative, the Asian elephant, inserting genes associated with mammoth traits such as thick hair, small ears and layers of fat. The result would be a cold-adapted elephant rather than a true mammoth. In 2025, the same company announced that it had produced gene-edited grey wolf pups resembling the extinct dire wolf, a claim that many scientists criticised as exaggerated.",
+   "Supporters offer several arguments. Some claim that mammoth-like animals could help restore Arctic grasslands, trampling snow and allowing the frozen ground beneath to stay colder, which might slow the release of greenhouse gases. Others argue that the techniques developed could help endangered species today, for example by restoring genetic diversity to small, inbred populations. There is also a moral argument: since humans caused many extinctions, we may have a responsibility to reverse them where possible.",
+   "Critics raise serious objections. The first is cost. Money spent on recreating lost species could, they argue, protect many more living species whose habitats are disappearing now. The second concerns welfare. Elephants are intelligent, social animals; creating a new kind of elephant designed for the Arctic, without a herd or mother of its own species to learn from, raises difficult ethical questions. The third concerns ecology. The world in which the mammoth lived no longer exists, and a recreated species might struggle to survive or might disrupt existing ecosystems.",
+   "Some conservationists also fear a subtler danger, sometimes called 'moral hazard'. If people come to believe that extinction can be reversed, they may feel less urgency about preventing it in the first place.",
+   "For now, de-extinction remains more promise than reality. But the debate it has sparked forces us to ask fundamental questions: what exactly is a species, what do we owe to nature, and should our growing power over life be used to correct our past mistakes or to avoid making new ones?"
+  ],
+  "questions": [
+   {
+    "prompt": "Extinction was traditionally seen as permanent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Түпкілікті саналған.",
+    "evidence": "extinction was understood as final"
+   },
+   {
+    "prompt": "Why can't scientists simply clone a mammoth?",
+    "options": [
+     "It is illegal",
+     "Elephants refuse",
+     "There are no frozen remains",
+     "Mammoth DNA is fragmented"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "mammoth DNA recovered from frozen remains is fragmented",
+    "explain_kk": "ДНҚ бөлшектенген."
+   },
+   {
+    "prompt": "What would the mammoth project actually produce?",
+    "options": [
+     "An exact mammoth",
+     "A new wolf",
+     "A cold-adapted elephant",
+     "A robot"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The result would be a cold-adapted elephant rather than a true mammoth",
+    "explain_kk": "Суыққа бейімделген піл."
+   },
+   {
+    "prompt": "All scientists accepted the 2025 dire wolf claim.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көп ғалым сынаған.",
+    "evidence": "a claim that many scientists criticised as exaggerated"
+   },
+   {
+    "prompt": "How might mammoth-like animals help the Arctic?",
+    "options": [
+     "By eating trees",
+     "By trampling snow so the ground stays colder",
+     "By digging lakes",
+     "By attracting tourists"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "trampling snow and allowing the frozen ground beneath to stay colder",
+    "explain_kk": "Жерді салқын ұстау."
+   },
+   {
+    "prompt": "How could de-extinction techniques help endangered species?",
+    "options": [
+     "By restoring genetic diversity",
+     "By moving them to zoos",
+     "By feeding them",
+     "By cloning humans"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "restoring genetic diversity to small, inbred populations",
+    "explain_kk": "Генетикалық әртүрлілік."
+   },
+   {
+    "prompt": "What is the critics' argument about cost?",
+    "options": [
+     "Cloning is cheap",
+     "Governments pay nothing",
+     "It earns profits",
+     "The money could protect many living species"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "could, they argue, protect many more living species",
+    "explain_kk": "Тірі түрлерді қорғау."
+   },
+   {
+    "prompt": "Why does the writer mention that elephants are social animals?",
+    "options": [
+     "To show they would enjoy the Arctic",
+     "To explain their size",
+     "To raise welfare concerns about creating them without a herd",
+     "To compare them with wolves"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "without a herd or mother of its own species to learn from, raises difficult ethical questions",
+    "explain_kk": "Әл-ауқат мәселесі."
+   },
+   {
+    "prompt": "What is 'moral hazard' in this context?",
+    "options": [
+     "Danger to scientists",
+     "People may care less about preventing extinction",
+     "Animals becoming aggressive",
+     "Laws changing"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "they may feel less urgency about preventing it in the first place",
+    "explain_kk": "Алдын алуға немқұрайлылық."
+   },
+   {
+    "prompt": "The dodo was the first species to be brought back.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Scientists plan to edit the ___ of the Asian elephant. (1 word)",
+    "accept": [
+     "genome"
+    ],
+    "focus": "vocab",
+    "evidence": "edit the genome of its closest living relative",
+    "explain_kk": "genome – геном."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A recreated species might ___ existing ecosystems. (1 word)",
+    "accept": [
+     "disrupt"
+    ],
+    "focus": "vocab",
+    "evidence": "might disrupt existing ecosystems",
+    "explain_kk": "disrupt – бұзу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "extinction",
+    "ipa": "/ɪkˈstɪŋkʃn/",
+    "pos": "noun",
+    "kk": "жойылу",
+    "example": "Many species face extinction."
+   },
+   {
+    "word": "biotechnology",
+    "ipa": "/ˌbaɪəʊtekˈnɒlədʒi/",
+    "pos": "noun",
+    "kk": "биотехнология",
+    "example": "Advances in biotechnology."
+   },
+   {
+    "word": "publicised",
+    "ipa": "/ˈpʌblɪsaɪzd/",
+    "pos": "adjective",
+    "kk": "көп жарияланған",
+    "example": "A widely publicised case."
+   },
+   {
+    "word": "fragmented",
+    "ipa": "/fræɡˈmentɪd/",
+    "pos": "adjective",
+    "kk": "бөлшектенген",
+    "example": "Fragmented information."
+   },
+   {
+    "word": "genome",
+    "ipa": "/ˈdʒiːnəʊm/",
+    "pos": "noun",
+    "kk": "геном",
+    "example": "The human genome."
+   },
+   {
+    "word": "exaggerated",
+    "ipa": "/ɪɡˈzædʒəreɪtɪd/",
+    "pos": "adjective",
+    "kk": "асыра айтылған",
+    "example": "An exaggerated story."
+   },
+   {
+    "word": "trampling",
+    "ipa": "/ˈtræmplɪŋ/",
+    "pos": "verb",
+    "kk": "таптау",
+    "example": "Cows trampling the grass."
+   },
+   {
+    "word": "inbred",
+    "ipa": "/ˌɪnˈbred/",
+    "pos": "adjective",
+    "kk": "жақын туыстан шыққан",
+    "example": "Inbred animals get sick."
+   },
+   {
+    "word": "habitats",
+    "ipa": "/ˈhæbɪtæts/",
+    "pos": "noun",
+    "kk": "мекендеу орталары",
+    "example": "Natural habitats."
+   },
+   {
+    "word": "disrupt",
+    "ipa": "/dɪsˈrʌpt/",
+    "pos": "verb",
+    "kk": "бұзу",
+    "example": "Disrupt the lesson."
+   },
+   {
+    "word": "urgency",
+    "ipa": "/ˈɜːdʒənsi/",
+    "pos": "noun",
+    "kk": "шұғылдық",
+    "example": "A sense of urgency."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-160",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Are zoos still justified?",
+  "minutes": 11,
+  "text": [
+   "Few institutions divide opinion as sharply as zoos. For some, they are places of education and conservation where children first encounter animals they would otherwise only see on screens. For others, they are prisons in which intelligent, wide-ranging creatures live out their lives for human entertainment. As our understanding of animal minds has grown, the question of whether zoos can still be justified has become more pressing.",
+   "Modern zoos have changed considerably since the nineteenth century, when animals were often kept in bare cages for the amusement of visitors. Today, accredited zoos argue that their main purposes are conservation, research and education. Some species owe their survival to captive breeding programmes. The Arabian oryx, declared extinct in the wild in 1972, and the Przewalski's horse, which disappeared from the Mongolian steppe in the twentieth century, were both reintroduced to their natural habitats using animals bred in zoos.",
+   "Critics respond that such successes are exceptions. Most animals in zoos belong to species that are not endangered, and only a small share of zoo budgets goes directly to protecting wild habitats. They also question the educational value. Seeing a lion sleeping behind glass, they argue, teaches visitors little about how lions live in the wild, and may even give a misleading impression.",
+   "The strongest objections concern welfare. Studies have found that some species cope particularly badly with captivity. Elephants, which in the wild may walk many kilometres a day and live in complex family groups, have historically shown shorter lifespans in some zoos than in protected wild populations. Large carnivores with huge natural ranges, such as polar bears, frequently display stereotypic behaviours, repetitive movements like pacing, which are widely considered signs of stress.",
+   "Between the extremes lies a middle position. Some ethicists argue that zoos should keep only species that can genuinely thrive in captivity, and focus on those for which captive breeding makes a real difference to survival. Others suggest that sanctuaries, which rescue animals but do not breed or display them for profit, represent a more ethical model.",
+   "The debate ultimately reflects a deeper question about our relationship with other species. If animals are not merely resources but beings with their own interests, then the burden falls on us to show that keeping them confined serves their interests, or those of their species, and not only our own curiosity."
+  ],
+  "questions": [
+   {
+    "prompt": "Why has the question of zoos become more pressing?",
+    "options": [
+     "Our understanding of animal minds has grown",
+     "Zoos are more expensive",
+     "Fewer people visit zoos",
+     "Animals are bigger"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "As our understanding of animal minds has grown",
+    "explain_kk": "Жануарлар санасы туралы білім өсті."
+   },
+   {
+    "prompt": "Nineteenth-century zoos often kept animals in bare cages.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жалаңаш торлар.",
+    "evidence": "animals were often kept in bare cages"
+   },
+   {
+    "prompt": "What do accredited zoos say their main purposes are?",
+    "options": [
+     "Entertainment and profit",
+     "Selling animals",
+     "Training circus animals",
+     "Conservation, research and education"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "their main purposes are conservation, research and education",
+    "explain_kk": "Сақтау, зерттеу, білім."
+   },
+   {
+    "prompt": "The Przewalski's horse was reintroduced using zoo-bred animals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Хайуанаттар бағынан.",
+    "evidence": "were both reintroduced to their natural habitats using animals bred in zoos"
+   },
+   {
+    "prompt": "What do critics say about most zoo animals?",
+    "options": [
+     "They are all endangered",
+     "They are wild-born",
+     "Most belong to species that are not endangered",
+     "They are happy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Most animals in zoos belong to species that are not endangered",
+    "explain_kk": "Көпшілігі жойылып бара жатқан түр емес."
+   },
+   {
+    "prompt": "Why do critics doubt the educational value of zoos?",
+    "options": [
+     "Tickets are expensive",
+     "A sleeping lion behind glass teaches little about wild behaviour",
+     "Children are bored",
+     "There are no guides"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "teaches visitors little about how lions live in the wild",
+    "explain_kk": "Табиғи өмір көрінбейді."
+   },
+   {
+    "prompt": "Elephants have historically lived longer in all zoos than in the wild.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қысқарақ.",
+    "evidence": "have historically shown shorter lifespans in some zoos"
+   },
+   {
+    "prompt": "What are 'stereotypic behaviours'?",
+    "options": [
+     "Repetitive movements like pacing, linked to stress",
+     "Natural hunting skills",
+     "Playful games",
+     "Feeding habits"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "repetitive movements like pacing, which are widely considered signs of stress",
+    "explain_kk": "Стресс белгісі."
+   },
+   {
+    "prompt": "What is the 'middle position' on zoos?",
+    "options": [
+     "Close all zoos",
+     "Keep all animals",
+     "Build more zoos",
+     "Keep only species that thrive in captivity and benefit from breeding"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "zoos should keep only species that can genuinely thrive in captivity",
+    "explain_kk": "Тек бейімделетін түрлер."
+   },
+   {
+    "prompt": "Sanctuaries breed animals to sell them.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сатпайды.",
+    "evidence": "which rescue animals but do not breed or display them for profit"
+   },
+   {
+    "prompt": "The writer personally visited several zoos for this article.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "According to the final paragraph, who must justify keeping animals confined?",
+    "options": [
+     "The animals",
+     "Governments only",
+     "Humans",
+     "Scientists only"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the burden falls on us to show",
+    "explain_kk": "Адамдар дәлелдеуі керек."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "institutions",
+    "ipa": "/ˌɪnstɪˈtjuːʃnz/",
+    "pos": "noun",
+    "kk": "мекемелер",
+    "example": "Public institutions."
+   },
+   {
+    "word": "pressing",
+    "ipa": "/ˈpresɪŋ/",
+    "pos": "adjective",
+    "kk": "шұғыл",
+    "example": "A pressing problem."
+   },
+   {
+    "word": "accredited",
+    "ipa": "/əˈkredɪtɪd/",
+    "pos": "adjective",
+    "kk": "аккредиттелген",
+    "example": "An accredited university."
+   },
+   {
+    "word": "captive",
+    "ipa": "/ˈkæptɪv/",
+    "pos": "adjective",
+    "kk": "тұтқындағы",
+    "example": "Captive animals."
+   },
+   {
+    "word": "reintroduced",
+    "ipa": "/ˌriːɪntrəˈdjuːst/",
+    "pos": "verb",
+    "kk": "қайта жерсіндірілді",
+    "example": "Wolves were reintroduced."
+   },
+   {
+    "word": "misleading",
+    "ipa": "/ˌmɪsˈliːdɪŋ/",
+    "pos": "adjective",
+    "kk": "жаңылыстыратын",
+    "example": "Misleading information."
+   },
+   {
+    "word": "carnivores",
+    "ipa": "/ˈkɑːnɪvɔːz/",
+    "pos": "noun",
+    "kk": "жыртқыштар",
+    "example": "Lions are carnivores."
+   },
+   {
+    "word": "pacing",
+    "ipa": "/ˈpeɪsɪŋ/",
+    "pos": "noun",
+    "kk": "әрлі-берлі жүру",
+    "example": "Nervous pacing."
+   },
+   {
+    "word": "thrive",
+    "ipa": "/θraɪv/",
+    "pos": "verb",
+    "kk": "гүлдену, жақсы өсу",
+    "example": "Plants thrive in sun."
+   },
+   {
+    "word": "sanctuaries",
+    "ipa": "/ˈsæŋktʃuəriz/",
+    "pos": "noun",
+    "kk": "қорықшалар, баспаналар",
+    "example": "Animal sanctuaries."
+   },
+   {
+    "word": "confined",
+    "ipa": "/kənˈfaɪnd/",
+    "pos": "adjective",
+    "kk": "қамалған",
+    "example": "Confined spaces."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

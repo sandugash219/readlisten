@@ -1,0 +1,1147 @@
+[
+ {
+  "id": "b1-r-166",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why do we sneeze?",
+  "minutes": 8,
+  "text": [
+   "A sneeze can take you by surprise. You feel a tickle in your nose, your eyes close, and suddenly air rushes out of your mouth and nose at high speed. Scientists have measured sneezes travelling at many metres per second, and the tiny drops they release can fly several metres across a room. But what is a sneeze actually for?",
+   "A sneeze is a reflex, which means it happens automatically, without you deciding to do it. Its main job is to clean the inside of the nose. When dust, pollen, smoke or germs irritate the sensitive lining of the nose, nerves send a message to a part of the brain called the 'sneeze centre'. The brain then coordinates a whole series of muscles in the chest, throat and face. You take a deep breath, the pressure in your chest rises, and then the air is pushed out powerfully to blow the irritating particles away.",
+   "Your eyes almost always close when you sneeze. This is part of the same reflex. There is a popular story that your eyes could pop out if you kept them open, but this is a myth.",
+   "Some people sneeze when they step out into bright sunlight. This is called the photic sneeze reflex, and it affects roughly one in five people. Scientists think it may happen because the nerves that carry signals from the eyes and the nose are close to each other, so a strong signal in one can trigger a reaction in the other. It seems to run in families.",
+   "Sneezes also spread illnesses. When someone with a cold or the flu sneezes, the drops carry viruses that other people can breathe in. That is why doctors advise sneezing into a tissue or into your elbow, not into your hands, which then touch door handles and phones.",
+   "Finally, trying to hold in a sneeze by closing your mouth and pinching your nose is not a good idea. In rare cases, the pressure has caused injuries to the throat or ears."
+  ],
+  "questions": [
+   {
+    "prompt": "How far can sneeze drops travel?",
+    "options": [
+     "A few centimetres",
+     "Several metres",
+     "One kilometre",
+     "They do not travel"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "can fly several metres across a room",
+    "explain_kk": "Бірнеше метр."
+   },
+   {
+    "prompt": "A sneeze is something we decide to do.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Автоматты.",
+    "evidence": "it happens automatically, without you deciding to do it"
+   },
+   {
+    "prompt": "What is the main job of a sneeze?",
+    "options": [
+     "To clean the inside of the nose",
+     "To warm the body",
+     "To help us breathe faster",
+     "To close the eyes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Its main job is to clean the inside of the nose",
+    "explain_kk": "Мұрынды тазарту."
+   },
+   {
+    "prompt": "What happens just before the air is pushed out?",
+    "options": [
+     "You breathe out slowly",
+     "Your heart stops",
+     "You open your eyes",
+     "You take a deep breath and chest pressure rises"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "You take a deep breath, the pressure in your chest rises",
+    "explain_kk": "Терең тыныс, қысым."
+   },
+   {
+    "prompt": "Your eyes can pop out if you sneeze with them open.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аңыз.",
+    "evidence": "this is a myth"
+   },
+   {
+    "prompt": "What is the photic sneeze reflex?",
+    "options": [
+     "Sneezing in cold weather",
+     "Sneezing while sleeping",
+     "Sneezing when stepping into bright light",
+     "Sneezing at dust"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Some people sneeze when they step out into bright sunlight",
+    "explain_kk": "Жарық түскенде түшкіру."
+   },
+   {
+    "prompt": "Why might bright light cause sneezing?",
+    "options": [
+     "Light is hot",
+     "Eye and nose nerves are close, so signals can cross",
+     "Light contains dust",
+     "The eyes become dry"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the nerves that carry signals from the eyes and the nose are close to each other",
+    "explain_kk": "Жүйкелер жақын."
+   },
+   {
+    "prompt": "The photic sneeze reflex seems to run in families.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тұқым қуалайды.",
+    "evidence": "It seems to run in families"
+   },
+   {
+    "prompt": "Why should you sneeze into your elbow rather than your hands?",
+    "options": [
+     "Hands then touch things others use",
+     "It is quieter",
+     "Elbows are warmer",
+     "It is more polite"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "not into your hands, which then touch door handles and phones",
+    "explain_kk": "Қол заттарға тиеді."
+   },
+   {
+    "prompt": "Holding in a sneeze always causes serious injury.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек жағдайда.",
+    "evidence": "In rare cases, the pressure has caused injuries"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A sneeze is a ___, which happens automatically. (1 word)",
+    "accept": [
+     "reflex"
+    ],
+    "focus": "vocab",
+    "evidence": "A sneeze is a reflex",
+    "explain_kk": "reflex – рефлекс."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tickle",
+    "ipa": "/ˈtɪkl/",
+    "pos": "noun",
+    "kk": "қытықтау",
+    "example": "A tickle in my throat."
+   },
+   {
+    "word": "reflex",
+    "ipa": "/ˈriːfleks/",
+    "pos": "noun",
+    "kk": "рефлекс",
+    "example": "A knee reflex."
+   },
+   {
+    "word": "pollen",
+    "ipa": "/ˈpɒlən/",
+    "pos": "noun",
+    "kk": "тозаң",
+    "example": "Pollen causes allergies."
+   },
+   {
+    "word": "irritate",
+    "ipa": "/ˈɪrɪteɪt/",
+    "pos": "verb",
+    "kk": "тітіркендіру",
+    "example": "Smoke can irritate your eyes."
+   },
+   {
+    "word": "sensitive",
+    "ipa": "/ˈsensətɪv/",
+    "pos": "adjective",
+    "kk": "сезімтал",
+    "example": "Sensitive skin."
+   },
+   {
+    "word": "lining",
+    "ipa": "/ˈlaɪnɪŋ/",
+    "pos": "noun",
+    "kk": "ішкі қабық",
+    "example": "The lining of the stomach."
+   },
+   {
+    "word": "coordinates",
+    "ipa": "/kəʊˈɔːdɪneɪts/",
+    "pos": "verb",
+    "kk": "үйлестіреді",
+    "example": "The brain coordinates movement."
+   },
+   {
+    "word": "trigger",
+    "ipa": "/ˈtrɪɡə/",
+    "pos": "verb",
+    "kk": "қоздыру, тудыру",
+    "example": "Stress can trigger headaches."
+   },
+   {
+    "word": "tissue",
+    "ipa": "/ˈtɪʃuː/",
+    "pos": "noun",
+    "kk": "майлық",
+    "example": "Use a tissue."
+   },
+   {
+    "word": "pinching",
+    "ipa": "/ˈpɪntʃɪŋ/",
+    "pos": "verb",
+    "kk": "қысу",
+    "example": "Pinching your nose."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-167",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "space",
+  "title": "Valentina Tereshkova: the first woman in space",
+  "minutes": 8,
+  "text": [
+   "On 16 June 1963, a young woman sat strapped inside a small spacecraft at the Baikonur Cosmodrome in Kazakhstan. Minutes later, Vostok 6 lifted off, and Valentina Tereshkova became the first woman to travel into space. She was twenty-six years old.",
+   "Tereshkova was not a pilot or a scientist. She came from an ordinary family in a village near Yaroslavl, in Russia. Her father had died in the war when she was a small child, and she left school at sixteen to work in a tyre factory and later a textile factory, continuing her education by correspondence. Her great hobby was parachuting. She made dozens of jumps at a local club, and this skill was important, because Vostok pilots had to leave their capsule and land by parachute.",
+   "In 1962, she was one of five women selected from more than four hundred applicants for a special training group. The training was hard: the women spent time in isolation chambers, practised parachute jumps and experienced extreme forces in a centrifuge.",
+   "Her flight lasted almost three days, and she orbited the Earth forty-eight times, more than all the American astronauts who had flown before her together. Her radio call sign was 'Chaika', which means 'seagull'. The flight was not easy: she felt sick for part of the time, and her capsule was uncomfortable and cramped. But she kept a flight log and took photographs that were later used by scientists.",
+   "After landing in the Altai region, she became a world celebrity. Strangely, it took another nineteen years before a second woman, Svetlana Savitskaya, flew into space, and the first American woman, Sally Ride, did not fly until 1983.",
+   "Tereshkova later studied engineering and became a politician. In 2013, she said she would happily fly to Mars, even on a one-way trip."
+  ],
+  "questions": [
+   {
+    "prompt": "Vostok 6 was launched from Baikonur.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Байқоңыр.",
+    "evidence": "at the Baikonur Cosmodrome in Kazakhstan"
+   },
+   {
+    "prompt": "How old was Tereshkova when she flew into space?",
+    "options": [
+     "Twenty-one",
+     "Thirty",
+     "Thirty-five",
+     "Twenty-six"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "She was twenty-six years old",
+    "explain_kk": "26 жаста."
+   },
+   {
+    "prompt": "Tereshkova was an experienced military pilot before her flight.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ұшқыш емес.",
+    "evidence": "Tereshkova was not a pilot or a scientist"
+   },
+   {
+    "prompt": "Why was her hobby important for the mission?",
+    "options": [
+     "She could fix engines",
+     "She could cook in space",
+     "Pilots had to land by parachute",
+     "It helped her sleep"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Vostok pilots had to leave their capsule and land by parachute",
+    "explain_kk": "Парашютпен қону."
+   },
+   {
+    "prompt": "How many women were chosen for the training group?",
+    "options": [
+     "One",
+     "Five",
+     "Four hundred",
+     "Twenty"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "she was one of five women selected",
+    "explain_kk": "Бес әйел."
+   },
+   {
+    "prompt": "What was special about her 48 orbits?",
+    "options": [
+     "They were more than all previous US astronauts together",
+     "They were the shortest flight",
+     "They were done at night",
+     "They were around the Moon"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "more than all the American astronauts who had flown before her together",
+    "explain_kk": "АҚШ астронавттарынан көп."
+   },
+   {
+    "prompt": "Her call sign 'Chaika' means 'eagle'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шағала.",
+    "evidence": "'Chaika', which means 'seagull'"
+   },
+   {
+    "prompt": "What problems did she face during the flight?",
+    "options": [
+     "The radio broke",
+     "She ran out of food",
+     "She lost contact",
+     "She felt sick and the capsule was cramped"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "she felt sick for part of the time, and her capsule was uncomfortable and cramped",
+    "explain_kk": "Ауырған, тар болған."
+   },
+   {
+    "prompt": "The next woman flew into space just one year later.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "19 жылдан кейін.",
+    "evidence": "it took another nineteen years before a second woman"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Tereshkova worked in a tyre factory and later a ___ factory. (1 word)",
+    "accept": [
+     "textile"
+    ],
+    "focus": "vocab",
+    "evidence": "later a textile factory",
+    "explain_kk": "textile – тоқыма."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "She said she would fly to Mars, even on a one-___ trip. (1 word)",
+    "accept": [
+     "way"
+    ],
+    "focus": "vocab",
+    "evidence": "even on a one-way trip",
+    "explain_kk": "one-way – бір жақты."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "strapped",
+    "ipa": "/stræpt/",
+    "pos": "adjective",
+    "kk": "белдікпен бекітілген",
+    "example": "Strapped into the seat."
+   },
+   {
+    "word": "lifted off",
+    "ipa": "/ˈlɪftɪd ɒf/",
+    "pos": "phrasal verb",
+    "kk": "ұшып көтерілді",
+    "example": "The rocket lifted off."
+   },
+   {
+    "word": "correspondence",
+    "ipa": "/ˌkɒrəˈspɒndəns/",
+    "pos": "noun",
+    "kk": "сырттай оқу",
+    "example": "A correspondence course."
+   },
+   {
+    "word": "capsule",
+    "ipa": "/ˈkæpsjuːl/",
+    "pos": "noun",
+    "kk": "капсула",
+    "example": "A space capsule."
+   },
+   {
+    "word": "applicants",
+    "ipa": "/ˈæplɪkənts/",
+    "pos": "noun",
+    "kk": "үміткерлер",
+    "example": "There were 400 applicants."
+   },
+   {
+    "word": "isolation",
+    "ipa": "/ˌaɪsəˈleɪʃn/",
+    "pos": "noun",
+    "kk": "оқшаулану",
+    "example": "Isolation is difficult."
+   },
+   {
+    "word": "orbited",
+    "ipa": "/ˈɔːbɪtɪd/",
+    "pos": "verb",
+    "kk": "орбитамен айналды",
+    "example": "The Moon orbited the Earth."
+   },
+   {
+    "word": "cramped",
+    "ipa": "/kræmpt/",
+    "pos": "adjective",
+    "kk": "тар",
+    "example": "A cramped room."
+   },
+   {
+    "word": "celebrity",
+    "ipa": "/səˈlebrəti/",
+    "pos": "noun",
+    "kk": "атақты адам",
+    "example": "A TV celebrity."
+   },
+   {
+    "word": "log",
+    "ipa": "/lɒɡ/",
+    "pos": "noun",
+    "kk": "журнал",
+    "example": "A flight log."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-168",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "facts",
+  "title": "Why do we have time zones?",
+  "minutes": 8,
+  "text": [
+   "When it is noon in Astana, it is early morning in London and evening in Tokyo. Today this seems completely normal, but for most of history every town simply set its clocks by the Sun. When the Sun was highest in the sky, it was midday. Because the Earth turns, midday arrives a little earlier in eastern towns than in western ones, so every town had its own slightly different 'local time'.",
+   "This system worked well when people travelled on foot or by horse. The problem began with the railways in the nineteenth century. A train company that connected dozens of towns had to deal with dozens of different times, which made timetables confusing and even dangerous. In the United States, there were once more than fifty different railway times.",
+   "The solution was to divide the world into zones. In 1884, delegates from twenty-five countries met at the International Meridian Conference in Washington. They agreed that the line of zero longitude, the prime meridian, would pass through Greenwich in London. The Earth turns 360 degrees in twenty-four hours, which means 15 degrees every hour. So, in theory, the world could be divided into twenty-four zones, each one hour apart.",
+   "In practice, time zones follow political borders rather than straight lines. China, which is almost as wide as the continental United States, uses only one time zone, so in its far west the Sun can rise as late as ten o'clock in the morning. Some countries, such as India, even use time zones that differ by half an hour.",
+   "Kazakhstan has also changed its approach. For many years, the country had two time zones. In March 2024, it moved to a single time zone, UTC+5, so that the whole country shares the same time. Supporters said this was better for business and health; critics complained that winter mornings became darker in some regions.",
+   "Time zones show that even something as basic as the time is partly a human decision."
+  ],
+  "questions": [
+   {
+    "prompt": "In the past, every town set its clocks by the Sun.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Күнге қарап.",
+    "evidence": "every town simply set its clocks by the Sun"
+   },
+   {
+    "prompt": "Why did eastern towns have midday earlier?",
+    "options": [
+     "They had better clocks",
+     "They were closer to the sea",
+     "Because the Earth turns",
+     "Their Sun was brighter"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Because the Earth turns, midday arrives a little earlier in eastern towns",
+    "explain_kk": "Жер айналады."
+   },
+   {
+    "prompt": "What created the need for standard time?",
+    "options": [
+     "Television",
+     "Railways",
+     "Ships",
+     "Schools"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The problem began with the railways",
+    "explain_kk": "Темір жол."
+   },
+   {
+    "prompt": "There were once over fifty railway times in the USA.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "50-ден астам.",
+    "evidence": "there were once more than fifty different railway times"
+   },
+   {
+    "prompt": "Where does the prime meridian pass?",
+    "options": [
+     "Greenwich in London",
+     "Paris",
+     "Washington",
+     "Moscow"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "would pass through Greenwich in London",
+    "explain_kk": "Гринвич."
+   },
+   {
+    "prompt": "How many degrees does the Earth turn in one hour?",
+    "options": [
+     "10",
+     "24",
+     "30",
+     "15"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "15 degrees every hour",
+    "explain_kk": "15 градус."
+   },
+   {
+    "prompt": "What is unusual about China's time?",
+    "options": [
+     "It has 24 zones",
+     "It changes every month",
+     "It uses only one time zone despite its width",
+     "It uses half-hour zones"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "uses only one time zone",
+    "explain_kk": "Бір ғана белдеу."
+   },
+   {
+    "prompt": "India uses a time zone that differs by half an hour.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жарты сағат.",
+    "evidence": "Some countries, such as India, even use time zones that differ by half an hour"
+   },
+   {
+    "prompt": "All Kazakh citizens supported the change to one time zone.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сыншылар болды.",
+    "evidence": "critics complained that winter mornings became darker"
+   },
+   {
+    "prompt": "What is the main idea of the final sentence?",
+    "options": [
+     "Time is purely natural",
+     "Time is partly a human decision",
+     "Clocks are inaccurate",
+     "Time zones should be removed"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "even something as basic as the time is partly a human decision",
+    "explain_kk": "Адам шешімі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Delegates met at the International ___ Conference in 1884. (1 word)",
+    "accept": [
+     "Meridian"
+    ],
+    "focus": "vocab",
+    "evidence": "the International Meridian Conference",
+    "explain_kk": "meridian – меридиан."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "noon",
+    "ipa": "/nuːn/",
+    "pos": "noun",
+    "kk": "түс мезгілі",
+    "example": "We meet at noon."
+   },
+   {
+    "word": "local",
+    "ipa": "/ˈləʊkl/",
+    "pos": "adjective",
+    "kk": "жергілікті",
+    "example": "Local time."
+   },
+   {
+    "word": "timetables",
+    "ipa": "/ˈtaɪmteɪblz/",
+    "pos": "noun",
+    "kk": "кестелер",
+    "example": "Train timetables."
+   },
+   {
+    "word": "confusing",
+    "ipa": "/kənˈfjuːzɪŋ/",
+    "pos": "adjective",
+    "kk": "шатастыратын",
+    "example": "A confusing map."
+   },
+   {
+    "word": "delegates",
+    "ipa": "/ˈdelɪɡəts/",
+    "pos": "noun",
+    "kk": "делегаттар",
+    "example": "Delegates from ten countries."
+   },
+   {
+    "word": "longitude",
+    "ipa": "/ˈlɒŋɡɪtjuːd/",
+    "pos": "noun",
+    "kk": "бойлық",
+    "example": "Latitude and longitude."
+   },
+   {
+    "word": "meridian",
+    "ipa": "/məˈrɪdiən/",
+    "pos": "noun",
+    "kk": "меридиан",
+    "example": "The prime meridian."
+   },
+   {
+    "word": "borders",
+    "ipa": "/ˈbɔːdəz/",
+    "pos": "noun",
+    "kk": "шекаралар",
+    "example": "National borders."
+   },
+   {
+    "word": "continental",
+    "ipa": "/ˌkɒntɪˈnentl/",
+    "pos": "adjective",
+    "kk": "құрлықтық",
+    "example": "The continental United States."
+   },
+   {
+    "word": "complained",
+    "ipa": "/kəmˈpleɪnd/",
+    "pos": "verb",
+    "kk": "шағымданды",
+    "example": "They complained about the noise."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-169",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Beshbarmak: more than a meal",
+  "minutes": 8,
+  "text": [
+   "If you are invited to a Kazakh home for an important occasion, there is a good chance you will be served beshbarmak. Many people call it the national dish of Kazakhstan, and similar dishes are eaten in Kyrgyzstan and other parts of Central Asia. The name means 'five fingers', because traditionally it was eaten with the hands.",
+   "The dish is simple but takes a long time to prepare. Meat, usually horse meat or mutton, sometimes beef, is boiled slowly for several hours. Many families add kazy, a sausage made from horse meat. While the meat cooks, the host or the women of the family roll out thin sheets of dough and cut them into large squares. These are boiled in the rich broth from the meat. Finally, the meat is cut into pieces and served on top of the noodles, with onions cooked in broth poured over everything.",
+   "The broth itself, called sorpa, is served separately in bowls. Many people say it is the best part, and it is believed to give strength after a long day.",
+   "Beshbarmak is not just food; it is a ceremony. The way the meat is shared follows old traditions that show respect. The most honoured guest, often the oldest man, may receive the boiled sheep's head, which he then divides among the guests, giving each piece with a wish or a short blessing. For example, an ear may be given to a young person so that they will listen well to their elders, and part of the palate to a child so that they will speak well.",
+   "Today, young people in cities often eat beshbarmak with forks, and some restaurants serve it every day. However, many families still keep it for special events such as weddings, birthdays, the arrival of guests or Nauryz. For Kazakhs living abroad, cooking beshbarmak together can be a way of keeping a connection with home."
+  ],
+  "questions": [
+   {
+    "prompt": "The name 'beshbarmak' means 'five fingers'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бес саусақ.",
+    "evidence": "The name means 'five fingers'"
+   },
+   {
+    "prompt": "Beshbarmak is eaten only in Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқа елдерде де.",
+    "evidence": "similar dishes are eaten in Kyrgyzstan and other parts of Central Asia"
+   },
+   {
+    "prompt": "How is the meat prepared?",
+    "options": [
+     "Boiled slowly for several hours",
+     "Fried quickly",
+     "Grilled on fire",
+     "Eaten raw"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "is boiled slowly for several hours",
+    "explain_kk": "Ұзақ қайнатылады."
+   },
+   {
+    "prompt": "What is kazy?",
+    "options": [
+     "A type of bread",
+     "A soup",
+     "A sauce",
+     "A horse-meat sausage"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "kazy, a sausage made from horse meat",
+    "explain_kk": "Қазы."
+   },
+   {
+    "prompt": "How are the noodles made?",
+    "options": [
+     "Bought in shops",
+     "Made from rice",
+     "Thin dough is rolled and cut into squares",
+     "Fried in oil"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "roll out thin sheets of dough and cut them into large squares",
+    "explain_kk": "Қамырдан."
+   },
+   {
+    "prompt": "What is sorpa?",
+    "options": [
+     "Meat",
+     "The broth served in bowls",
+     "Onion sauce",
+     "Bread"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The broth itself, called sorpa",
+    "explain_kk": "Сорпа."
+   },
+   {
+    "prompt": "Who often receives the sheep's head?",
+    "options": [
+     "The most honoured guest",
+     "The youngest child",
+     "The cook",
+     "The host's wife"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The most honoured guest, often the oldest man",
+    "explain_kk": "Құрметті қонақ."
+   },
+   {
+    "prompt": "Why might an ear be given to a young person?",
+    "options": [
+     "Because it is tasty",
+     "To make them laugh",
+     "Because they are hungry",
+     "So that they will listen well to elders"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "so that they will listen well to their elders",
+    "explain_kk": "Үлкенді тыңдасын деп."
+   },
+   {
+    "prompt": "Every family in cities eats beshbarmak with their hands.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шанышқымен.",
+    "evidence": "young people in cities often eat beshbarmak with forks"
+   },
+   {
+    "prompt": "Beshbarmak was first cooked in the eighteenth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "For Kazakhs abroad, cooking beshbarmak keeps a ___ with home. (1 word)",
+    "accept": [
+     "connection"
+    ],
+    "focus": "vocab",
+    "evidence": "keeping a connection with home",
+    "explain_kk": "connection – байланыс."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "occasion",
+    "ipa": "/əˈkeɪʒn/",
+    "pos": "noun",
+    "kk": "жағдай, оқиға",
+    "example": "A special occasion."
+   },
+   {
+    "word": "mutton",
+    "ipa": "/ˈmʌtn/",
+    "pos": "noun",
+    "kk": "қой еті",
+    "example": "Roast mutton."
+   },
+   {
+    "word": "boiled",
+    "ipa": "/bɔɪld/",
+    "pos": "verb",
+    "kk": "қайнатылды",
+    "example": "Boiled eggs."
+   },
+   {
+    "word": "sausage",
+    "ipa": "/ˈsɒsɪdʒ/",
+    "pos": "noun",
+    "kk": "шұжық",
+    "example": "A horse-meat sausage."
+   },
+   {
+    "word": "dough",
+    "ipa": "/dəʊ/",
+    "pos": "noun",
+    "kk": "қамыр",
+    "example": "Knead the dough."
+   },
+   {
+    "word": "broth",
+    "ipa": "/brɒθ/",
+    "pos": "noun",
+    "kk": "сорпа",
+    "example": "Chicken broth."
+   },
+   {
+    "word": "ceremony",
+    "ipa": "/ˈserəməni/",
+    "pos": "noun",
+    "kk": "рәсім",
+    "example": "A wedding ceremony."
+   },
+   {
+    "word": "honoured",
+    "ipa": "/ˈɒnəd/",
+    "pos": "adjective",
+    "kk": "құрметті",
+    "example": "An honoured guest."
+   },
+   {
+    "word": "blessing",
+    "ipa": "/ˈblesɪŋ/",
+    "pos": "noun",
+    "kk": "бата",
+    "example": "Give a blessing."
+   },
+   {
+    "word": "palate",
+    "ipa": "/ˈpælət/",
+    "pos": "noun",
+    "kk": "таңдай",
+    "example": "The roof of the mouth is the palate."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Kazakh food traditions"
+  }
+ },
+ {
+  "id": "b1-r-170",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Is boredom good for you?",
+  "minutes": 8,
+  "text": [
+   "Waiting for a bus, sitting in a long lecture, or spending a rainy afternoon with nothing to do: most of us try to avoid boredom. Today, it has become easier than ever. Whenever we feel even slightly bored, we can pick up a phone and scroll. But some psychologists think that by escaping boredom so quickly, we may be losing something valuable.",
+   "Boredom is an uncomfortable feeling, and that is exactly its purpose. Researchers describe it as a signal telling us that what we are doing is not meaningful or interesting enough, and that we should look for something better. In this way, boredom can push us to change, to set new goals and to try new activities.",
+   "Some studies also suggest that boredom can make us more creative. In one well-known experiment in the UK, one group of participants first had to do a very boring task: copying numbers from a telephone book for fifteen minutes. Then everyone was asked to think of as many uses as possible for two plastic cups. The people who had done the boring task came up with more ideas than those who had not. The researchers believe that when we are bored, our minds start to wander and daydream, and this can lead to new connections between ideas.",
+   "However, boredom is not always helpful. Chronic boredom, feeling bored most of the time, has been linked to problems such as overeating, risky behaviour and low mood. The key, psychologists say, is how we respond. If we use the feeling as a starting point for reflection or creativity, it can be useful. If we try to escape it with endless short videos, we may never give our minds the space to wander.",
+   "So the next time you feel bored, try waiting a few minutes before reaching for your phone. You might be surprised where your thoughts take you."
+  ],
+  "questions": [
+   {
+    "prompt": "It has become harder to avoid boredom today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Оңайырақ.",
+    "evidence": "it has become easier than ever"
+   },
+   {
+    "prompt": "According to researchers, what is the purpose of boredom?",
+    "options": [
+     "To make us sleep",
+     "To punish us",
+     "To signal that we should look for something more meaningful",
+     "To help memory"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a signal telling us that what we are doing is not meaningful or interesting enough",
+    "explain_kk": "Белгі беру."
+   },
+   {
+    "prompt": "What did one group do first in the UK experiment?",
+    "options": [
+     "Watched a film",
+     "Copied numbers from a telephone book",
+     "Played a game",
+     "Read a novel"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "copying numbers from a telephone book for fifteen minutes",
+    "explain_kk": "Телефон кітабынан көшіру."
+   },
+   {
+    "prompt": "What were participants asked to think of?",
+    "options": [
+     "Uses for two plastic cups",
+     "Names of animals",
+     "New phone numbers",
+     "Ways to save money"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "think of as many uses as possible for two plastic cups",
+    "explain_kk": "Стақанды пайдалану тәсілдері."
+   },
+   {
+    "prompt": "The bored group produced more ideas.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Көп идея.",
+    "evidence": "came up with more ideas"
+   },
+   {
+    "prompt": "Why might boredom increase creativity?",
+    "options": [
+     "Bored people are smarter",
+     "Boredom gives energy",
+     "Boredom reduces stress",
+     "The mind wanders and makes new connections"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "our minds start to wander and daydream, and this can lead to new connections",
+    "explain_kk": "Ой еркін кезеді."
+   },
+   {
+    "prompt": "What is chronic boredom?",
+    "options": [
+     "Being bored for a short time",
+     "Boredom at school only",
+     "Feeling bored most of the time",
+     "Boredom in old age"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "Chronic boredom, feeling bored most of the time",
+    "explain_kk": "Үнемі зерігу."
+   },
+   {
+    "prompt": "Chronic boredom has been linked to overeating.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Көп жеу.",
+    "evidence": "linked to problems such as overeating"
+   },
+   {
+    "prompt": "What do psychologists say is the key?",
+    "options": [
+     "Never feeling bored",
+     "How we respond to boredom",
+     "Using phones more",
+     "Sleeping more"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The key, psychologists say, is how we respond",
+    "explain_kk": "Қалай жауап береміз."
+   },
+   {
+    "prompt": "The UK experiment used only teenagers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When bored, our minds start to wander and ___. (1 word)",
+    "accept": [
+     "daydream"
+    ],
+    "focus": "vocab",
+    "evidence": "wander and daydream",
+    "explain_kk": "daydream – қиялға берілу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "lecture",
+    "ipa": "/ˈlektʃə/",
+    "pos": "noun",
+    "kk": "дәріс",
+    "example": "A long lecture."
+   },
+   {
+    "word": "scroll",
+    "ipa": "/skrəʊl/",
+    "pos": "verb",
+    "kk": "парақтау (экранда)",
+    "example": "Scroll down the page."
+   },
+   {
+    "word": "escaping",
+    "ipa": "/ɪˈskeɪpɪŋ/",
+    "pos": "verb",
+    "kk": "қашу",
+    "example": "Escaping from reality."
+   },
+   {
+    "word": "valuable",
+    "ipa": "/ˈvæljuəbl/",
+    "pos": "adjective",
+    "kk": "құнды",
+    "example": "Valuable advice."
+   },
+   {
+    "word": "uncomfortable",
+    "ipa": "/ʌnˈkʌmftəbl/",
+    "pos": "adjective",
+    "kk": "жайсыз",
+    "example": "An uncomfortable chair."
+   },
+   {
+    "word": "participants",
+    "ipa": "/pɑːˈtɪsɪpənts/",
+    "pos": "noun",
+    "kk": "қатысушылар",
+    "example": "All participants agreed."
+   },
+   {
+    "word": "wander",
+    "ipa": "/ˈwɒndə/",
+    "pos": "verb",
+    "kk": "кезу",
+    "example": "My mind began to wander."
+   },
+   {
+    "word": "chronic",
+    "ipa": "/ˈkrɒnɪk/",
+    "pos": "adjective",
+    "kk": "созылмалы",
+    "example": "Chronic pain."
+   },
+   {
+    "word": "reflection",
+    "ipa": "/rɪˈflekʃn/",
+    "pos": "noun",
+    "kk": "ой толғау",
+    "example": "Time for reflection."
+   },
+   {
+    "word": "endless",
+    "ipa": "/ˈendləs/",
+    "pos": "adjective",
+    "kk": "шексіз",
+    "example": "Endless questions."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

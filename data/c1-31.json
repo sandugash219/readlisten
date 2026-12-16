@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "c1-r-251",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The island rule: where elephants shrink and rats grow",
+  "minutes": 13,
+  "text": [
+   "Islands have long been described as natural laboratories of evolution, and few patterns illustrate this better than what biologists call the island rule. In 1964, the mammalogist J. Bristol Foster noticed that when animals become isolated on islands, their body size often changes dramatically over many generations. Large species tend to shrink, while small species tend to grow.",
+   "The examples are striking. On several Mediterranean islands, including Sicily and Malta, elephants that descended from giant mainland ancestors standing around four metres tall evolved into dwarfs barely a metre high. On the Indonesian island of Flores, relatives of elephants called stegodons also became miniature. Meanwhile, small creatures moved in the opposite direction. Flores is home to giant rats several times larger than their mainland cousins; the Mediterranean island of Menorca once hosted a rabbit around six times heavier than its relatives; and on Mauritius, a pigeon evolved into the large, flightless dodo.",
+   "Why should islands produce such opposite effects? The leading explanations focus on resources, predators and competition. Islands usually offer limited food, which favours large animals that need less of it, so smaller individuals of big species survive and reproduce more successfully. Small animals, by contrast, are often freed from the predators that kept them small and agile on the mainland, and face fewer competitors, so growing larger, which can help with storing energy or defending territory, becomes advantageous.",
+   "The island rule acquired a startling human dimension in 2003, when researchers excavating a cave called Liang Bua on Flores discovered the remains of a tiny human species, about a metre tall, which they named Homo floresiensis and which the press nicknamed 'the hobbit'. Living on the island until perhaps 60,000 years ago, these people shared their home with dwarf stegodons, giant rats and Komodo dragons. Many scientists believe that their small size may be another example of island dwarfing, although their ancestry remains debated. In 2019, another small human species, Homo luzonensis, was described from an island in the Philippines.",
+   "Intriguingly, modern humans may also have experienced the effect. A genetic study published in 2018 found that a community of short-statured people living near Liang Bua today evolved their small size independently, through their own genetic adaptations, rather than inheriting it from Homo floresiensis.",
+   "Not every species follows the rule, and researchers continue to argue about how universal it is. A large analysis published in 2017, covering more than a thousand island populations of mammals, concluded that the general pattern holds, but with many exceptions depending on factors such as the size of the island and the animal's diet.",
+   "Unfortunately, island species are also extremely vulnerable. Evolving in isolation, many lost their defences against predators and newcomers. The dodo, which disappeared within a century of human arrival, has become the most famous symbol of that fragility."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "How elephants evolved in Africa",
+     "How body size changes in animals isolated on islands",
+     "The history of Mauritius",
+     "How to protect rabbits"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Large species tend to shrink, while small species tend to grow",
+    "explain_kk": "Арал ережесі."
+   },
+   {
+    "prompt": "Foster noticed that large species on islands tend to grow larger.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кішірейеді.",
+    "evidence": "Large species tend to shrink"
+   },
+   {
+    "prompt": "How tall did dwarf elephants on Mediterranean islands become?",
+    "options": [
+     "Barely a metre",
+     "About four metres",
+     "Two metres",
+     "Ten centimetres"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "evolved into dwarfs barely a metre high",
+    "explain_kk": "Бір метрге жуық."
+   },
+   {
+    "prompt": "Which animal is given as an example of a small species growing larger?",
+    "options": [
+     "The Sicilian elephant",
+     "The stegodon",
+     "The Komodo dragon only",
+     "The Menorcan rabbit"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "once hosted a rabbit around six times heavier than its relatives",
+    "explain_kk": "Менорка қояны."
+   },
+   {
+    "prompt": "Why might large animals shrink on islands?",
+    "options": [
+     "Islands are colder",
+     "There are too many predators",
+     "Islands have limited food",
+     "They swim to the mainland"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Islands usually offer limited food",
+    "explain_kk": "Тамақ шектеулі."
+   },
+   {
+    "prompt": "Why might small animals grow larger on islands?",
+    "options": [
+     "They eat more plants",
+     "They are freed from predators and face fewer competitors",
+     "The climate is warmer",
+     "Humans feed them"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "freed from the predators that kept them small and agile",
+    "explain_kk": "Жыртқыш пен бәсекелес аз."
+   },
+   {
+    "prompt": "The word 'agile' in paragraph 3 is closest in meaning to",
+    "options": [
+     "able to move quickly and easily",
+     "large and heavy",
+     "slow",
+     "colourful"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "kept them small and agile",
+    "explain_kk": "agile – епті, шапшаң."
+   },
+   {
+    "prompt": "Homo floresiensis shared Flores with Komodo dragons.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "shared their home with dwarf stegodons, giant rats and Komodo dragons"
+   },
+   {
+    "prompt": "What did the 2018 genetic study find about modern short-statured people near Liang Bua?",
+    "options": [
+     "They descend from Homo floresiensis",
+     "They migrated from Africa recently",
+     "They are not short",
+     "They evolved their small size independently"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "evolved their small size independently",
+    "explain_kk": "Тәуелсіз дамыған."
+   },
+   {
+    "prompt": "How does the writer describe the universality of the island rule?",
+    "options": [
+     "It applies to every species",
+     "It has been disproved",
+     "It holds generally but with many exceptions",
+     "It applies only to elephants"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "the general pattern holds, but with many exceptions",
+    "explain_kk": "Жалпы дұрыс, бірақ ерекшеліктер көп."
+   },
+   {
+    "prompt": "Why does the writer mention the dodo at the end?",
+    "options": [
+     "To show that birds grow on islands",
+     "As an example of island species' vulnerability",
+     "To describe its taste",
+     "To prove the island rule wrong"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the most famous symbol of that fragility",
+    "explain_kk": "Аралдық түрлердің осалдығы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The tiny human species from Flores was nicknamed 'the ___'. (1 word)",
+    "accept": [
+     "hobbit"
+    ],
+    "focus": "vocab",
+    "evidence": "nicknamed 'the hobbit'",
+    "explain_kk": "hobbit – хоббит."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Islands have long been described as natural ___ of evolution. (1 word)",
+    "accept": [
+     "laboratories"
+    ],
+    "focus": "vocab",
+    "evidence": "natural laboratories of evolution",
+    "explain_kk": "laboratories – зертханалар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "isolated",
+    "ipa": "/ˈaɪsəleɪtɪd/",
+    "pos": "adjective",
+    "kk": "оқшауланған",
+    "example": "An isolated village."
+   },
+   {
+    "word": "striking",
+    "ipa": "/ˈstraɪkɪŋ/",
+    "pos": "adjective",
+    "kk": "көзге түсетін",
+    "example": "A striking difference."
+   },
+   {
+    "word": "descended",
+    "ipa": "/dɪˈsendɪd/",
+    "pos": "verb",
+    "kk": "тегі ... шыққан",
+    "example": "Descended from wolves."
+   },
+   {
+    "word": "miniature",
+    "ipa": "/ˈmɪnətʃə/",
+    "pos": "adjective",
+    "kk": "кішкентай",
+    "example": "A miniature horse."
+   },
+   {
+    "word": "flightless",
+    "ipa": "/ˈflaɪtləs/",
+    "pos": "adjective",
+    "kk": "ұша алмайтын",
+    "example": "Flightless birds."
+   },
+   {
+    "word": "agile",
+    "ipa": "/ˈædʒaɪl/",
+    "pos": "adjective",
+    "kk": "епті",
+    "example": "An agile cat."
+   },
+   {
+    "word": "advantageous",
+    "ipa": "/ˌædvənˈteɪdʒəs/",
+    "pos": "adjective",
+    "kk": "тиімді",
+    "example": "An advantageous position."
+   },
+   {
+    "word": "excavating",
+    "ipa": "/ˈekskəveɪtɪŋ/",
+    "pos": "verb",
+    "kk": "қазба жүргізу",
+    "example": "Excavating a site."
+   },
+   {
+    "word": "ancestry",
+    "ipa": "/ˈænsestri/",
+    "pos": "noun",
+    "kk": "шығу тегі",
+    "example": "Irish ancestry."
+   },
+   {
+    "word": "short-statured",
+    "ipa": "/ˌʃɔːt ˈstætʃəd/",
+    "pos": "adjective",
+    "kk": "бойы аласа",
+    "example": "Short-statured people."
+   },
+   {
+    "word": "vulnerable",
+    "ipa": "/ˈvʌlnərəbl/",
+    "pos": "adjective",
+    "kk": "осал",
+    "example": "Vulnerable species."
+   },
+   {
+    "word": "fragility",
+    "ipa": "/frəˈdʒɪləti/",
+    "pos": "noun",
+    "kk": "нәзіктік",
+    "example": "The fragility of life."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-252",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The science of curiosity",
+  "minutes": 13,
+  "text": [
+   "Why do we keep reading a mystery novel late into the night, or feel compelled to search for the answer to a trivia question that has no practical importance? Curiosity, the desire to know, is one of the most powerful forces in human learning, and in recent decades psychologists and neuroscientists have begun to explain how it works.",
+   "An influential account was proposed in 1994 by the behavioural economist George Loewenstein. According to his information-gap theory, curiosity arises when we become aware of a gap between what we know and what we would like to know. That gap produces a feeling rather like an itch, which we are motivated to scratch. Crucially, we must already know something about a topic for the gap to be noticeable: people who know nothing about a subject rarely feel curious about it, while those who believe they know everything also lose interest. Studies have found that curiosity tends to peak when people feel moderately confident, sensing that the answer is within reach.",
+   "Brain research has added a striking dimension. In a 2014 study at the University of California, Davis, Matthias Gruber and colleagues showed volunteers a series of trivia questions and asked how curious they were about each answer. While participants waited for the answers, brain scans revealed increased activity in reward-related circuits, the same systems involved in anticipating food or money, as well as in the hippocampus, which is central to memory. When tested later, people remembered the answers to questions that had made them curious far better. Remarkably, they also remembered unrelated faces that had been briefly shown to them during the waiting period, as if curiosity had put the brain into a general state of readiness to learn.",
+   "Psychologists distinguish between different kinds of curiosity. Diversive curiosity is the restless search for novelty that leads us to scroll endlessly through news or social media, while epistemic curiosity is the deeper desire to understand something, which requires sustained effort. The writer Ian Leslie has argued that modern technology satisfies the first so easily that it may undermine the second.",
+   "These findings have obvious implications for education. If curiosity is triggered by a perceived gap, then teachers may achieve more by posing an intriguing question or presenting a puzzling observation before offering an explanation, rather than delivering answers that students never asked for. A short demonstration whose outcome surprises the class, followed by the question 'Why did that happen?', can transform passive listening into active inquiry.",
+   "Curiosity also appears to have broader benefits. Research has linked it to greater satisfaction in relationships and at work, and to better problem-solving. It is not always positive: 'morbid curiosity' draws people towards disturbing images and dangerous situations. Yet on balance, the evidence suggests that cultivating curiosity may be one of the most effective ways to make learning both deeper and more enjoyable."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main focus of the text?",
+    "options": [
+     "How curiosity works and why it matters for learning",
+     "Why people enjoy mystery novels",
+     "The dangers of social media",
+     "Trivia competitions"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "psychologists and neuroscientists have begun to explain how it works",
+    "explain_kk": "Қызығушылықтың табиғаты."
+   },
+   {
+    "prompt": "According to Loewenstein, when does curiosity arise?",
+    "options": [
+     "When we know nothing about a topic",
+     "When we are rewarded with money",
+     "When we are bored",
+     "When we notice a gap between what we know and want to know"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "when we become aware of a gap between what we know and what we would like to know",
+    "explain_kk": "Білім олқылығын байқағанда."
+   },
+   {
+    "prompt": "People who know nothing about a subject usually feel very curious about it.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек қызығады.",
+    "evidence": "people who know nothing about a subject rarely feel curious about it"
+   },
+   {
+    "prompt": "When does curiosity tend to peak?",
+    "options": [
+     "When people are certain",
+     "When people are tired",
+     "When people feel moderately confident",
+     "When people are afraid"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "curiosity tends to peak when people feel moderately confident",
+    "explain_kk": "Орташа сенімділікте."
+   },
+   {
+    "prompt": "What did brain scans show while participants waited for answers?",
+    "options": [
+     "Reduced activity everywhere",
+     "Increased activity in reward-related circuits and the hippocampus",
+     "Activity only in visual areas",
+     "Signs of stress"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "revealed increased activity in reward-related circuits",
+    "explain_kk": "Марапат жүйесі мен гиппокамп белсенді."
+   },
+   {
+    "prompt": "What surprising finding did Gruber's study report?",
+    "options": [
+     "People also remembered unrelated faces shown during curious states",
+     "Curious people forgot answers faster",
+     "Faces made people less curious",
+     "Money increased memory more than curiosity"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they also remembered unrelated faces",
+    "explain_kk": "Қатысы жоқ беттерді де есте сақтады."
+   },
+   {
+    "prompt": "The word 'anticipating' in paragraph 3 is closest in meaning to",
+    "options": [
+     "refusing",
+     "sharing",
+     "forgetting",
+     "expecting"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "anticipating food or money",
+    "explain_kk": "anticipate – күту, алдын ала сезу."
+   },
+   {
+    "prompt": "What is diversive curiosity?",
+    "options": [
+     "A deep desire to understand",
+     "Fear of new things",
+     "A restless search for novelty",
+     "Interest in other people's lives"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the restless search for novelty",
+    "explain_kk": "Жаңалыққа тынымсыз ұмтылу."
+   },
+   {
+    "prompt": "What concern does Ian Leslie raise?",
+    "options": [
+     "Schools are too difficult",
+     "Technology may undermine deeper curiosity",
+     "Curiosity is dangerous",
+     "People read too many books"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "it may undermine the second",
+    "explain_kk": "Терең қызығушылықты әлсіретуі мүмкін."
+   },
+   {
+    "prompt": "What teaching approach does the text recommend?",
+    "options": [
+     "Pose an intriguing question before explaining",
+     "Give answers before questions",
+     "Avoid demonstrations",
+     "Reward students with money"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "posing an intriguing question or presenting a puzzling observation before offering an explanation",
+    "explain_kk": "Алдымен сұрақ қою."
+   },
+   {
+    "prompt": "The text states that all forms of curiosity are positive.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әрдайым жағымды емес.",
+    "evidence": "It is not always positive"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Loewenstein compared the feeling of curiosity to an ___. (1 word)",
+    "accept": [
+     "itch"
+    ],
+    "focus": "vocab",
+    "evidence": "a feeling rather like an itch",
+    "explain_kk": "itch – қышу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A surprising demonstration can transform passive listening into active ___. (1 word)",
+    "accept": [
+     "inquiry"
+    ],
+    "focus": "vocab",
+    "evidence": "into active inquiry",
+    "explain_kk": "inquiry – зерттеу, сұрау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "compelled",
+    "ipa": "/kəmˈpeld/",
+    "pos": "adjective",
+    "kk": "мәжбүр болған",
+    "example": "I felt compelled to help."
+   },
+   {
+    "word": "trivia",
+    "ipa": "/ˈtrɪviə/",
+    "pos": "noun",
+    "kk": "ұсақ-түйек деректер",
+    "example": "A trivia quiz."
+   },
+   {
+    "word": "itch",
+    "ipa": "/ɪtʃ/",
+    "pos": "noun",
+    "kk": "қышу",
+    "example": "An itch on my back."
+   },
+   {
+    "word": "peak",
+    "ipa": "/piːk/",
+    "pos": "verb",
+    "kk": "шыңына жету",
+    "example": "Sales peak in December."
+   },
+   {
+    "word": "anticipating",
+    "ipa": "/ænˈtɪsɪpeɪtɪŋ/",
+    "pos": "verb",
+    "kk": "күту",
+    "example": "Anticipating problems."
+   },
+   {
+    "word": "readiness",
+    "ipa": "/ˈredinəs/",
+    "pos": "noun",
+    "kk": "дайындық",
+    "example": "A state of readiness."
+   },
+   {
+    "word": "novelty",
+    "ipa": "/ˈnɒvlti/",
+    "pos": "noun",
+    "kk": "жаңалық",
+    "example": "The novelty wore off."
+   },
+   {
+    "word": "sustained",
+    "ipa": "/səˈsteɪnd/",
+    "pos": "adjective",
+    "kk": "тұрақты, ұзаққа созылған",
+    "example": "Sustained effort."
+   },
+   {
+    "word": "undermine",
+    "ipa": "/ˌʌndəˈmaɪn/",
+    "pos": "verb",
+    "kk": "әлсірету",
+    "example": "Undermine confidence."
+   },
+   {
+    "word": "inquiry",
+    "ipa": "/ɪnˈkwaɪəri/",
+    "pos": "noun",
+    "kk": "зерттеу",
+    "example": "Scientific inquiry."
+   },
+   {
+    "word": "morbid",
+    "ipa": "/ˈmɔːbɪd/",
+    "pos": "adjective",
+    "kk": "сұмдыққа құмар",
+    "example": "A morbid interest."
+   },
+   {
+    "word": "cultivating",
+    "ipa": "/ˈkʌltɪveɪtɪŋ/",
+    "pos": "verb",
+    "kk": "дамыту, баулу",
+    "example": "Cultivating good habits."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-253",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Can a story survive ten thousand years?",
+  "minutes": 13,
+  "text": [
+   "Most historians treat oral tradition with caution. Stories passed from mouth to mouth, the assumption goes, inevitably change with each retelling, so that after a few centuries little of the original remains. Yet a growing body of research suggests that, under certain conditions, spoken stories may preserve real events for astonishingly long periods, possibly thousands of years longer than anyone had imagined.",
+   "The most striking case comes from Australia. In 2016, the geographer Patrick Nunn and the linguist Nicholas Reid analysed stories from more than twenty Aboriginal communities around the Australian coast. Many described a time when the sea was much lower, when places that are now islands or bays were dry land, and when the waters rose and drowned the country. At the end of the last ice age, melting ice sheets did indeed raise global sea levels by more than a hundred metres. The researchers matched the details in the stories with known sea-floor depths and concluded that some of the events described may have occurred between about seven thousand and thirteen thousand years ago.",
+   "Other examples have been proposed elsewhere. The Klamath people of Oregon in the United States tell of a battle between the spirit of the underworld and the spirit of the sky, ending with the collapse of a mountain and the formation of a deep lake. Geologists know that Crater Lake was formed when a volcano called Mount Mazama erupted and collapsed around 7,700 years ago, and many believe the story preserves a memory of that catastrophe.",
+   "How could stories remain accurate for so long? Researchers point to cultural practices designed to protect them. In many Aboriginal societies, important stories were linked to particular places, songs and ceremonies, and responsibility for their correct telling was shared across generations. In some communities, a person's grandchildren were obliged to check that the story was being told correctly, creating a kind of built-in system of error correction.",
+   "Art adds another layer to this history of storytelling. In 2024, researchers announced that a cave painting on the Indonesian island of Sulawesi, showing human-like figures interacting with a wild pig, was at least 51,200 years old. If the dating is correct, it is the oldest known example of narrative art, suggesting that telling stories about events is a very ancient human habit.",
+   "Sceptics urge caution. It is difficult to prove that a story is truly old rather than a later explanation invented by people who noticed, for example, drowned trees in a bay. Stories may also have been influenced by contact with outsiders. Still, the possibility that human memory, carefully guarded, can reach back to the end of the ice age is changing how many scientists view the knowledge held by Indigenous communities."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Oral stories always change quickly",
+     "Cave paintings are more reliable than stories",
+     "Sea levels have never changed",
+     "Some oral stories may preserve real events for thousands of years"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "spoken stories may preserve real events for astonishingly long periods",
+    "explain_kk": "Ауызша әңгімелер мыңдаған жыл сақталуы мүмкін."
+   },
+   {
+    "prompt": "Most historians traditionally trust oral tradition completely.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сақтықпен қарайды.",
+    "evidence": "Most historians treat oral tradition with caution"
+   },
+   {
+    "prompt": "What did many of the Aboriginal stories describe?",
+    "options": [
+     "Volcanic eruptions",
+     "The arrival of Europeans",
+     "A time when the sea was lower and then rose",
+     "Earthquakes in the desert"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "when the waters rose and drowned the country",
+    "explain_kk": "Теңіздің көтерілуі."
+   },
+   {
+    "prompt": "How did Nunn and Reid estimate the age of the events?",
+    "options": [
+     "Using carbon dating of the stories",
+     "By matching story details with known sea-floor depths",
+     "By asking elders",
+     "By studying cave art"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "matched the details in the stories with known sea-floor depths",
+    "explain_kk": "Теңіз түбінің тереңдігімен салыстырды."
+   },
+   {
+    "prompt": "Global sea levels rose by more than a hundred metres at the end of the last ice age.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "raise global sea levels by more than a hundred metres"
+   },
+   {
+    "prompt": "What event may the Klamath story preserve?",
+    "options": [
+     "The formation of Crater Lake after a volcanic collapse",
+     "A great flood in Australia",
+     "An earthquake in Japan",
+     "The end of the dinosaurs"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Crater Lake was formed when a volcano called Mount Mazama erupted and collapsed",
+    "explain_kk": "Мазама жанартауы."
+   },
+   {
+    "prompt": "The word 'obliged' in paragraph 4 is closest in meaning to",
+    "options": [
+     "forbidden",
+     "paid",
+     "invited",
+     "required by duty"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "were obliged to check",
+    "explain_kk": "obliged – міндетті."
+   },
+   {
+    "prompt": "What was the purpose of grandchildren checking stories?",
+    "options": [
+     "To entertain the elders",
+     "To translate stories",
+     "To provide a system of error correction",
+     "To write them down"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a kind of built-in system of error correction",
+    "explain_kk": "Қателерді түзету жүйесі."
+   },
+   {
+    "prompt": "The Sulawesi painting is at least 51,200 years old, according to researchers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "was at least 51,200 years old"
+   },
+   {
+    "prompt": "What does the Sulawesi painting suggest?",
+    "options": [
+     "Pigs were worshipped",
+     "Storytelling is a very ancient human habit",
+     "Writing began in Indonesia",
+     "Humans did not live in caves"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "telling stories about events is a very ancient human habit",
+    "explain_kk": "Әңгімелеу – өте көне әдет."
+   },
+   {
+    "prompt": "How does the writer present the sceptics' view?",
+    "options": [
+     "As a fair call for caution",
+     "As unreasonable",
+     "As proof the stories are false",
+     "As irrelevant"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "Sceptics urge caution",
+    "explain_kk": "Әділ сақтық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Important stories were linked to particular places, songs and ___. (1 word)",
+    "accept": [
+     "ceremonies"
+    ],
+    "focus": "vocab",
+    "evidence": "particular places, songs and ceremonies",
+    "explain_kk": "ceremonies – салт-жоралар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some argue a story could be explained by people noticing drowned ___ in a bay. (1 word)",
+    "accept": [
+     "trees"
+    ],
+    "focus": "vocab",
+    "evidence": "drowned trees in a bay",
+    "explain_kk": "trees – ағаштар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "oral",
+    "ipa": "/ˈɔːrəl/",
+    "pos": "adjective",
+    "kk": "ауызша",
+    "example": "Oral history."
+   },
+   {
+    "word": "inevitably",
+    "ipa": "/ɪnˈevɪtəbli/",
+    "pos": "adverb",
+    "kk": "сөзсіз",
+    "example": "Inevitably, things change."
+   },
+   {
+    "word": "retelling",
+    "ipa": "/ˌriːˈtelɪŋ/",
+    "pos": "noun",
+    "kk": "қайта баяндау",
+    "example": "A retelling of the myth."
+   },
+   {
+    "word": "drowned",
+    "ipa": "/draʊnd/",
+    "pos": "verb",
+    "kk": "суға батырды",
+    "example": "The flood drowned the fields."
+   },
+   {
+    "word": "underworld",
+    "ipa": "/ˈʌndəwɜːld/",
+    "pos": "noun",
+    "kk": "жер асты әлемі",
+    "example": "Gods of the underworld."
+   },
+   {
+    "word": "catastrophe",
+    "ipa": "/kəˈtæstrəfi/",
+    "pos": "noun",
+    "kk": "апат",
+    "example": "A natural catastrophe."
+   },
+   {
+    "word": "ceremonies",
+    "ipa": "/ˈserəməniz/",
+    "pos": "noun",
+    "kk": "салтанаттар, рәсімдер",
+    "example": "Wedding ceremonies."
+   },
+   {
+    "word": "obliged",
+    "ipa": "/əˈblaɪdʒd/",
+    "pos": "adjective",
+    "kk": "міндетті",
+    "example": "Obliged to pay."
+   },
+   {
+    "word": "narrative",
+    "ipa": "/ˈnærətɪv/",
+    "pos": "adjective",
+    "kk": "баяндау, сюжетті",
+    "example": "Narrative art."
+   },
+   {
+    "word": "sceptics",
+    "ipa": "/ˈskeptɪks/",
+    "pos": "noun",
+    "kk": "күмәншілдер",
+    "example": "Sceptics disagree."
+   },
+   {
+    "word": "guarded",
+    "ipa": "/ˈɡɑːdɪd/",
+    "pos": "adjective",
+    "kk": "қорғалған",
+    "example": "Carefully guarded."
+   },
+   {
+    "word": "Indigenous",
+    "ipa": "/ɪnˈdɪdʒənəs/",
+    "pos": "adjective",
+    "kk": "байырғы",
+    "example": "Indigenous peoples."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-254",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "How exercise changes the brain",
+  "minutes": 13,
+  "text": [
+   "Most people know that exercise is good for the heart, muscles and waistline. Far fewer realise that some of its most remarkable effects may take place inside the skull. Over the past three decades, research has increasingly suggested that physical activity can improve mood, sharpen thinking and even help protect the ageing brain.",
+   "Some of the earliest evidence came from animals. In 1999, the neuroscientist Henriette van Praag and her colleagues showed that mice with access to a running wheel produced significantly more new neurons in the hippocampus, a region vital for learning and memory, than inactive mice. They also performed better on certain learning tasks. Since then, scientists have identified one key mechanism: exercise increases levels of a protein called brain-derived neurotrophic factor, or BDNF, which supports the survival and growth of neurons. The psychiatrist John Ratey has memorably described it as 'fertiliser for the brain'.",
+   "Could the same happen in people? A landmark study published in 2011 by Kirk Erickson and colleagues followed around 120 older adults for a year. Half walked briskly for forty minutes three times a week; the other half did stretching and toning exercises. Brain scans showed that in the walking group, the hippocampus grew by about two per cent, effectively reversing one to two years of age-related shrinkage. In the stretching group, it continued to shrink. The walkers' improvements were associated with rising BDNF levels and better performance on memory tests.",
+   "The benefits are not only long-term. Even a single session of moderate exercise can improve attention and mood for some time afterwards. The pleasant sense of calm and well-being after running, popularly called the 'runner's high', was long attributed to endorphins, but research suggests that other chemicals called endocannabinoids, which can pass more easily into the brain, may play an important role.",
+   "Why should moving the body affect the brain so strongly? The anthropologist David Raichlen has proposed an evolutionary explanation. Our hunter-gatherer ancestors, he argues, had to combine physical endurance with demanding mental tasks such as navigating, remembering locations and planning while on the move. Brains that responded to exercise by becoming more capable would have been favoured.",
+   "It is important not to overstate the evidence. Large observational studies show that physically active people have a lower risk of dementia, but such studies cannot fully prove cause and effect, since people in poor health may simply be less able to exercise. Clinical trials testing whether exercise prevents cognitive decline have produced mixed results.",
+   "Nevertheless, the overall picture is encouraging, and the prescription is simple and inexpensive. Regular activity that raises the heart rate, such as brisk walking, cycling or swimming, appears to be one of the best investments people can make, not only in their bodies but in their minds."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the text?",
+    "options": [
+     "Exercise only benefits the heart",
+     "Running is dangerous for older people",
+     "Mice are better learners than humans",
+     "Exercise appears to have significant benefits for the brain"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "physical activity can improve mood, sharpen thinking and even help protect the ageing brain",
+    "explain_kk": "Жаттығу миға пайдалы."
+   },
+   {
+    "prompt": "What did van Praag's study show?",
+    "options": [
+     "Inactive mice learned faster",
+     "Running damaged the brain",
+     "Running mice produced more new neurons in the hippocampus",
+     "Mice disliked running wheels"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "produced significantly more new neurons in the hippocampus",
+    "explain_kk": "Жаңа нейрондар көп пайда болды."
+   },
+   {
+    "prompt": "What does BDNF do?",
+    "options": [
+     "It causes muscle growth",
+     "It supports the survival and growth of neurons",
+     "It reduces appetite",
+     "It lowers blood pressure"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "supports the survival and growth of neurons",
+    "explain_kk": "Нейрондардың өсуін қолдайды."
+   },
+   {
+    "prompt": "Why does Ratey call BDNF 'fertiliser for the brain'?",
+    "options": [
+     "It helps neurons grow, as fertiliser helps plants",
+     "It is made from plants",
+     "It smells like soil",
+     "It is used in farming"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "which supports the survival and growth of neurons",
+    "explain_kk": "Тыңайтқыш сияқты өсіреді."
+   },
+   {
+    "prompt": "In Erickson's study, the hippocampus grew in the stretching group.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кішірейе берді.",
+    "evidence": "In the stretching group, it continued to shrink"
+   },
+   {
+    "prompt": "By how much did the hippocampus grow in the walking group?",
+    "options": [
+     "About twenty per cent",
+     "It did not change",
+     "About half",
+     "About two per cent"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the hippocampus grew by about two per cent",
+    "explain_kk": "Шамамен 2%."
+   },
+   {
+    "prompt": "The word 'briskly' in paragraph 3 is closest in meaning to",
+    "options": [
+     "slowly",
+     "carefully",
+     "quickly and energetically",
+     "with difficulty"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "walked briskly",
+    "explain_kk": "briskly – ширақ."
+   },
+   {
+    "prompt": "A single session of exercise can improve mood for some time afterwards.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Even a single session of moderate exercise can improve attention and mood"
+   },
+   {
+    "prompt": "What does recent research suggest about the 'runner's high'?",
+    "options": [
+     "It is caused only by endorphins",
+     "Endocannabinoids may play an important role",
+     "It does not exist",
+     "It is caused by dehydration"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "endocannabinoids, which can pass more easily into the brain, may play an important role",
+    "explain_kk": "Эндоканнабиноидтар."
+   },
+   {
+    "prompt": "What is Raichlen's evolutionary explanation?",
+    "options": [
+     "Ancestors combined endurance with demanding mental tasks",
+     "Ancestors rarely moved",
+     "Exercise was used as punishment",
+     "Brains evolved before bodies"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "had to combine physical endurance with demanding mental tasks",
+    "explain_kk": "Қозғалыс пен ой еңбегі бірге."
+   },
+   {
+    "prompt": "Why can observational studies not fully prove that exercise prevents dementia?",
+    "options": [
+     "They are too small",
+     "They only study mice",
+     "They measure the wrong thing",
+     "People in poor health may simply exercise less"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "people in poor health may simply be less able to exercise",
+    "explain_kk": "Себеп-салдарды дәлелдемейді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Half the participants did stretching and ___ exercises. (1 word)",
+    "accept": [
+     "toning"
+    ],
+    "focus": "vocab",
+    "evidence": "stretching and toning exercises",
+    "explain_kk": "toning – бұлшықетті нығайтатын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Regular activity that raises the heart ___ appears to be a good investment. (1 word)",
+    "accept": [
+     "rate"
+    ],
+    "focus": "vocab",
+    "evidence": "raises the heart rate",
+    "explain_kk": "rate – жиілік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "waistline",
+    "ipa": "/ˈweɪstlaɪn/",
+    "pos": "noun",
+    "kk": "бел",
+    "example": "Watch your waistline."
+   },
+   {
+    "word": "sharpen",
+    "ipa": "/ˈʃɑːpən/",
+    "pos": "verb",
+    "kk": "қайрау, өткірлеу",
+    "example": "Sharpen your skills."
+   },
+   {
+    "word": "inactive",
+    "ipa": "/ɪnˈæktɪv/",
+    "pos": "adjective",
+    "kk": "белсенді емес",
+    "example": "An inactive lifestyle."
+   },
+   {
+    "word": "memorably",
+    "ipa": "/ˈmemərəbli/",
+    "pos": "adverb",
+    "kk": "есте қаларлықтай",
+    "example": "Memorably described."
+   },
+   {
+    "word": "landmark",
+    "ipa": "/ˈlændmɑːk/",
+    "pos": "adjective",
+    "kk": "бетбұрысты, маңызды",
+    "example": "A landmark decision."
+   },
+   {
+    "word": "briskly",
+    "ipa": "/ˈbrɪskli/",
+    "pos": "adverb",
+    "kk": "ширақ",
+    "example": "Walk briskly."
+   },
+   {
+    "word": "shrinkage",
+    "ipa": "/ˈʃrɪŋkɪdʒ/",
+    "pos": "noun",
+    "kk": "кішіреюі",
+    "example": "Brain shrinkage."
+   },
+   {
+    "word": "attributed",
+    "ipa": "/əˈtrɪbjuːtɪd/",
+    "pos": "verb",
+    "kk": "жатқызылды",
+    "example": "Attributed to luck."
+   },
+   {
+    "word": "endurance",
+    "ipa": "/ɪnˈdjʊərəns/",
+    "pos": "noun",
+    "kk": "төзімділік",
+    "example": "Physical endurance."
+   },
+   {
+    "word": "overstate",
+    "ipa": "/ˌəʊvəˈsteɪt/",
+    "pos": "verb",
+    "kk": "асыра айту",
+    "example": "Don't overstate the risk."
+   },
+   {
+    "word": "cognitive",
+    "ipa": "/ˈkɒɡnətɪv/",
+    "pos": "adjective",
+    "kk": "танымдық",
+    "example": "Cognitive skills."
+   },
+   {
+    "word": "prescription",
+    "ipa": "/prɪˈskrɪpʃn/",
+    "pos": "noun",
+    "kk": "нұсқама, рецепт",
+    "example": "A doctor's prescription."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-255",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why is blue so rare in nature?",
+  "minutes": 13,
+  "text": [
+   "Look at the natural world and blue seems to be everywhere: in the sky, the sea, the feathers of a kingfisher or the wings of a butterfly. Yet biologists know something surprising. True blue pigments, chemicals that absorb other colours and reflect blue, are extremely rare among living things. Most of the blue we see in animals is produced in a completely different way.",
+   "Consider the blue jay, a common bird in North America. If you grind one of its feathers into powder, the blue disappears and you are left with a dull brown dust. The feather's only pigment is brown melanin. Its blue colour comes from tiny structures within the feather that scatter light, reinforcing blue wavelengths while cancelling others. This is called structural colour. The dazzling blue of morpho butterflies in South America works in a similar way, which is why their wings shimmer and change appearance as you move. Scientists have identified only a handful of animals, such as one South American butterfly, that produce a genuine blue pigment.",
+   "Plants face a similar challenge. Fewer than one in ten flowering plants produce blue flowers, and those that do usually rely on chemical tricks, modifying red or purple pigments called anthocyanins by adjusting acidity or binding them to metals. Gardeners have long known that the flowers of some hydrangeas change from pink to blue depending on the chemistry of the soil. Roses, however, lack the necessary genes, and despite centuries of effort no breeder has produced a naturally blue rose. A genetically modified 'blue' rose released in Japan in 2009 is, to most eyes, closer to lavender.",
+   "Humans, too, have struggled to obtain blue. For thousands of years, the finest blue pigment came from lapis lazuli, a stone mined in the mountains of northern Afghanistan. Ground into a pigment called ultramarine, meaning 'from beyond the sea', it was so expensive in Renaissance Europe that painters' contracts sometimes specified exactly how much could be used, often reserving it for the robes of the Virgin Mary. Long before that, the ancient Egyptians had created one of the first synthetic pigments, Egyptian blue. In 2009, a chemist at Oregon State University accidentally discovered a new, highly stable blue while experimenting with materials for electronics.",
+   "The rarity of blue may even be reflected in language. In the nineteenth century, the British statesman William Gladstone observed that Homer's poems describe the sea as 'wine-dark' and never use a clear word for blue. Later research by the anthropologists Brent Berlin and Paul Kay suggested that, across many languages, a distinct word for blue tends to appear later than words for black, white, red, yellow and green.",
+   "Blue, it seems, is a colour that nature and culture have both had to work hard for, which may be part of why we find it so captivating."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Blue is the most common pigment in nature",
+     "Butterflies are always blue",
+     "True blue pigments are rare, and blue is often produced in other ways",
+     "Blue was the first colour named in every language"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "True blue pigments",
+    "explain_kk": "Көк пигмент сирек."
+   },
+   {
+    "prompt": "What happens when a blue jay feather is ground into powder?",
+    "options": [
+     "It stays bright blue",
+     "The blue disappears, leaving brown dust",
+     "It turns green",
+     "It glows"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the blue disappears and you are left with a dull brown dust",
+    "explain_kk": "Көк түс жоғалады."
+   },
+   {
+    "prompt": "What creates the blue colour of the blue jay's feathers?",
+    "options": [
+     "Tiny structures that scatter light",
+     "Blue pigment",
+     "Water inside the feathers",
+     "Food the bird eats"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "tiny structures within the feather that scatter light",
+    "explain_kk": "Жарықты шашырататын құрылымдар."
+   },
+   {
+    "prompt": "Morpho butterflies change appearance as you move because of structural colour.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "which is why their wings shimmer and change appearance as you move"
+   },
+   {
+    "prompt": "The word 'handful' in paragraph 2 is closest in meaning to",
+    "options": [
+     "a large group",
+     "a type of hand",
+     "a measurement of weight",
+     "a small number"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "only a handful of animals",
+    "explain_kk": "handful – санаулы."
+   },
+   {
+    "prompt": "Most flowering plants produce blue flowers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Онның бірінен аз.",
+    "evidence": "Fewer than one in ten flowering plants produce blue flowers"
+   },
+   {
+    "prompt": "How do some hydrangeas change colour?",
+    "options": [
+     "By being painted",
+     "Depending on temperature",
+     "Depending on soil chemistry",
+     "Through genetic modification"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "depending on the chemistry of the soil",
+    "explain_kk": "Топырақ химиясына байланысты."
+   },
+   {
+    "prompt": "What does the writer say about the 'blue' rose released in 2009?",
+    "options": [
+     "It is perfectly blue",
+     "It looks closer to lavender to most people",
+     "It grew naturally",
+     "It was a failure"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "is, to most eyes, closer to lavender",
+    "explain_kk": "Көпшілікке күлгін сияқты."
+   },
+   {
+    "prompt": "Why were painters' contracts sometimes specific about ultramarine?",
+    "options": [
+     "It was very expensive",
+     "It was poisonous",
+     "It faded quickly",
+     "It was illegal"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it was so expensive in Renaissance Europe",
+    "explain_kk": "Өте қымбат болған."
+   },
+   {
+    "prompt": "Lapis lazuli was mined in northern Afghanistan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a stone mined in the mountains of northern Afghanistan"
+   },
+   {
+    "prompt": "What did Berlin and Kay's research suggest?",
+    "options": [
+     "Blue is always named first",
+     "Homer was colour-blind",
+     "All languages have the same colour words",
+     "A word for blue tends to appear later than several other colour words"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a distinct word for blue tends to appear later",
+    "explain_kk": "Көк сөзі кейінірек пайда болады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ultramarine means 'from beyond the ___'. (1 word)",
+    "accept": [
+     "sea"
+    ],
+    "focus": "vocab",
+    "evidence": "'from beyond the sea'",
+    "explain_kk": "sea – теңіз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Homer's poems describe the sea as '___-dark'. (1 word)",
+    "accept": [
+     "wine"
+    ],
+    "focus": "vocab",
+    "evidence": "'wine-dark'",
+    "explain_kk": "wine – шарап."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "grind",
+    "ipa": "/ɡraɪnd/",
+    "pos": "verb",
+    "kk": "ұнтақтау",
+    "example": "Grind the coffee."
+   },
+   {
+    "word": "reinforcing",
+    "ipa": "/ˌriːɪnˈfɔːsɪŋ/",
+    "pos": "verb",
+    "kk": "күшейту",
+    "example": "Reinforcing the wall."
+   },
+   {
+    "word": "dazzling",
+    "ipa": "/ˈdæzlɪŋ/",
+    "pos": "adjective",
+    "kk": "көз қарықтыратын",
+    "example": "A dazzling smile."
+   },
+   {
+    "word": "shimmer",
+    "ipa": "/ˈʃɪmə/",
+    "pos": "verb",
+    "kk": "жылтылдау",
+    "example": "The lake shimmered."
+   },
+   {
+    "word": "handful",
+    "ipa": "/ˈhændfʊl/",
+    "pos": "noun",
+    "kk": "санаулы, уыс",
+    "example": "A handful of people."
+   },
+   {
+    "word": "modifying",
+    "ipa": "/ˈmɒdɪfaɪɪŋ/",
+    "pos": "verb",
+    "kk": "өзгерту",
+    "example": "Modifying the design."
+   },
+   {
+    "word": "acidity",
+    "ipa": "/əˈsɪdəti/",
+    "pos": "noun",
+    "kk": "қышқылдық",
+    "example": "Soil acidity."
+   },
+   {
+    "word": "synthetic",
+    "ipa": "/sɪnˈθetɪk/",
+    "pos": "adjective",
+    "kk": "синтетикалық",
+    "example": "Synthetic materials."
+   },
+   {
+    "word": "specified",
+    "ipa": "/ˈspesɪfaɪd/",
+    "pos": "verb",
+    "kk": "нақтылады",
+    "example": "The rules specified the time."
+   },
+   {
+    "word": "robes",
+    "ipa": "/rəʊbz/",
+    "pos": "noun",
+    "kk": "шапандар, киімдер",
+    "example": "Royal robes."
+   },
+   {
+    "word": "distinct",
+    "ipa": "/dɪˈstɪŋkt/",
+    "pos": "adjective",
+    "kk": "айқын, бөлек",
+    "example": "A distinct smell."
+   },
+   {
+    "word": "captivating",
+    "ipa": "/ˈkæptɪveɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "баурап алатын",
+    "example": "A captivating story."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

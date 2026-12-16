@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "b2-r-171",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The serious science of laughter",
+  "minutes": 11,
+  "text": [
+   "Most people assume that we laugh mainly at jokes. When the psychologist Robert Provine and his students recorded more than a thousand episodes of laughter in everyday conversations in shopping centres, campuses and city streets, they found something surprising. Only about ten to twenty per cent of the laughter followed anything resembling a joke. Most of it came after ordinary remarks such as 'See you later' or 'I know'. Laughter, Provine concluded, is less about humour than about relationships.",
+   "Further evidence supports this view. Provine found that people are around thirty times more likely to laugh when they are with others than when they are alone. Speakers also tend to laugh more than their listeners, and laughter usually occurs at natural pauses in speech, like punctuation, rather than interrupting sentences. These patterns suggest that laughter functions as a social signal, communicating friendliness, agreement and a playful attitude.",
+   "Laughter is also far older than language. Chimpanzees, gorillas and orangutans produce laugh-like panting sounds during play, especially when tickled. The neuroscientist Jaak Panksepp went further, reporting that young rats emit high-pitched chirps, inaudible to humans, when they are tickled, and actively seek out the hand that tickles them. If he was right, the roots of laughter may lie deep in mammalian evolution, as a way of signalling that rough play is not a real attack.",
+   "Laughter has measurable effects on the body. A good laugh increases heart rate and breathing, then leaves muscles relaxed. Some studies suggest that social laughter triggers the release of endorphins, the brain's natural painkillers; in one experiment, people who had watched comedy together could tolerate more pain than those who had watched a neutral documentary. Claims that laughter dramatically strengthens the immune system or cures disease, however, are not well supported by evidence.",
+   "Laughter is also highly contagious. Hearing others laugh activates areas of the brain involved in preparing facial movements, which helps to explain why television comedies once added recorded 'laugh tracks', and why a fit of giggles can spread through a classroom. At the same time, laughter can exclude as well as include: laughing at someone, rather than with them, can be a powerful tool of mockery and social rejection.",
+   "Perhaps the most important lesson from laughter research is that it is not a trivial behaviour. It is one of the oldest ways in which social animals build and repair bonds, and its absence can be as telling as its presence."
+  ],
+  "questions": [
+   {
+    "prompt": "What did Provine discover about most everyday laughter?",
+    "options": [
+     "It followed jokes",
+     "It followed ordinary remarks",
+     "It happened when people were alone",
+     "It was fake"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Most of it came after ordinary remarks",
+    "explain_kk": "Қарапайым сөздерден кейін."
+   },
+   {
+    "prompt": "Most laughter in Provine's study followed jokes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "10–20% ғана.",
+    "evidence": "Only about ten to twenty per cent of the laughter followed anything resembling a joke"
+   },
+   {
+    "prompt": "How much more likely are people to laugh with others than alone?",
+    "options": [
+     "About thirty times",
+     "Twice",
+     "Ten times",
+     "No difference"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "around thirty times more likely",
+    "explain_kk": "30 есе."
+   },
+   {
+    "prompt": "Where does laughter usually occur in speech?",
+    "options": [
+     "In the middle of words",
+     "Only at the end of a conversation",
+     "Before speaking",
+     "At natural pauses, like punctuation"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "laughter usually occurs at natural pauses in speech, like punctuation",
+    "explain_kk": "Табиғи үзілістерде."
+   },
+   {
+    "prompt": "What do these patterns suggest about laughter?",
+    "options": [
+     "It is a sign of illness",
+     "It is learned from TV",
+     "It is a social signal",
+     "It is mostly about jokes"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "laughter functions as a social signal",
+    "explain_kk": "Әлеуметтік белгі."
+   },
+   {
+    "prompt": "Laughter appeared after human language developed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тілден ескі.",
+    "evidence": "Laughter is also far older than language"
+   },
+   {
+    "prompt": "What did Panksepp report about rats?",
+    "options": [
+     "They avoid being tickled",
+     "They chirp when tickled and seek the tickling hand",
+     "They cannot make sounds",
+     "They laugh at other rats"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "young rats emit high-pitched chirps",
+    "explain_kk": "Шиқылдайды."
+   },
+   {
+    "prompt": "Why might laughter have evolved, according to the text?",
+    "options": [
+     "To signal that rough play is not a real attack",
+     "To scare predators",
+     "To attract food",
+     "To communicate danger"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "a way of signalling that rough play is not a real attack",
+    "explain_kk": "Ойын шабуыл емес екенін білдіру."
+   },
+   {
+    "prompt": "What did the comedy experiment show?",
+    "options": [
+     "Comedy reduces pain tolerance",
+     "Documentaries are funnier",
+     "Laughter causes headaches",
+     "People who watched comedy together tolerated more pain"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "people who had watched comedy together could tolerate more pain",
+    "explain_kk": "Ауырсынуға төзімдірек."
+   },
+   {
+    "prompt": "Strong evidence shows laughter cures serious diseases.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлелденбеген.",
+    "evidence": "are not well supported by evidence"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hearing others laugh is highly ___, spreading to others. (1 word)",
+    "accept": [
+     "contagious"
+    ],
+    "focus": "vocab",
+    "evidence": "Laughter is also highly contagious",
+    "explain_kk": "contagious – жұқпалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Laughing at someone can be a tool of ___ and social rejection. (1 word)",
+    "accept": [
+     "mockery"
+    ],
+    "focus": "vocab",
+    "evidence": "a powerful tool of mockery",
+    "explain_kk": "mockery – мазақ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "episodes",
+    "ipa": "/ˈepɪsəʊdz/",
+    "pos": "noun",
+    "kk": "жағдайлар, эпизодтар",
+    "example": "Episodes of laughter."
+   },
+   {
+    "word": "resembling",
+    "ipa": "/rɪˈzemblɪŋ/",
+    "pos": "verb",
+    "kk": "ұқсайтын",
+    "example": "A shape resembling a heart."
+   },
+   {
+    "word": "punctuation",
+    "ipa": "/ˌpʌŋktʃuˈeɪʃn/",
+    "pos": "noun",
+    "kk": "тыныс белгілері",
+    "example": "Check the punctuation."
+   },
+   {
+    "word": "panting",
+    "ipa": "/ˈpæntɪŋ/",
+    "pos": "adjective",
+    "kk": "ентігу",
+    "example": "Panting sounds."
+   },
+   {
+    "word": "inaudible",
+    "ipa": "/ɪnˈɔːdəbl/",
+    "pos": "adjective",
+    "kk": "естілмейтін",
+    "example": "An inaudible whisper."
+   },
+   {
+    "word": "endorphins",
+    "ipa": "/enˈdɔːfɪnz/",
+    "pos": "noun",
+    "kk": "эндорфиндер",
+    "example": "Exercise releases endorphins."
+   },
+   {
+    "word": "tolerate",
+    "ipa": "/ˈtɒləreɪt/",
+    "pos": "verb",
+    "kk": "төзу",
+    "example": "I can't tolerate noise."
+   },
+   {
+    "word": "neutral",
+    "ipa": "/ˈnjuːtrəl/",
+    "pos": "adjective",
+    "kk": "бейтарап",
+    "example": "A neutral film."
+   },
+   {
+    "word": "giggles",
+    "ipa": "/ˈɡɪɡlz/",
+    "pos": "noun",
+    "kk": "күлкі (сықылдап)",
+    "example": "A fit of giggles."
+   },
+   {
+    "word": "mockery",
+    "ipa": "/ˈmɒkəri/",
+    "pos": "noun",
+    "kk": "мазақ",
+    "example": "Mockery hurts."
+   },
+   {
+    "word": "bonds",
+    "ipa": "/bɒndz/",
+    "pos": "noun",
+    "kk": "байланыстар",
+    "example": "Family bonds."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-172",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "How the Dutch hold back the sea",
+  "minutes": 11,
+  "text": [
+   "About a quarter of the Netherlands lies below sea level, and more than half of the country would be regularly flooded without protection from the sea and rivers. Yet this small, low-lying nation is one of the most densely populated and prosperous in Europe. Its survival depends on an extraordinary system of dikes, dams, pumps and canals developed over more than a thousand years.",
+   "The Dutch began fighting the water in the Middle Ages. Farmers built earth walls, called dikes, to protect their fields, and then began reclaiming land from lakes and marshes. Areas of land surrounded by dikes and drained of water are known as polders. Drainage required constant pumping, and from the fifteenth century onward, windmills became the main machines for lifting water out of the polders into canals and rivers. The famous windmills of Kinderdijk, now a UNESCO World Heritage Site, were built for exactly this purpose.",
+   "Draining land created a new problem. As peat soils dried out, they shrank and sank, so that polders gradually fell further below the level of the surrounding water, requiring ever more pumping. Today, much of this work is done by electric and diesel pumps, but the principle remains the same.",
+   "The defining moment of modern Dutch water management came on the night of 31 January 1953. A powerful storm combined with a high spring tide pushed the North Sea over and through the dikes in the south-west of the country. Around 1,800 people died, and large areas were flooded. In response, the government launched the Delta Works, a vast programme of dams, sluices and storm-surge barriers built over several decades. Its most impressive element, the Eastern Scheldt barrier, has huge gates that normally remain open to allow tidal water to flow but can be closed when a dangerous storm approaches.",
+   "In recent decades, Dutch thinking has shifted. Instead of only building higher walls, engineers have embraced the idea of 'living with water'. The 'Room for the River' programme, completed in the 2010s, deliberately gave rivers more space to flood safely, by moving dikes back, deepening riverbeds and creating areas that can be temporarily filled with water.",
+   "Climate change and rising seas pose new challenges, and Dutch experts now advise cities around the world, from New York to Jakarta. Their experience suggests that the relationship with water cannot be solved once and for all; it requires constant attention, investment and adaptation."
+  ],
+  "questions": [
+   {
+    "prompt": "About a quarter of the Netherlands lies below sea level.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Төрттен бірі.",
+    "evidence": "About a quarter of the Netherlands lies below sea level"
+   },
+   {
+    "prompt": "What are polders?",
+    "options": [
+     "Windmills",
+     "Types of boats",
+     "Land surrounded by dikes and drained of water",
+     "Storm barriers"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "Areas of land surrounded by dikes and drained of water are known as polders",
+    "explain_kk": "Польдерлер."
+   },
+   {
+    "prompt": "What were windmills mainly used for in this context?",
+    "options": [
+     "Grinding grain",
+     "Lifting water out of the polders",
+     "Producing electricity",
+     "Decoration"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "windmills became the main machines for lifting water out of the polders",
+    "explain_kk": "Су шығару."
+   },
+   {
+    "prompt": "The windmills of Kinderdijk are a UNESCO World Heritage Site.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "ЮНЕСКО.",
+    "evidence": "now a UNESCO World Heritage Site"
+   },
+   {
+    "prompt": "What problem did draining land create?",
+    "options": [
+     "Peat soils shrank and sank, requiring more pumping",
+     "Soils became too wet",
+     "Windmills broke",
+     "Rivers dried up"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "As peat soils dried out, they shrank and sank",
+    "explain_kk": "Топырақ шөкті."
+   },
+   {
+    "prompt": "What caused the 1953 disaster?",
+    "options": [
+     "An earthquake",
+     "A broken dam on a river",
+     "Heavy snow",
+     "A storm combined with a high spring tide"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "A powerful storm combined with a high spring tide",
+    "explain_kk": "Дауыл мен жоғары толқын."
+   },
+   {
+    "prompt": "Around 1,800 people died in the 1953 flood.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1800 адам.",
+    "evidence": "Around 1,800 people died"
+   },
+   {
+    "prompt": "What is special about the Eastern Scheldt barrier?",
+    "options": [
+     "It is always closed",
+     "It is made of wood",
+     "Its gates usually stay open but can close in storms",
+     "It produces electricity"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "huge gates that normally remain open",
+    "explain_kk": "Әдетте ашық, дауылда жабылады."
+   },
+   {
+    "prompt": "What is the idea behind 'Room for the River'?",
+    "options": [
+     "Building higher walls only",
+     "Giving rivers more space to flood safely",
+     "Draining all rivers",
+     "Moving cities away"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "deliberately gave rivers more space to flood safely",
+    "explain_kk": "Өзенге орын беру."
+   },
+   {
+    "prompt": "Dutch experts refuse to advise other countries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кеңес береді.",
+    "evidence": "Dutch experts now advise cities around the world"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The relationship with water requires constant attention, investment and ___. (1 word)",
+    "accept": [
+     "adaptation"
+    ],
+    "focus": "vocab",
+    "evidence": "constant attention, investment and adaptation",
+    "explain_kk": "adaptation – бейімделу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Earth walls built to protect fields are called ___. (1 word)",
+    "accept": [
+     "dikes"
+    ],
+    "focus": "vocab",
+    "evidence": "called dikes",
+    "explain_kk": "dike – дамба, үйінді."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "densely",
+    "ipa": "/ˈdensli/",
+    "pos": "adverb",
+    "kk": "тығыз",
+    "example": "Densely populated."
+   },
+   {
+    "word": "prosperous",
+    "ipa": "/ˈprɒspərəs/",
+    "pos": "adjective",
+    "kk": "гүлденген, бай",
+    "example": "A prosperous country."
+   },
+   {
+    "word": "dikes",
+    "ipa": "/daɪks/",
+    "pos": "noun",
+    "kk": "дамбалар",
+    "example": "Dikes protect the land."
+   },
+   {
+    "word": "reclaiming",
+    "ipa": "/rɪˈkleɪmɪŋ/",
+    "pos": "verb",
+    "kk": "қайтарып алу",
+    "example": "Reclaiming land from the sea."
+   },
+   {
+    "word": "marshes",
+    "ipa": "/ˈmɑːʃɪz/",
+    "pos": "noun",
+    "kk": "батпақтар",
+    "example": "Birds live in marshes."
+   },
+   {
+    "word": "drainage",
+    "ipa": "/ˈdreɪnɪdʒ/",
+    "pos": "noun",
+    "kk": "құрғату",
+    "example": "A drainage system."
+   },
+   {
+    "word": "peat",
+    "ipa": "/piːt/",
+    "pos": "noun",
+    "kk": "шымтезек",
+    "example": "Peat soil."
+   },
+   {
+    "word": "sluices",
+    "ipa": "/ˈsluːsɪz/",
+    "pos": "noun",
+    "kk": "шлюздер",
+    "example": "Open the sluices."
+   },
+   {
+    "word": "barriers",
+    "ipa": "/ˈbæriəz/",
+    "pos": "noun",
+    "kk": "тосқауылдар",
+    "example": "Storm barriers."
+   },
+   {
+    "word": "embraced",
+    "ipa": "/ɪmˈbreɪst/",
+    "pos": "verb",
+    "kk": "қабылдады",
+    "example": "They embraced the change."
+   },
+   {
+    "word": "adaptation",
+    "ipa": "/ˌædæpˈteɪʃn/",
+    "pos": "noun",
+    "kk": "бейімделу",
+    "example": "Climate adaptation."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-173",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Should voting be compulsory?",
+  "minutes": 11,
+  "text": [
+   "In most democracies, voting is a right that citizens may choose to exercise or ignore. In a small number of countries, however, it is also a legal duty. Australia introduced compulsory voting for federal elections in 1924, and today citizens who fail to vote without a valid reason can receive a modest fine. Belgium, which adopted the system even earlier in 1893, Brazil, Uruguay and a handful of other countries have similar rules, though enforcement varies widely.",
+   "The effect on participation is striking. In Australian federal elections, turnout has generally been around ninety per cent, far higher than in many democracies without compulsion, where often only half to two thirds of eligible citizens vote. In the United States, turnout in presidential elections has historically ranged between about fifty and sixty-five per cent.",
+   "Supporters of compulsory voting offer several arguments. First, they claim that high turnout makes election results more representative. In voluntary systems, older, wealthier and better-educated citizens tend to vote at higher rates than young and poorer people, so politicians may pay more attention to the concerns of those who vote. Second, compulsion may reduce the influence of campaigns that focus on mobilising their supporters rather than persuading undecided voters. Third, some argue that voting, like paying taxes or serving on a jury, is a reasonable civic obligation in exchange for the benefits of living in a democracy.",
+   "Opponents raise equally serious objections. Many argue that the freedom not to vote is itself a democratic right, and that forcing people to participate violates individual liberty. Others worry about the quality of the votes cast: citizens who are uninterested or uninformed may choose randomly or simply select the first name on the ballot, a phenomenon researchers call the 'donkey vote'. There is also a concern that compulsion treats a symptom rather than the cause: if people do not vote because they feel ignored or distrust politicians, fining them will not solve the underlying problem.",
+   "Some countries have tried middle paths. Voters may be required to attend but allowed to cast a blank ballot, or the ballot may include a 'none of the above' option. Others focus on making voting easier, through automatic registration, postal voting or holding elections at weekends.",
+   "Research on whether compulsory voting changes policy outcomes is mixed. Some studies suggest it shifts policies slightly towards the interests of lower-income groups; others find little effect. What is clear is that the debate reflects deeper questions about the nature of citizenship: is democracy primarily about protecting individual choice, or about ensuring that every voice is actually heard?"
+  ],
+  "questions": [
+   {
+    "prompt": "When did Australia introduce compulsory voting for federal elections?",
+    "options": [
+     "1924",
+     "1893",
+     "1950",
+     "1990"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Australia introduced compulsory voting for federal elections in 1924",
+    "explain_kk": "1924."
+   },
+   {
+    "prompt": "Belgium adopted compulsory voting before Australia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1893.",
+    "evidence": "Belgium, which adopted the system even earlier in 1893"
+   },
+   {
+    "prompt": "What is typical turnout in Australian federal elections?",
+    "options": [
+     "About fifty per cent",
+     "Exactly one hundred per cent",
+     "About seventy per cent",
+     "Around ninety per cent"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "turnout has generally been around ninety per cent",
+    "explain_kk": "90%."
+   },
+   {
+    "prompt": "Why might voluntary systems be less representative?",
+    "options": [
+     "Everyone votes equally",
+     "Only politicians vote",
+     "Young and poorer people vote less",
+     "Votes are counted badly"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "older, wealthier and better-educated citizens tend to vote at higher rates than young and poorer people",
+    "explain_kk": "Жастар мен кедейлер аз дауыс береді."
+   },
+   {
+    "prompt": "Which civic duties are compared with voting?",
+    "options": [
+     "Driving and shopping",
+     "Paying taxes and serving on a jury",
+     "Studying and working",
+     "Travelling and reading"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "like paying taxes or serving on a jury",
+    "explain_kk": "Салық, алқабилер."
+   },
+   {
+    "prompt": "Opponents argue that the freedom not to vote is a democratic right.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Дауыс бермеу құқығы.",
+    "evidence": "the freedom not to vote is itself a democratic right"
+   },
+   {
+    "prompt": "What is the 'donkey vote'?",
+    "options": [
+     "Choosing randomly or the first name on the ballot",
+     "Voting for an animal party",
+     "Voting twice",
+     "Not voting at all"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "choose randomly or simply select the first name on the ballot",
+    "explain_kk": "Кездейсоқ немесе бірінші есім."
+   },
+   {
+    "prompt": "What does 'treats a symptom rather than the cause' mean here?",
+    "options": [
+     "Doctors should vote",
+     "Voting is a disease",
+     "Fines are too high",
+     "Fines don't fix distrust that keeps people from voting"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "fining them will not solve the underlying problem",
+    "explain_kk": "Түбірлі себепті шешпейді."
+   },
+   {
+    "prompt": "Which is a 'middle path' mentioned?",
+    "options": [
+     "Banning elections",
+     "Voting only online",
+     "Allowing a blank ballot or 'none of the above'",
+     "Doubling fines"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "allowed to cast a blank ballot, or the ballot may include a 'none of the above' option",
+    "explain_kk": "Бос бюллетень."
+   },
+   {
+    "prompt": "Research clearly shows that compulsory voting greatly changes policy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аралас нәтиже.",
+    "evidence": "Research on whether compulsory voting changes policy outcomes is mixed"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In Australia, those who fail to vote can receive a modest ___. (1 word)",
+    "accept": [
+     "fine"
+    ],
+    "focus": "vocab",
+    "evidence": "can receive a modest fine",
+    "explain_kk": "fine – айыппұл."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some countries make voting easier through automatic ___. (1 word)",
+    "accept": [
+     "registration"
+    ],
+    "focus": "vocab",
+    "evidence": "automatic registration",
+    "explain_kk": "registration – тіркеу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "compulsory",
+    "ipa": "/kəmˈpʌlsəri/",
+    "pos": "adjective",
+    "kk": "міндетті",
+    "example": "Compulsory education."
+   },
+   {
+    "word": "exercise",
+    "ipa": "/ˈeksəsaɪz/",
+    "pos": "verb",
+    "kk": "пайдалану (құқықты)",
+    "example": "Exercise your right."
+   },
+   {
+    "word": "enforcement",
+    "ipa": "/ɪnˈfɔːsmənt/",
+    "pos": "noun",
+    "kk": "орындату",
+    "example": "Law enforcement."
+   },
+   {
+    "word": "turnout",
+    "ipa": "/ˈtɜːnaʊt/",
+    "pos": "noun",
+    "kk": "сайлауға келу",
+    "example": "High turnout."
+   },
+   {
+    "word": "eligible",
+    "ipa": "/ˈelɪdʒəbl/",
+    "pos": "adjective",
+    "kk": "құқығы бар",
+    "example": "Eligible voters."
+   },
+   {
+    "word": "representative",
+    "ipa": "/ˌreprɪˈzentətɪv/",
+    "pos": "adjective",
+    "kk": "өкілетті",
+    "example": "A representative sample."
+   },
+   {
+    "word": "mobilising",
+    "ipa": "/ˈməʊbəlaɪzɪŋ/",
+    "pos": "verb",
+    "kk": "жұмылдыру",
+    "example": "Mobilising supporters."
+   },
+   {
+    "word": "civic",
+    "ipa": "/ˈsɪvɪk/",
+    "pos": "adjective",
+    "kk": "азаматтық",
+    "example": "Civic duty."
+   },
+   {
+    "word": "liberty",
+    "ipa": "/ˈlɪbəti/",
+    "pos": "noun",
+    "kk": "бостандық",
+    "example": "Individual liberty."
+   },
+   {
+    "word": "ballot",
+    "ipa": "/ˈbælət/",
+    "pos": "noun",
+    "kk": "бюллетень",
+    "example": "Cast a ballot."
+   },
+   {
+    "word": "underlying",
+    "ipa": "/ˌʌndəˈlaɪɪŋ/",
+    "pos": "adjective",
+    "kk": "негізгі, түбірлі",
+    "example": "The underlying cause."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-174",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Sartre: condemned to be free",
+  "minutes": 11,
+  "text": [
+   "In October 1945, just months after the end of the Second World War, a packed audience in Paris gathered to hear the philosopher Jean-Paul Sartre deliver a lecture titled 'Existentialism is a Humanism'. The crowd was so large that people fainted in the heat. The lecture became one of the most famous statements of existentialism, a philosophy that placed individual freedom and responsibility at the centre of human life.",
+   "Sartre's key idea can be summarised in a short phrase: 'existence precedes essence'. A paper knife, he explained, is made by a craftsman who first has a concept of what it is for; its purpose, or essence, comes before its existence. Many religious and philosophical traditions imagined human beings in a similar way, as created according to a plan or human nature. Sartre, an atheist, rejected this. Humans, he argued, first exist, appear in the world, and only afterwards define themselves through their choices and actions. There is no fixed human nature that tells us who we must be.",
+   "This view brings both liberation and a heavy burden. If no external authority determines our purpose, then we are entirely responsible for what we become. Sartre famously wrote that we are 'condemned to be free': we did not choose to exist, but once we exist, we cannot avoid choosing, and even refusing to choose is itself a choice. Moreover, he claimed that in choosing for ourselves, we implicitly choose an image of how all people should act, which makes our responsibility even greater.",
+   "Recognising this freedom often produces anguish, and Sartre believed that people constantly try to escape it through what he called 'bad faith', a form of self-deception. His best-known example is a café waiter whose movements are a little too precise, too eager, as if he were playing at being a waiter. By pretending that his role defines him completely, the waiter denies his freedom to be otherwise. Similarly, people who say 'I had no choice' or 'that's just the way I am' may be avoiding responsibility for decisions that were genuinely theirs.",
+   "Critics have challenged Sartre on several fronts. Some argue that he underestimated the weight of circumstances: poverty, oppression, illness and upbringing constrain choices in ways that cannot simply be wished away. Sartre himself later moved closer to Marxism and paid more attention to social conditions. Others question whether a philosophy without fixed values can provide guidance on how to live well.",
+   "Nevertheless, existentialism has had an enormous cultural influence, shaping literature, theatre and psychotherapy. Its central challenge remains provocative: to stop hiding behind excuses and to accept that, within whatever limits we face, we are the authors of our own lives."
+  ],
+  "questions": [
+   {
+    "prompt": "When did Sartre give his famous lecture?",
+    "options": [
+     "Before the Second World War",
+     "In October 1945",
+     "In 1968",
+     "In 1905"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "In October 1945",
+    "explain_kk": "1945 жылғы қазан."
+   },
+   {
+    "prompt": "The lecture attracted only a small audience.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көп адам.",
+    "evidence": "The crowd was so large that people fainted"
+   },
+   {
+    "prompt": "What does 'existence precedes essence' mean?",
+    "options": [
+     "Humans first exist and then define themselves through choices",
+     "Humans are born with a fixed nature",
+     "Objects have no purpose",
+     "Essence is more important than existence"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Humans, he argued, first exist",
+    "explain_kk": "Алдымен өмір сүреміз, сосын өзімізді анықтаймыз."
+   },
+   {
+    "prompt": "Why does Sartre use the example of a paper knife?",
+    "options": [
+     "It is dangerous",
+     "It is a symbol of war",
+     "It was his favourite object",
+     "Its purpose exists before it is made"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "its purpose, or essence, comes before its existence",
+    "explain_kk": "Мақсаты бұрын."
+   },
+   {
+    "prompt": "Sartre believed in a fixed human nature created by God.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Атеист, бас тартқан.",
+    "evidence": "Sartre, an atheist, rejected this"
+   },
+   {
+    "prompt": "What does 'condemned to be free' suggest?",
+    "options": [
+     "Freedom is a punishment from society",
+     "Prisoners are free",
+     "We cannot avoid choosing once we exist",
+     "Only some people are free"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "we cannot avoid choosing, and even refusing to choose is itself a choice",
+    "explain_kk": "Таңдаудан қашып құтыла алмаймыз."
+   },
+   {
+    "prompt": "What is 'bad faith'?",
+    "options": [
+     "Religious doubt",
+     "A form of self-deception to escape freedom",
+     "Breaking a promise",
+     "Lying to others for money"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "a form of self-deception",
+    "explain_kk": "Өзін-өзі алдау."
+   },
+   {
+    "prompt": "Why is the waiter an example of bad faith?",
+    "options": [
+     "He pretends his role defines him completely",
+     "He works too slowly",
+     "He steals from customers",
+     "He refuses to work"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "By pretending that his role defines him completely, the waiter denies his freedom",
+    "explain_kk": "Рөліне толық теңестіреді."
+   },
+   {
+    "prompt": "Saying 'that's just the way I am' may be a way of avoiding responsibility.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жауапкершіліктен қашу.",
+    "evidence": "may be avoiding responsibility"
+   },
+   {
+    "prompt": "What criticism concerns circumstances?",
+    "options": [
+     "Sartre exaggerated their power",
+     "Sartre ignored freedom",
+     "Sartre was too religious",
+     "Sartre underestimated how poverty and oppression constrain choice"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "he underestimated the weight of circumstances",
+    "explain_kk": "Жағдайды бағаламаған."
+   },
+   {
+    "prompt": "Sartre later moved closer to Marxism.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Марксизмге жақындады.",
+    "evidence": "Sartre himself later moved closer to Marxism"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Recognising freedom often produces ___. (1 word)",
+    "accept": [
+     "anguish"
+    ],
+    "focus": "vocab",
+    "evidence": "often produces anguish",
+    "explain_kk": "anguish – азап, күйзеліс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Existentialism says we are the ___ of our own lives. (1 word)",
+    "accept": [
+     "authors"
+    ],
+    "focus": "vocab",
+    "evidence": "we are the authors of our own lives",
+    "explain_kk": "author – автор, иесі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "packed",
+    "ipa": "/pækt/",
+    "pos": "adjective",
+    "kk": "лық толы",
+    "example": "A packed hall."
+   },
+   {
+    "word": "fainted",
+    "ipa": "/ˈfeɪntɪd/",
+    "pos": "verb",
+    "kk": "есінен танды",
+    "example": "She fainted in the heat."
+   },
+   {
+    "word": "precedes",
+    "ipa": "/prɪˈsiːdz/",
+    "pos": "verb",
+    "kk": "алдында келеді",
+    "example": "Lightning precedes thunder."
+   },
+   {
+    "word": "essence",
+    "ipa": "/ˈesns/",
+    "pos": "noun",
+    "kk": "мән, болмыс",
+    "example": "The essence of the problem."
+   },
+   {
+    "word": "craftsman",
+    "ipa": "/ˈkrɑːftsmən/",
+    "pos": "noun",
+    "kk": "шебер",
+    "example": "A skilled craftsman."
+   },
+   {
+    "word": "atheist",
+    "ipa": "/ˈeɪθiɪst/",
+    "pos": "noun",
+    "kk": "атеист",
+    "example": "He is an atheist."
+   },
+   {
+    "word": "condemned",
+    "ipa": "/kənˈdemd/",
+    "pos": "adjective",
+    "kk": "сотталған, мәжбүр",
+    "example": "Condemned to be free."
+   },
+   {
+    "word": "anguish",
+    "ipa": "/ˈæŋɡwɪʃ/",
+    "pos": "noun",
+    "kk": "азап",
+    "example": "Mental anguish."
+   },
+   {
+    "word": "self-deception",
+    "ipa": "/ˌself dɪˈsepʃn/",
+    "pos": "noun",
+    "kk": "өзін-өзі алдау",
+    "example": "A form of self-deception."
+   },
+   {
+    "word": "oppression",
+    "ipa": "/əˈpreʃn/",
+    "pos": "noun",
+    "kk": "езгі",
+    "example": "Political oppression."
+   },
+   {
+    "word": "provocative",
+    "ipa": "/prəˈvɒkətɪv/",
+    "pos": "adjective",
+    "kk": "арандатушы, ойландыратын",
+    "example": "A provocative idea."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-175",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Great Stink and the birth of modern sewers",
+  "minutes": 11,
+  "text": [
+   "In the hot summer of 1858, London smelled so bad that Parliament could barely function. For decades, the city's rapidly growing population had been flushing its waste, through new water closets and old drains, straight into the River Thames. That summer, unusually high temperatures turned the river into a vast, fermenting open sewer. Members of Parliament soaked the curtains of their new building beside the river in chemicals to block the smell, and some considered moving elsewhere. The episode became known as the Great Stink.",
+   "The smell was more than unpleasant. London had suffered repeated outbreaks of cholera, a disease that causes severe diarrhoea and can kill within hours. In 1849 alone, it killed around fourteen thousand people in the city. At the time, most doctors and officials believed in the miasma theory: that diseases such as cholera were spread by 'bad air' rising from rotting matter.",
+   "One doctor disagreed. During an outbreak in Soho in 1854, John Snow mapped the locations of deaths and found that they clustered around a public water pump on Broad Street. Many victims had drunk water from it, while workers at a nearby brewery, who drank beer instead, were largely spared. Snow persuaded local authorities to remove the pump's handle, and the outbreak, already declining, came to an end. He argued that cholera was spread through contaminated water, not air. His conclusions were not widely accepted during his lifetime; he died in 1858, the year of the Great Stink.",
+   "Ironically, Parliament acted largely because of the smell, which it feared was dangerous. Within weeks, it approved funding for a plan by the engineer Joseph Bazalgette to build a network of intercepting sewers. Over the following years, workers constructed about 130 kilometres of main sewers and over 1,700 kilometres of smaller street sewers, carrying waste eastward, away from the centre, to be released downstream. Bazalgette also built embankments along the Thames, reclaiming land for roads and gardens.",
+   "The results were dramatic. London's last major cholera outbreak, in 1866, occurred mainly in an area of the East End not yet connected to the new system, which strengthened the case that contaminated water was the cause. Bazalgette had also insisted on making the pipes much wider than calculations required, anticipating future growth, a decision that allowed the system to serve the city for well over a century.",
+   "The story illustrates a recurring theme in public health: sometimes the right policy is adopted for the wrong reasons. It also shows how infrastructure that is invisible to most citizens can save more lives than any single medical treatment. London has since built a new 'super sewer', the Thames Tideway Tunnel, to cope with a population far larger than Bazalgette could have imagined."
+  ],
+  "questions": [
+   {
+    "prompt": "What caused the Great Stink?",
+    "options": [
+     "A factory fire",
+     "A broken dam",
+     "Waste in the Thames combined with high summer temperatures",
+     "A volcanic eruption"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "unusually high temperatures turned the river into a vast, fermenting open sewer",
+    "explain_kk": "Ыстық пен лас өзен."
+   },
+   {
+    "prompt": "MPs soaked their curtains in chemicals to block the smell.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Перделерді сіңдірген.",
+    "evidence": "soaked the curtains of their new building beside the river in chemicals"
+   },
+   {
+    "prompt": "What was the miasma theory?",
+    "options": [
+     "Diseases spread through water",
+     "Diseases spread through 'bad air'",
+     "Diseases come from animals",
+     "Diseases are inherited"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "diseases such as cholera were spread by 'bad air'",
+    "explain_kk": "«Жаман ауа»."
+   },
+   {
+    "prompt": "What did John Snow discover in 1854?",
+    "options": [
+     "Deaths clustered around a water pump",
+     "Cholera came from beer",
+     "Rich people were immune",
+     "Rats spread cholera"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they clustered around a public water pump on Broad Street",
+    "explain_kk": "Су сорғысы маңында."
+   },
+   {
+    "prompt": "Why were brewery workers largely spared?",
+    "options": [
+     "They were rich",
+     "They lived far away",
+     "They were vaccinated",
+     "They drank beer instead of pump water"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "who drank beer instead, were largely spared",
+    "explain_kk": "Сыра ішкен."
+   },
+   {
+    "prompt": "Snow's ideas were widely accepted during his lifetime.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қабылданбаған.",
+    "evidence": "His conclusions were not widely accepted during his lifetime"
+   },
+   {
+    "prompt": "Why does the writer say 'Ironically'?",
+    "options": [
+     "Snow built the sewers",
+     "The sewers failed",
+     "Parliament acted because of the smell, not Snow's theory",
+     "Cholera increased"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Parliament acted largely because of the smell",
+    "explain_kk": "Иіс себепті әрекет етті."
+   },
+   {
+    "prompt": "Who designed the new sewer network?",
+    "options": [
+     "John Snow",
+     "Joseph Bazalgette",
+     "Queen Victoria",
+     "A French engineer"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a plan by the engineer Joseph Bazalgette",
+    "explain_kk": "Базалджет."
+   },
+   {
+    "prompt": "Why was the 1866 outbreak important evidence?",
+    "options": [
+     "It occurred mainly in an area not yet connected to the new system",
+     "It affected only Parliament",
+     "It was the largest outbreak",
+     "It happened in winter"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "in an area of the East End not yet connected to the new system",
+    "explain_kk": "Жүйеге қосылмаған аудан."
+   },
+   {
+    "prompt": "Why did Bazalgette make the pipes wider than needed?",
+    "options": [
+     "To save money",
+     "For boats",
+     "By mistake",
+     "To anticipate future growth"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "anticipating future growth",
+    "explain_kk": "Болашақ өсуді ескерген."
+   },
+   {
+    "prompt": "The Thames Tideway Tunnel was built in the nineteenth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жақында салынған.",
+    "evidence": "London has since built a new 'super sewer'"
+   },
+   {
+    "prompt": "What is the main lesson of the final paragraph?",
+    "options": [
+     "Doctors are always right",
+     "Smells cause disease",
+     "The right policy can be adopted for the wrong reasons, and infrastructure saves lives",
+     "Cities should not grow"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "sometimes the right policy is adopted for the wrong reasons",
+    "explain_kk": "Қате себеппен дұрыс шешім."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "flushing",
+    "ipa": "/ˈflʌʃɪŋ/",
+    "pos": "verb",
+    "kk": "шайып жіберу",
+    "example": "Flushing the toilet."
+   },
+   {
+    "word": "drains",
+    "ipa": "/dreɪnz/",
+    "pos": "noun",
+    "kk": "кәріз құбырлары",
+    "example": "Blocked drains."
+   },
+   {
+    "word": "fermenting",
+    "ipa": "/fəˈmentɪŋ/",
+    "pos": "adjective",
+    "kk": "ашып жатқан",
+    "example": "Fermenting fruit."
+   },
+   {
+    "word": "sewer",
+    "ipa": "/ˈsuːə/",
+    "pos": "noun",
+    "kk": "кәріз",
+    "example": "An open sewer."
+   },
+   {
+    "word": "outbreaks",
+    "ipa": "/ˈaʊtbreɪks/",
+    "pos": "noun",
+    "kk": "індет өршуі",
+    "example": "Outbreaks of disease."
+   },
+   {
+    "word": "clustered",
+    "ipa": "/ˈklʌstəd/",
+    "pos": "verb",
+    "kk": "топтасты",
+    "example": "Houses clustered around the church."
+   },
+   {
+    "word": "spared",
+    "ipa": "/speəd/",
+    "pos": "verb",
+    "kk": "аман қалды",
+    "example": "Few were spared."
+   },
+   {
+    "word": "contaminated",
+    "ipa": "/kənˈtæmɪneɪtɪd/",
+    "pos": "adjective",
+    "kk": "ластанған",
+    "example": "Contaminated water."
+   },
+   {
+    "word": "intercepting",
+    "ipa": "/ˌɪntəˈseptɪŋ/",
+    "pos": "adjective",
+    "kk": "ұстап қалатын",
+    "example": "Intercepting sewers."
+   },
+   {
+    "word": "embankments",
+    "ipa": "/ɪmˈbæŋkmənts/",
+    "pos": "noun",
+    "kk": "жағалау бөгеттері",
+    "example": "River embankments."
+   },
+   {
+    "word": "anticipating",
+    "ipa": "/ænˈtɪsɪpeɪtɪŋ/",
+    "pos": "verb",
+    "kk": "алдын ала болжау",
+    "example": "Anticipating problems."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

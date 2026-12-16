@@ -1,0 +1,1315 @@
+[
+ {
+  "id": "b2-r-216",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "The long fight against doping in sport",
+  "minutes": 11,
+  "text": [
+   "For as long as people have competed, some have looked for an unfair advantage. Athletes in ancient Greece reportedly ate special diets and drank herbal mixtures to improve their performance. But modern doping, the use of banned substances or methods to enhance performance, became a serious problem in the twentieth century, as science produced ever more powerful drugs.",
+   "One of the earliest tragedies came at the 1960 Rome Olympics, when the Danish cyclist Knud Enemark Jensen collapsed and died during a race; amphetamines were widely blamed at the time, although later investigations questioned the cause. Seven years later, the British cyclist Tom Simpson died on a mountain climb during the Tour de France with amphetamines in his body. These deaths pushed sporting authorities to act, and the International Olympic Committee introduced drug testing at the 1968 Games.",
+   "Testing, however, was always one step behind the cheaters. In the 1970s and 1980s, East Germany ran a secret state programme in which thousands of athletes, many of them teenagers, were given anabolic steroids, often without being told what they were taking. The country won a remarkable number of medals, but many athletes later suffered serious health problems. In 1988, the Canadian sprinter Ben Johnson won the Olympic 100 metres in a world-record time, only to test positive for steroids three days later and lose his gold medal.",
+   "To coordinate efforts across sports and countries, the World Anti-Doping Agency, known as WADA, was created in 1999. It publishes a list of prohibited substances and sets rules for testing. A major innovation was the 'biological passport', introduced in 2009, which tracks an athlete's blood values over time. Instead of searching only for a banned drug, testers can detect suspicious changes that suggest doping, even when the substance itself cannot be found.",
+   "Some of the biggest scandals came from the very top of sport. In 2012, the American cyclist Lance Armstrong was stripped of his seven Tour de France titles after an investigation found evidence of a sophisticated doping programme. Between 2015 and 2016, investigations revealed state-supported doping in Russia, including the swapping of urine samples through a hole in the wall of the testing laboratory at the 2014 Winter Olympics in Sochi.",
+   "Debate continues about how to make anti-doping fairer and more effective. Critics argue that testing is expensive and uneven across countries, and that athletes are sometimes punished for accidental contamination, for example from supplements. A few even suggest allowing some drugs under medical supervision. Most, however, believe that without strict rules, clean athletes would be forced to choose between their health and their careers."
+  ],
+  "questions": [
+   {
+    "prompt": "What does 'doping' mean, according to the text?",
+    "options": [
+     "Training at high altitude",
+     "Using banned substances or methods to improve performance",
+     "Eating special diets",
+     "Using new equipment"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the use of banned substances or methods to enhance performance",
+    "explain_kk": "Тыйым салынған заттарды қолдану."
+   },
+   {
+    "prompt": "Investigations have fully confirmed the cause of Jensen's death.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күмән бар.",
+    "evidence": "later investigations questioned the cause"
+   },
+   {
+    "prompt": "What happened after the deaths of Jensen and Simpson?",
+    "options": [
+     "The IOC introduced drug testing in 1968",
+     "Cycling was banned",
+     "The Tour de France was cancelled",
+     "Amphetamines became legal"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the International Olympic Committee introduced drug testing at the 1968 Games",
+    "explain_kk": "1968 жылдан тест енгізілді."
+   },
+   {
+    "prompt": "What does the phrase 'one step behind the cheaters' suggest?",
+    "options": [
+     "Testing was always ahead",
+     "Tests were too strict",
+     "Cheaters were easily caught",
+     "Cheaters found new methods faster than tests could detect them"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Testing, however, was always one step behind the cheaters",
+    "explain_kk": "Алдаушылар озып отырды."
+   },
+   {
+    "prompt": "Many East German athletes knew exactly what they were taking.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбіне айтылмаған.",
+    "evidence": "often without being told what they were taking"
+   },
+   {
+    "prompt": "Ben Johnson kept his Olympic gold medal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Айырылды.",
+    "evidence": "lose his gold medal"
+   },
+   {
+    "prompt": "What is the main advantage of the biological passport?",
+    "options": [
+     "It is cheaper",
+     "It replaces all other tests",
+     "It can detect doping from changes in blood values even without finding the drug",
+     "It identifies athletes at borders"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "testers can detect suspicious changes that suggest doping, even when the substance itself cannot be found",
+    "explain_kk": "Өзгерістер арқылы анықтайды."
+   },
+   {
+    "prompt": "The word 'sophisticated' in paragraph 5 is closest in meaning to",
+    "options": [
+     "simple",
+     "complex and carefully planned",
+     "accidental",
+     "illegal"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "a sophisticated doping programme",
+    "explain_kk": "sophisticated – күрделі, мұқият ұйымдастырылған."
+   },
+   {
+    "prompt": "What happened at the 2014 Sochi Olympics?",
+    "options": [
+     "Urine samples were swapped through a hole in a wall",
+     "A cyclist died",
+     "WADA was founded",
+     "Testing was cancelled"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the swapping of urine samples through a hole in the wall",
+    "explain_kk": "Үлгілер ауыстырылды."
+   },
+   {
+    "prompt": "What do most people believe about strict anti-doping rules?",
+    "options": [
+     "They should be removed",
+     "They are too cheap",
+     "They only help rich countries",
+     "They protect clean athletes"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "without strict rules, clean athletes would be forced to choose between their health and their careers",
+    "explain_kk": "Таза спортшыларды қорғайды."
+   },
+   {
+    "prompt": "Lance Armstrong was the first cyclist to win the Tour de France.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "WADA publishes a list of ___ substances. (1 word)",
+    "accept": [
+     "prohibited"
+    ],
+    "focus": "vocab",
+    "evidence": "a list of prohibited substances",
+    "explain_kk": "prohibited – тыйым салынған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Athletes may be punished for accidental contamination from ___. (1 word)",
+    "accept": [
+     "supplements"
+    ],
+    "focus": "vocab",
+    "evidence": "for example from supplements",
+    "explain_kk": "supplements – биологиялық қоспалар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "herbal",
+    "ipa": "/ˈhɜːbl/",
+    "pos": "adjective",
+    "kk": "шөптен жасалған",
+    "example": "Herbal tea."
+   },
+   {
+    "word": "enhance",
+    "ipa": "/ɪnˈhɑːns/",
+    "pos": "verb",
+    "kk": "күшейту",
+    "example": "Enhance performance."
+   },
+   {
+    "word": "collapsed",
+    "ipa": "/kəˈlæpst/",
+    "pos": "verb",
+    "kk": "құлап түсті",
+    "example": "He collapsed on the floor."
+   },
+   {
+    "word": "authorities",
+    "ipa": "/ɔːˈθɒrətiz/",
+    "pos": "noun",
+    "kk": "билік органдары",
+    "example": "Local authorities."
+   },
+   {
+    "word": "steroids",
+    "ipa": "/ˈsterɔɪdz/",
+    "pos": "noun",
+    "kk": "стероидтар",
+    "example": "Anabolic steroids."
+   },
+   {
+    "word": "sprinter",
+    "ipa": "/ˈsprɪntə/",
+    "pos": "noun",
+    "kk": "қысқа қашықтыққа жүгіруші",
+    "example": "A fast sprinter."
+   },
+   {
+    "word": "coordinate",
+    "ipa": "/kəʊˈɔːdɪneɪt/",
+    "pos": "verb",
+    "kk": "үйлестіру",
+    "example": "Coordinate the work."
+   },
+   {
+    "word": "stripped",
+    "ipa": "/strɪpt/",
+    "pos": "verb",
+    "kk": "айырылды",
+    "example": "Stripped of his title."
+   },
+   {
+    "word": "sophisticated",
+    "ipa": "/səˈfɪstɪkeɪtɪd/",
+    "pos": "adjective",
+    "kk": "күрделі",
+    "example": "A sophisticated system."
+   },
+   {
+    "word": "contamination",
+    "ipa": "/kənˌtæmɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "ластану",
+    "example": "Food contamination."
+   },
+   {
+    "word": "supervision",
+    "ipa": "/ˌsuːpəˈvɪʒn/",
+    "pos": "noun",
+    "kk": "бақылау",
+    "example": "Under supervision."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of anti-doping and WADA reports"
+  }
+ },
+ {
+  "id": "b2-r-217",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Bitcoin and the idea of digital money",
+  "minutes": 11,
+  "text": [
+   "In October 2008, as the global financial crisis shook confidence in banks, a mysterious person or group using the name Satoshi Nakamoto published a nine-page paper online. It described 'a purely peer-to-peer version of electronic cash' that would allow payments to be sent directly from one person to another without going through a bank. In January 2009, the first bitcoins were created. Nakamoto's identity remains unknown to this day.",
+   "The central problem that Bitcoin solved was how to prevent the same digital money from being spent twice without a trusted authority to keep records. Its answer was the blockchain: a public ledger, copied on thousands of computers around the world, that records every transaction. New transactions are grouped into 'blocks', and each block is linked to the previous one using cryptography, so that changing an old record would require changing every block that followed it.",
+   "Blocks are added through a process called mining. Computers compete to solve difficult mathematical puzzles; the winner adds the next block and receives newly created bitcoins as a reward. The total number of bitcoins that can ever exist is limited to twenty-one million, a feature designed to protect against inflation.",
+   "The first known purchase with Bitcoin took place in May 2010, when a programmer in Florida paid ten thousand bitcoins for two pizzas. At later prices, those coins would have been worth hundreds of millions of dollars. Bitcoin's value has risen and fallen dramatically, sometimes losing more than half its value within months, which makes it difficult to use as everyday money.",
+   "Supporters argue that Bitcoin gives people control over their own money, protects savings in countries with unstable currencies and allows cheap international transfers. In 2021, El Salvador became the first country to make it legal tender, although it later reduced its role. Critics point out that Bitcoin has been used for illegal activities, that many investors have lost money in scams and crashes, and that mining uses enormous amounts of electricity, by some estimates comparable to the annual consumption of a medium-sized country.",
+   "Whatever its future, Bitcoin has inspired thousands of other cryptocurrencies and pushed central banks, including the National Bank of Kazakhstan, to explore digital versions of their own currencies. The question it raised, whether money needs a trusted central authority, is now part of serious economic debate."
+  ],
+  "questions": [
+   {
+    "prompt": "When was the Bitcoin paper published?",
+    "options": [
+     "Before the internet existed",
+     "In 2021",
+     "During the global financial crisis",
+     "After the first purchase"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "as the global financial crisis shook confidence in banks",
+    "explain_kk": "Қаржы дағдарысы кезінде."
+   },
+   {
+    "prompt": "Satoshi Nakamoto's true identity has been revealed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі белгісіз.",
+    "evidence": "Nakamoto's identity remains unknown to this day"
+   },
+   {
+    "prompt": "What problem did Bitcoin solve?",
+    "options": [
+     "Making coins heavier",
+     "Preventing the same digital money from being spent twice without a central authority",
+     "Printing paper money",
+     "Making banks faster"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "how to prevent the same digital money from being spent twice without a trusted authority",
+    "explain_kk": "Екі рет жұмсауды болдырмау."
+   },
+   {
+    "prompt": "Why is it difficult to change an old record on the blockchain?",
+    "options": [
+     "Every following block would also have to be changed",
+     "It is illegal",
+     "Only banks can change it",
+     "Records are on paper"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "changing an old record would require changing every block that followed it",
+    "explain_kk": "Кейінгі барлық блокты өзгерту керек."
+   },
+   {
+    "prompt": "What does a successful miner receive?",
+    "options": [
+     "A salary from a bank",
+     "A government licence",
+     "Free electricity",
+     "Newly created bitcoins"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "receives newly created bitcoins as a reward",
+    "explain_kk": "Жаңа биткоиндер."
+   },
+   {
+    "prompt": "There is no limit on the number of bitcoins.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "21 миллионмен шектелген.",
+    "evidence": "limited to twenty-one million"
+   },
+   {
+    "prompt": "Why does the writer mention the two pizzas?",
+    "options": [
+     "To show Bitcoin is used in restaurants",
+     "To criticise programmers",
+     "To show how much Bitcoin's value later increased",
+     "To explain mining"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "At later prices, those coins would have been worth hundreds of millions of dollars",
+    "explain_kk": "Құнның қаншалықты өскенін көрсету."
+   },
+   {
+    "prompt": "Why is Bitcoin difficult to use as everyday money?",
+    "options": [
+     "It is too slow",
+     "Its value changes dramatically",
+     "Shops are not allowed to accept it",
+     "It has no value"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Bitcoin's value has risen and fallen dramatically",
+    "explain_kk": "Құны күрт өзгереді."
+   },
+   {
+    "prompt": "El Salvador was the first country to make Bitcoin legal tender.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "El Salvador became the first country to make it legal tender"
+   },
+   {
+    "prompt": "Which criticism of Bitcoin is mentioned?",
+    "options": [
+     "Mining uses huge amounts of electricity",
+     "It is too easy to understand",
+     "It has no supporters",
+     "It is controlled by banks"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "mining uses enormous amounts of electricity",
+    "explain_kk": "Электрді көп жұмсайды."
+   },
+   {
+    "prompt": "The word 'ledger' in paragraph 2 is closest in meaning to",
+    "options": [
+     "a type of coin",
+     "a computer program",
+     "a bank",
+     "a record of transactions"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a public ledger",
+    "explain_kk": "ledger – есеп кітабы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Adding new blocks through solving puzzles is called ___. (1 word)",
+    "accept": [
+     "mining"
+    ],
+    "focus": "vocab",
+    "evidence": "a process called mining",
+    "explain_kk": "mining – майнинг."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some central banks are exploring ___ versions of their currencies. (1 word)",
+    "accept": [
+     "digital"
+    ],
+    "focus": "vocab",
+    "evidence": "to explore digital versions of their own currencies",
+    "explain_kk": "digital – цифрлық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "peer-to-peer",
+    "ipa": "/ˌpɪə tə ˈpɪə/",
+    "pos": "adjective",
+    "kk": "тікелей (делдалсыз)",
+    "example": "A peer-to-peer network."
+   },
+   {
+    "word": "identity",
+    "ipa": "/aɪˈdentəti/",
+    "pos": "noun",
+    "kk": "жеке басы",
+    "example": "His identity is unknown."
+   },
+   {
+    "word": "ledger",
+    "ipa": "/ˈledʒə/",
+    "pos": "noun",
+    "kk": "есеп кітабы",
+    "example": "A public ledger."
+   },
+   {
+    "word": "transaction",
+    "ipa": "/trænˈzækʃn/",
+    "pos": "noun",
+    "kk": "транзакция, мәміле",
+    "example": "A bank transaction."
+   },
+   {
+    "word": "cryptography",
+    "ipa": "/krɪpˈtɒɡrəfi/",
+    "pos": "noun",
+    "kk": "криптография",
+    "example": "Modern cryptography."
+   },
+   {
+    "word": "reward",
+    "ipa": "/rɪˈwɔːd/",
+    "pos": "noun",
+    "kk": "марапат",
+    "example": "A small reward."
+   },
+   {
+    "word": "inflation",
+    "ipa": "/ɪnˈfleɪʃn/",
+    "pos": "noun",
+    "kk": "инфляция",
+    "example": "High inflation."
+   },
+   {
+    "word": "unstable",
+    "ipa": "/ʌnˈsteɪbl/",
+    "pos": "adjective",
+    "kk": "тұрақсыз",
+    "example": "An unstable currency."
+   },
+   {
+    "word": "tender",
+    "ipa": "/ˈtendə/",
+    "pos": "noun",
+    "kk": "төлем құралы",
+    "example": "Legal tender."
+   },
+   {
+    "word": "scams",
+    "ipa": "/skæmz/",
+    "pos": "noun",
+    "kk": "алаяқтық",
+    "example": "Online scams."
+   },
+   {
+    "word": "comparable",
+    "ipa": "/ˈkɒmpərəbl/",
+    "pos": "adjective",
+    "kk": "салыстыруға болатын",
+    "example": "A comparable price."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on S. Nakamoto (2008) and reports on cryptocurrencies"
+  }
+ },
+ {
+  "id": "b2-r-218",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "art",
+  "title": "Lascaux: the oldest art gallery in Europe",
+  "minutes": 11,
+  "text": [
+   "On 12 September 1940, four teenagers in the Dordogne region of south-western France went looking for a dog that, according to one version of the story, had disappeared down a hole. Squeezing through a narrow opening, they found themselves in a cave whose walls were covered with paintings of horses, bulls, deer and other animals. They had discovered Lascaux, one of the most important collections of prehistoric art in the world.",
+   "The paintings are around seventeen thousand years old, created during the last ice age by people who lived by hunting and gathering. There are about six hundred painted animals and nearly fifteen hundred engravings. The most famous chamber, the Hall of the Bulls, contains huge black aurochs, a species of wild cattle now extinct, one of which is more than five metres long. The artists used minerals such as iron oxide for red and yellow and manganese or charcoal for black, applying the colours with brushes, pads or by blowing powder through hollow bones.",
+   "What is striking is the sophistication of the work. The artists used the natural bumps and curves of the rock to give animals a three-dimensional appearance. Some animals appear to be in motion, with several legs drawn to suggest running. Because some of the paintings are high on the walls, archaeologists believe the artists built wooden scaffolding, and holes for its supports have been found.",
+   "Why were the paintings made? No one knows for certain. Early researchers believed they were 'hunting magic', intended to bring success in the hunt. But the animals most often painted were not always those most often eaten; reindeer bones are common at nearby sites, yet reindeer appear rarely on the walls. Other theories suggest that the caves were used for ceremonies, that the images had religious meaning, or that some of the dots and signs record the seasons or even the positions of stars.",
+   "Lascaux opened to the public in 1948, and soon more than a thousand visitors a day were entering the cave. Their breath, body heat and the lighting changed the cave's climate, and green algae and white crystals began to grow on the paintings. In 1963, the cave was closed to protect them. Since then, only a few scientists have been allowed inside, for limited periods. Visitors can see detailed replicas instead; the most recent, Lascaux IV, opened in 2016 and reproduces almost the entire cave.",
+   "Lascaux reminds us that the desire to create images is very old and deeply human. The people who painted it had no writing, but they left a message that still speaks to us across seventeen thousand years."
+  ],
+  "questions": [
+   {
+    "prompt": "How was Lascaux discovered?",
+    "options": [
+     "By archaeologists searching for caves",
+     "By farmers digging a well",
+     "By teenagers, possibly looking for a dog",
+     "By soldiers during the war"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "four teenagers in the Dordogne region of south-western France went looking for a dog",
+    "explain_kk": "Жасөспірімдер ит іздеген."
+   },
+   {
+    "prompt": "The paintings were made during the last ice age.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "created during the last ice age"
+   },
+   {
+    "prompt": "What are aurochs?",
+    "options": [
+     "A type of deer",
+     "An extinct species of wild cattle",
+     "Ancient horses",
+     "Wolves"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "aurochs, a species of wild cattle now extinct",
+    "explain_kk": "Жойылған жабайы сиыр."
+   },
+   {
+    "prompt": "How did the artists create a three-dimensional effect?",
+    "options": [
+     "By using the natural shape of the rock",
+     "By using many colours",
+     "By carving deep holes",
+     "By painting shadows with light"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "used the natural bumps and curves of the rock",
+    "explain_kk": "Тастың табиғи пішінін пайдаланды."
+   },
+   {
+    "prompt": "Why do archaeologists think the artists built scaffolding?",
+    "options": [
+     "There were ladders in the cave",
+     "The paintings are on the floor",
+     "The cave is very wide",
+     "Some paintings are high on the walls and support holes were found"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Because some of the paintings are high on the walls",
+    "explain_kk": "Биік жерде, тірек тесіктері бар."
+   },
+   {
+    "prompt": "Why do some researchers doubt the 'hunting magic' theory?",
+    "options": [
+     "The paintings show no animals",
+     "Hunting was not important",
+     "The animals painted were not always those most often eaten",
+     "The paintings are too new"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the animals most often painted were not always those most often eaten",
+    "explain_kk": "Көп ауланған жануарлар аз салынған."
+   },
+   {
+    "prompt": "Reindeer are the most common animals in the paintings.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек кездеседі.",
+    "evidence": "reindeer appear rarely on the walls"
+   },
+   {
+    "prompt": "What damaged the paintings after 1948?",
+    "options": [
+     "Floods",
+     "Visitors' breath, body heat and lighting",
+     "An earthquake",
+     "Vandalism"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Their breath, body heat and the lighting changed the cave's climate",
+    "explain_kk": "Келушілердің демі мен жылуы."
+   },
+   {
+    "prompt": "The cave was closed to the public in 1963.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "In 1963, the cave was closed"
+   },
+   {
+    "prompt": "The word 'replicas' in paragraph 5 is closest in meaning to",
+    "options": [
+     "exact copies",
+     "original works",
+     "photographs",
+     "guided tours"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Visitors can see detailed replicas instead",
+    "explain_kk": "replica – көшірме."
+   },
+   {
+    "prompt": "What is the writer's main point in the final paragraph?",
+    "options": [
+     "Lascaux should be reopened",
+     "Writing is more important than art",
+     "The paintings are disappearing",
+     "Creating images is an ancient human impulse"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "the desire to create images is very old and deeply human",
+    "explain_kk": "Бейне жасау – ежелгі адамдық қажеттілік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Black colour came from manganese or ___. (1 word)",
+    "accept": [
+     "charcoal"
+    ],
+    "focus": "vocab",
+    "evidence": "manganese or charcoal for black",
+    "explain_kk": "charcoal – көмір."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The most recent copy of the cave is called Lascaux ___. (1 word)",
+    "accept": [
+     "IV"
+    ],
+    "focus": "vocab",
+    "evidence": "Lascaux IV, opened in 2016",
+    "explain_kk": "IV – төртінші."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "squeezing",
+    "ipa": "/ˈskwiːzɪŋ/",
+    "pos": "verb",
+    "kk": "қысылып өту",
+    "example": "Squeezing through a gap."
+   },
+   {
+    "word": "prehistoric",
+    "ipa": "/ˌpriːhɪˈstɒrɪk/",
+    "pos": "adjective",
+    "kk": "тарихқа дейінгі",
+    "example": "Prehistoric times."
+   },
+   {
+    "word": "engravings",
+    "ipa": "/ɪnˈɡreɪvɪŋz/",
+    "pos": "noun",
+    "kk": "ойып салынған суреттер",
+    "example": "Rock engravings."
+   },
+   {
+    "word": "chamber",
+    "ipa": "/ˈtʃeɪmbə/",
+    "pos": "noun",
+    "kk": "зал, бөлме",
+    "example": "An underground chamber."
+   },
+   {
+    "word": "hollow",
+    "ipa": "/ˈhɒləʊ/",
+    "pos": "adjective",
+    "kk": "қуыс",
+    "example": "A hollow tree."
+   },
+   {
+    "word": "striking",
+    "ipa": "/ˈstraɪkɪŋ/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "A striking difference."
+   },
+   {
+    "word": "bumps",
+    "ipa": "/bʌmps/",
+    "pos": "noun",
+    "kk": "дөңестер",
+    "example": "Bumps on the road."
+   },
+   {
+    "word": "scaffolding",
+    "ipa": "/ˈskæfəldɪŋ/",
+    "pos": "noun",
+    "kk": "құрылыс ағашы (сатылар)",
+    "example": "Metal scaffolding."
+   },
+   {
+    "word": "ceremonies",
+    "ipa": "/ˈserəməniz/",
+    "pos": "noun",
+    "kk": "рәсімдер",
+    "example": "Religious ceremonies."
+   },
+   {
+    "word": "crystals",
+    "ipa": "/ˈkrɪstlz/",
+    "pos": "noun",
+    "kk": "кристалдар",
+    "example": "Salt crystals."
+   },
+   {
+    "word": "replicas",
+    "ipa": "/ˈreplɪkəz/",
+    "pos": "noun",
+    "kk": "көшірмелер",
+    "example": "Museum replicas."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on archaeological research on the Lascaux cave"
+  }
+ },
+ {
+  "id": "b2-r-219",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Jazz: the music that grew up in New Orleans",
+  "minutes": 11,
+  "text": [
+   "Jazz is often called America's greatest contribution to world music. It was born at the beginning of the twentieth century in New Orleans, a port city in the American South where African, European and Caribbean cultures had mixed for generations.",
+   "Several musical traditions came together to create it. African American communities brought the rhythms and call-and-response patterns of West African music, as well as the blues, with its expressive 'bent' notes and songs about hardship. Ragtime, a piano style with lively, syncopated rhythms, was already popular. New Orleans also had a strong tradition of brass bands, which played at parades, dances and even funerals, where musicians played slow, sad music on the way to the cemetery and joyful, energetic music on the way back.",
+   "What made jazz new was improvisation: musicians did not simply play written notes but created melodies spontaneously, responding to each other in real time. In early New Orleans jazz, several instruments, typically a trumpet or cornet, a clarinet and a trombone, improvised together over a steady rhythm.",
+   "The most influential figure in early jazz was Louis Armstrong, born in New Orleans in 1901. He grew up in poverty and learned to play the cornet at a home for troubled boys. In the 1920s, his recordings transformed jazz from a group style into an art in which brilliant individual solos took centre stage. His rough, warm voice and his technique of 'scat' singing, using nonsense syllables instead of words, made him famous around the world.",
+   "In the following decades, jazz developed in many directions. In the 1930s, big bands led by musicians such as Duke Ellington and Count Basie made 'swing' the most popular dance music in America. In the 1940s, bebop musicians like Charlie Parker and Dizzy Gillespie created a faster, more complex style intended for listening rather than dancing. Later came cool jazz, modal jazz and jazz fusion, which mixed jazz with rock and funk.",
+   "The history of jazz is also a story of racial injustice. Many black musicians who created and developed the music faced segregation, played in clubs they were not allowed to enter as customers and earned far less than white performers who copied their style. At the same time, jazz brought black and white musicians together on stage earlier than many other parts of American society. Today, jazz is studied in universities, performed at festivals around the world and listed by UNESCO, which celebrates International Jazz Day every year on 30 April."
+  ],
+  "questions": [
+   {
+    "prompt": "Why was New Orleans important for the birth of jazz?",
+    "options": [
+     "It had the most money",
+     "It had a famous university",
+     "Different cultures had mixed there for generations",
+     "It was the capital"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "African, European and Caribbean cultures had mixed for generations",
+    "explain_kk": "Мәдениеттер араласқан."
+   },
+   {
+    "prompt": "What is 'call-and-response'?",
+    "options": [
+     "A type of dance",
+     "A musical pattern from West African music",
+     "A piano style",
+     "A kind of funeral"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "call-and-response patterns of West African music",
+    "explain_kk": "Батыс Африка музыкасының үлгісі."
+   },
+   {
+    "prompt": "How did brass bands play at funerals?",
+    "options": [
+     "Slow music going to the cemetery and joyful music returning",
+     "Only happy music",
+     "No music at all",
+     "Only drums"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "slow, sad music on the way to the cemetery and joyful, energetic music on the way back",
+    "explain_kk": "Барарда мұңды, қайтарда көңілді."
+   },
+   {
+    "prompt": "What made jazz new?",
+    "options": [
+     "Written notes",
+     "Electric instruments",
+     "Large orchestras",
+     "Improvisation"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "What made jazz new was improvisation",
+    "explain_kk": "Импровизация."
+   },
+   {
+    "prompt": "Louis Armstrong grew up in a wealthy family.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кедейлікте өсті.",
+    "evidence": "He grew up in poverty"
+   },
+   {
+    "prompt": "How did Armstrong change jazz?",
+    "options": [
+     "He made it slower",
+     "He stopped improvisation",
+     "He made individual solos central",
+     "He added electric guitar"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "brilliant individual solos took centre stage",
+    "explain_kk": "Жеке солоны алға шығарды."
+   },
+   {
+    "prompt": "What is 'scat' singing?",
+    "options": [
+     "Singing very fast",
+     "Singing with nonsense syllables instead of words",
+     "Singing in French",
+     "Singing without music"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "using nonsense syllables instead of words",
+    "explain_kk": "Мағынасыз буындармен ән айту."
+   },
+   {
+    "prompt": "How was bebop different from swing?",
+    "options": [
+     "It was faster, more complex and for listening",
+     "It was mainly for dancing",
+     "It was played only on piano",
+     "It was older"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a faster, more complex style intended for listening rather than dancing",
+    "explain_kk": "Тыңдауға арналған."
+   },
+   {
+    "prompt": "Black musicians were always paid the same as white performers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлдеқайда аз алды.",
+    "evidence": "earned far less than white performers"
+   },
+   {
+    "prompt": "The word 'segregation' in paragraph 6 is closest in meaning to",
+    "options": [
+     "musical training",
+     "a type of concert",
+     "popularity",
+     "separation of people by race"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "faced segregation",
+    "explain_kk": "segregation – нәсілдік бөлу."
+   },
+   {
+    "prompt": "International Jazz Day is celebrated on 30 April.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "International Jazz Day every year on 30 April"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ragtime is a piano style with lively, ___ rhythms. (1 word)",
+    "accept": [
+     "syncopated"
+    ],
+    "focus": "vocab",
+    "evidence": "lively, syncopated rhythms",
+    "explain_kk": "syncopated – синкопалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Jazz ___ mixed jazz with rock and funk. (1 word)",
+    "accept": [
+     "fusion"
+    ],
+    "focus": "vocab",
+    "evidence": "jazz fusion, which mixed jazz with rock and funk",
+    "explain_kk": "fusion – қосынды стиль."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "contribution",
+    "ipa": "/ˌkɒntrɪˈbjuːʃn/",
+    "pos": "noun",
+    "kk": "үлес",
+    "example": "A big contribution."
+   },
+   {
+    "word": "rhythms",
+    "ipa": "/ˈrɪðəmz/",
+    "pos": "noun",
+    "kk": "ырғақтар",
+    "example": "African rhythms."
+   },
+   {
+    "word": "expressive",
+    "ipa": "/ɪkˈspresɪv/",
+    "pos": "adjective",
+    "kk": "мәнерлі",
+    "example": "An expressive face."
+   },
+   {
+    "word": "hardship",
+    "ipa": "/ˈhɑːdʃɪp/",
+    "pos": "noun",
+    "kk": "қиыншылық",
+    "example": "Economic hardship."
+   },
+   {
+    "word": "parades",
+    "ipa": "/pəˈreɪdz/",
+    "pos": "noun",
+    "kk": "шерулер",
+    "example": "Street parades."
+   },
+   {
+    "word": "cemetery",
+    "ipa": "/ˈsemətri/",
+    "pos": "noun",
+    "kk": "зират",
+    "example": "An old cemetery."
+   },
+   {
+    "word": "improvisation",
+    "ipa": "/ˌɪmprəvaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "импровизация",
+    "example": "Jazz improvisation."
+   },
+   {
+    "word": "spontaneously",
+    "ipa": "/spɒnˈteɪniəsli/",
+    "pos": "adverb",
+    "kk": "өздігінен, кенеттен",
+    "example": "They laughed spontaneously."
+   },
+   {
+    "word": "syllables",
+    "ipa": "/ˈsɪləblz/",
+    "pos": "noun",
+    "kk": "буындар",
+    "example": "Three syllables."
+   },
+   {
+    "word": "segregation",
+    "ipa": "/ˌseɡrɪˈɡeɪʃn/",
+    "pos": "noun",
+    "kk": "сегрегация",
+    "example": "Racial segregation."
+   },
+   {
+    "word": "injustice",
+    "ipa": "/ɪnˈdʒʌstɪs/",
+    "pos": "noun",
+    "kk": "әділетсіздік",
+    "example": "Social injustice."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on histories of jazz"
+  }
+ },
+ {
+  "id": "b2-r-220",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Graphene: the wonder material made with sticky tape",
+  "minutes": 11,
+  "text": [
+   "In 2004, two physicists at the University of Manchester, Andre Geim and Konstantin Novoselov, made a discovery using a surprisingly simple tool: ordinary sticky tape. By repeatedly pressing tape onto a piece of graphite, the material in pencils, and peeling it away, they managed to separate layers so thin that eventually only a single layer of carbon atoms remained. This material, called graphene, earned them the Nobel Prize in Physics in 2010.",
+   "Graphene is a sheet of carbon just one atom thick, with the atoms arranged in a hexagonal pattern like a honeycomb. Scientists had discussed it in theory for decades, but many believed that such a thin material could not exist in a stable form. Geim and Novoselov, who were known for their 'Friday night experiments', in which they explored unusual ideas outside their main research, proved them wrong.",
+   "Its properties are extraordinary. Graphene is one of the strongest materials ever tested: it has been estimated to be around two hundred times stronger than steel of the same thickness. It is also extremely light, flexible and almost completely transparent, absorbing only about two per cent of light. It conducts heat and electricity better than copper, and electrons move through it at very high speeds.",
+   "These properties led to enormous excitement. Researchers imagined flexible phone screens, ultra-fast computer chips, lighter aircraft, better batteries, and filters that could turn sea water into drinking water. The European Union launched a research programme worth one billion euros, and thousands of patents were registered.",
+   "Progress, however, has been slower than many hoped. The main challenge is production. Making large sheets of high-quality graphene cheaply is very difficult; small defects can ruin its special properties. In addition, graphene does not have a natural 'band gap', a property that allows silicon to switch electric currents on and off, which limits its use in computer chips. Some critics have warned of hype, pointing out that many announced products have not reached the market.",
+   "Nevertheless, graphene is already being used in some products, including sports equipment such as tennis rackets and bicycle frames, coatings that protect against corrosion, and certain sensors. Perhaps more importantly, its discovery opened a whole new field of research into other 'two-dimensional materials', just one or a few atoms thick, which may eventually lead to technologies we cannot yet imagine."
+  ],
+  "questions": [
+   {
+    "prompt": "What simple tool did Geim and Novoselov use?",
+    "options": [
+     "A microscope",
+     "A pencil sharpener",
+     "Sticky tape",
+     "A laser"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "ordinary sticky tape",
+    "explain_kk": "Жабысқақ таспа."
+   },
+   {
+    "prompt": "Graphene was made from graphite.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "onto a piece of graphite"
+   },
+   {
+    "prompt": "What did many scientists believe before 2004?",
+    "options": [
+     "Graphene was easy to make",
+     "Such a thin material could not exist in a stable form",
+     "Graphene was dangerous",
+     "Graphene already existed in pencils"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "many believed that such a thin material could not exist in a stable form",
+    "explain_kk": "Тұрақты күйде болмайды деп ойлаған."
+   },
+   {
+    "prompt": "What were 'Friday night experiments'?",
+    "options": [
+     "Explorations of unusual ideas outside their main research",
+     "Weekly exams",
+     "Parties",
+     "Experiments with students"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "explored unusual ideas outside their main research",
+    "explain_kk": "Негізгі зерттеуден тыс тәжірибелер."
+   },
+   {
+    "prompt": "Graphene absorbs most of the light that passes through it.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек 2%.",
+    "evidence": "absorbing only about two per cent of light"
+   },
+   {
+    "prompt": "Which is NOT a property of graphene mentioned in the text?",
+    "options": [
+     "Very strong",
+     "Flexible",
+     "Transparent",
+     "Magnetic"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "light, flexible and almost completely transparent",
+    "explain_kk": "Магниттік қасиет айтылмаған."
+   },
+   {
+    "prompt": "What is the main challenge with graphene?",
+    "options": [
+     "It is too heavy",
+     "It cannot conduct electricity",
+     "Producing large high-quality sheets cheaply",
+     "It is toxic"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Making large sheets of high-quality graphene cheaply is very difficult",
+    "explain_kk": "Өндіру қиын."
+   },
+   {
+    "prompt": "Why is graphene limited in computer chips?",
+    "options": [
+     "It is too slow",
+     "It lacks a natural band gap",
+     "It melts easily",
+     "It is too expensive to import"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "graphene does not have a natural 'band gap'",
+    "explain_kk": "Тыйым салынған аймақ жоқ."
+   },
+   {
+    "prompt": "The word 'hype' in paragraph 5 is closest in meaning to",
+    "options": [
+     "exaggerated publicity",
+     "careful research",
+     "low prices",
+     "government support"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Some critics have warned of hype",
+    "explain_kk": "hype – асыра мақтау."
+   },
+   {
+    "prompt": "What does the writer suggest may be graphene's most important effect?",
+    "options": [
+     "Cheaper tennis rackets",
+     "Replacing steel",
+     "Ending the use of silicon",
+     "Opening a new field of two-dimensional materials"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "its discovery opened a whole new field of research",
+    "explain_kk": "Жаңа ғылыми сала ашты."
+   },
+   {
+    "prompt": "Graphene is already used in some sports equipment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "including sports equipment such as tennis rackets and bicycle frames"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The atoms in graphene are arranged like a ___. (1 word)",
+    "accept": [
+     "honeycomb"
+    ],
+    "focus": "vocab",
+    "evidence": "in a hexagonal pattern like a honeycomb",
+    "explain_kk": "honeycomb – ара ұясы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Graphene coatings can protect against ___. (1 word)",
+    "accept": [
+     "corrosion"
+    ],
+    "focus": "vocab",
+    "evidence": "coatings that protect against corrosion",
+    "explain_kk": "corrosion – тот басу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "peeling",
+    "ipa": "/ˈpiːlɪŋ/",
+    "pos": "verb",
+    "kk": "сыдырып алу",
+    "example": "Peeling an orange."
+   },
+   {
+    "word": "graphite",
+    "ipa": "/ˈɡræfaɪt/",
+    "pos": "noun",
+    "kk": "графит",
+    "example": "Pencil graphite."
+   },
+   {
+    "word": "hexagonal",
+    "ipa": "/hekˈsæɡənl/",
+    "pos": "adjective",
+    "kk": "алтыбұрышты",
+    "example": "A hexagonal shape."
+   },
+   {
+    "word": "honeycomb",
+    "ipa": "/ˈhʌnikəʊm/",
+    "pos": "noun",
+    "kk": "ара ұясы",
+    "example": "A honeycomb pattern."
+   },
+   {
+    "word": "properties",
+    "ipa": "/ˈprɒpətiz/",
+    "pos": "noun",
+    "kk": "қасиеттер",
+    "example": "Physical properties."
+   },
+   {
+    "word": "flexible",
+    "ipa": "/ˈfleksəbl/",
+    "pos": "adjective",
+    "kk": "иілгіш",
+    "example": "A flexible material."
+   },
+   {
+    "word": "transparent",
+    "ipa": "/trænsˈpærənt/",
+    "pos": "adjective",
+    "kk": "мөлдір",
+    "example": "Transparent glass."
+   },
+   {
+    "word": "conducts",
+    "ipa": "/kənˈdʌkts/",
+    "pos": "verb",
+    "kk": "өткізеді",
+    "example": "Copper conducts electricity."
+   },
+   {
+    "word": "defects",
+    "ipa": "/ˈdiːfekts/",
+    "pos": "noun",
+    "kk": "ақаулар",
+    "example": "Small defects."
+   },
+   {
+    "word": "hype",
+    "ipa": "/haɪp/",
+    "pos": "noun",
+    "kk": "асыра мақтау",
+    "example": "Media hype."
+   },
+   {
+    "word": "corrosion",
+    "ipa": "/kəˈrəʊʒn/",
+    "pos": "noun",
+    "kk": "коррозия",
+    "example": "Protect against corrosion."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on graphene (Geim & Novoselov, Nobel Prize 2010)"
+  }
+ }
+]

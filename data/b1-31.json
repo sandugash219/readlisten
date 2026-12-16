@@ -1,0 +1,1156 @@
+[
+ {
+  "id": "b1-r-256",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Koalas: sleepy specialists",
+  "minutes": 8,
+  "text": [
+   "With their round ears and soft grey fur, koalas are often called 'koala bears'. But they are not bears at all. They are marsupials, like kangaroos, which means their babies grow inside a pouch on the mother's body. Koalas live only in eastern and south-eastern Australia.",
+   "Koalas have one of the most unusual diets of any mammal. They eat almost nothing but the leaves of eucalyptus trees. These leaves are tough, low in nutrition and contain chemicals that are poisonous to most animals. Koalas can eat them thanks to a long digestive system and special bacteria in their gut that help to break down the toxins. An adult koala eats around half a kilogram of leaves a day and is very choosy, preferring only certain types of eucalyptus.",
+   "Because their food gives them so little energy, koalas save energy by sleeping or resting for up to eighteen to twenty-two hours a day. They spend most of their lives in trees, usually sitting in the fork between two branches.",
+   "Koalas rarely drink water. They get most of the moisture they need from the leaves, although during hot, dry periods they have been seen drinking from streams and even from water bottles offered by people.",
+   "Here is a strange fact: koala fingerprints are very similar to human fingerprints. Under a microscope, they are so alike that some experts have joked that they could confuse police at a crime scene. Scientists think the prints evolved separately in koalas, probably to help them grip branches and handle leaves.",
+   "Baby koalas, called joeys, are born tiny, about the size of a jellybean, and live in the pouch for around six months. Before they start eating leaves, they eat a special soft substance produced by their mother, called pap. It contains the gut bacteria they will need to digest eucalyptus.",
+   "Sadly, koalas face many threats. Their forests are being cleared for farms and cities, and they suffer from diseases and attacks by dogs. During the terrible bushfires of 2019 and 2020, many thousands of koalas are believed to have died. In 2022, koalas were officially listed as endangered in several Australian states. Many people are now working to protect and replant their forests."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Bears in Australia",
+     "The unusual life of koalas and the dangers they face",
+     "How to plant eucalyptus",
+     "Police investigations"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "They are marsupials, like kangaroos",
+    "explain_kk": "Коала туралы."
+   },
+   {
+    "prompt": "Koalas are a type of bear.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аю емес.",
+    "evidence": "they are not bears at all"
+   },
+   {
+    "prompt": "What do koalas eat?",
+    "options": [
+     "Almost only eucalyptus leaves",
+     "Many kinds of fruit",
+     "Insects",
+     "Grass"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "They eat almost nothing but the leaves of eucalyptus trees",
+    "explain_kk": "Эвкалипт жапырағы."
+   },
+   {
+    "prompt": "How can koalas eat poisonous leaves?",
+    "options": [
+     "They cook them",
+     "They drink a lot of water",
+     "They eat only young leaves",
+     "Special gut bacteria help break down the toxins"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "special bacteria in their gut that help to break down the toxins",
+    "explain_kk": "Ішектегі бактериялар."
+   },
+   {
+    "prompt": "Why do koalas sleep so much?",
+    "options": [
+     "They are lazy",
+     "They are afraid",
+     "Their food gives them little energy",
+     "They live in hot places"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Because their food gives them so little energy",
+    "explain_kk": "Тамағы аз энергия береді."
+   },
+   {
+    "prompt": "Koalas get most of their water from leaves.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "They get most of the moisture they need from the leaves"
+   },
+   {
+    "prompt": "The word 'grip' in paragraph 5 is closest in meaning to",
+    "options": [
+     "cut",
+     "hold firmly",
+     "climb down",
+     "smell"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "to help them grip branches",
+    "explain_kk": "grip – мықтап ұстау."
+   },
+   {
+    "prompt": "What is pap?",
+    "options": [
+     "A soft substance from the mother containing gut bacteria",
+     "A type of leaf",
+     "Milk",
+     "A tree"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "It contains the gut bacteria they will need",
+    "explain_kk": "Бактериясы бар зат."
+   },
+   {
+    "prompt": "Koalas were listed as endangered in several states in 2022.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "In 2022, koalas were officially listed as endangered"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Koala fingerprints are very similar to ___ fingerprints. (1 word)",
+    "accept": [
+     "human"
+    ],
+    "focus": "vocab",
+    "evidence": "very similar to human fingerprints",
+    "explain_kk": "human – адам."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Many koalas died during the terrible ___ of 2019 and 2020. (1 word)",
+    "accept": [
+     "bushfires"
+    ],
+    "focus": "vocab",
+    "evidence": "the terrible bushfires of 2019 and 2020",
+    "explain_kk": "bushfires – орман өрттері."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "marsupials",
+    "ipa": "/mɑːˈsuːpiəlz/",
+    "pos": "noun",
+    "kk": "қалталылар",
+    "example": "Kangaroos are marsupials."
+   },
+   {
+    "word": "diets",
+    "ipa": "/ˈdaɪəts/",
+    "pos": "noun",
+    "kk": "қорек, тамақтану",
+    "example": "Healthy diets."
+   },
+   {
+    "word": "tough",
+    "ipa": "/tʌf/",
+    "pos": "adjective",
+    "kk": "қатты",
+    "example": "Tough meat."
+   },
+   {
+    "word": "poisonous",
+    "ipa": "/ˈpɔɪzənəs/",
+    "pos": "adjective",
+    "kk": "улы",
+    "example": "Poisonous plants."
+   },
+   {
+    "word": "toxins",
+    "ipa": "/ˈtɒksɪnz/",
+    "pos": "noun",
+    "kk": "улар",
+    "example": "Remove toxins."
+   },
+   {
+    "word": "choosy",
+    "ipa": "/ˈtʃuːzi/",
+    "pos": "adjective",
+    "kk": "талғампаз",
+    "example": "A choosy eater."
+   },
+   {
+    "word": "moisture",
+    "ipa": "/ˈmɔɪstʃə/",
+    "pos": "noun",
+    "kk": "ылғал",
+    "example": "Moisture in the air."
+   },
+   {
+    "word": "grip",
+    "ipa": "/ɡrɪp/",
+    "pos": "verb",
+    "kk": "мықтап ұстау",
+    "example": "Grip the handle."
+   },
+   {
+    "word": "threats",
+    "ipa": "/θrets/",
+    "pos": "noun",
+    "kk": "қауіптер",
+    "example": "Serious threats."
+   },
+   {
+    "word": "endangered",
+    "ipa": "/ɪnˈdeɪndʒəd/",
+    "pos": "adjective",
+    "kk": "жойылу қаупіндегі",
+    "example": "Endangered animals."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on zoological and conservation sources on koalas"
+  }
+ },
+ {
+  "id": "b1-r-257",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Dandelions: more than a weed",
+  "minutes": 8,
+  "text": [
+   "Many gardeners see dandelions as annoying weeds and try hard to remove them from their lawns. But this small yellow flower is one of the most successful plants on Earth, and it has some surprising talents.",
+   "The name 'dandelion' comes from the French 'dent de lion', meaning 'lion's tooth', because of the sharp, tooth-like edges of its leaves. What looks like one yellow flower is actually a group of up to two hundred tiny flowers, called florets, packed together. Each floret can produce one seed.",
+   "After flowering, the yellow head turns into a white, fluffy ball, sometimes called a 'clock'. Children around the world love to blow on it and watch the seeds fly away. Each seed has a tiny parachute made of around a hundred thin hairs. In 2018, scientists in Scotland discovered how this parachute works so well. As air flows through the gaps between the hairs, it creates a special ring of moving air above the seed, which helps to keep it up. Thanks to this, dandelion seeds can travel for kilometres on the wind.",
+   "Dandelions are also useful. Their young leaves can be eaten in salads and are rich in vitamins A and K. Their roots can be roasted and used to make a drink similar to coffee, and in some countries people make tea or even wine from the flowers. In early spring, dandelions are an important source of food for bees, when few other flowers are open.",
+   "There is also an interesting connection with Kazakhstan. In 1931, Soviet scientists searching for new sources of rubber discovered a special type of dandelion in the Tien Shan mountains of Kazakhstan. Its roots contain a milky liquid that can be turned into natural rubber. During the Second World War, this 'Russian dandelion' was grown in large amounts to make rubber for tyres. Today, tyre companies in Europe are again experimenting with dandelion rubber as an alternative to rubber trees, which grow only in tropical regions.",
+   "So next time you see a dandelion on a lawn, remember: it is not just a weed. It is a clever traveller, a source of food and maybe even part of the future of car tyres."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Dandelions should be removed from gardens",
+     "How to make rubber",
+     "Children's games",
+     "Dandelions are a successful and useful plant with surprising talents"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "this small yellow flower is one of the most successful plants on Earth",
+    "explain_kk": "Бақбақтың пайдасы мен ерекшелігі."
+   },
+   {
+    "prompt": "What does 'dent de lion' mean?",
+    "options": [
+     "Yellow flower",
+     "Spring sun",
+     "Lion's tooth",
+     "Small parachute"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "meaning 'lion's tooth'",
+    "explain_kk": "Арыстан тісі."
+   },
+   {
+    "prompt": "A dandelion flower head is made of many tiny flowers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a group of up to two hundred tiny flowers"
+   },
+   {
+    "prompt": "What is a dandelion 'clock'?",
+    "options": [
+     "The root",
+     "The white fluffy seed head",
+     "A type of leaf",
+     "The yellow flower"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the yellow head turns into a white, fluffy ball, sometimes called a 'clock'",
+    "explain_kk": "Ақ үлпілдек бас."
+   },
+   {
+    "prompt": "What did scientists discover in 2018?",
+    "options": [
+     "A ring of moving air above the seed keeps it up",
+     "Dandelions are poisonous",
+     "Seeds can swim",
+     "Dandelions grow in the dark"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "creates a special ring of moving air above the seed",
+    "explain_kk": "Ауа сақинасы."
+   },
+   {
+    "prompt": "The word 'roasted' in paragraph 4 is closest in meaning to",
+    "options": [
+     "frozen",
+     "washed",
+     "planted",
+     "cooked with dry heat"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "can be roasted",
+    "explain_kk": "roast – қуыру."
+   },
+   {
+    "prompt": "Why are dandelions important for bees in early spring?",
+    "options": [
+     "They are the only plants with water",
+     "They protect bees from rain",
+     "Few other flowers are open then",
+     "Bees live inside them"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "when few other flowers are open",
+    "explain_kk": "Басқа гүлдер аз."
+   },
+   {
+    "prompt": "Where was the rubber-producing dandelion discovered?",
+    "options": [
+     "In the Alps",
+     "In the Tien Shan mountains of Kazakhstan",
+     "In Brazil",
+     "In Scotland"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "in the Tien Shan mountains of Kazakhstan",
+    "explain_kk": "Қазақстандағы Тянь-Шань."
+   },
+   {
+    "prompt": "Tyre companies have stopped all research into dandelion rubber.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қайта зерттеп жатыр.",
+    "evidence": "tyre companies in Europe are again experimenting with dandelion rubber"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Each seed has a tiny ___ made of thin hairs. (1 word)",
+    "accept": [
+     "parachute"
+    ],
+    "focus": "vocab",
+    "evidence": "Each seed has a tiny parachute",
+    "explain_kk": "parachute – парашют."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Rubber trees grow only in ___ regions. (1 word)",
+    "accept": [
+     "tropical"
+    ],
+    "focus": "vocab",
+    "evidence": "grow only in tropical regions",
+    "explain_kk": "tropical – тропиктік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "weeds",
+    "ipa": "/wiːdz/",
+    "pos": "noun",
+    "kk": "арамшөптер",
+    "example": "Pull out the weeds."
+   },
+   {
+    "word": "lawns",
+    "ipa": "/lɔːnz/",
+    "pos": "noun",
+    "kk": "көгалдар",
+    "example": "Green lawns."
+   },
+   {
+    "word": "florets",
+    "ipa": "/ˈflɒrəts/",
+    "pos": "noun",
+    "kk": "ұсақ гүлшелер",
+    "example": "Broccoli florets."
+   },
+   {
+    "word": "fluffy",
+    "ipa": "/ˈflʌfi/",
+    "pos": "adjective",
+    "kk": "үлпілдек",
+    "example": "A fluffy toy."
+   },
+   {
+    "word": "parachute",
+    "ipa": "/ˈpærəʃuːt/",
+    "pos": "noun",
+    "kk": "парашют",
+    "example": "Jump with a parachute."
+   },
+   {
+    "word": "gaps",
+    "ipa": "/ɡæps/",
+    "pos": "noun",
+    "kk": "саңылаулар",
+    "example": "Gaps in the fence."
+   },
+   {
+    "word": "roasted",
+    "ipa": "/ˈrəʊstɪd/",
+    "pos": "verb",
+    "kk": "қуырылды",
+    "example": "Roasted coffee beans."
+   },
+   {
+    "word": "rubber",
+    "ipa": "/ˈrʌbə/",
+    "pos": "noun",
+    "kk": "резеңке",
+    "example": "Rubber boots."
+   },
+   {
+    "word": "tyres",
+    "ipa": "/ˈtaɪəz/",
+    "pos": "noun",
+    "kk": "дөңгелек шиналары",
+    "example": "Car tyres."
+   },
+   {
+    "word": "alternative",
+    "ipa": "/ɔːlˈtɜːnətɪv/",
+    "pos": "noun",
+    "kk": "балама",
+    "example": "A cheaper alternative."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Cummins et al. (2018) in Nature and the history of Taraxacum kok-saghyz"
+  }
+ },
+ {
+  "id": "b1-r-258",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Is cracking your knuckles bad for you?",
+  "minutes": 8,
+  "text": [
+   "Pop! Many people enjoy cracking their knuckles, while others hate the sound. Surveys suggest that somewhere between a quarter and a half of people do it regularly. Parents and grandparents often warn that it will give you arthritis, a painful disease of the joints. But is that true? And what actually makes the noise?",
+   "Your knuckles are the joints between the bones of your fingers. Each joint is surrounded by a capsule filled with a thick liquid, called synovial fluid, which helps the bones move smoothly. When you pull or bend your finger in a certain way, the bones separate slightly and the pressure inside the capsule drops. Gas that is dissolved in the fluid comes out and forms a bubble.",
+   "For many years, scientists argued about whether the popping sound comes from the bubble forming or from the bubble bursting. In 2015, researchers in Canada filmed knuckle cracking inside an MRI scanner, a machine that takes pictures of the inside of the body. They saw that the sound happened at the moment a space suddenly formed in the joint. Later, scientists used a mathematical model to suggest that the sound may come from the bubble partly collapsing. The debate is not completely finished, but everyone agrees that it is about gas in the joint, not bones grinding together.",
+   "Have you noticed that you cannot crack the same knuckle again immediately? It usually takes around twenty minutes for the gas to dissolve back into the fluid before the joint can be cracked again.",
+   "So does cracking your knuckles cause arthritis? One American doctor, Donald Unger, decided to test it on himself. For about sixty years, he cracked the knuckles of his left hand at least twice a day, but not those of his right hand. At the end, neither hand had arthritis, and there was no difference between them. For this unusual experiment, he won an Ig Nobel Prize in 2009, a humorous award for research that first makes people laugh and then makes them think. Larger studies have also found no clear link between knuckle cracking and arthritis.",
+   "However, if cracking a joint causes pain or swelling, it is a good idea to see a doctor. And if the sound annoys the people around you, that might be a good enough reason to stop."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "What causes knuckle cracking and whether it is harmful",
+     "How to treat arthritis",
+     "How MRI scanners work",
+     "Funny science prizes"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "is that true? And what actually makes the noise?",
+    "explain_kk": "Буын шытырлауы."
+   },
+   {
+    "prompt": "What is synovial fluid?",
+    "options": [
+     "A type of medicine",
+     "Blood in the fingers",
+     "A gas",
+     "A liquid that helps bones move smoothly"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "which helps the bones move smoothly",
+    "explain_kk": "Буын сұйықтығы."
+   },
+   {
+    "prompt": "What happens when the bones separate slightly?",
+    "options": [
+     "The bones break",
+     "Blood rushes in",
+     "The pressure drops and a gas bubble forms",
+     "The joint freezes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Gas that is dissolved in the fluid comes out and forms a bubble",
+    "explain_kk": "Газ көпіршігі пайда болады."
+   },
+   {
+    "prompt": "Scientists filmed knuckle cracking inside an MRI scanner in 2015.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "In 2015, researchers in Canada filmed knuckle cracking inside an MRI scanner"
+   },
+   {
+    "prompt": "The cracking sound is caused by bones grinding together.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сүйек емес, газ.",
+    "evidence": "not bones grinding together"
+   },
+   {
+    "prompt": "Why can't you crack the same knuckle again immediately?",
+    "options": [
+     "The bone needs to heal",
+     "The gas needs time to dissolve back into the fluid",
+     "The muscles are tired",
+     "The skin is too tight"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "It usually takes around twenty minutes for the gas to dissolve back",
+    "explain_kk": "Газ қайта еруі керек."
+   },
+   {
+    "prompt": "What did Donald Unger do?",
+    "options": [
+     "Cracked the knuckles of only one hand for sixty years",
+     "Invented the MRI scanner",
+     "Cured arthritis",
+     "Studied bubbles in water"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "he cracked the knuckles of his left hand at least twice a day, but not those of his right hand",
+    "explain_kk": "Бір қолын 60 жыл шытырлатты."
+   },
+   {
+    "prompt": "The word 'humorous' in paragraph 5 is closest in meaning to",
+    "options": [
+     "serious",
+     "expensive",
+     "dangerous",
+     "funny"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a humorous award",
+    "explain_kk": "humorous – әзіл-қалжыңды."
+   },
+   {
+    "prompt": "Larger studies found a strong link between knuckle cracking and arthritis.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Байланыс табылмады.",
+    "evidence": "Larger studies have also found no clear link"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Unger won an Ig ___ Prize in 2009. (1 word)",
+    "accept": [
+     "Nobel"
+    ],
+    "focus": "vocab",
+    "evidence": "he won an Ig Nobel Prize",
+    "explain_kk": "Nobel – Нобель."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "If cracking a joint causes pain or ___, see a doctor. (1 word)",
+    "accept": [
+     "swelling"
+    ],
+    "focus": "vocab",
+    "evidence": "causes pain or swelling",
+    "explain_kk": "swelling – ісік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "knuckles",
+    "ipa": "/ˈnʌklz/",
+    "pos": "noun",
+    "kk": "саусақ буындары",
+    "example": "Crack your knuckles."
+   },
+   {
+    "word": "arthritis",
+    "ipa": "/ɑːˈθraɪtɪs/",
+    "pos": "noun",
+    "kk": "артрит, буын қабынуы",
+    "example": "She has arthritis."
+   },
+   {
+    "word": "joints",
+    "ipa": "/dʒɔɪnts/",
+    "pos": "noun",
+    "kk": "буындар",
+    "example": "Knee joints."
+   },
+   {
+    "word": "capsule",
+    "ipa": "/ˈkæpsjuːl/",
+    "pos": "noun",
+    "kk": "қапшық",
+    "example": "A joint capsule."
+   },
+   {
+    "word": "bursting",
+    "ipa": "/ˈbɜːstɪŋ/",
+    "pos": "noun",
+    "kk": "жарылу",
+    "example": "The bursting of a balloon."
+   },
+   {
+    "word": "collapsing",
+    "ipa": "/kəˈlæpsɪŋ/",
+    "pos": "verb",
+    "kk": "құлау, жиырылу",
+    "example": "A collapsing building."
+   },
+   {
+    "word": "grinding",
+    "ipa": "/ˈɡraɪndɪŋ/",
+    "pos": "verb",
+    "kk": "үйкелу, ұнтақтау",
+    "example": "Grinding coffee."
+   },
+   {
+    "word": "dissolve",
+    "ipa": "/dɪˈzɒlv/",
+    "pos": "verb",
+    "kk": "еру",
+    "example": "Sugar dissolves in water."
+   },
+   {
+    "word": "humorous",
+    "ipa": "/ˈhjuːmərəs/",
+    "pos": "adjective",
+    "kk": "әзіл",
+    "example": "A humorous story."
+   },
+   {
+    "word": "swelling",
+    "ipa": "/ˈswelɪŋ/",
+    "pos": "noun",
+    "kk": "ісік",
+    "example": "Pain and swelling."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Kawchuk et al. (2015) and Unger (1998)"
+  }
+ },
+ {
+  "id": "b1-r-259",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Peanuts: the 'nut' that grows underground",
+  "minutes": 8,
+  "text": [
+   "Peanuts are one of the world's most popular snacks. We eat them roasted and salted, in sweets, in sauces and, of course, as peanut butter. But despite their name, peanuts are not really nuts at all.",
+   "Botanically, peanuts are legumes, members of the same plant family as beans, peas and lentils. True nuts, like walnuts or hazelnuts, grow on trees. Peanuts grow in a much more unusual way. The plant produces small yellow flowers above the ground. After a flower is pollinated, a stalk called a 'peg' grows downwards and pushes into the soil. There, underground, the peanut pod develops. This is why the scientific name of the peanut means 'under the earth'.",
+   "Peanuts originally come from South America. Archaeologists have found evidence that people in Peru were growing them around seven thousand years ago. Spanish and Portuguese explorers carried peanuts to Africa and Asia, where they quickly became important crops. Today, China grows more peanuts than any other country, followed by India and Nigeria.",
+   "Like other legumes, peanut plants have a special relationship with bacteria in their roots. These bacteria take nitrogen from the air and turn it into a form that plants can use, which makes the soil more fertile. In the early twentieth century, the American scientist George Washington Carver, who had been born into slavery, encouraged farmers in the southern United States to grow peanuts to improve soil damaged by years of cotton farming. He also developed hundreds of uses for peanuts. Many people believe he invented peanut butter, but this is a myth: people had been grinding peanuts into paste long before him.",
+   "Peanuts are very nutritious. They are rich in protein, healthy fats and vitamins. However, for some people they can be dangerous. Peanut allergy is one of the most common food allergies in children, and in severe cases it can be life-threatening. For years, doctors advised parents to avoid giving peanuts to babies. But a large study published in 2015 found the opposite: babies who were regularly given peanut products from an early age were around eighty per cent less likely to develop a peanut allergy. As a result, advice in many countries has changed, although parents of babies at high risk are told to speak to a doctor first."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to make peanut butter",
+     "Food allergies in adults",
+     "Surprising facts about peanuts",
+     "Cotton farming"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "despite their name, peanuts are not really nuts at all",
+    "explain_kk": "Жержаңғақ туралы деректер."
+   },
+   {
+    "prompt": "Peanuts are true nuts that grow on trees.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жаңғақ емес.",
+    "evidence": "peanuts are not really nuts at all"
+   },
+   {
+    "prompt": "Which plant family do peanuts belong to?",
+    "options": [
+     "Trees",
+     "Legumes",
+     "Grasses",
+     "Flowers"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "peanuts are legumes",
+    "explain_kk": "Бұршақ тұқымдас."
+   },
+   {
+    "prompt": "Where does the peanut pod develop?",
+    "options": [
+     "Underground",
+     "On branches",
+     "Inside the flower",
+     "On the leaves"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "There, underground, the peanut pod develops",
+    "explain_kk": "Жер астында."
+   },
+   {
+    "prompt": "Where do peanuts originally come from?",
+    "options": [
+     "Africa",
+     "China",
+     "India",
+     "South America"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Peanuts originally come from South America",
+    "explain_kk": "Оңтүстік Америка."
+   },
+   {
+    "prompt": "How do peanut plants make soil more fertile?",
+    "options": [
+     "They add sand",
+     "They kill insects",
+     "Bacteria in their roots turn nitrogen from the air into a usable form",
+     "They hold water"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "These bacteria take nitrogen from the air",
+    "explain_kk": "Тамырдағы бактериялар азот береді."
+   },
+   {
+    "prompt": "The word 'fertile' in paragraph 4 is closest in meaning to",
+    "options": [
+     "dry",
+     "able to grow many plants",
+     "dangerous",
+     "cold"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "makes the soil more fertile",
+    "explain_kk": "fertile – құнарлы."
+   },
+   {
+    "prompt": "George Washington Carver invented peanut butter.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аңыз.",
+    "evidence": "Many people believe he invented peanut butter, but this is a myth"
+   },
+   {
+    "prompt": "What did the 2015 study find?",
+    "options": [
+     "Early peanut products greatly reduced allergy risk",
+     "Babies should never eat peanuts",
+     "Peanuts cause allergies in all babies",
+     "Allergies cannot be prevented"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "around eighty per cent less likely to develop a peanut allergy",
+    "explain_kk": "Ерте беру аллергияны азайтты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The stalk that grows down into the soil is called a '___'. (1 word)",
+    "accept": [
+     "peg"
+    ],
+    "focus": "vocab",
+    "evidence": "a stalk called a 'peg'",
+    "explain_kk": "peg – қазықша."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Today, ___ grows more peanuts than any other country. (1 word)",
+    "accept": [
+     "China"
+    ],
+    "focus": "vocab",
+    "evidence": "China grows more peanuts",
+    "explain_kk": "China – Қытай."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "snacks",
+    "ipa": "/snæks/",
+    "pos": "noun",
+    "kk": "жеңіл тамақ",
+    "example": "Healthy snacks."
+   },
+   {
+    "word": "legumes",
+    "ipa": "/ˈleɡjuːmz/",
+    "pos": "noun",
+    "kk": "бұршақ тұқымдастар",
+    "example": "Beans are legumes."
+   },
+   {
+    "word": "lentils",
+    "ipa": "/ˈlentlz/",
+    "pos": "noun",
+    "kk": "жасымық",
+    "example": "Lentil soup."
+   },
+   {
+    "word": "pollinated",
+    "ipa": "/ˈpɒlɪneɪtɪd/",
+    "pos": "verb",
+    "kk": "тозаңданды",
+    "example": "Flowers are pollinated."
+   },
+   {
+    "word": "crops",
+    "ipa": "/krɒps/",
+    "pos": "noun",
+    "kk": "дақылдар",
+    "example": "Farmers grow crops."
+   },
+   {
+    "word": "fertile",
+    "ipa": "/ˈfɜːtaɪl/",
+    "pos": "adjective",
+    "kk": "құнарлы",
+    "example": "Fertile soil."
+   },
+   {
+    "word": "slavery",
+    "ipa": "/ˈsleɪvəri/",
+    "pos": "noun",
+    "kk": "құлдық",
+    "example": "The end of slavery."
+   },
+   {
+    "word": "paste",
+    "ipa": "/peɪst/",
+    "pos": "noun",
+    "kk": "паста, езбе",
+    "example": "Tomato paste."
+   },
+   {
+    "word": "nutritious",
+    "ipa": "/njuˈtrɪʃəs/",
+    "pos": "adjective",
+    "kk": "қоректі",
+    "example": "A nutritious meal."
+   },
+   {
+    "word": "life-threatening",
+    "ipa": "/ˈlaɪf θretnɪŋ/",
+    "pos": "adjective",
+    "kk": "өмірге қауіпті",
+    "example": "A life-threatening illness."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on botanical sources and the LEAP study (Du Toit et al., 2015)"
+  }
+ },
+ {
+  "id": "b1-r-260",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "How do ocean waves work?",
+  "minutes": 8,
+  "text": [
+   "Stand on a beach and watch the waves rolling in, one after another. It looks as if the water is travelling across the ocean towards you. But in fact, in the open sea, the water itself moves very little. What travels is energy.",
+   "Most ocean waves are made by the wind. When wind blows across the surface of the water, it pushes against it and creates small ripples. If the wind continues, the ripples grow into waves. The size of the waves depends on three things: how strong the wind is, how long it blows, and the distance over which it blows across open water. Scientists call this distance the 'fetch'. This is why the biggest waves form in huge oceans during long storms.",
+   "If you watch a floating ball or a seabird on the sea, you will notice that it moves up and down and slightly forwards and backwards, but stays in roughly the same place as waves pass under it. The water moves in small circles, passing the energy on to the water next to it. Once they leave the storm that created them, waves can travel for thousands of kilometres as smooth, regular waves called swells.",
+   "So why do waves 'break' on the beach? As a wave reaches shallow water, the bottom of the wave is slowed down by the sea floor, while the top keeps moving. The wave becomes taller and steeper until the top falls forward and crashes, turning into white foam.",
+   "Some waves are extraordinary. In 2020, the German surfer Sebastian Steudtner rode a wave about twenty-six metres high near the town of Nazaré in Portugal, a world record. Nazaré is famous for giant waves because an underwater canyon directs and concentrates the energy of the ocean towards the coast.",
+   "Not all waves come from the wind. Tsunamis are caused by sudden movements of the sea floor, usually during undersea earthquakes. In the deep ocean, a tsunami may be less than a metre high and can travel as fast as a jet plane, but when it reaches the coast, it can grow into a wall of water that floods the land.",
+   "Scientists study waves to make shipping safer, protect coasts and even produce electricity. Some companies are testing machines that use the up-and-down movement of waves to generate clean energy."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to surf",
+     "The history of Portugal",
+     "How ships are built",
+     "How ocean waves form, travel and break"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "What travels is energy",
+    "explain_kk": "Толқындардың табиғаты."
+   },
+   {
+    "prompt": "In the open sea, the water travels long distances with the waves.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Су аз қозғалады.",
+    "evidence": "the water itself moves very little"
+   },
+   {
+    "prompt": "What makes most ocean waves?",
+    "options": [
+     "The Moon",
+     "Earthquakes",
+     "The wind",
+     "Ships"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Most ocean waves are made by the wind",
+    "explain_kk": "Жел."
+   },
+   {
+    "prompt": "What is the 'fetch'?",
+    "options": [
+     "The height of a wave",
+     "The distance over which the wind blows across open water",
+     "A type of storm",
+     "The speed of a ship"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the distance over which it blows across open water",
+    "explain_kk": "Желдің ашық су үстіндегі қашықтығы."
+   },
+   {
+    "prompt": "How does water move as a wave passes?",
+    "options": [
+     "In small circles",
+     "In a straight line to the beach",
+     "It does not move at all",
+     "Only downwards"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The water moves in small circles",
+    "explain_kk": "Шағын шеңбермен."
+   },
+   {
+    "prompt": "What are swells?",
+    "options": [
+     "Waves made by ships",
+     "Waves that break on rocks",
+     "Underwater earthquakes",
+     "Smooth, regular waves that travel far from storms"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "smooth, regular waves called swells",
+    "explain_kk": "Тегіс, жүйелі толқындар."
+   },
+   {
+    "prompt": "Why do waves break near the beach?",
+    "options": [
+     "The wind stops",
+     "The water gets warmer",
+     "The bottom of the wave is slowed by the sea floor",
+     "Fish push them"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the bottom of the wave is slowed down by the sea floor",
+    "explain_kk": "Түбі тежеледі."
+   },
+   {
+    "prompt": "The word 'concentrates' in paragraph 5 is closest in meaning to",
+    "options": [
+     "spreads out",
+     "brings together in one place",
+     "stops",
+     "cools"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "directs and concentrates the energy",
+    "explain_kk": "concentrate – шоғырландыру."
+   },
+   {
+    "prompt": "Tsunamis are usually caused by undersea earthquakes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "usually during undersea earthquakes"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When a wave breaks, it turns into white ___. (1 word)",
+    "accept": [
+     "foam"
+    ],
+    "focus": "vocab",
+    "evidence": "turning into white foam",
+    "explain_kk": "foam – көбік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Nazaré has giant waves because of an underwater ___. (1 word)",
+    "accept": [
+     "canyon"
+    ],
+    "focus": "vocab",
+    "evidence": "an underwater canyon",
+    "explain_kk": "canyon – шатқал."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ripples",
+    "ipa": "/ˈrɪplz/",
+    "pos": "noun",
+    "kk": "ұсақ толқындар",
+    "example": "Ripples on a pond."
+   },
+   {
+    "word": "fetch",
+    "ipa": "/fetʃ/",
+    "pos": "noun",
+    "kk": "толқын үдеу қашықтығы",
+    "example": "A long fetch."
+   },
+   {
+    "word": "floating",
+    "ipa": "/ˈfləʊtɪŋ/",
+    "pos": "adjective",
+    "kk": "қалқыған",
+    "example": "A floating leaf."
+   },
+   {
+    "word": "swells",
+    "ipa": "/swelz/",
+    "pos": "noun",
+    "kk": "мұхит толқындары (зыб)",
+    "example": "Long ocean swells."
+   },
+   {
+    "word": "shallow",
+    "ipa": "/ˈʃæləʊ/",
+    "pos": "adjective",
+    "kk": "таяз",
+    "example": "Shallow water."
+   },
+   {
+    "word": "steeper",
+    "ipa": "/ˈstiːpə/",
+    "pos": "adjective",
+    "kk": "тігірек",
+    "example": "A steeper hill."
+   },
+   {
+    "word": "foam",
+    "ipa": "/fəʊm/",
+    "pos": "noun",
+    "kk": "көбік",
+    "example": "Sea foam."
+   },
+   {
+    "word": "canyon",
+    "ipa": "/ˈkænjən/",
+    "pos": "noun",
+    "kk": "шатқал",
+    "example": "The Grand Canyon."
+   },
+   {
+    "word": "concentrates",
+    "ipa": "/ˈkɒnsntreɪts/",
+    "pos": "verb",
+    "kk": "шоғырландырады",
+    "example": "A lens concentrates light."
+   },
+   {
+    "word": "generate",
+    "ipa": "/ˈdʒenəreɪt/",
+    "pos": "verb",
+    "kk": "өндіру",
+    "example": "Generate electricity."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on oceanographic sources and Guinness World Records (2020)"
+  }
+ }
+]

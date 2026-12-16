@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "b1-r-156",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why do people have different blood types?",
+  "minutes": 8,
+  "text": [
+   "If you have ever given blood or needed an operation, you may know your blood type: A, B, AB or O, positive or negative. But until the beginning of the twentieth century, nobody knew that blood types existed. Doctors sometimes tried to give blood from one person to another, and the results were often deadly.",
+   "In 1901, the Austrian doctor Karl Landsteiner mixed blood samples from different people and noticed that in some cases the red blood cells clumped together, while in others they did not. He realised that human blood comes in different groups. For this discovery, which made safe blood transfusions possible, he later received the Nobel Prize.",
+   "The difference lies on the surface of the red blood cells. Some cells carry a marker called A, some carry B, some carry both, and some carry neither, which is type O. The immune system treats unfamiliar markers as enemies. If a person with type A receives type B blood, their body attacks the new cells, which can be dangerous. A second marker, called the Rh factor, decides whether your blood type is positive or negative.",
+   "This is why people with type O negative are especially valuable donors. Their red cells carry no A, B or Rh markers, so in an emergency they can usually be given to almost anyone. People with AB positive, on the other hand, can receive red cells from all groups.",
+   "Blood types are inherited from our parents, and their frequency varies around the world. Type O is the most common globally, while type B is relatively common in Central and South Asia. Scientists are still not sure why different types exist at all. One idea is that they offered protection against certain diseases, such as malaria, in different regions.",
+   "Whatever the reason, blood cannot yet be made in a factory, so hospitals still depend on volunteers."
+  ],
+  "questions": [
+   {
+    "prompt": "Doctors have always known about blood types.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "XX ғасырға дейін білмеген.",
+    "evidence": "until the beginning of the twentieth century, nobody knew that blood types existed"
+   },
+   {
+    "prompt": "What did Landsteiner notice when he mixed blood samples?",
+    "options": [
+     "They changed colour",
+     "In some cases the red cells clumped together",
+     "They became warm",
+     "Nothing happened"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the red blood cells clumped together",
+    "explain_kk": "Жасушалар жабысып қалған."
+   },
+   {
+    "prompt": "Landsteiner's discovery made safe transfusions possible.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қауіпсіз құю мүмкін болды.",
+    "evidence": "which made safe blood transfusions possible"
+   },
+   {
+    "prompt": "What is type O blood?",
+    "options": [
+     "Cells with neither A nor B markers",
+     "Cells with both A and B markers",
+     "Cells with only A",
+     "Cells without red colour"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "some carry neither, which is type O",
+    "explain_kk": "Не А, не В жоқ."
+   },
+   {
+    "prompt": "Why is receiving the wrong blood type dangerous?",
+    "options": [
+     "The blood is too thick",
+     "The heart stops",
+     "It is too cold",
+     "The immune system attacks the unfamiliar cells"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "their body attacks the new cells",
+    "explain_kk": "Иммундық жүйе шабуылдайды."
+   },
+   {
+    "prompt": "What does the Rh factor decide?",
+    "options": [
+     "The colour of blood",
+     "Blood pressure",
+     "Whether blood is positive or negative",
+     "Height"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "decides whether your blood type is positive or negative",
+    "explain_kk": "Оң не теріс."
+   },
+   {
+    "prompt": "Why are O negative donors especially valuable?",
+    "options": [
+     "Their blood is rare and expensive",
+     "Their blood can usually be given to almost anyone",
+     "They donate more often",
+     "Their blood lasts longer"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "they can usually be given to almost anyone",
+    "explain_kk": "Кез келгенге жарайды."
+   },
+   {
+    "prompt": "Type B is relatively common in Central Asia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Орталық Азияда жиі.",
+    "evidence": "type B is relatively common in Central and South Asia"
+   },
+   {
+    "prompt": "People with type O never get malaria.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Giving blood from one person to another is called a ___. (1 word)",
+    "accept": [
+     "transfusion"
+    ],
+    "focus": "vocab",
+    "evidence": "safe blood transfusions",
+    "explain_kk": "transfusion – қан құю."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Blood types are ___ from our parents. (1 word)",
+    "accept": [
+     "inherited"
+    ],
+    "focus": "vocab",
+    "evidence": "Blood types are inherited from our parents",
+    "explain_kk": "inherit – тұқым қуалау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "operation",
+    "ipa": "/ˌɒpəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "ота",
+    "example": "He needed an operation."
+   },
+   {
+    "word": "deadly",
+    "ipa": "/ˈdedli/",
+    "pos": "adjective",
+    "kk": "өлімге әкелетін",
+    "example": "A deadly disease."
+   },
+   {
+    "word": "samples",
+    "ipa": "/ˈsɑːmplz/",
+    "pos": "noun",
+    "kk": "үлгілер",
+    "example": "Blood samples."
+   },
+   {
+    "word": "clumped",
+    "ipa": "/klʌmpt/",
+    "pos": "verb",
+    "kk": "жабысып топталды",
+    "example": "The cells clumped together."
+   },
+   {
+    "word": "transfusions",
+    "ipa": "/trænsˈfjuːʒnz/",
+    "pos": "noun",
+    "kk": "қан құю",
+    "example": "Blood transfusions save lives."
+   },
+   {
+    "word": "marker",
+    "ipa": "/ˈmɑːkə/",
+    "pos": "noun",
+    "kk": "белгі, маркер",
+    "example": "A marker on the cell surface."
+   },
+   {
+    "word": "immune system",
+    "ipa": "/ɪˈmjuːn ˌsɪstəm/",
+    "pos": "noun",
+    "kk": "иммундық жүйе",
+    "example": "The immune system fights germs."
+   },
+   {
+    "word": "donors",
+    "ipa": "/ˈdəʊnəz/",
+    "pos": "noun",
+    "kk": "донорлар",
+    "example": "Blood donors are heroes."
+   },
+   {
+    "word": "inherited",
+    "ipa": "/ɪnˈherɪtɪd/",
+    "pos": "verb",
+    "kk": "тұқым қуалаған",
+    "example": "She inherited her mother's eyes."
+   },
+   {
+    "word": "volunteers",
+    "ipa": "/ˌvɒlənˈtɪəz/",
+    "pos": "noun",
+    "kk": "еріктілер",
+    "example": "Volunteers cleaned the park."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-157",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "How does a plane stay in the air?",
+  "minutes": 8,
+  "text": [
+   "A large passenger plane can weigh more than 400 tonnes at take-off, yet it rises smoothly into the sky. Many people find this a little frightening, and surprisingly, even some textbooks explain it incorrectly. So what really keeps a plane up?",
+   "The answer is a force called lift, produced mainly by the wings. As a plane moves forward, air flows over and under each wing. Wings are shaped and tilted slightly upwards, at what engineers call the 'angle of attack'. Because of this, the wing pushes air downwards. According to Newton's third law, every action has an equal and opposite reaction, so when the wing pushes air down, the air pushes the wing up.",
+   "At the same time, the air pressure above the wing becomes lower than the pressure below it. This difference in pressure also pushes the wing upwards. The two explanations, pressure and Newton's law, are really two ways of describing the same thing.",
+   "A popular explanation says that air moving over the curved top of the wing must travel further and therefore must go faster to 'meet' the air from below at the back edge. The air above the wing does move faster, but there is no rule that the two streams must meet again. In fact, the air above arrives at the back edge first. That is why this 'equal time' explanation is considered a myth.",
+   "To produce enough lift, a plane needs speed. That is why it must race down a long runway before take-off. The engines do not lift the plane directly; they push it forward, and the wings turn that forward motion into lift. When landing, pilots extend flaps on the wings to create more lift at lower speeds.",
+   "Thanks to this physics, flying is today one of the safest ways to travel, much safer per kilometre than driving a car."
+  ],
+  "questions": [
+   {
+    "prompt": "Some textbooks give an incorrect explanation of flight.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Кейбір оқулықтар қате.",
+    "evidence": "even some textbooks explain it incorrectly"
+   },
+   {
+    "prompt": "Which part of the plane mainly produces lift?",
+    "options": [
+     "The wings",
+     "The engines",
+     "The tail",
+     "The wheels"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "produced mainly by the wings",
+    "explain_kk": "Қанаттар."
+   },
+   {
+    "prompt": "What is the 'angle of attack'?",
+    "options": [
+     "The speed of the plane",
+     "The height of the plane",
+     "The direction of the wind",
+     "The slight upward tilt of the wing"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "tilted slightly upwards, at what engineers call the 'angle of attack'",
+    "explain_kk": "Қанаттың көлбеу бұрышы."
+   },
+   {
+    "prompt": "How does Newton's third law explain lift?",
+    "options": [
+     "Gravity disappears",
+     "Engines pull the plane up",
+     "The wing pushes air down, so air pushes the wing up",
+     "Air becomes lighter"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "when the wing pushes air down, the air pushes the wing up",
+    "explain_kk": "Әрекет пен қарсы әрекет."
+   },
+   {
+    "prompt": "The air pressure above the wing is higher than below it.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Төмен.",
+    "evidence": "the air pressure above the wing becomes lower than the pressure below it"
+   },
+   {
+    "prompt": "What does the text say about the pressure and Newton explanations?",
+    "options": [
+     "Only one is correct",
+     "They describe the same thing in two ways",
+     "Both are myths",
+     "They contradict each other"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "are really two ways of describing the same thing",
+    "explain_kk": "Бір құбылыстың екі сипаттамасы."
+   },
+   {
+    "prompt": "According to the text, the air above the wing reaches the back edge later.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірінші жетеді.",
+    "evidence": "the air above arrives at the back edge first"
+   },
+   {
+    "prompt": "What is the main job of the engines?",
+    "options": [
+     "To push the plane forward",
+     "To lift the plane directly",
+     "To cool the wings",
+     "To steer"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they push it forward",
+    "explain_kk": "Алға итереді."
+   },
+   {
+    "prompt": "Pilots use flaps to get more lift at low speeds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қанат қақпақтары.",
+    "evidence": "extend flaps on the wings to create more lift at lower speeds"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The upward force on a plane is called ___. (1 word)",
+    "accept": [
+     "lift"
+    ],
+    "focus": "vocab",
+    "evidence": "a force called lift",
+    "explain_kk": "lift – көтеру күші."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Before take-off, a plane must race down a long ___. (1 word)",
+    "accept": [
+     "runway"
+    ],
+    "focus": "vocab",
+    "evidence": "race down a long runway",
+    "explain_kk": "runway – ұшу-қону жолағы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "take-off",
+    "ipa": "/ˈteɪk ɒf/",
+    "pos": "noun",
+    "kk": "ұшып көтерілу",
+    "example": "The take-off was smooth."
+   },
+   {
+    "word": "frightening",
+    "ipa": "/ˈfraɪtnɪŋ/",
+    "pos": "adjective",
+    "kk": "қорқынышты",
+    "example": "A frightening experience."
+   },
+   {
+    "word": "textbooks",
+    "ipa": "/ˈtekstbʊks/",
+    "pos": "noun",
+    "kk": "оқулықтар",
+    "example": "Open your textbooks."
+   },
+   {
+    "word": "tilted",
+    "ipa": "/ˈtɪltɪd/",
+    "pos": "adjective",
+    "kk": "қисайтылған",
+    "example": "A tilted table."
+   },
+   {
+    "word": "reaction",
+    "ipa": "/riˈækʃn/",
+    "pos": "noun",
+    "kk": "реакция, қарсы әрекет",
+    "example": "Every action has a reaction."
+   },
+   {
+    "word": "curved",
+    "ipa": "/kɜːvd/",
+    "pos": "adjective",
+    "kk": "иілген",
+    "example": "A curved road."
+   },
+   {
+    "word": "myth",
+    "ipa": "/mɪθ/",
+    "pos": "noun",
+    "kk": "аңыз, жалған түсінік",
+    "example": "It's a myth that bats are blind."
+   },
+   {
+    "word": "runway",
+    "ipa": "/ˈrʌnweɪ/",
+    "pos": "noun",
+    "kk": "ұшу-қону жолағы",
+    "example": "The plane landed on the runway."
+   },
+   {
+    "word": "extend",
+    "ipa": "/ɪkˈstend/",
+    "pos": "verb",
+    "kk": "шығару, созу",
+    "example": "Extend your arms."
+   },
+   {
+    "word": "flaps",
+    "ipa": "/flæps/",
+    "pos": "noun",
+    "kk": "қанат қақпақтары",
+    "example": "The pilot lowered the flaps."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-158",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Lake Balkhash: half fresh, half salty",
+  "minutes": 8,
+  "text": [
+   "In the south-east of Kazakhstan lies one of the most unusual lakes in the world. Lake Balkhash stretches for about 600 kilometres from west to east, but in many places it is only a few kilometres wide. What makes it really special, however, is its water: the western part is almost fresh, while the eastern part is salty.",
+   "How is this possible in a single lake? The answer lies in its shape and its rivers. The Ili River, which begins in the mountains of China, brings most of the lake's water into the western part. The eastern part receives much less fresh water. In the middle, the two halves are connected by a narrow strait, called Uzynaral, which is only a few kilometres wide. Because the strait is so narrow, the water mixes very slowly, and the salt that collects in the east, where water evaporates in the hot, dry climate, stays there.",
+   "The lake has no outlet to the sea. Water leaves it only by evaporation, which explains why its level depends so much on the amount of water coming from the Ili.",
+   "Balkhash is important for the people and wildlife of the region. It supports fishing, and its reed beds are home to many birds. The city of Balkhash on its northern shore grew up around a large copper factory built in the 1930s.",
+   "Scientists are worried about the lake's future. Farming and industry take water from the Ili River, both in China and in Kazakhstan, and pollution from the copper industry has affected parts of the shore. Many people remember the fate of the Aral Sea, which shrank dramatically after its rivers were used for irrigation. Kazakhstan and China have discussed how to share the water of the Ili fairly, so that Balkhash does not become a second Aral."
+  ],
+  "questions": [
+   {
+    "prompt": "Lake Balkhash is about 600 kilometres long.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "600 км.",
+    "evidence": "stretches for about 600 kilometres"
+   },
+   {
+    "prompt": "What is special about Balkhash's water?",
+    "options": [
+     "It is very cold",
+     "It is completely salty",
+     "It changes colour",
+     "The west is almost fresh and the east is salty"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the western part is almost fresh, while the eastern part is salty",
+    "explain_kk": "Батысы тұщы, шығысы тұзды."
+   },
+   {
+    "prompt": "Where does the Ili River begin?",
+    "options": [
+     "In Kazakhstan's deserts",
+     "In the Aral Sea",
+     "In the mountains of China",
+     "In Russia"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "begins in the mountains of China",
+    "explain_kk": "Қытай таулары."
+   },
+   {
+    "prompt": "Why does the water in the two halves mix slowly?",
+    "options": [
+     "The lake is very deep",
+     "The strait connecting them is narrow",
+     "The wind is weak",
+     "Ice covers it"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Because the strait is so narrow, the water mixes very slowly",
+    "explain_kk": "Бұғаз тар."
+   },
+   {
+    "prompt": "Balkhash is connected to the sea by a river.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шығатын жері жоқ.",
+    "evidence": "The lake has no outlet to the sea"
+   },
+   {
+    "prompt": "How does water leave the lake?",
+    "options": [
+     "Only by evaporation",
+     "Through rivers",
+     "Through pipes",
+     "Underground"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Water leaves it only by evaporation",
+    "explain_kk": "Тек булану арқылы."
+   },
+   {
+    "prompt": "The city of Balkhash grew up around a copper factory.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Мыс зауыты.",
+    "evidence": "grew up around a large copper factory built in the 1930s"
+   },
+   {
+    "prompt": "Tourism is the main industry of the city of Balkhash.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "Why do people mention the Aral Sea?",
+    "options": [
+     "It is next to Balkhash",
+     "It is also half salty",
+     "It was saved",
+     "As a warning of what can happen when rivers are overused"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Many people remember the fate of the Aral Sea",
+    "explain_kk": "Ескерту ретінде."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The narrow passage in the middle of the lake is called a ___. (1 word)",
+    "accept": [
+     "strait"
+    ],
+    "focus": "vocab",
+    "evidence": "a narrow strait, called Uzynaral",
+    "explain_kk": "strait – бұғаз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Aral Sea shrank after its rivers were used for ___. (1 word)",
+    "accept": [
+     "irrigation"
+    ],
+    "focus": "vocab",
+    "evidence": "used for irrigation",
+    "explain_kk": "irrigation – суару."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "unusual",
+    "ipa": "/ʌnˈjuːʒuəl/",
+    "pos": "adjective",
+    "kk": "ерекше",
+    "example": "An unusual animal."
+   },
+   {
+    "word": "stretches",
+    "ipa": "/ˈstretʃɪz/",
+    "pos": "verb",
+    "kk": "созылып жатыр",
+    "example": "The road stretches for miles."
+   },
+   {
+    "word": "strait",
+    "ipa": "/streɪt/",
+    "pos": "noun",
+    "kk": "бұғаз",
+    "example": "The Bering Strait."
+   },
+   {
+    "word": "mixes",
+    "ipa": "/ˈmɪksɪz/",
+    "pos": "verb",
+    "kk": "араласады",
+    "example": "Oil never mixes with water."
+   },
+   {
+    "word": "outlet",
+    "ipa": "/ˈaʊtlet/",
+    "pos": "noun",
+    "kk": "шығатын жер",
+    "example": "The lake has no outlet."
+   },
+   {
+    "word": "evaporation",
+    "ipa": "/ɪˌvæpəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "булану",
+    "example": "Evaporation is fast in summer."
+   },
+   {
+    "word": "reed",
+    "ipa": "/riːd/",
+    "pos": "noun",
+    "kk": "қамыс",
+    "example": "Birds nest in the reed."
+   },
+   {
+    "word": "shore",
+    "ipa": "/ʃɔː/",
+    "pos": "noun",
+    "kk": "жаға",
+    "example": "We walked along the shore."
+   },
+   {
+    "word": "pollution",
+    "ipa": "/pəˈluːʃn/",
+    "pos": "noun",
+    "kk": "ластану",
+    "example": "Air pollution is a problem."
+   },
+   {
+    "word": "irrigation",
+    "ipa": "/ˌɪrɪˈɡeɪʃn/",
+    "pos": "noun",
+    "kk": "суару",
+    "example": "Irrigation helps farmers."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on geographical facts about Lake Balkhash"
+  }
+ },
+ {
+  "id": "b1-r-159",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Why are so many people afraid of spiders?",
+  "minutes": 8,
+  "text": [
+   "Spiders are among the most feared animals on Earth. Arachnophobia, an extreme fear of spiders, is one of the most common phobias, and many more people who do not have a real phobia still feel uncomfortable when they see one. This is strange, because out of around 50,000 known species of spider, only a very small number are dangerous to humans.",
+   "For a long time, psychologists believed that people learn this fear from others. A child sees a parent scream at a spider, and the child learns to be afraid too. There is certainly some truth in this. Fear of spiders is more common in some cultures than in others, and children often copy the reactions of adults around them.",
+   "However, research suggests that we may also be born with a tendency to notice spiders. In 2017, scientists in Germany and Sweden showed pictures to six-month-old babies. When the babies saw spiders or snakes, the pupils of their eyes became larger, a sign of stress, compared with when they saw flowers or fish of the same size and colour. At that age, babies are too young to have learned the fear from others.",
+   "Why would humans be born like this? One theory is that our ancestors lived for millions of years in places where some spiders and snakes were dangerous. People who noticed these animals quickly and avoided them were more likely to survive and have children. This does not mean that babies are born afraid. Instead, they may be prepared to learn this fear very easily.",
+   "The good news is that arachnophobia can be treated. In exposure therapy, people slowly get used to spiders: first looking at pictures, then at a spider in a box, and finally, sometimes, holding one. Many patients improve after only a few sessions."
+  ],
+  "questions": [
+   {
+    "prompt": "Most species of spider are dangerous to humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өте азы ғана қауіпті.",
+    "evidence": "only a very small number are dangerous to humans"
+   },
+   {
+    "prompt": "What did psychologists traditionally believe about the fear of spiders?",
+    "options": [
+     "It is caused by bites",
+     "It only affects adults",
+     "It is learned from other people",
+     "It is impossible to treat"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "psychologists believed that people learn this fear from others",
+    "explain_kk": "Басқалардан үйренеміз."
+   },
+   {
+    "prompt": "Fear of spiders is the same in every culture.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әр мәдениетте әртүрлі.",
+    "evidence": "Fear of spiders is more common in some cultures than in others"
+   },
+   {
+    "prompt": "How did scientists measure the babies' stress?",
+    "options": [
+     "By their crying",
+     "By the size of their pupils",
+     "By their heart rate",
+     "By asking parents"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the pupils of their eyes became larger, a sign of stress",
+    "explain_kk": "Қарашық үлкейген."
+   },
+   {
+    "prompt": "Why were six-month-old babies chosen?",
+    "options": [
+     "They are too young to have learned the fear",
+     "They like pictures",
+     "They sleep a lot",
+     "They cannot see colours"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "babies are too young to have learned the fear from others",
+    "explain_kk": "Әлі үйренбеген."
+   },
+   {
+    "prompt": "The babies were also shown pictures of flowers and fish.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Гүл мен балық.",
+    "evidence": "compared with when they saw flowers or fish"
+   },
+   {
+    "prompt": "According to the theory, why might humans notice spiders easily?",
+    "options": [
+     "Spiders are colourful",
+     "Spiders are big",
+     "Spiders make noise",
+     "Ancestors who noticed dangerous animals survived more often"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "People who noticed these animals quickly and avoided them were more likely to survive",
+    "explain_kk": "Тірі қалу мүмкіндігі."
+   },
+   {
+    "prompt": "The writer says babies are born afraid of spiders.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Туа қорықпайды, тез үйренеді.",
+    "evidence": "This does not mean that babies are born afraid"
+   },
+   {
+    "prompt": "Exposure therapy works for every patient after one session.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде тек 'many patients improve after only a few sessions' делінген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "An extreme fear of spiders is called ___. (1 word)",
+    "accept": [
+     "arachnophobia"
+    ],
+    "focus": "vocab",
+    "evidence": "Arachnophobia, an extreme fear of spiders",
+    "explain_kk": "arachnophobia – өрмекшіден қорқу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In ___ therapy, people slowly get used to spiders. (1 word)",
+    "accept": [
+     "exposure"
+    ],
+    "focus": "vocab",
+    "evidence": "In exposure therapy",
+    "explain_kk": "exposure therapy – біртіндеп үйрету терапиясы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "feared",
+    "ipa": "/fɪəd/",
+    "pos": "adjective",
+    "kk": "қорқынышты саналатын",
+    "example": "A feared enemy."
+   },
+   {
+    "word": "phobias",
+    "ipa": "/ˈfəʊbiəz/",
+    "pos": "noun",
+    "kk": "фобиялар",
+    "example": "Many people have phobias."
+   },
+   {
+    "word": "species",
+    "ipa": "/ˈspiːʃiːz/",
+    "pos": "noun",
+    "kk": "түр",
+    "example": "A rare species of bird."
+   },
+   {
+    "word": "scream",
+    "ipa": "/skriːm/",
+    "pos": "verb",
+    "kk": "айқайлау",
+    "example": "Don't scream!"
+   },
+   {
+    "word": "tendency",
+    "ipa": "/ˈtendənsi/",
+    "pos": "noun",
+    "kk": "бейімділік",
+    "example": "He has a tendency to be late."
+   },
+   {
+    "word": "pupils",
+    "ipa": "/ˈpjuːplz/",
+    "pos": "noun",
+    "kk": "көз қарашықтары",
+    "example": "Pupils get bigger in the dark."
+   },
+   {
+    "word": "survive",
+    "ipa": "/səˈvaɪv/",
+    "pos": "verb",
+    "kk": "тірі қалу",
+    "example": "Plants need water to survive."
+   },
+   {
+    "word": "prepared",
+    "ipa": "/prɪˈpeəd/",
+    "pos": "adjective",
+    "kk": "дайын",
+    "example": "Be prepared for rain."
+   },
+   {
+    "word": "therapy",
+    "ipa": "/ˈθerəpi/",
+    "pos": "noun",
+    "kk": "терапия, емдеу",
+    "example": "Music therapy."
+   },
+   {
+    "word": "sessions",
+    "ipa": "/ˈseʃnz/",
+    "pos": "noun",
+    "kk": "сеанстар",
+    "example": "Three sessions a week."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-160",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "The real cost of cheap clothes",
+  "minutes": 8,
+  "text": [
+   "Twenty years ago, most people bought new clothes a few times a year. Today, some online shops add thousands of new items every day, and a T-shirt can cost less than a cup of coffee. This model, known as 'fast fashion', has made clothes cheaper and more fashionable for millions of people. But many experts say we are paying for it in other ways.",
+   "The first cost is environmental. The fashion industry uses huge amounts of water and energy. Growing the cotton for a single T-shirt can require around 2,700 litres of water, roughly what one person drinks in two and a half years. Many cheap clothes are made from polyester, a kind of plastic made from oil. When these clothes are washed, they release tiny plastic fibres that end up in rivers and oceans.",
+   "The second cost is waste. Because clothes are cheap, people buy more and keep them for a shorter time. Studies suggest that the number of times a piece of clothing is worn before it is thrown away has fallen sharply. Much of it ends up in landfills or is burned. Large amounts of used clothing are also shipped to countries in Africa and South America, where markets cannot sell it all, and some is dumped in deserts and on beaches.",
+   "The third cost is human. To keep prices low, many clothes are made in factories where workers earn very little and conditions can be dangerous. In 2013, the Rana Plaza building in Bangladesh, which contained several clothing factories, collapsed and killed more than 1,100 people. The disaster shocked the world and led to new safety agreements, but problems remain.",
+   "What can ordinary people do? Experts suggest buying fewer but better-quality clothes, repairing them, buying second-hand, and swapping clothes with friends. As one campaign says, 'The most sustainable garment is the one already in your wardrobe.'"
+  ],
+  "questions": [
+   {
+    "prompt": "Fast fashion has made clothes more expensive.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Арзандатты.",
+    "evidence": "has made clothes cheaper"
+   },
+   {
+    "prompt": "How much water can the cotton for one T-shirt need?",
+    "options": [
+     "27 litres",
+     "270 litres",
+     "About 2,700 litres",
+     "27,000 litres"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "around 2,700 litres of water",
+    "explain_kk": "2700 литр."
+   },
+   {
+    "prompt": "What is polyester made from?",
+    "options": [
+     "Cotton",
+     "Oil",
+     "Wool",
+     "Wood"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "polyester, a kind of plastic made from oil",
+    "explain_kk": "Мұнайдан."
+   },
+   {
+    "prompt": "Washing polyester clothes releases plastic fibres.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Пластик талшықтар.",
+    "evidence": "they release tiny plastic fibres"
+   },
+   {
+    "prompt": "Why do people keep clothes for a shorter time?",
+    "options": [
+     "Clothes are cheap, so people buy more",
+     "Clothes break quickly",
+     "Fashion is banned",
+     "Shops take them back"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Because clothes are cheap, people buy more and keep them for a shorter time",
+    "explain_kk": "Арзан болғандықтан."
+   },
+   {
+    "prompt": "All used clothing sent to Africa is sold in markets.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бәрі сатылмайды.",
+    "evidence": "where markets cannot sell it all"
+   },
+   {
+    "prompt": "What happened at Rana Plaza in 2013?",
+    "options": [
+     "A fashion show",
+     "A new law was passed",
+     "Workers went on strike",
+     "A factory building collapsed, killing over 1,100 people"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "collapsed and killed more than 1,100 people",
+    "explain_kk": "Ғимарат құлады."
+   },
+   {
+    "prompt": "The Rana Plaza disaster led to new safety agreements.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қауіпсіздік келісімдері.",
+    "evidence": "led to new safety agreements"
+   },
+   {
+    "prompt": "Most fast-fashion companies are based in Bangladesh.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "What is the main message of the last paragraph?",
+    "options": [
+     "Buy more clothes",
+     "Stop wearing cotton",
+     "Buy fewer, better clothes and reuse them",
+     "Only shop online"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "buying fewer but better-quality clothes, repairing them, buying second-hand",
+    "explain_kk": "Аз, сапалы, қайта қолдану."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Much clothing ends up in ___ or is burned. (1 word)",
+    "accept": [
+     "landfills"
+    ],
+    "focus": "vocab",
+    "evidence": "ends up in landfills",
+    "explain_kk": "landfill – қоқыс полигоны."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "items",
+    "ipa": "/ˈaɪtəmz/",
+    "pos": "noun",
+    "kk": "заттар, тауарлар",
+    "example": "Ten items in the basket."
+   },
+   {
+    "word": "fashionable",
+    "ipa": "/ˈfæʃnəbl/",
+    "pos": "adjective",
+    "kk": "сәнді",
+    "example": "Fashionable shoes."
+   },
+   {
+    "word": "environmental",
+    "ipa": "/ɪnˌvaɪrənˈmentl/",
+    "pos": "adjective",
+    "kk": "экологиялық",
+    "example": "Environmental problems."
+   },
+   {
+    "word": "fibres",
+    "ipa": "/ˈfaɪbəz/",
+    "pos": "noun",
+    "kk": "талшықтар",
+    "example": "Cotton fibres."
+   },
+   {
+    "word": "landfills",
+    "ipa": "/ˈlændfɪlz/",
+    "pos": "noun",
+    "kk": "қоқыс полигондары",
+    "example": "Landfills are full."
+   },
+   {
+    "word": "shipped",
+    "ipa": "/ʃɪpt/",
+    "pos": "verb",
+    "kk": "жөнелтілді",
+    "example": "Goods were shipped abroad."
+   },
+   {
+    "word": "dumped",
+    "ipa": "/dʌmpt/",
+    "pos": "verb",
+    "kk": "тасталды",
+    "example": "Rubbish was dumped in the river."
+   },
+   {
+    "word": "conditions",
+    "ipa": "/kənˈdɪʃnz/",
+    "pos": "noun",
+    "kk": "жағдайлар",
+    "example": "Working conditions."
+   },
+   {
+    "word": "swapping",
+    "ipa": "/ˈswɒpɪŋ/",
+    "pos": "verb",
+    "kk": "айырбастау",
+    "example": "Swapping books with friends."
+   },
+   {
+    "word": "garment",
+    "ipa": "/ˈɡɑːmənt/",
+    "pos": "noun",
+    "kk": "киім",
+    "example": "A cotton garment."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

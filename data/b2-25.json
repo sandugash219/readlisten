@@ -1,0 +1,1320 @@
+[
+ {
+  "id": "b2-r-221",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Krakatoa 1883: the eruption heard around the world",
+  "minutes": 11,
+  "text": [
+   "On the morning of 27 August 1883, the volcanic island of Krakatoa, between the Indonesian islands of Java and Sumatra, destroyed itself in one of the most violent eruptions in recorded history. The final explosions were so powerful that they were heard almost five thousand kilometres away, on the island of Rodrigues in the Indian Ocean, where a police chief reported what sounded like the distant roar of heavy guns. It is often described as the loudest sound in recorded history.",
+   "The volcano had been showing signs of activity for months. In May, ships passing through the Sunda Strait reported clouds of ash and steam. Some people even organised tourist trips to watch the eruptions, which seemed spectacular but harmless. On 26 August, the activity grew dramatically, and the following morning a series of four enormous explosions tore the island apart. About two thirds of Krakatoa collapsed into the sea, leaving a huge underwater crater.",
+   "The greatest loss of life was caused not by the eruption itself but by the tsunamis it produced. Waves up to thirty metres high struck the coasts of Java and Sumatra, destroying around 165 towns and villages. The official death toll was more than thirty-six thousand people, though some estimates are higher.",
+   "The effects were felt around the world. The pressure wave from the explosion travelled around the Earth several times and was recorded by barometers in cities as far away as London. Huge quantities of ash and gas were thrown into the upper atmosphere, where they spread around the planet. Over the next year, average global temperatures fell by around half a degree Celsius. The particles also produced spectacular red sunsets in many countries. In New York, fire engines were reportedly called out because people thought the red sky meant a large fire. Some art historians have suggested that the blood-red sky in Edvard Munch's painting 'The Scream' may have been inspired by such sunsets in Norway, although this remains debated.",
+   "Krakatoa was also one of the first global news events. Thanks to the recently built network of underwater telegraph cables, reports reached Europe within hours, and newspapers around the world followed the story in detail.",
+   "The story did not end there. In 1927, a new volcanic island appeared in the crater, named Anak Krakatau, meaning 'Child of Krakatoa'. It has grown steadily and erupts frequently. In December 2018, part of it collapsed into the sea and caused a tsunami that killed more than four hundred people, a reminder that the region remains one of the most dangerous on Earth."
+  ],
+  "questions": [
+   {
+    "prompt": "Why is the Krakatoa eruption often described as the loudest sound in history?",
+    "options": [
+     "It lasted several days",
+     "It was heard almost five thousand kilometres away",
+     "It was recorded on tape",
+     "It caused fires"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they were heard almost five thousand kilometres away",
+    "explain_kk": "5000 км жерден естілді."
+   },
+   {
+    "prompt": "There were no warning signs before the main eruption.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше ай бұрын белгілер болды.",
+    "evidence": "The volcano had been showing signs of activity for months"
+   },
+   {
+    "prompt": "How did some people react to the early activity?",
+    "options": [
+     "They organised tourist trips to watch it",
+     "They left the area",
+     "They built walls",
+     "They ignored it completely"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Some people even organised tourist trips to watch the eruptions",
+    "explain_kk": "Туристік сапар ұйымдастырды."
+   },
+   {
+    "prompt": "What caused the greatest loss of life?",
+    "options": [
+     "Ash",
+     "Lava",
+     "Poisonous gas",
+     "Tsunamis"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "The greatest loss of life was caused not by the eruption itself but by the tsunamis",
+    "explain_kk": "Цунами."
+   },
+   {
+    "prompt": "The official death toll was more than thirty-six thousand.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "The official death toll was more than thirty-six thousand people"
+   },
+   {
+    "prompt": "What did barometers in London record?",
+    "options": [
+     "Ash",
+     "Red sunsets",
+     "The pressure wave",
+     "A tsunami"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "recorded by barometers in cities as far away as London",
+    "explain_kk": "Қысым толқынын."
+   },
+   {
+    "prompt": "What happened to global temperatures after the eruption?",
+    "options": [
+     "They rose sharply",
+     "They fell by about half a degree",
+     "They did not change",
+     "They fell by ten degrees"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "average global temperatures fell by around half a degree Celsius",
+    "explain_kk": "Жарты градусқа төмендеді."
+   },
+   {
+    "prompt": "Why were fire engines called out in New York?",
+    "options": [
+     "People mistook the red sky for a fire",
+     "There was a real fire",
+     "Ash fell on the city",
+     "A volcano erupted nearby"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "people thought the red sky meant a large fire",
+    "explain_kk": "Қызыл аспанды өрт деп ойлады."
+   },
+   {
+    "prompt": "What does the writer say about the link between Krakatoa and 'The Scream'?",
+    "options": [
+     "It is proven",
+     "Munch denied it",
+     "It is impossible",
+     "It remains debated"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "although this remains debated",
+    "explain_kk": "Әлі талас."
+   },
+   {
+    "prompt": "Why was Krakatoa one of the first global news events?",
+    "options": [
+     "Television existed",
+     "It happened in Europe",
+     "Underwater telegraph cables carried reports quickly",
+     "Radio was invented"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Thanks to the recently built network of underwater telegraph cables",
+    "explain_kk": "Су асты телеграф кабельдері."
+   },
+   {
+    "prompt": "The word 'steadily' in the last paragraph is closest in meaning to",
+    "options": [
+     "suddenly",
+     "gradually and continuously",
+     "rarely",
+     "quickly then slowly"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "It has grown steadily",
+    "explain_kk": "steadily – біртіндеп, тұрақты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The new island is called Anak Krakatau, meaning '___ of Krakatoa'. (1 word)",
+    "accept": [
+     "Child"
+    ],
+    "focus": "vocab",
+    "evidence": "meaning 'Child of Krakatoa'",
+    "explain_kk": "child – бала."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Explosions sounded like the distant roar of heavy ___. (1 word)",
+    "accept": [
+     "guns"
+    ],
+    "focus": "vocab",
+    "evidence": "the distant roar of heavy guns",
+    "explain_kk": "guns – зеңбіректер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "violent",
+    "ipa": "/ˈvaɪələnt/",
+    "pos": "adjective",
+    "kk": "қатты, күшті",
+    "example": "A violent storm."
+   },
+   {
+    "word": "roar",
+    "ipa": "/rɔː/",
+    "pos": "noun",
+    "kk": "гүріл",
+    "example": "The roar of engines."
+   },
+   {
+    "word": "strait",
+    "ipa": "/streɪt/",
+    "pos": "noun",
+    "kk": "бұғаз",
+    "example": "The Sunda Strait."
+   },
+   {
+    "word": "spectacular",
+    "ipa": "/spekˈtækjələ/",
+    "pos": "adjective",
+    "kk": "керемет әсерлі",
+    "example": "A spectacular view."
+   },
+   {
+    "word": "tore",
+    "ipa": "/tɔː/",
+    "pos": "verb",
+    "kk": "жыртты, бөлшектеді",
+    "example": "The wind tore the roof off."
+   },
+   {
+    "word": "tsunamis",
+    "ipa": "/tsuːˈnɑːmiz/",
+    "pos": "noun",
+    "kk": "цунамилер",
+    "example": "Deadly tsunamis."
+   },
+   {
+    "word": "barometers",
+    "ipa": "/bəˈrɒmɪtəz/",
+    "pos": "noun",
+    "kk": "барометрлер",
+    "example": "Barometers measure pressure."
+   },
+   {
+    "word": "quantities",
+    "ipa": "/ˈkwɒntətiz/",
+    "pos": "noun",
+    "kk": "мөлшерлер",
+    "example": "Large quantities."
+   },
+   {
+    "word": "sunsets",
+    "ipa": "/ˈsʌnsets/",
+    "pos": "noun",
+    "kk": "күн батулар",
+    "example": "Red sunsets."
+   },
+   {
+    "word": "telegraph",
+    "ipa": "/ˈtelɪɡrɑːf/",
+    "pos": "noun",
+    "kk": "телеграф",
+    "example": "A telegraph message."
+   },
+   {
+    "word": "steadily",
+    "ipa": "/ˈstedɪli/",
+    "pos": "adverb",
+    "kk": "тұрақты түрде",
+    "example": "Prices rose steadily."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical and volcanological accounts of the 1883 Krakatoa eruption"
+  }
+ },
+ {
+  "id": "b2-r-222",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "money",
+  "title": "The sharing economy: freedom, convenience or exploitation?",
+  "minutes": 11,
+  "text": [
+   "In the late 2000s, a new kind of business began to change how people travel, eat and work. Companies such as Airbnb, founded in 2008, and Uber, founded in 2009, used smartphone apps to connect people who had something to offer, a spare room or a car, with people who needed it. This model became known as the sharing economy, and its supporters promised that it would make better use of resources and give ordinary people new ways to earn money.",
+   "The idea was attractive. Most private cars, for example, sit unused for over ninety per cent of the time. Allowing owners to rent them out, or to drive passengers in their spare hours, seemed efficient and environmentally friendly. For consumers, prices were often lower than traditional taxis or hotels, and the services were convenient: a ride or a room could be booked in seconds, with ratings to help choose a reliable provider.",
+   "Over time, however, critics began to question whether 'sharing' was the right word. Rather than ordinary people occasionally renting out spare resources, many platforms became dominated by professionals. In popular cities, some landlords removed flats from the long-term rental market to rent them to tourists, which, according to several studies, contributed to rising rents for local residents. Cities including Barcelona, Amsterdam and New York introduced strict limits on short-term rentals.",
+   "The position of workers has been even more controversial. Platforms usually classify drivers and delivery riders as independent contractors rather than employees. This gives workers flexibility to choose their own hours, which many value. But it also means that they often do not receive a minimum wage, sick pay or holiday pay, and they bear the costs of their vehicles. Algorithms control much of their work, assigning tasks and sometimes deactivating accounts with little explanation. In 2021, the UK Supreme Court ruled that Uber drivers should be treated as 'workers' entitled to basic rights, and the European Union has since adopted rules to improve platform workers' conditions.",
+   "Supporters respond that platforms have created millions of opportunities, especially for people who struggle to find traditional jobs, such as migrants or students. They argue that excessive regulation would destroy the flexibility that makes these jobs attractive and would raise prices for consumers.",
+   "The sharing economy has also spread to Kazakhstan, where ride-hailing and food delivery apps have become a familiar part of city life in Almaty and Astana. Around the world, the debate continues about how to keep the convenience and flexibility of these services while ensuring that the people who provide them are treated fairly."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the main idea behind the sharing economy?",
+    "options": [
+     "Connecting people who have something to offer with people who need it",
+     "Selling cars cheaply",
+     "Building more hotels",
+     "Replacing smartphones"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "connect people who had something to offer, a spare room or a car, with people who needed it",
+    "explain_kk": "Ұсынушы мен қажет етушіні байланыстыру."
+   },
+   {
+    "prompt": "Most private cars are in use most of the time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбіне тұрады.",
+    "evidence": "Most private cars, for example, sit unused for over ninety per cent of the time"
+   },
+   {
+    "prompt": "Why did consumers like the sharing economy?",
+    "options": [
+     "It was more luxurious",
+     "It was government-run",
+     "It had no ratings",
+     "Prices were often lower and services convenient"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "prices were often lower than traditional taxis or hotels, and the services were convenient",
+    "explain_kk": "Арзан әрі ыңғайлы."
+   },
+   {
+    "prompt": "Why did critics question the word 'sharing'?",
+    "options": [
+     "Nobody used the apps",
+     "It was too expensive",
+     "Platforms were dominated by professionals",
+     "Sharing is illegal"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "many platforms became dominated by professionals",
+    "explain_kk": "Кәсіпқойлар басым болды."
+   },
+   {
+    "prompt": "How did short-term rentals affect some cities?",
+    "options": [
+     "Rents fell",
+     "They contributed to rising rents for locals",
+     "Tourists stopped coming",
+     "Hotels became cheaper"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "contributed to rising rents for local residents",
+    "explain_kk": "Жалдау ақысы өсті."
+   },
+   {
+    "prompt": "Platforms usually classify drivers as employees.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тәуелсіз мердігерлер.",
+    "evidence": "classify drivers and delivery riders as independent contractors rather than employees"
+   },
+   {
+    "prompt": "Which is an advantage for platform workers?",
+    "options": [
+     "Flexibility to choose hours",
+     "Guaranteed sick pay",
+     "Free cars",
+     "Holiday pay"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "This gives workers flexibility to choose their own hours",
+    "explain_kk": "Уақытты өзі таңдайды."
+   },
+   {
+    "prompt": "What did the UK Supreme Court decide in 2021?",
+    "options": [
+     "Uber must close",
+     "Drivers are employees of the government",
+     "Apps are illegal",
+     "Uber drivers should be treated as workers with basic rights"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Uber drivers should be treated as 'workers' entitled to basic rights",
+    "explain_kk": "Негізгі құқықтары бар жұмысшы."
+   },
+   {
+    "prompt": "What do supporters argue about regulation?",
+    "options": [
+     "It should be stricter",
+     "It is unnecessary because workers are rich",
+     "Too much would destroy flexibility and raise prices",
+     "It helps platforms grow"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "excessive regulation would destroy the flexibility",
+    "explain_kk": "Икемділікті жояды."
+   },
+   {
+    "prompt": "The word 'deactivating' in paragraph 4 is closest in meaning to",
+    "options": [
+     "creating",
+     "switching off",
+     "paying",
+     "checking"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "deactivating accounts with little explanation",
+    "explain_kk": "deactivate – өшіру, тоқтату."
+   },
+   {
+    "prompt": "Ride-hailing apps are unknown in Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Таныс болды.",
+    "evidence": "have become a familiar part of city life in Almaty and Astana"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Airbnb was founded in ___. (1 number)",
+    "accept": [
+     "2008"
+    ],
+    "focus": "vocab",
+    "evidence": "Airbnb, founded in 2008",
+    "explain_kk": "2008 жыл."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Much of the workers' activity is controlled by ___. (1 word)",
+    "accept": [
+     "algorithms"
+    ],
+    "focus": "vocab",
+    "evidence": "Algorithms control much of their work",
+    "explain_kk": "algorithms – алгоритмдер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "spare",
+    "ipa": "/speə/",
+    "pos": "adjective",
+    "kk": "бос, артық",
+    "example": "A spare room."
+   },
+   {
+    "word": "resources",
+    "ipa": "/rɪˈsɔːsɪz/",
+    "pos": "noun",
+    "kk": "ресурстар",
+    "example": "Natural resources."
+   },
+   {
+    "word": "convenient",
+    "ipa": "/kənˈviːniənt/",
+    "pos": "adjective",
+    "kk": "ыңғайлы",
+    "example": "A convenient time."
+   },
+   {
+    "word": "platforms",
+    "ipa": "/ˈplætfɔːmz/",
+    "pos": "noun",
+    "kk": "платформалар",
+    "example": "Online platforms."
+   },
+   {
+    "word": "dominated",
+    "ipa": "/ˈdɒmɪneɪtɪd/",
+    "pos": "verb",
+    "kk": "басым болды",
+    "example": "Men dominated the field."
+   },
+   {
+    "word": "residents",
+    "ipa": "/ˈrezɪdənts/",
+    "pos": "noun",
+    "kk": "тұрғындар",
+    "example": "Local residents."
+   },
+   {
+    "word": "contractors",
+    "ipa": "/kənˈtræktəz/",
+    "pos": "noun",
+    "kk": "мердігерлер",
+    "example": "Independent contractors."
+   },
+   {
+    "word": "flexibility",
+    "ipa": "/ˌfleksəˈbɪləti/",
+    "pos": "noun",
+    "kk": "икемділік",
+    "example": "Work flexibility."
+   },
+   {
+    "word": "deactivating",
+    "ipa": "/diːˈæktɪveɪtɪŋ/",
+    "pos": "verb",
+    "kk": "өшіру",
+    "example": "Deactivating an account."
+   },
+   {
+    "word": "entitled",
+    "ipa": "/ɪnˈtaɪtld/",
+    "pos": "adjective",
+    "kk": "құқылы",
+    "example": "Entitled to a refund."
+   },
+   {
+    "word": "regulation",
+    "ipa": "/ˌreɡjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "реттеу",
+    "example": "Strict regulation."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research and court decisions on the platform economy"
+  }
+ },
+ {
+  "id": "b2-r-223",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Mindfulness: what the science really says",
+  "minutes": 11,
+  "text": [
+   "In the last two decades, mindfulness has moved from Buddhist monasteries into hospitals, schools, offices and smartphone apps. Millions of people now practise it, hoping to reduce stress, sleep better or concentrate more effectively. But how much of the enthusiasm is supported by scientific evidence?",
+   "Mindfulness is usually defined as paying attention to the present moment, deliberately and without judgement. In a typical exercise, a person sits quietly and focuses on the sensation of breathing. When the mind wanders, as it inevitably does, the person notices this and gently returns attention to the breath. The aim is not to empty the mind but to observe thoughts and feelings without being carried away by them.",
+   "The modern movement owes much to Jon Kabat-Zinn, an American scientist who, in 1979, developed an eight-week course called Mindfulness-Based Stress Reduction at the University of Massachusetts. He deliberately removed religious language to make the techniques acceptable in a medical setting. Later, psychologists combined mindfulness with cognitive therapy to create Mindfulness-Based Cognitive Therapy, designed to prevent depression from returning.",
+   "The evidence for some uses is solid. Large reviews have found that mindfulness programmes produce moderate reductions in anxiety, depression and stress, roughly comparable to other psychological treatments. Mindfulness-Based Cognitive Therapy in particular has been shown to reduce the risk of relapse among people who have experienced several episodes of depression, and it is recommended by health authorities in the United Kingdom.",
+   "However, researchers have also raised concerns. Many early studies were small, lacked proper control groups or were conducted by enthusiastic supporters. When mindfulness is compared not with doing nothing but with other active activities, such as exercise or relaxation training, its advantages often become small. A large study of school mindfulness programmes in the UK, published in 2022, involving more than eight thousand students, found that the programme was no more effective at improving mental health than normal school lessons. Some practitioners also report that, for a minority of people, intensive meditation can trigger unpleasant experiences such as anxiety or disturbing memories.",
+   "Claims that mindfulness physically reshapes the brain have also been questioned. Early studies reported changes in brain structure after eight-week courses, but later, larger studies have often failed to replicate these findings.",
+   "The overall picture, then, is mixed rather than miraculous. Mindfulness appears to be a useful tool for some people and some problems, particularly preventing the return of depression. But it is not a cure for everything, and it should not replace other forms of help, or efforts to change the stressful conditions that people face in their lives."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main question of the first paragraph?",
+    "options": [
+     "Whether the enthusiasm for mindfulness is supported by evidence",
+     "How to meditate",
+     "Where mindfulness came from",
+     "Who invented apps"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "how much of the enthusiasm is supported by scientific evidence",
+    "explain_kk": "Ғылыми дәлел бар ма?"
+   },
+   {
+    "prompt": "What is the aim of mindfulness exercises?",
+    "options": [
+     "To empty the mind completely",
+     "To fall asleep",
+     "To stop breathing",
+     "To observe thoughts without being carried away"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "to observe thoughts and feelings without being carried away by them",
+    "explain_kk": "Ойларды бақылау."
+   },
+   {
+    "prompt": "Kabat-Zinn kept the religious language in his course.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Діни тілді алып тастады.",
+    "evidence": "He deliberately removed religious language"
+   },
+   {
+    "prompt": "What is Mindfulness-Based Cognitive Therapy designed to do?",
+    "options": [
+     "Improve sleep",
+     "Increase intelligence",
+     "Prevent depression from returning",
+     "Treat physical pain"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "designed to prevent depression from returning",
+    "explain_kk": "Депрессия қайталанбау үшін."
+   },
+   {
+    "prompt": "How do the effects of mindfulness compare with other psychological treatments?",
+    "options": [
+     "Much stronger",
+     "Roughly comparable",
+     "Much weaker",
+     "Unknown"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "roughly comparable to other psychological treatments",
+    "explain_kk": "Шамамен бірдей."
+   },
+   {
+    "prompt": "What problem with early studies is mentioned?",
+    "options": [
+     "They were small and often lacked proper control groups",
+     "They were too large",
+     "They were done in hospitals",
+     "They used animals"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Many early studies were small, lacked proper control groups",
+    "explain_kk": "Шағын, бақылау тобы жоқ."
+   },
+   {
+    "prompt": "The 2022 UK school study found mindfulness better than normal lessons.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жақсы емес.",
+    "evidence": "no more effective at improving mental health than normal school lessons"
+   },
+   {
+    "prompt": "What can intensive meditation sometimes cause?",
+    "options": [
+     "Better memory for everyone",
+     "Weight loss",
+     "Higher marks",
+     "Unpleasant experiences for a minority"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "for a minority of people, intensive meditation can trigger unpleasant experiences",
+    "explain_kk": "Азшылықта жағымсыз әсер."
+   },
+   {
+    "prompt": "What happened to claims about brain changes?",
+    "options": [
+     "They were confirmed by every study",
+     "Nobody studied them",
+     "Larger studies often failed to replicate them",
+     "They were proven false in 1979"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "later, larger studies have often failed to replicate these findings",
+    "explain_kk": "Қайталанбады."
+   },
+   {
+    "prompt": "The word 'miraculous' in the last paragraph is closest in meaning to",
+    "options": [
+     "dangerous",
+     "amazingly perfect",
+     "useless",
+     "complicated"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "mixed rather than miraculous",
+    "explain_kk": "miraculous – ғажайып."
+   },
+   {
+    "prompt": "What is the writer's overall view?",
+    "options": [
+     "Mindfulness is helpful for some but not a cure for everything",
+     "Mindfulness is useless",
+     "Mindfulness should replace therapy",
+     "Mindfulness is dangerous"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "it is not a cure for everything",
+    "explain_kk": "Пайдалы, бірақ бәрін емдемейді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kabat-Zinn's eight-week course was called Mindfulness-Based Stress ___. (1 word)",
+    "accept": [
+     "Reduction"
+    ],
+    "focus": "vocab",
+    "evidence": "Mindfulness-Based Stress Reduction",
+    "explain_kk": "reduction – азайту."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "MBCT reduces the risk of ___ in people with repeated depression. (1 word)",
+    "accept": [
+     "relapse"
+    ],
+    "focus": "vocab",
+    "evidence": "reduce the risk of relapse",
+    "explain_kk": "relapse – аурудың қайталануы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "deliberately",
+    "ipa": "/dɪˈlɪbərətli/",
+    "pos": "adverb",
+    "kk": "әдейі",
+    "example": "He deliberately ignored me."
+   },
+   {
+    "word": "judgement",
+    "ipa": "/ˈdʒʌdʒmənt/",
+    "pos": "noun",
+    "kk": "баға беру, сын",
+    "example": "Without judgement."
+   },
+   {
+    "word": "wanders",
+    "ipa": "/ˈwɒndəz/",
+    "pos": "verb",
+    "kk": "алаңдайды, адасады",
+    "example": "The mind wanders."
+   },
+   {
+    "word": "inevitably",
+    "ipa": "/ɪnˈevɪtəbli/",
+    "pos": "adverb",
+    "kk": "сөзсіз",
+    "example": "Prices inevitably rose."
+   },
+   {
+    "word": "moderate",
+    "ipa": "/ˈmɒdərət/",
+    "pos": "adjective",
+    "kk": "орташа",
+    "example": "A moderate effect."
+   },
+   {
+    "word": "relapse",
+    "ipa": "/rɪˈlæps/",
+    "pos": "noun",
+    "kk": "қайталану",
+    "example": "Risk of relapse."
+   },
+   {
+    "word": "episodes",
+    "ipa": "/ˈepɪsəʊdz/",
+    "pos": "noun",
+    "kk": "ұстамалар, эпизодтар",
+    "example": "Several episodes."
+   },
+   {
+    "word": "enthusiastic",
+    "ipa": "/ɪnˌθjuːziˈæstɪk/",
+    "pos": "adjective",
+    "kk": "ынталы",
+    "example": "Enthusiastic fans."
+   },
+   {
+    "word": "trigger",
+    "ipa": "/ˈtrɪɡə/",
+    "pos": "verb",
+    "kk": "тудыру",
+    "example": "Trigger an attack."
+   },
+   {
+    "word": "replicate",
+    "ipa": "/ˈreplɪkeɪt/",
+    "pos": "verb",
+    "kk": "қайталау",
+    "example": "Replicate a study."
+   },
+   {
+    "word": "miraculous",
+    "ipa": "/mɪˈrækjələs/",
+    "pos": "adjective",
+    "kk": "ғажайып",
+    "example": "A miraculous recovery."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on mindfulness, including the MYRIAD trial (2022)"
+  }
+ },
+ {
+  "id": "b2-r-224",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "language",
+  "title": "Dyslexia: a different way of reading",
+  "minutes": 11,
+  "text": [
+   "Dyslexia is one of the most common learning difficulties in the world. Estimates vary depending on how it is defined, but it is often said to affect between five and ten per cent of people. Despite this, it is widely misunderstood. Many people still believe that dyslexic children are lazy or unintelligent, or that dyslexia simply means seeing letters backwards. None of these beliefs is accurate.",
+   "Dyslexia is a specific difficulty with learning to read and spell accurately and fluently, which is not explained by low intelligence or poor teaching. Its main cause, according to most researchers, is a problem with phonological processing: the ability to recognise and manipulate the sounds within words. To read, a child must learn to connect letters with sounds and blend those sounds together. For a dyslexic child, this connection is much harder to build, so reading is slow and effortful.",
+   "Reversing letters such as 'b' and 'd' is common among all young children learning to read and is not, in itself, a sign of dyslexia. Similarly, the popular belief that coloured lenses or overlays can cure dyslexia is not supported by strong evidence.",
+   "Dyslexia has a strong genetic component; it often runs in families. Brain imaging studies have found that when dyslexic readers read, they tend to show less activity in areas of the left hemisphere that are important for linking sounds and letters. Encouragingly, studies have also shown that effective teaching can change these patterns of activity.",
+   "Interestingly, the experience of dyslexia differs between languages. In languages where spelling closely matches pronunciation, such as Finnish, Italian or Kazakh, dyslexic children usually learn to read words accurately, though slowly. In English, where the same letters can be pronounced in many different ways, as in 'though', 'through' and 'tough', the difficulties are often more obvious.",
+   "The most effective support is early, structured teaching of phonics, the relationships between letters and sounds, delivered systematically and with plenty of practice. Technology also helps: text-to-speech software, audiobooks and spell-checkers allow dyslexic students to access information and express their ideas. Many schools allow extra time in exams.",
+   "Some researchers and campaigners also emphasise strengths often associated with dyslexia, such as creative problem-solving and visual thinking, pointing to successful dyslexic entrepreneurs, scientists and artists. Others warn that the evidence for these 'dyslexic advantages' is limited, and that focusing on them should not distract from providing effective reading support. What everyone agrees on is that with the right help, dyslexic people can succeed in education and in life."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the first paragraph?",
+    "options": [
+     "Dyslexia is rare",
+     "Dyslexic children are lazy",
+     "Dyslexia means reading backwards",
+     "Dyslexia is common but widely misunderstood"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Despite this, it is widely misunderstood",
+    "explain_kk": "Жиі кездеседі, бірақ дұрыс түсінілмейді."
+   },
+   {
+    "prompt": "Dyslexia is caused by low intelligence.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ақылдың төмендігінен емес.",
+    "evidence": "which is not explained by low intelligence or poor teaching"
+   },
+   {
+    "prompt": "What is phonological processing?",
+    "options": [
+     "Seeing colours",
+     "Writing quickly",
+     "Recognising and manipulating the sounds within words",
+     "Memorising pictures"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the ability to recognise and manipulate the sounds within words",
+    "explain_kk": "Сөздегі дыбыстарды тану."
+   },
+   {
+    "prompt": "Reversing 'b' and 'd' is a clear sign of dyslexia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өз алдына белгі емес.",
+    "evidence": "is not, in itself, a sign of dyslexia"
+   },
+   {
+    "prompt": "What does the text say about coloured lenses?",
+    "options": [
+     "They cure dyslexia",
+     "Their effect is not supported by strong evidence",
+     "They are required in schools",
+     "They help everyone"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "is not supported by strong evidence",
+    "explain_kk": "Дәлел жоқ."
+   },
+   {
+    "prompt": "Dyslexia often runs in families.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it often runs in families"
+   },
+   {
+    "prompt": "What encouraging finding do brain studies show?",
+    "options": [
+     "Effective teaching can change brain activity patterns",
+     "Dyslexia disappears with age",
+     "Dyslexic brains are larger",
+     "Medication works"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "effective teaching can change these patterns of activity",
+    "explain_kk": "Оқыту ми белсенділігін өзгертеді."
+   },
+   {
+    "prompt": "Why are dyslexic difficulties often more obvious in English?",
+    "options": [
+     "English has more letters",
+     "English words are longer",
+     "English is taught later",
+     "English spelling does not closely match pronunciation"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "where the same letters can be pronounced in many different ways",
+    "explain_kk": "Емле мен айтылу сәйкес емес."
+   },
+   {
+    "prompt": "What is the most effective support for dyslexia?",
+    "options": [
+     "Coloured glasses",
+     "Reading less",
+     "Early, structured teaching of phonics",
+     "Changing schools"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "early, structured teaching of phonics",
+    "explain_kk": "Ерте фонетикалық оқыту."
+   },
+   {
+    "prompt": "What warning do some researchers give about 'dyslexic advantages'?",
+    "options": [
+     "They are well proven",
+     "Evidence for them is limited",
+     "They do not exist at all",
+     "They only apply to artists"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "the evidence for these 'dyslexic advantages' is limited",
+    "explain_kk": "Дәлелі шектеулі."
+   },
+   {
+    "prompt": "Dyslexic students may receive extra time in exams.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Many schools allow extra time in exams"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The relationships between letters and sounds are called ___. (1 word)",
+    "accept": [
+     "phonics"
+    ],
+    "focus": "vocab",
+    "evidence": "phonics, the relationships between letters and sounds",
+    "explain_kk": "phonics – фонетика әдісі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Dyslexic readers show less activity in areas of the left ___. (1 word)",
+    "accept": [
+     "hemisphere"
+    ],
+    "focus": "vocab",
+    "evidence": "areas of the left hemisphere",
+    "explain_kk": "hemisphere – ми жарты шары."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "estimates",
+    "ipa": "/ˈestɪməts/",
+    "pos": "noun",
+    "kk": "бағалаулар",
+    "example": "Early estimates."
+   },
+   {
+    "word": "fluently",
+    "ipa": "/ˈfluːəntli/",
+    "pos": "adverb",
+    "kk": "еркін",
+    "example": "Speak fluently."
+   },
+   {
+    "word": "phonological",
+    "ipa": "/ˌfəʊnəˈlɒdʒɪkl/",
+    "pos": "adjective",
+    "kk": "фонологиялық",
+    "example": "Phonological skills."
+   },
+   {
+    "word": "manipulate",
+    "ipa": "/məˈnɪpjuleɪt/",
+    "pos": "verb",
+    "kk": "өңдеу, басқару",
+    "example": "Manipulate sounds."
+   },
+   {
+    "word": "effortful",
+    "ipa": "/ˈefətfʊl/",
+    "pos": "adjective",
+    "kk": "күш талап ететін",
+    "example": "Effortful reading."
+   },
+   {
+    "word": "overlays",
+    "ipa": "/ˈəʊvəleɪz/",
+    "pos": "noun",
+    "kk": "мөлдір жапқыштар",
+    "example": "Coloured overlays."
+   },
+   {
+    "word": "component",
+    "ipa": "/kəmˈpəʊnənt/",
+    "pos": "noun",
+    "kk": "құрамдас бөлік",
+    "example": "A key component."
+   },
+   {
+    "word": "hemisphere",
+    "ipa": "/ˈhemɪsfɪə/",
+    "pos": "noun",
+    "kk": "жарты шар",
+    "example": "The left hemisphere."
+   },
+   {
+    "word": "pronunciation",
+    "ipa": "/prəˌnʌnsiˈeɪʃn/",
+    "pos": "noun",
+    "kk": "айтылу",
+    "example": "Clear pronunciation."
+   },
+   {
+    "word": "systematically",
+    "ipa": "/ˌsɪstəˈmætɪkli/",
+    "pos": "adverb",
+    "kk": "жүйелі түрде",
+    "example": "Work systematically."
+   },
+   {
+    "word": "entrepreneurs",
+    "ipa": "/ˌɒntrəprəˈnɜːz/",
+    "pos": "noun",
+    "kk": "кәсіпкерлер",
+    "example": "Young entrepreneurs."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on developmental dyslexia"
+  }
+ },
+ {
+  "id": "b2-r-225",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Sugar taxes: can a tax make us healthier?",
+  "minutes": 11,
+  "text": [
+   "Sugary drinks are one of the largest sources of added sugar in many people's diets, especially among children and teenagers. A single can of a typical soft drink can contain around thirty-five grams of sugar, close to or above the daily limit recommended by the World Health Organization. Because excessive sugar consumption is linked to obesity, type 2 diabetes and tooth decay, many governments have tried a controversial solution: taxing sugary drinks.",
+   "Mexico was one of the first countries to introduce a major national tax, in 2014, adding one peso per litre to the price of sugar-sweetened beverages, about ten per cent. At the time, Mexico had one of the highest rates of soft drink consumption in the world. Studies found that purchases of taxed drinks fell by around six per cent in the first year and by more in the second, with the largest reductions among poorer households.",
+   "The United Kingdom took a different approach. Its Soft Drinks Industry Levy, announced in 2016 and introduced in 2018, charged manufacturers according to how much sugar their drinks contained. Drinks with more than eight grams of sugar per hundred millilitres paid the highest rate, while drinks with less than five grams paid nothing. The aim was not mainly to raise prices but to encourage companies to change their recipes. It worked: many manufacturers reduced the sugar in their products before the tax even began, and the total amount of sugar sold in soft drinks fell by about a third. A 2023 study linked the levy to a reduction in obesity among older primary school girls, though not among boys.",
+   "Critics raise several objections. Such taxes are regressive, they argue, because poorer people spend a larger share of their income on them. Supporters reply that poorer groups also suffer most from diet-related diseases and therefore gain the most health benefits, especially if the money raised is spent on programmes such as school sport or healthy meals. Other critics argue that consumers may simply switch to other sugary products, such as sweets or fruit juice, or buy drinks across borders.",
+   "There is also a broader philosophical debate. Some see sugar taxes as unacceptable 'nanny state' interference in personal choices. Others argue that governments already influence diets in many ways, and that taxes simply reflect the costs that unhealthy diets impose on public health systems.",
+   "Today, more than fifty countries and cities have introduced some form of tax on sugary drinks. Most experts agree that such taxes are not a complete solution to obesity, which has many causes, but that they can be one useful part of a wider strategy."
+  ],
+  "questions": [
+   {
+    "prompt": "Why have governments considered taxing sugary drinks?",
+    "options": [
+     "Because excess sugar is linked to obesity and other diseases",
+     "To increase sales",
+     "Because drinks are cheap",
+     "To support farmers"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "excessive sugar consumption is linked to obesity, type 2 diabetes and tooth decay",
+    "explain_kk": "Денсаулыққа зиян."
+   },
+   {
+    "prompt": "A typical can of soft drink contains very little sugar.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шамамен 35 грамм.",
+    "evidence": "can contain around thirty-five grams of sugar"
+   },
+   {
+    "prompt": "What happened after Mexico introduced its tax?",
+    "options": [
+     "Purchases of taxed drinks rose",
+     "Nothing changed",
+     "The tax was cancelled",
+     "Purchases fell, especially among poorer households"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "purchases of taxed drinks fell by around six per cent",
+    "explain_kk": "Сатып алу азайды."
+   },
+   {
+    "prompt": "How did the UK tax differ from Mexico's?",
+    "options": [
+     "It was much higher",
+     "It applied only to water",
+     "It was based on sugar content and aimed to change recipes",
+     "It was paid by consumers directly"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "charged manufacturers according to how much sugar their drinks contained",
+    "explain_kk": "Қант мөлшеріне байланысты."
+   },
+   {
+    "prompt": "Drinks with less than five grams of sugar per 100 ml paid nothing under the UK levy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "drinks with less than five grams paid nothing"
+   },
+   {
+    "prompt": "Why did sugar in UK soft drinks fall even before the tax started?",
+    "options": [
+     "Consumers stopped buying drinks",
+     "Manufacturers reduced sugar in advance",
+     "Shops banned sugary drinks",
+     "Prices doubled"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "many manufacturers reduced the sugar in their products before the tax even began",
+    "explain_kk": "Өндірушілер алдын ала азайтты."
+   },
+   {
+    "prompt": "The 2023 study found reduced obesity among both boys and girls.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек қыздарда.",
+    "evidence": "among older primary school girls, though not among boys"
+   },
+   {
+    "prompt": "What does 'regressive' mean in paragraph 4?",
+    "options": [
+     "Affecting poorer people more heavily",
+     "Getting worse over time",
+     "Applying only to children",
+     "Being very modern"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Such taxes are regressive, they argue, because poorer people spend a larger share",
+    "explain_kk": "regressive – кедейлерге ауыр тиетін."
+   },
+   {
+    "prompt": "How do supporters answer the 'regressive' criticism?",
+    "options": [
+     "Poor people do not buy drinks",
+     "The tax is very small",
+     "Rich people pay more",
+     "Poorer groups gain the most health benefits"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "poorer groups also suffer most from diet-related diseases and therefore gain the most health benefits",
+    "explain_kk": "Ең көп пайданы солар алады."
+   },
+   {
+    "prompt": "What is the 'nanny state' criticism?",
+    "options": [
+     "Governments spend too little on health",
+     "Nannies are too expensive",
+     "Governments interfere too much in personal choices",
+     "Children need more sugar"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "unacceptable 'nanny state' interference in personal choices",
+    "explain_kk": "Жеке таңдауға араласу."
+   },
+   {
+    "prompt": "What do most experts conclude?",
+    "options": [
+     "Sugar taxes solve obesity completely",
+     "Sugar taxes are a useful part of a wider strategy",
+     "Sugar taxes should be abolished",
+     "Sugar taxes have no effect"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "they can be one useful part of a wider strategy",
+    "explain_kk": "Кең стратегияның бір бөлігі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The UK tax was called the Soft Drinks Industry ___. (1 word)",
+    "accept": [
+     "Levy"
+    ],
+    "focus": "vocab",
+    "evidence": "Soft Drinks Industry Levy",
+    "explain_kk": "levy – алым."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mexico's tax added one ___ per litre. (1 word)",
+    "accept": [
+     "peso"
+    ],
+    "focus": "vocab",
+    "evidence": "adding one peso per litre",
+    "explain_kk": "peso – песо."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "excessive",
+    "ipa": "/ɪkˈsesɪv/",
+    "pos": "adjective",
+    "kk": "шамадан тыс",
+    "example": "Excessive use."
+   },
+   {
+    "word": "obesity",
+    "ipa": "/əʊˈbiːsəti/",
+    "pos": "noun",
+    "kk": "семіздік",
+    "example": "Childhood obesity."
+   },
+   {
+    "word": "decay",
+    "ipa": "/dɪˈkeɪ/",
+    "pos": "noun",
+    "kk": "бұзылу, шіру",
+    "example": "Tooth decay."
+   },
+   {
+    "word": "beverages",
+    "ipa": "/ˈbevərɪdʒɪz/",
+    "pos": "noun",
+    "kk": "сусындар",
+    "example": "Hot beverages."
+   },
+   {
+    "word": "households",
+    "ipa": "/ˈhaʊshəʊldz/",
+    "pos": "noun",
+    "kk": "үй шаруашылықтары",
+    "example": "Poor households."
+   },
+   {
+    "word": "levy",
+    "ipa": "/ˈlevi/",
+    "pos": "noun",
+    "kk": "алым",
+    "example": "A new levy."
+   },
+   {
+    "word": "manufacturers",
+    "ipa": "/ˌmænjuˈfæktʃərəz/",
+    "pos": "noun",
+    "kk": "өндірушілер",
+    "example": "Car manufacturers."
+   },
+   {
+    "word": "recipes",
+    "ipa": "/ˈresəpiz/",
+    "pos": "noun",
+    "kk": "рецептер",
+    "example": "New recipes."
+   },
+   {
+    "word": "regressive",
+    "ipa": "/rɪˈɡresɪv/",
+    "pos": "adjective",
+    "kk": "регрессивті",
+    "example": "A regressive tax."
+   },
+   {
+    "word": "interference",
+    "ipa": "/ˌɪntəˈfɪərəns/",
+    "pos": "noun",
+    "kk": "араласу",
+    "example": "Political interference."
+   },
+   {
+    "word": "strategy",
+    "ipa": "/ˈstrætədʒi/",
+    "pos": "noun",
+    "kk": "стратегия",
+    "example": "A long-term strategy."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on studies of sugar taxes in Mexico and the UK"
+  }
+ }
+]

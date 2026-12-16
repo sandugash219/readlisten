@@ -1,0 +1,1344 @@
+[
+ {
+  "id": "c1-r-166",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Goodhart's law: when measures become targets",
+  "minutes": 13,
+  "text": [
+   "In 1975 the British economist Charles Goodhart made an observation about monetary policy that has since escaped economics altogether. Any statistical regularity, he noted, tends to collapse once pressure is placed upon it for control purposes. The idea is now usually quoted in a sharper form, popularised by the anthropologist Marilyn Strathern: 'When a measure becomes a target, it ceases to be a good measure.'",
+   "The logic is straightforward. Organisations need numbers to judge performance, because numbers are easy to compare and communicate. A measure works well as long as it is simply observed, since it then reflects the underlying reality it was chosen to capture. But once people are rewarded or punished according to that number, they have an incentive to improve the figure itself, whether or not the reality improves. The measure is gradually detached from what it was meant to represent.",
+   "Illustrations range from the anecdotal to the well documented. A frequently repeated story, whose historical basis is uncertain, tells of a colonial government that offered a reward for dead cobras, only for enterprising residents to begin breeding them. Better evidence comes from public services. When hospitals have been set strict targets for the time patients wait in emergency departments, there have been reports of patients being kept in ambulances outside so that the official clock would not start. In education, schools judged mainly by exam results may narrow their teaching to what is tested, so that rising scores no longer indicate broader learning.",
+   "A closely related principle was formulated by the American social scientist Donald Campbell, who warned that the more any quantitative indicator is used for social decision-making, the more it will be subject to corruption pressures and the more it will distort the processes it is intended to monitor. Academic research is not immune: when careers depend on the number of publications and citations, scholars may be tempted to divide findings into many small papers or cite one another strategically.",
+   "None of this implies that measurement should be abandoned. Without data, organisations would be guided by intuition and favouritism, which carry distortions of their own. The lesson is rather that metrics require judgement. Effective organisations tend to use several indicators rather than one, change them periodically, combine numbers with qualitative assessment and, above all, remember what the numbers were supposed to stand for.",
+   "Goodhart himself reportedly regarded the wide fame of his law with some amusement. Its popularity, perhaps, is a sign of how many people have watched a sensible measure turn into a game."
+  ],
+  "questions": [
+   {
+    "prompt": "Goodhart originally made his observation about monetary policy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ақша-несие саясаты.",
+    "evidence": "made an observation about monetary policy"
+   },
+   {
+    "prompt": "Who popularised the sharper version of Goodhart's law?",
+    "options": [
+     "Charles Goodhart",
+     "Marilyn Strathern",
+     "Donald Campbell",
+     "A colonial official"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "popularised by the anthropologist Marilyn Strathern",
+    "explain_kk": "Мэрилин Стратерн."
+   },
+   {
+    "prompt": "Why do organisations rely on numbers?",
+    "options": [
+     "They are easy to compare and communicate",
+     "They are always accurate",
+     "They are required by law",
+     "They cost nothing"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "numbers are easy to compare and communicate",
+    "explain_kk": "Салыстыру оңай."
+   },
+   {
+    "prompt": "What happens once people are rewarded according to a measure?",
+    "options": [
+     "They ignore it",
+     "The measure becomes more accurate",
+     "They stop working",
+     "They try to improve the figure even if reality does not improve"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they have an incentive to improve the figure itself, whether or not the reality improves",
+    "explain_kk": "Көрсеткішті жасанды жақсарту."
+   },
+   {
+    "prompt": "What does 'detached' mean in paragraph 2?",
+    "options": [
+     "Connected",
+     "Measured",
+     "Separated",
+     "Rewarded"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "The measure is gradually detached from what it was meant to represent",
+    "explain_kk": "Ажыраған."
+   },
+   {
+    "prompt": "The writer presents the cobra story as a well-documented historical fact.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тарихи негізі белгісіз.",
+    "evidence": "whose historical basis is uncertain"
+   },
+   {
+    "prompt": "Why were some patients reportedly kept in ambulances?",
+    "options": [
+     "The hospital was closed",
+     "So that the official waiting-time clock would not start",
+     "They refused to enter",
+     "There were no doctors"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "so that the official clock would not start",
+    "explain_kk": "Күту уақытын жасыру."
+   },
+   {
+    "prompt": "What problem can arise when schools are judged mainly by exam results?",
+    "options": [
+     "Teaching may narrow to what is tested",
+     "Teachers leave",
+     "Exams become harder",
+     "Students study more widely"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "may narrow their teaching to what is tested",
+    "explain_kk": "Тек тестке оқыту."
+   },
+   {
+    "prompt": "Campbell's principle concerns quantitative indicators used in social decision-making.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the more any quantitative indicator is used for social decision-making"
+   },
+   {
+    "prompt": "What does the writer recommend instead of abandoning measurement?",
+    "options": [
+     "Using a single precise indicator",
+     "Relying on intuition",
+     "Publishing more data",
+     "Using several indicators, changing them, and adding qualitative judgement"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "use several indicators rather than one, change them periodically, combine numbers with qualitative assessment",
+    "explain_kk": "Бірнеше көрсеткіш және сапалық бағалау."
+   },
+   {
+    "prompt": "Why does the writer mention intuition and favouritism?",
+    "options": [
+     "To praise them",
+     "To criticise Goodhart",
+     "To show that abandoning data has its own risks",
+     "To describe academic research"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "which carry distortions of their own",
+    "explain_kk": "Деректерсіз де бұрмалау бар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Scholars may be tempted to cite one another ___. (1 word)",
+    "accept": [
+     "strategically"
+    ],
+    "focus": "vocab",
+    "evidence": "cite one another strategically",
+    "explain_kk": "strategically – есеппен."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Goodhart reportedly regarded the fame of his law with some ___. (1 word)",
+    "accept": [
+     "amusement"
+    ],
+    "focus": "vocab",
+    "evidence": "with some amusement",
+    "explain_kk": "amusement – күлкі, қызық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "monetary",
+    "ipa": "/ˈmʌnɪtri/",
+    "pos": "adjective",
+    "kk": "ақша-несиелік",
+    "example": "Monetary policy."
+   },
+   {
+    "word": "regularity",
+    "ipa": "/ˌreɡjəˈlærəti/",
+    "pos": "noun",
+    "kk": "заңдылық",
+    "example": "A statistical regularity."
+   },
+   {
+    "word": "ceases",
+    "ipa": "/ˈsiːsɪz/",
+    "pos": "verb",
+    "kk": "тоқтайды",
+    "example": "It ceases to work."
+   },
+   {
+    "word": "incentive",
+    "ipa": "/ɪnˈsentɪv/",
+    "pos": "noun",
+    "kk": "ынталандыру",
+    "example": "A strong incentive."
+   },
+   {
+    "word": "detached",
+    "ipa": "/dɪˈtætʃt/",
+    "pos": "adjective",
+    "kk": "ажыраған",
+    "example": "Detached from reality."
+   },
+   {
+    "word": "anecdotal",
+    "ipa": "/ˌænɪkˈdəʊtl/",
+    "pos": "adjective",
+    "kk": "әңгімеге негізделген",
+    "example": "Anecdotal evidence."
+   },
+   {
+    "word": "enterprising",
+    "ipa": "/ˈentəpraɪzɪŋ/",
+    "pos": "adjective",
+    "kk": "іскер, пысық",
+    "example": "Enterprising residents."
+   },
+   {
+    "word": "quantitative",
+    "ipa": "/ˈkwɒntɪtətɪv/",
+    "pos": "adjective",
+    "kk": "сандық",
+    "example": "A quantitative indicator."
+   },
+   {
+    "word": "distort",
+    "ipa": "/dɪˈstɔːt/",
+    "pos": "verb",
+    "kk": "бұрмалау",
+    "example": "Distort the results."
+   },
+   {
+    "word": "immune",
+    "ipa": "/ɪˈmjuːn/",
+    "pos": "adjective",
+    "kk": "иммунитеті бар, қорғалған",
+    "example": "Not immune to pressure."
+   },
+   {
+    "word": "favouritism",
+    "ipa": "/ˈfeɪvərɪtɪzəm/",
+    "pos": "noun",
+    "kk": "жақтастық",
+    "example": "Favouritism at work."
+   },
+   {
+    "word": "qualitative",
+    "ipa": "/ˈkwɒlɪtətɪv/",
+    "pos": "adjective",
+    "kk": "сапалық",
+    "example": "Qualitative assessment."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-167",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Rawls and the veil of ignorance",
+  "minutes": 13,
+  "text": [
+   "Suppose you were asked to design the rules of a society without knowing what position you would occupy in it. You would not know whether you would be rich or poor, healthy or disabled, talented or ordinary, or which religion, ethnic group or gender you would belong to. What rules would you choose? This thought experiment lies at the heart of 'A Theory of Justice', published in 1971 by the American philosopher John Rawls and widely regarded as the most influential work of political philosophy of the twentieth century.",
+   "Rawls called this imagined situation the 'original position', and the barrier that hides each person's circumstances the 'veil of ignorance'. The point of the device is impartiality. In real life, people tend to favour principles that benefit themselves; behind the veil, no one can tailor the rules to their own advantage. Whatever principles would be chosen in such conditions, Rawls argued, can claim to be fair.",
+   "He believed that rational people behind the veil would agree on two principles. First, each person should have an equal right to the most extensive basic liberties compatible with the same liberties for others, such as freedom of speech, conscience and political participation. Second, social and economic inequalities are acceptable only if positions are open to all under conditions of fair equality of opportunity, and if the inequalities work to the greatest benefit of the least advantaged members of society. This last condition became known as the 'difference principle'.",
+   "Why would people choose it? Rawls suggested that, faced with uncertainty about their fate and the possibility of ending up at the bottom, rational choosers would adopt a cautious strategy: they would seek to make the worst possible outcome as good as possible. Inequalities that motivate effort and innovation could be justified, but only if they also raised the position of the worst-off.",
+   "The theory attracted powerful objections. Robert Nozick argued in 1974 that justice concerns how wealth is acquired and transferred, not whether its final distribution fits a pattern; free exchanges between individuals, he claimed, would inevitably upset any pattern Rawls favoured. Economists such as John Harsanyi questioned the cautious reasoning, arguing that rational people would instead maximise average well-being. Communitarian critics complained that the person behind the veil, stripped of all attachments, was an unrealistic picture of human identity.",
+   "Interestingly, when researchers have asked groups of people to choose principles under conditions resembling the veil, many have preferred a compromise: maximising average income while guaranteeing a minimum floor. Whatever one concludes, the veil of ignorance remains a widely used tool for testing whether our moral judgements are genuinely fair or merely convenient for ourselves."
+  ],
+  "questions": [
+   {
+    "prompt": "What is unknown to people designing rules in Rawls's thought experiment?",
+    "options": [
+     "The rules of logic",
+     "Their own position in society",
+     "The history of philosophy",
+     "The number of citizens"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "without knowing what position you would occupy in it",
+    "explain_kk": "Өз орны белгісіз."
+   },
+   {
+    "prompt": "'A Theory of Justice' was published in 1971.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1971 ж.",
+    "evidence": "published in 1971"
+   },
+   {
+    "prompt": "What is the purpose of the veil of ignorance?",
+    "options": [
+     "To ensure impartiality",
+     "To hide the truth from citizens",
+     "To protect privacy",
+     "To simplify laws"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The point of the device is impartiality",
+    "explain_kk": "Бейтараптық."
+   },
+   {
+    "prompt": "What does 'tailor the rules to their own advantage' mean?",
+    "options": [
+     "Make clothes",
+     "Break the rules",
+     "Write the rules clearly",
+     "Shape the rules to benefit themselves"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "no one can tailor the rules to their own advantage",
+    "explain_kk": "Ережені өзіне бейімдеу."
+   },
+   {
+    "prompt": "Rawls's first principle concerns equal basic liberties.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Негізгі бостандықтар.",
+    "evidence": "each person should have an equal right to the most extensive basic liberties"
+   },
+   {
+    "prompt": "According to the difference principle, when are inequalities acceptable?",
+    "options": [
+     "Never",
+     "When the majority agrees",
+     "When they benefit the least advantaged",
+     "When they increase total wealth"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "work to the greatest benefit of the least advantaged members",
+    "explain_kk": "Ең әлсіздерге пайдалы болса."
+   },
+   {
+    "prompt": "What strategy would rational choosers adopt, according to Rawls?",
+    "options": [
+     "Gamble for the best outcome",
+     "Make the worst possible outcome as good as possible",
+     "Choose randomly",
+     "Copy others"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "seek to make the worst possible outcome as good as possible",
+    "explain_kk": "Ең нашар жағдайды жақсарту."
+   },
+   {
+    "prompt": "What was Nozick's main objection?",
+    "options": [
+     "Justice concerns how wealth is acquired and transferred, not final patterns",
+     "Rawls was too cautious",
+     "The veil is unrealistic",
+     "Liberties are unimportant"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "justice concerns how wealth is acquired and transferred",
+    "explain_kk": "Қалай алынғаны маңызды."
+   },
+   {
+    "prompt": "What did Harsanyi argue rational people would do?",
+    "options": [
+     "Protect the worst-off",
+     "Refuse to choose",
+     "Choose equality",
+     "Maximise average well-being"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "rational people would instead maximise average well-being",
+    "explain_kk": "Орташа әл-ауқатты арттыру."
+   },
+   {
+    "prompt": "What did communitarian critics object to?",
+    "options": [
+     "The idea of a minimum income",
+     "Freedom of speech",
+     "The unrealistic picture of a person without attachments",
+     "The use of experiments"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "stripped of all attachments, was an unrealistic picture of human identity",
+    "explain_kk": "Байланыссыз адам – шынайы емес."
+   },
+   {
+    "prompt": "In experiments, most groups chose pure equality of income.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ымыра таңдады.",
+    "evidence": "many have preferred a compromise: maximising average income while guaranteeing a minimum floor"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Rawls called the imagined situation the 'original ___'. (1 word)",
+    "accept": [
+     "position"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'original position'",
+    "explain_kk": "position – жағдай, ұстаным."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The second condition became known as the '___ principle'. (1 word)",
+    "accept": [
+     "difference"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'difference principle'",
+    "explain_kk": "difference – айырмашылық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "occupy",
+    "ipa": "/ˈɒkjupaɪ/",
+    "pos": "verb",
+    "kk": "иелену",
+    "example": "Occupy a position."
+   },
+   {
+    "word": "ethnic",
+    "ipa": "/ˈeθnɪk/",
+    "pos": "adjective",
+    "kk": "этникалық",
+    "example": "An ethnic group."
+   },
+   {
+    "word": "impartiality",
+    "ipa": "/ɪmˌpɑːʃiˈæləti/",
+    "pos": "noun",
+    "kk": "бейтараптық",
+    "example": "Judicial impartiality."
+   },
+   {
+    "word": "tailor",
+    "ipa": "/ˈteɪlə/",
+    "pos": "verb",
+    "kk": "бейімдеу",
+    "example": "Tailor the rules."
+   },
+   {
+    "word": "extensive",
+    "ipa": "/ɪkˈstensɪv/",
+    "pos": "adjective",
+    "kk": "кең",
+    "example": "Extensive liberties."
+   },
+   {
+    "word": "compatible",
+    "ipa": "/kəmˈpætəbl/",
+    "pos": "adjective",
+    "kk": "үйлесімді",
+    "example": "Compatible with others."
+   },
+   {
+    "word": "conscience",
+    "ipa": "/ˈkɒnʃəns/",
+    "pos": "noun",
+    "kk": "ар-ождан",
+    "example": "Freedom of conscience."
+   },
+   {
+    "word": "cautious",
+    "ipa": "/ˈkɔːʃəs/",
+    "pos": "adjective",
+    "kk": "сақ",
+    "example": "A cautious strategy."
+   },
+   {
+    "word": "acquired",
+    "ipa": "/əˈkwaɪəd/",
+    "pos": "verb",
+    "kk": "иеленді",
+    "example": "Wealth is acquired."
+   },
+   {
+    "word": "distribution",
+    "ipa": "/ˌdɪstrɪˈbjuːʃn/",
+    "pos": "noun",
+    "kk": "бөлу",
+    "example": "The distribution of wealth."
+   },
+   {
+    "word": "attachments",
+    "ipa": "/əˈtætʃmənts/",
+    "pos": "noun",
+    "kk": "байланыстар",
+    "example": "Stripped of attachments."
+   },
+   {
+    "word": "compromise",
+    "ipa": "/ˈkɒmprəmaɪz/",
+    "pos": "noun",
+    "kk": "ымыра",
+    "example": "Reach a compromise."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-168",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Asharshylyq: the Kazakh famine of the 1930s",
+  "minutes": 13,
+  "text": [
+   "For decades, one of the most devastating episodes in the history of Central Asia was barely discussed in public. Between 1930 and 1933, a famine in Soviet Kazakhstan killed, according to most estimates, around one and a half million people, and possibly more. In proportion to population, it was among the deadliest famines of the Soviet era. Kazakhs call it Asharshylyq, from the word for hunger.",
+   "At the end of the 1920s, most Kazakhs still lived as pastoral nomads, moving with their herds of sheep, horses and camels between seasonal pastures. This way of life was finely adapted to the steppe, where rainfall is low and grass is unevenly distributed. To Soviet planners, however, nomadism appeared backward and difficult to control. Under the leadership of Filipp Goloshchekin, the party chief in Kazakhstan, the authorities launched a campaign of forced sedentarisation, requiring nomads to settle in fixed collective farms, together with the confiscation of livestock from wealthier households and heavy procurement quotas for meat and grain.",
+   "The consequences were catastrophic. Many settlements lacked basic housing, fodder or water, and the animals on which the Kazakh economy depended died in enormous numbers or were slaughtered by owners who preferred to eat them rather than surrender them. Historians estimate that the republic's livestock fell by around ninety per cent within a few years. With herds gone, people had nothing to fall back on.",
+   "Hunger was accompanied by mass flight. Hundreds of thousands of Kazakhs fled to neighbouring Soviet republics, to Siberia, and across the border to China, often losing family members along the way. Some never returned. By the mid-1930s, Kazakhs had become a minority in their own republic, a demographic shift that would shape the region for the rest of the century.",
+   "Responsibility for the disaster remains a subject of scholarly discussion. The historian Sarah Cameron, in her book 'The Hungry Steppe', argues that the famine resulted from Soviet attempts to transform Kazakh society and economy by force, and from the authorities' refusal to change course even as reports of mass death accumulated. Other scholars place greater emphasis on deliberate intent. What is not disputed is the scale of the suffering.",
+   "After independence, Kazakhstan began to commemorate the victims more openly. Since 1997, 31 May has been observed as the Day of Remembrance of the Victims of Political Repression, and in 2021 it was expanded to include the victims of famine. A memorial in Astana, archives opened to researchers and the testimonies of survivors' descendants have helped ensure that what was long silenced is now remembered."
+  ],
+  "questions": [
+   {
+    "prompt": "How many people died in the famine, according to most estimates?",
+    "options": [
+     "About 150,000",
+     "Around one and a half million",
+     "Ten million",
+     "Exactly 500,000"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "around one and a half million people",
+    "explain_kk": "Шамамен 1,5 миллион."
+   },
+   {
+    "prompt": "The word Asharshylyq comes from the Kazakh word for hunger.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Аштық сөзінен.",
+    "evidence": "from the word for hunger"
+   },
+   {
+    "prompt": "Why was nomadism well suited to the steppe?",
+    "options": [
+     "Rainfall is low and grass is unevenly distributed",
+     "The steppe has rich soil",
+     "There were many cities",
+     "It was required by law"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "where rainfall is low and grass is unevenly distributed",
+    "explain_kk": "Жайылым біркелкі емес."
+   },
+   {
+    "prompt": "How did Soviet planners view nomadism?",
+    "options": [
+     "As efficient",
+     "As a tourist attraction",
+     "As the future of agriculture",
+     "As backward and difficult to control"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "nomadism appeared backward and difficult to control",
+    "explain_kk": "Артта қалған, бақылау қиын."
+   },
+   {
+    "prompt": "What does 'sedentarisation' mean?",
+    "options": [
+     "Moving to the city voluntarily",
+     "Building roads",
+     "Forcing nomads to settle in fixed places",
+     "Selling livestock"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "requiring nomads to settle in fixed collective farms",
+    "explain_kk": "Отырықшыландыру."
+   },
+   {
+    "prompt": "Many new settlements had adequate housing and water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жетіспеді.",
+    "evidence": "Many settlements lacked basic housing, fodder or water"
+   },
+   {
+    "prompt": "Why did some owners slaughter their animals?",
+    "options": [
+     "To sell abroad",
+     "They preferred eating them to surrendering them",
+     "They were sick",
+     "For a festival"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "slaughtered by owners who preferred to eat them rather than surrender them",
+    "explain_kk": "Тапсырмас үшін."
+   },
+   {
+    "prompt": "Livestock in the republic fell by around ninety per cent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шамамен 90%.",
+    "evidence": "fell by around ninety per cent"
+   },
+   {
+    "prompt": "What demographic change resulted by the mid-1930s?",
+    "options": [
+     "Kazakhs became a minority in their own republic",
+     "The population doubled",
+     "All nomads moved to China",
+     "Cities disappeared"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Kazakhs had become a minority in their own republic",
+    "explain_kk": "Азшылыққа айналды."
+   },
+   {
+    "prompt": "What does Sarah Cameron emphasise?",
+    "options": [
+     "Bad weather alone",
+     "Foreign invasion",
+     "Disease",
+     "Forced transformation and the authorities' refusal to change course"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "from the authorities' refusal to change course",
+    "explain_kk": "Күштеп өзгерту және бағытты өзгертпеу."
+   },
+   {
+    "prompt": "All historians agree completely about the question of intent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Пікірлер әртүрлі.",
+    "evidence": "Other scholars place greater emphasis on deliberate intent"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Since 2021, 31 May also commemorates the victims of ___. (1 word)",
+    "accept": [
+     "famine"
+    ],
+    "focus": "vocab",
+    "evidence": "expanded to include the victims of famine",
+    "explain_kk": "famine – ашаршылық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Testimonies of survivors' ___ have helped preserve memory. (1 word)",
+    "accept": [
+     "descendants"
+    ],
+    "focus": "vocab",
+    "evidence": "survivors' descendants",
+    "explain_kk": "descendants – ұрпақтар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "devastating",
+    "ipa": "/ˈdevəsteɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "күйретуші",
+    "example": "A devastating famine."
+   },
+   {
+    "word": "proportion",
+    "ipa": "/prəˈpɔːʃn/",
+    "pos": "noun",
+    "kk": "үлес, пропорция",
+    "example": "In proportion to population."
+   },
+   {
+    "word": "pastoral",
+    "ipa": "/ˈpɑːstərəl/",
+    "pos": "adjective",
+    "kk": "мал шаруашылықты",
+    "example": "Pastoral nomads."
+   },
+   {
+    "word": "sedentarisation",
+    "ipa": "/ˌsedntəraɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "отырықшыландыру",
+    "example": "Forced sedentarisation."
+   },
+   {
+    "word": "confiscation",
+    "ipa": "/ˌkɒnfɪˈskeɪʃn/",
+    "pos": "noun",
+    "kk": "тәркілеу",
+    "example": "Confiscation of livestock."
+   },
+   {
+    "word": "procurement",
+    "ipa": "/prəˈkjʊəmənt/",
+    "pos": "noun",
+    "kk": "дайындау, сатып алу",
+    "example": "Procurement quotas."
+   },
+   {
+    "word": "catastrophic",
+    "ipa": "/ˌkætəˈstrɒfɪk/",
+    "pos": "adjective",
+    "kk": "апатты",
+    "example": "Catastrophic results."
+   },
+   {
+    "word": "fodder",
+    "ipa": "/ˈfɒdə/",
+    "pos": "noun",
+    "kk": "мал азығы",
+    "example": "Fodder for animals."
+   },
+   {
+    "word": "slaughtered",
+    "ipa": "/ˈslɔːtəd/",
+    "pos": "verb",
+    "kk": "сойылды",
+    "example": "Animals were slaughtered."
+   },
+   {
+    "word": "demographic",
+    "ipa": "/ˌdeməˈɡræfɪk/",
+    "pos": "adjective",
+    "kk": "демографиялық",
+    "example": "A demographic shift."
+   },
+   {
+    "word": "commemorate",
+    "ipa": "/kəˈmeməreɪt/",
+    "pos": "verb",
+    "kk": "еске алу",
+    "example": "Commemorate the victims."
+   },
+   {
+    "word": "descendants",
+    "ipa": "/dɪˈsendənts/",
+    "pos": "noun",
+    "kk": "ұрпақтар",
+    "example": "Their descendants."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-169",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Darwin, Wallace and a letter from the tropics",
+  "minutes": 13,
+  "text": [
+   "In June 1858 Charles Darwin received a parcel that threatened to overturn twenty years of work. It contained an essay from Alfred Russel Wallace, a naturalist collecting specimens in the Malay Archipelago, who asked Darwin to read it and pass it on if he thought it worthwhile. As Darwin read, he realised with dismay that Wallace had independently arrived at almost exactly the theory he had been developing privately since the late 1830s: that species change over time through natural selection.",
+   "The two men came from very different backgrounds. Darwin was wealthy, well connected and settled in his country house in Kent, where he worked slowly and cautiously, accumulating evidence on everything from barnacles to pigeon breeding. Wallace was largely self-educated and had to earn his living by selling specimens to collectors. He had already spent four years in the Amazon, only to lose most of his collection when the ship carrying him home caught fire and sank.",
+   "Both men had been influenced by the same book: Thomas Malthus's essay on population, which argued that populations tend to grow faster than their food supply. Each realised that in a struggle for existence, individuals with favourable variations would be more likely to survive and reproduce, passing those variations on. Wallace, according to his own later account, had the idea during a bout of fever.",
+   "Darwin's friends, the geologist Charles Lyell and the botanist Joseph Hooker, arranged a compromise. On 1 July 1858, extracts from Darwin's unpublished writings were read together with Wallace's essay at a meeting of the Linnean Society in London. Neither author was present: Darwin was mourning the death of his infant son, and Wallace was thousands of miles away. The papers attracted remarkably little attention; the society's president later remarked that the year had produced no striking discoveries.",
+   "The joint presentation pushed Darwin to finish what he called an 'abstract' of his larger work. Published in November 1859 as 'On the Origin of Species', it sold out on its first day and transformed biology. Darwin's name became inseparable from the theory, while Wallace's faded from popular memory.",
+   "Wallace, however, never expressed bitterness. He even titled one of his books 'Darwinism'. He went on to make major contributions of his own, particularly in biogeography: the boundary between the animals of Asia and Australia that he identified in the Indonesian islands is still known as the Wallace Line. Historians increasingly regard the story not as a case of rivalry but as a rare example of scientific generosity."
+  ],
+  "questions": [
+   {
+    "prompt": "Why did Wallace's essay alarm Darwin?",
+    "options": [
+     "It attacked Darwin personally",
+     "It was badly written",
+     "It described almost exactly Darwin's own private theory",
+     "It contained false data"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Wallace had independently arrived at almost exactly the theory",
+    "explain_kk": "Дәл өз теориясы."
+   },
+   {
+    "prompt": "Darwin had been developing his theory since the late 1830s.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1830-жылдардың соңы.",
+    "evidence": "developing privately since the late 1830s"
+   },
+   {
+    "prompt": "How did Darwin's and Wallace's backgrounds differ?",
+    "options": [
+     "Both were poor",
+     "Darwin was wealthy; Wallace had to earn a living selling specimens",
+     "Wallace was a university professor",
+     "Darwin worked in the Amazon"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Wallace was largely self-educated and had to earn his living",
+    "explain_kk": "Дарвин бай, Уоллес еңбегімен күн көрді."
+   },
+   {
+    "prompt": "Wallace lost most of his Amazon collection in a shipwreck caused by fire.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Кеме өртеніп батты.",
+    "evidence": "the ship carrying him home caught fire and sank"
+   },
+   {
+    "prompt": "Which book influenced both men?",
+    "options": [
+     "Malthus's essay on population",
+     "The Bible",
+     "Lyell's geology",
+     "Origin of Species"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Thomas Malthus's essay on population",
+    "explain_kk": "Мальтус."
+   },
+   {
+    "prompt": "According to his own account, when did Wallace have his idea?",
+    "options": [
+     "While reading Darwin",
+     "At the Linnean Society",
+     "On a ship",
+     "During a bout of fever"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "during a bout of fever",
+    "explain_kk": "Безгек кезінде."
+   },
+   {
+    "prompt": "Who arranged the joint presentation?",
+    "options": [
+     "Wallace",
+     "Malthus",
+     "Lyell and Hooker",
+     "Darwin's son"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Charles Lyell and the botanist Joseph Hooker, arranged a compromise",
+    "explain_kk": "Лайелл мен Хукер."
+   },
+   {
+    "prompt": "Both Darwin and Wallace attended the Linnean Society meeting.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешқайсысы болмады.",
+    "evidence": "Neither author was present"
+   },
+   {
+    "prompt": "What is ironic about the society president's remark?",
+    "options": [
+     "He praised the papers",
+     "He said the year produced no striking discoveries, despite the theory of natural selection",
+     "He was Darwin's enemy",
+     "He resigned"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the year had produced no striking discoveries",
+    "explain_kk": "Ұлы жаңалықты байқамады."
+   },
+   {
+    "prompt": "'On the Origin of Species' sold out on its first day.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бірінші күні сатылып кетті.",
+    "evidence": "it sold out on its first day"
+   },
+   {
+    "prompt": "How do historians increasingly view the story?",
+    "options": [
+     "As an example of scientific generosity",
+     "As bitter rivalry",
+     "As a case of plagiarism",
+     "As a legal dispute"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "a rare example of scientific generosity",
+    "explain_kk": "Ғылыми жомарттық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Wallace collected specimens in the Malay ___. (1 word)",
+    "accept": [
+     "Archipelago"
+    ],
+    "focus": "vocab",
+    "evidence": "in the Malay Archipelago",
+    "explain_kk": "archipelago – архипелаг."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The boundary between Asian and Australian animals is called the Wallace ___. (1 word)",
+    "accept": [
+     "Line"
+    ],
+    "focus": "vocab",
+    "evidence": "the Wallace Line",
+    "explain_kk": "line – сызық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "specimens",
+    "ipa": "/ˈspesɪmənz/",
+    "pos": "noun",
+    "kk": "үлгілер",
+    "example": "Collecting specimens."
+   },
+   {
+    "word": "dismay",
+    "ipa": "/dɪsˈmeɪ/",
+    "pos": "noun",
+    "kk": "абыржу",
+    "example": "With dismay."
+   },
+   {
+    "word": "accumulating",
+    "ipa": "/əˈkjuːmjəleɪtɪŋ/",
+    "pos": "verb",
+    "kk": "жинақтау",
+    "example": "Accumulating evidence."
+   },
+   {
+    "word": "barnacles",
+    "ipa": "/ˈbɑːnəklz/",
+    "pos": "noun",
+    "kk": "теңіз шаяндары (мұртаяқтылар)",
+    "example": "Barnacles on rocks."
+   },
+   {
+    "word": "favourable",
+    "ipa": "/ˈfeɪvərəbl/",
+    "pos": "adjective",
+    "kk": "қолайлы",
+    "example": "Favourable variations."
+   },
+   {
+    "word": "bout",
+    "ipa": "/baʊt/",
+    "pos": "noun",
+    "kk": "ұстама",
+    "example": "A bout of fever."
+   },
+   {
+    "word": "extracts",
+    "ipa": "/ˈekstrækts/",
+    "pos": "noun",
+    "kk": "үзінділер",
+    "example": "Extracts from writings."
+   },
+   {
+    "word": "mourning",
+    "ipa": "/ˈmɔːnɪŋ/",
+    "pos": "verb",
+    "kk": "қайғыру",
+    "example": "Mourning his son."
+   },
+   {
+    "word": "inseparable",
+    "ipa": "/ɪnˈseprəbl/",
+    "pos": "adjective",
+    "kk": "ажырағысыз",
+    "example": "Inseparable friends."
+   },
+   {
+    "word": "bitterness",
+    "ipa": "/ˈbɪtənəs/",
+    "pos": "noun",
+    "kk": "ашу, өкпе",
+    "example": "Without bitterness."
+   },
+   {
+    "word": "biogeography",
+    "ipa": "/ˌbaɪəʊdʒiˈɒɡrəfi/",
+    "pos": "noun",
+    "kk": "биогеография",
+    "example": "Studies in biogeography."
+   },
+   {
+    "word": "generosity",
+    "ipa": "/ˌdʒenəˈrɒsəti/",
+    "pos": "noun",
+    "kk": "жомарттық",
+    "example": "Scientific generosity."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-170",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Nudges: steering choices without commands",
+  "minutes": 13,
+  "text": [
+   "In many European countries, citizens are automatically registered as organ donors unless they choose to opt out; in others, they must actively opt in. The difference sounds trivial, yet early research found that consent rates in opt-out countries were dramatically higher, often above ninety per cent, compared with figures sometimes below twenty per cent in opt-in countries. People's preferences, it seemed, were strongly shaped by which option had been set as the default.",
+   "Findings like this inspired the book 'Nudge', published in 2008 by the economist Richard Thaler and the legal scholar Cass Sunstein. They argued that every environment in which people make decisions has a 'choice architecture', whether intended or not. The order in which food appears in a canteen, the default option on a form, or the wording of a letter all influence behaviour. Since some architecture is unavoidable, they suggested, it might as well be designed to help people make choices that they themselves would endorse.",
+   "A nudge, in their definition, alters behaviour in a predictable way without forbidding any options or significantly changing economic incentives. Placing fruit at eye level counts; banning junk food does not. Thaler and Sunstein called their philosophy 'libertarian paternalism': paternalistic because it aims to improve people's welfare, libertarian because it preserves their freedom to choose otherwise.",
+   "Governments took notice. In 2010 the British government created a Behavioural Insights Team, soon nicknamed the 'nudge unit', and many countries followed. One of the best-known applications was automatic enrolment in workplace pension schemes in the United Kingdom, which substantially increased the proportion of employees saving for retirement. Letters telling taxpayers that most of their neighbours had already paid also appear to have speeded up payment. In 2017 Thaler received the Nobel Memorial Prize in Economic Sciences, partly for this work.",
+   "Critics have raised both ethical and empirical objections. Some argue that nudges are manipulative because they work by exploiting predictable weaknesses in human reasoning, often without people noticing. Others worry about who decides which choices are 'better'. More recently, the evidence itself has been questioned. A 2022 analysis argued that, once the tendency of journals to publish positive results was taken into account, there was little convincing evidence that nudges in general have large effects, although some specific interventions, such as defaults, appear robust.",
+   "The debate has encouraged a more modest view. Nudges are probably neither a revolution in government nor a manipulative trick, but one tool among many, useful in particular situations and no substitute for policies that address deeper causes of social problems."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the organ donation example show?",
+    "options": [
+     "People always donate organs",
+     "Opt-in systems are more popular",
+     "Laws on donation are the same everywhere",
+     "Default options strongly shape people's choices"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "People's preferences, it seemed, were strongly shaped by which option had been set as the default",
+    "explain_kk": "Әдепкі нұсқаның әсері."
+   },
+   {
+    "prompt": "Consent rates were higher in opt-in countries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Opt-out елдерде жоғары.",
+    "evidence": "consent rates in opt-out countries were dramatically higher"
+   },
+   {
+    "prompt": "What is 'choice architecture'?",
+    "options": [
+     "Designing buildings",
+     "A type of law",
+     "The way decision environments are arranged and influence behaviour",
+     "A shopping strategy"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "every environment in which people make decisions has a 'choice architecture'",
+    "explain_kk": "Таңдау ортасының құрылымы."
+   },
+   {
+    "prompt": "Why do Thaler and Sunstein think choice architecture should be designed deliberately?",
+    "options": [
+     "Because people cannot choose",
+     "Because some architecture is unavoidable anyway",
+     "Because governments demand it",
+     "Because it saves money"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Since some architecture is unavoidable",
+    "explain_kk": "Ол бәрібір бар."
+   },
+   {
+    "prompt": "Which of these counts as a nudge?",
+    "options": [
+     "Placing fruit at eye level",
+     "Banning junk food",
+     "Raising taxes on sugar",
+     "Closing shops"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Placing fruit at eye level counts",
+    "explain_kk": "Жемісті көз деңгейіне қою."
+   },
+   {
+    "prompt": "Why is the philosophy called 'libertarian'?",
+    "options": [
+     "It reduces taxes",
+     "It opposes governments",
+     "It supports free markets only",
+     "It preserves freedom to choose otherwise"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "because it preserves their freedom to choose otherwise",
+    "explain_kk": "Таңдау еркіндігі сақталады."
+   },
+   {
+    "prompt": "The British 'nudge unit' was created in 2010.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2010 ж.",
+    "evidence": "In 2010 the British government created a Behavioural Insights Team"
+   },
+   {
+    "prompt": "What effect did automatic pension enrolment have?",
+    "options": [
+     "It reduced savings",
+     "It was cancelled",
+     "It substantially increased the proportion of employees saving",
+     "It had no effect"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "substantially increased the proportion of employees saving for retirement",
+    "explain_kk": "Жинақтаушылар көбейді."
+   },
+   {
+    "prompt": "Thaler won the Nobel prize together with Sunstein.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "Why do some critics call nudges manipulative?",
+    "options": [
+     "They are expensive",
+     "They exploit predictable weaknesses in reasoning, often unnoticed",
+     "They use force",
+     "They are illegal"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "exploiting predictable weaknesses in human reasoning, often without people noticing",
+    "explain_kk": "Байқатпай әлсіздікті пайдалану."
+   },
+   {
+    "prompt": "What did the 2022 analysis suggest?",
+    "options": [
+     "There was little convincing evidence of large effects in general, though defaults appear robust",
+     "All nudges have large effects",
+     "Defaults never work",
+     "Journals publish only negative results"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "there was little convincing evidence that nudges in general have large effects",
+    "explain_kk": "Жалпы әсер әлсіз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Thaler and Sunstein called their philosophy 'libertarian ___'. (1 word)",
+    "accept": [
+     "paternalism"
+    ],
+    "focus": "vocab",
+    "evidence": "'libertarian paternalism'",
+    "explain_kk": "paternalism – қамқорлық саясаты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some specific interventions, such as defaults, appear ___. (1 word)",
+    "accept": [
+     "robust"
+    ],
+    "focus": "vocab",
+    "evidence": "appear robust",
+    "explain_kk": "robust – берік, сенімді."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "registered",
+    "ipa": "/ˈredʒɪstəd/",
+    "pos": "verb",
+    "kk": "тіркелген",
+    "example": "Registered as donors."
+   },
+   {
+    "word": "trivial",
+    "ipa": "/ˈtrɪviəl/",
+    "pos": "adjective",
+    "kk": "елеусіз",
+    "example": "A trivial difference."
+   },
+   {
+    "word": "consent",
+    "ipa": "/kənˈsent/",
+    "pos": "noun",
+    "kk": "келісім",
+    "example": "Consent rates."
+   },
+   {
+    "word": "default",
+    "ipa": "/dɪˈfɔːlt/",
+    "pos": "noun",
+    "kk": "әдепкі нұсқа",
+    "example": "The default option."
+   },
+   {
+    "word": "endorse",
+    "ipa": "/ɪnˈdɔːs/",
+    "pos": "verb",
+    "kk": "қолдау",
+    "example": "Endorse a choice."
+   },
+   {
+    "word": "paternalistic",
+    "ipa": "/pəˌtɜːnəˈlɪstɪk/",
+    "pos": "adjective",
+    "kk": "қамқоршылық",
+    "example": "A paternalistic policy."
+   },
+   {
+    "word": "enrolment",
+    "ipa": "/ɪnˈrəʊlmənt/",
+    "pos": "noun",
+    "kk": "тіркеу",
+    "example": "Automatic enrolment."
+   },
+   {
+    "word": "substantially",
+    "ipa": "/səbˈstænʃəli/",
+    "pos": "adverb",
+    "kk": "едәуір",
+    "example": "Substantially increased."
+   },
+   {
+    "word": "empirical",
+    "ipa": "/ɪmˈpɪrɪkl/",
+    "pos": "adjective",
+    "kk": "эмпирикалық",
+    "example": "Empirical evidence."
+   },
+   {
+    "word": "manipulative",
+    "ipa": "/məˈnɪpjələtɪv/",
+    "pos": "adjective",
+    "kk": "айлакер",
+    "example": "Manipulative methods."
+   },
+   {
+    "word": "robust",
+    "ipa": "/rəʊˈbʌst/",
+    "pos": "adjective",
+    "kk": "берік",
+    "example": "Robust results."
+   },
+   {
+    "word": "substitute",
+    "ipa": "/ˈsʌbstɪtjuːt/",
+    "pos": "noun",
+    "kk": "алмастырушы",
+    "example": "No substitute for policy."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

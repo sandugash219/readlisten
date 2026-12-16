@@ -1,0 +1,1351 @@
+[
+ {
+  "id": "c1-r-206",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Descartes and the search for certainty",
+  "minutes": 13,
+  "text": [
+   "In the winter of 1619, a young French soldier named René Descartes, stationed in Germany, spent a day alone in a heated room thinking. That night, he later reported, he had three vivid dreams that convinced him his mission was to rebuild all knowledge on new and certain foundations. Two decades later, in the 'Meditations on First Philosophy' of 1641, he carried out this project in one of the most famous thought experiments in the history of philosophy.",
+   "Descartes' method was radical doubt. Rather than trying to examine each of his beliefs individually, he resolved to reject any belief that could be doubted at all, in order to find out whether anything was left. The senses, he noted, sometimes deceive us: a tower that looks round from a distance turns out to be square. Perhaps, then, they always might. Further, he could not be sure he was not dreaming, since dreams can be indistinguishable from waking life. Finally, he imagined an 'evil demon' of great power who devoted all his energies to deceiving him, so that even mathematical truths such as two plus three equals five might be illusions.",
+   "Was anything immune from such doubt? Descartes found one thing: the fact of his own thinking. Even if the demon deceived him about everything else, he must exist in order to be deceived. In the 'Discourse on Method' of 1637 he expressed this as 'I think, therefore I am', in Latin 'cogito, ergo sum'. This, he declared, was the first principle of his philosophy, a truth so certain that no sceptical argument could shake it.",
+   "From this foundation Descartes tried to rebuild knowledge. He argued that he had a clear idea of a perfect being, which could only have been caused by a perfect God, and that a perfect God would not systematically deceive him. Therefore, what he perceived 'clearly and distinctly' could be trusted, including the existence of the physical world. He also concluded that mind and body are two fundamentally different substances: the mind is a thinking, non-physical thing, while the body is an extended, physical one. This position, known as Cartesian dualism, raised the notorious question of how two such different substances could interact.",
+   "Few philosophers today accept his reconstruction. Critics soon pointed out that his argument appears circular: he relies on clear and distinct perceptions to prove that God exists, and on God's existence to guarantee that clear and distinct perceptions are reliable. Others questioned whether the 'I' of the cogito is justified at all; perhaps, as the German scientist Georg Lichtenberg suggested, one should say only 'there is thinking', just as one says 'it is raining'.",
+   "Yet Descartes' influence is hard to overstate. By starting from the individual thinking subject rather than from tradition or authority, he set the agenda for much of modern philosophy. His sceptical scenarios, updated as 'brains in vats' or computer simulations, still frame discussions about knowledge, and the mind-body problem he sharpened remains unresolved."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the aim of Descartes' project?",
+    "options": [
+     "To prove that God does not exist",
+     "To rebuild knowledge on certain foundations",
+     "To criticise the army",
+     "To write a book about dreams"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "to rebuild all knowledge on new and certain foundations",
+    "explain_kk": "Білімді сенімді негізде қайта құру."
+   },
+   {
+    "prompt": "What was Descartes' method?",
+    "options": [
+     "Rejecting any belief that could be doubted",
+     "Examining each belief one by one",
+     "Trusting the senses",
+     "Following religious authority"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "he resolved to reject any belief that could be doubted at all",
+    "explain_kk": "Күмәнді барлық сенімнен бас тарту."
+   },
+   {
+    "prompt": "Why does Descartes mention the tower?",
+    "options": [
+     "To describe his home",
+     "To prove that towers are round",
+     "To discuss architecture",
+     "To show that the senses can deceive"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "The senses, he noted, sometimes deceive us",
+    "explain_kk": "Сезімдер алдайды."
+   },
+   {
+    "prompt": "The 'evil demon' could even make mathematical truths seem false.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "even mathematical truths such as two plus three equals five might be illusions"
+   },
+   {
+    "prompt": "Why could Descartes be certain that he existed?",
+    "options": [
+     "His senses told him",
+     "God told him",
+     "He must exist in order to be deceived",
+     "He could see his body"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "he must exist in order to be deceived",
+    "explain_kk": "Алдану үшін өмір сүру керек."
+   },
+   {
+    "prompt": "'Cogito, ergo sum' first appeared in the Meditations.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1637 жылғы «Әдіс туралы ойлар».",
+    "evidence": "In the 'Discourse on Method' of 1637"
+   },
+   {
+    "prompt": "According to Descartes, why can clear and distinct perceptions be trusted?",
+    "options": [
+     "Because the senses are reliable",
+     "Because a perfect God would not systematically deceive",
+     "Because mathematics proves it",
+     "Because other people agree"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a perfect God would not systematically deceive him",
+    "explain_kk": "Кемел Құдай алдамайды."
+   },
+   {
+    "prompt": "What is Cartesian dualism?",
+    "options": [
+     "The view that mind and body are different substances",
+     "The belief in two gods",
+     "A method of doubt",
+     "A mathematical theory"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "mind and body are two fundamentally different substances",
+    "explain_kk": "Сана мен дене – екі түрлі субстанция."
+   },
+   {
+    "prompt": "Why do critics call Descartes' argument circular?",
+    "options": [
+     "It goes back to the beginning of the book",
+     "It contains no conclusion",
+     "It is about circles",
+     "It uses perceptions to prove God and God to guarantee perceptions"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "he relies on clear and distinct perceptions to prove that God exists, and on God's existence to guarantee",
+    "explain_kk": "Шеңбер бойымен дәлелдеу."
+   },
+   {
+    "prompt": "What did Lichtenberg suggest?",
+    "options": [
+     "That Descartes was right",
+     "That God exists",
+     "That one should only say 'there is thinking'",
+     "That dreams are real"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "one should say only 'there is thinking'",
+    "explain_kk": "«Ойлау бар» деу керек."
+   },
+   {
+    "prompt": "The phrase 'hard to overstate' in the last paragraph means",
+    "options": [
+     "slightly exaggerated",
+     "very great",
+     "unclear",
+     "negative"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Descartes' influence is hard to overstate",
+    "explain_kk": "Әсері орасан зор."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Modern versions of Descartes' scenarios include 'brains in ___'. (1 word)",
+    "accept": [
+     "vats"
+    ],
+    "focus": "vocab",
+    "evidence": "'brains in vats'",
+    "explain_kk": "vat – ыдыс, қазан."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Descartes resolved to reject any belief that could be ___. (1 word)",
+    "accept": [
+     "doubted"
+    ],
+    "focus": "vocab",
+    "evidence": "any belief that could be doubted at all",
+    "explain_kk": "doubt – күмәндану."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "stationed",
+    "ipa": "/ˈsteɪʃnd/",
+    "pos": "adjective",
+    "kk": "орналасқан (әскери)",
+    "example": "Stationed abroad."
+   },
+   {
+    "word": "vivid",
+    "ipa": "/ˈvɪvɪd/",
+    "pos": "adjective",
+    "kk": "айқын, жарқын",
+    "example": "A vivid dream."
+   },
+   {
+    "word": "radical",
+    "ipa": "/ˈrædɪkl/",
+    "pos": "adjective",
+    "kk": "түбегейлі",
+    "example": "Radical doubt."
+   },
+   {
+    "word": "indistinguishable",
+    "ipa": "/ˌɪndɪˈstɪŋɡwɪʃəbl/",
+    "pos": "adjective",
+    "kk": "ажыратуға келмейтін",
+    "example": "Almost indistinguishable."
+   },
+   {
+    "word": "immune",
+    "ipa": "/ɪˈmjuːn/",
+    "pos": "adjective",
+    "kk": "әсер етпейтін",
+    "example": "Immune to criticism."
+   },
+   {
+    "word": "sceptical",
+    "ipa": "/ˈskeptɪkl/",
+    "pos": "adjective",
+    "kk": "күмәншіл",
+    "example": "A sceptical view."
+   },
+   {
+    "word": "distinctly",
+    "ipa": "/dɪˈstɪŋktli/",
+    "pos": "adverb",
+    "kk": "анық",
+    "example": "Clearly and distinctly."
+   },
+   {
+    "word": "substances",
+    "ipa": "/ˈsʌbstənsɪz/",
+    "pos": "noun",
+    "kk": "субстанциялар",
+    "example": "Two substances."
+   },
+   {
+    "word": "circular",
+    "ipa": "/ˈsɜːkjələ/",
+    "pos": "adjective",
+    "kk": "шеңберлі (дәлелде)",
+    "example": "A circular argument."
+   },
+   {
+    "word": "overstate",
+    "ipa": "/ˌəʊvəˈsteɪt/",
+    "pos": "verb",
+    "kk": "асыра айту",
+    "example": "Hard to overstate."
+   },
+   {
+    "word": "scenarios",
+    "ipa": "/səˈnɑːriəʊz/",
+    "pos": "noun",
+    "kk": "сценарийлер",
+    "example": "Possible scenarios."
+   },
+   {
+    "word": "unresolved",
+    "ipa": "/ˌʌnrɪˈzɒlvd/",
+    "pos": "adjective",
+    "kk": "шешілмеген",
+    "example": "An unresolved issue."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-207",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Hayek and the knowledge problem",
+  "minutes": 13,
+  "text": [
+   "In 1945, the Austrian-British economist Friedrich Hayek published a short article in the American Economic Review titled 'The Use of Knowledge in Society'. It is only about eleven pages long, yet it has become one of the most cited papers in the history of economics, and its central argument still shapes debates about markets and planning.",
+   "Hayek began by asking what problem an economic system actually has to solve. Many economists of his time, he argued, assumed that if a planner had all the relevant data about resources, technology and preferences, the best allocation could simply be calculated. But this, he insisted, missed the real difficulty. The knowledge needed to run an economy 'never exists in concentrated or integrated form'. It is dispersed among millions of individuals, much of it local, temporary and practical: the knowledge of a shipper who knows which vessels are travelling half-empty, or of an estate agent who knows about a temporary opportunity, or simply of a worker who knows how a particular machine behaves.",
+   "Such knowledge, Hayek argued, cannot be collected by a central authority, partly because there is too much of it and partly because it is often tacit, something people know how to use but could not easily put into words or statistics. The question, then, was how a society could make use of knowledge that no single mind possesses.",
+   "His answer was the price system, which he described as a kind of 'telecommunications' mechanism. Suppose, he wrote, that somewhere in the world a new use for tin is discovered, or a source of tin is eliminated. Users of tin do not need to know which of these events has occurred. They need only observe that the price of tin has risen, and economise accordingly. Through countless such adjustments, the information spreads throughout the economy, coordinating the actions of people who have never met and know nothing of the original cause. Hayek called this a 'marvel', arguing that if it were the result of deliberate design, it would be acclaimed as one of the greatest triumphs of the human mind.",
+   "The article was written in the context of a fierce debate about whether socialist central planning could match the efficiency of markets, and Hayek's argument was used, especially after 1989, to explain the difficulties of Soviet-style planned economies. Critics, however, note that prices also transmit distorted information when markets fail, for example when pollution is not priced or when speculation drives bubbles. Others argue that modern computing and data might make some forms of planning more feasible than Hayek imagined, though many economists remain sceptical because the tacit knowledge he described resists digitisation.",
+   "Whatever one's political views, Hayek's insight changed how economists think about information. It helped to inspire later work on the economics of information and remains a reminder that economies are not simply calculations but vast systems for discovering and communicating what people know."
+  ],
+  "questions": [
+   {
+    "prompt": "What is notable about Hayek's 1945 article?",
+    "options": [
+     "It is short but extremely influential",
+     "It is very long",
+     "It was rejected",
+     "It was about mathematics"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "It is only about eleven pages long, yet it has become one of the most cited papers",
+    "explain_kk": "Қысқа, бірақ ықпалды."
+   },
+   {
+    "prompt": "What did many economists of Hayek's time assume?",
+    "options": [
+     "Markets always fail",
+     "Knowledge is unimportant",
+     "Prices are random",
+     "With complete data, a planner could calculate the best allocation"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the best allocation could simply be calculated",
+    "explain_kk": "Толық деректермен есептеуге болады."
+   },
+   {
+    "prompt": "According to Hayek, where does economic knowledge exist?",
+    "options": [
+     "In government offices",
+     "In textbooks",
+     "Dispersed among millions of individuals",
+     "In banks only"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "It is dispersed among millions of individuals",
+    "explain_kk": "Миллиондаған адамдарда шашыраңқы."
+   },
+   {
+    "prompt": "What does 'tacit' knowledge mean in the text?",
+    "options": [
+     "Knowledge that is secret",
+     "Knowledge people can use but cannot easily put into words",
+     "Knowledge in statistics",
+     "Scientific knowledge"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "something people know how to use but could not easily put into words or statistics",
+    "explain_kk": "Сөзбен жеткізу қиын білім."
+   },
+   {
+    "prompt": "What does the tin example illustrate?",
+    "options": [
+     "Prices transmit information without users knowing the cause",
+     "Tin is a valuable metal",
+     "Mining is dangerous",
+     "Governments control tin"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Users of tin do not need to know which of these events has occurred",
+    "explain_kk": "Баға себебін білмей-ақ ақпарат береді."
+   },
+   {
+    "prompt": "Hayek believed that users of tin need to know why its price has changed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Білуі міндетті емес.",
+    "evidence": "Users of tin do not need to know which of these events has occurred"
+   },
+   {
+    "prompt": "Why did Hayek call the price system a 'marvel'?",
+    "options": [
+     "It was designed by experts",
+     "It is very old",
+     "It is controlled by computers",
+     "It coordinates actions without anyone designing it"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "if it were the result of deliberate design, it would be acclaimed as one of the greatest triumphs",
+    "explain_kk": "Ешкім жобаламай-ақ үйлестіреді."
+   },
+   {
+    "prompt": "Hayek's argument was used to explain problems of Soviet-style planning.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "to explain the difficulties of Soviet-style planned economies"
+   },
+   {
+    "prompt": "Which criticism of Hayek is mentioned?",
+    "options": [
+     "Prices never change",
+     "Hayek ignored information",
+     "Prices can transmit distorted information when markets fail",
+     "Planning is always efficient"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "prices also transmit distorted information when markets fail",
+    "explain_kk": "Нарық бұзылғанда баға қате ақпарат береді."
+   },
+   {
+    "prompt": "Why do many economists remain sceptical about computer-based planning?",
+    "options": [
+     "Computers are too expensive",
+     "Tacit knowledge resists digitisation",
+     "Data is illegal",
+     "Planners refuse computers"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the tacit knowledge he described resists digitisation",
+    "explain_kk": "Жасырын білімді цифрлау қиын."
+   },
+   {
+    "prompt": "The word 'feasible' in paragraph 5 is closest in meaning to",
+    "options": [
+     "possible",
+     "dangerous",
+     "popular",
+     "expensive"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "more feasible than Hayek imagined",
+    "explain_kk": "feasible – жүзеге асырылатын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hayek described the price system as a kind of '___' mechanism. (1 word)",
+    "accept": [
+     "telecommunications"
+    ],
+    "focus": "vocab",
+    "evidence": "a kind of 'telecommunications' mechanism",
+    "explain_kk": "telecommunications – байланыс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hayek wrote that knowledge never exists in concentrated or ___ form. (1 word)",
+    "accept": [
+     "integrated"
+    ],
+    "focus": "vocab",
+    "evidence": "never exists in concentrated or integrated form",
+    "explain_kk": "integrated – біріктірілген."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "cited",
+    "ipa": "/ˈsaɪtɪd/",
+    "pos": "verb",
+    "kk": "дәйексөз келтірілген",
+    "example": "A widely cited paper."
+   },
+   {
+    "word": "allocation",
+    "ipa": "/ˌæləˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "бөлу",
+    "example": "Resource allocation."
+   },
+   {
+    "word": "dispersed",
+    "ipa": "/dɪˈspɜːst/",
+    "pos": "adjective",
+    "kk": "шашыраңқы",
+    "example": "Widely dispersed."
+   },
+   {
+    "word": "vessels",
+    "ipa": "/ˈveslz/",
+    "pos": "noun",
+    "kk": "кемелер",
+    "example": "Cargo vessels."
+   },
+   {
+    "word": "tacit",
+    "ipa": "/ˈtæsɪt/",
+    "pos": "adjective",
+    "kk": "айтылмаған, жасырын",
+    "example": "Tacit knowledge."
+   },
+   {
+    "word": "economise",
+    "ipa": "/ɪˈkɒnəmaɪz/",
+    "pos": "verb",
+    "kk": "үнемдеу",
+    "example": "Economise on fuel."
+   },
+   {
+    "word": "countless",
+    "ipa": "/ˈkaʊntləs/",
+    "pos": "adjective",
+    "kk": "сансыз",
+    "example": "Countless times."
+   },
+   {
+    "word": "acclaimed",
+    "ipa": "/əˈkleɪmd/",
+    "pos": "verb",
+    "kk": "мақталды",
+    "example": "Widely acclaimed."
+   },
+   {
+    "word": "fierce",
+    "ipa": "/fɪəs/",
+    "pos": "adjective",
+    "kk": "қызу",
+    "example": "A fierce debate."
+   },
+   {
+    "word": "distorted",
+    "ipa": "/dɪˈstɔːtɪd/",
+    "pos": "adjective",
+    "kk": "бұрмаланған",
+    "example": "Distorted information."
+   },
+   {
+    "word": "speculation",
+    "ipa": "/ˌspekjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "алыпсатарлық",
+    "example": "Financial speculation."
+   },
+   {
+    "word": "feasible",
+    "ipa": "/ˈfiːzəbl/",
+    "pos": "adjective",
+    "kk": "жүзеге асатын",
+    "example": "A feasible plan."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-208",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Edward Bernays and the engineering of consent",
+  "minutes": 13,
+  "text": [
+   "On Easter Sunday 1929, a group of young women marched down Fifth Avenue in New York during the city's famous parade and, in full view of photographers, lit cigarettes. At the time, it was considered improper for women to smoke in public. The newspapers reported the event as a spontaneous protest for women's equality, and the cigarettes were described as 'torches of freedom'. In fact, the event had been carefully planned by a public relations adviser working for the American Tobacco Company. His name was Edward Bernays.",
+   "Bernays, born in Vienna in 1891, was a nephew of Sigmund Freud, and he drew openly on his uncle's ideas about unconscious desires. He believed that people's choices were driven less by rational argument than by hidden emotions and symbolic associations. Rather than telling consumers that a product was good, he sought to connect it with values they cared about, such as freedom, status or health. He is often called the 'father of public relations'.",
+   "His techniques were remarkably inventive. To promote bacon, he persuaded doctors to endorse the idea of a hearty breakfast, and newspapers reported their recommendation. For a soap company, he organised soap-carving competitions for children, turning a product that children disliked into a toy. He also created events designed to be reported as news, rather than paying for obvious advertisements, a technique that is now standard practice.",
+   "Bernays was open about the political implications of his work. In his 1928 book 'Propaganda', he wrote that 'the conscious and intelligent manipulation of the organised habits and opinions of the masses is an important element in democratic society'. Those who controlled this hidden mechanism, he argued, constituted 'an invisible government' which was 'the true ruling power'. He did not consider this sinister. In a complex modern society, he believed, the public needed expert guidance, and he later called this process 'the engineering of consent'.",
+   "His legacy is troubling. Bernays' methods were used not only to sell products but also to shape opinion on political issues; he worked, for example, on a campaign for the United Fruit Company that helped prepare American public opinion for the 1954 coup in Guatemala. He later learned that the Nazi propaganda minister, Joseph Goebbels, had studied his books, which shocked him. In his old age, he also campaigned against smoking, having learned of its health effects.",
+   "Today, public relations is a vast industry, and techniques Bernays pioneered are used by companies, governments and campaigns of every kind, increasingly through social media and targeted online advertising. His career raises a question that remains urgent: in a democracy, where is the line between informing citizens and manipulating them?"
+  ],
+  "questions": [
+   {
+    "prompt": "How was the 1929 Easter event presented by newspapers?",
+    "options": [
+     "As an advertisement",
+     "As a fashion show",
+     "As a health campaign",
+     "As a spontaneous protest for women's equality"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The newspapers reported the event as a spontaneous protest for women's equality",
+    "explain_kk": "Өздігінен болған наразылық ретінде."
+   },
+   {
+    "prompt": "The 'torches of freedom' event was organised for a tobacco company.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "carefully planned by a public relations adviser working for the American Tobacco Company"
+   },
+   {
+    "prompt": "How did Freud's ideas influence Bernays?",
+    "options": [
+     "He believed people act mainly on rational argument",
+     "He rejected psychology",
+     "He believed choices are driven by hidden emotions and associations",
+     "He studied dreams"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "people's choices were driven less by rational argument than by hidden emotions and symbolic associations",
+    "explain_kk": "Жасырын сезімдер."
+   },
+   {
+    "prompt": "What was Bernays' approach to selling a product?",
+    "options": [
+     "Explaining its technical qualities",
+     "Connecting it with values such as freedom or status",
+     "Lowering its price",
+     "Using celebrities only"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "he sought to connect it with values they cared about, such as freedom, status or health",
+    "explain_kk": "Құндылықтармен байланыстыру."
+   },
+   {
+    "prompt": "How did Bernays promote bacon?",
+    "options": [
+     "By getting doctors to endorse a hearty breakfast",
+     "With TV adverts",
+     "By lowering prices",
+     "By giving it away"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "he persuaded doctors to endorse the idea of a hearty breakfast",
+    "explain_kk": "Дәрігерлер арқылы."
+   },
+   {
+    "prompt": "Why did Bernays organise soap-carving competitions?",
+    "options": [
+     "To train artists",
+     "To raise money for charity",
+     "To test soap quality",
+     "To make children like a product they disliked"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "turning a product that children disliked into a toy",
+    "explain_kk": "Балаларға ұнату."
+   },
+   {
+    "prompt": "Bernays believed manipulation of public opinion was incompatible with democracy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Демократияның маңызды бөлігі деп санады.",
+    "evidence": "is an important element in democratic society"
+   },
+   {
+    "prompt": "The word 'sinister' in paragraph 4 is closest in meaning to",
+    "options": [
+     "necessary",
+     "expensive",
+     "harmful or threatening",
+     "boring"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "He did not consider this sinister",
+    "explain_kk": "sinister – қаскөй, қауіпті."
+   },
+   {
+    "prompt": "Bernays was pleased to learn that Goebbels had studied his books.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Таңғалып, шошыды.",
+    "evidence": "which shocked him"
+   },
+   {
+    "prompt": "What did Bernays do in his old age?",
+    "options": [
+     "Promoted cigarettes even more",
+     "Campaigned against smoking",
+     "Moved to Guatemala",
+     "Joined the government"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "he also campaigned against smoking",
+    "explain_kk": "Темекіге қарсы науқан."
+   },
+   {
+    "prompt": "What question does the writer raise at the end?",
+    "options": [
+     "Where the line is between informing and manipulating citizens",
+     "Whether PR is profitable",
+     "Whether Freud was right",
+     "How to stop social media"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "where is the line between informing citizens and manipulating them",
+    "explain_kk": "Ақпарат беру мен манипуляция шекарасы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bernays called his approach 'the engineering of ___'. (1 word)",
+    "accept": [
+     "consent"
+    ],
+    "focus": "vocab",
+    "evidence": "'the engineering of consent'",
+    "explain_kk": "consent – келісім."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bernays is often called the 'father of public ___'. (1 word)",
+    "accept": [
+     "relations"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'father of public relations'",
+    "explain_kk": "public relations – қоғаммен байланыс."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "improper",
+    "ipa": "/ɪmˈprɒpə/",
+    "pos": "adjective",
+    "kk": "әдепсіз, лайықсыз",
+    "example": "Improper behaviour."
+   },
+   {
+    "word": "spontaneous",
+    "ipa": "/spɒnˈteɪniəs/",
+    "pos": "adjective",
+    "kk": "өздігінен болған",
+    "example": "A spontaneous decision."
+   },
+   {
+    "word": "unconscious",
+    "ipa": "/ʌnˈkɒnʃəs/",
+    "pos": "adjective",
+    "kk": "бейсаналы",
+    "example": "Unconscious desires."
+   },
+   {
+    "word": "symbolic",
+    "ipa": "/sɪmˈbɒlɪk/",
+    "pos": "adjective",
+    "kk": "символдық",
+    "example": "A symbolic gesture."
+   },
+   {
+    "word": "inventive",
+    "ipa": "/ɪnˈventɪv/",
+    "pos": "adjective",
+    "kk": "тапқыр",
+    "example": "An inventive cook."
+   },
+   {
+    "word": "endorse",
+    "ipa": "/ɪnˈdɔːs/",
+    "pos": "verb",
+    "kk": "қолдау",
+    "example": "Endorse a product."
+   },
+   {
+    "word": "hearty",
+    "ipa": "/ˈhɑːti/",
+    "pos": "adjective",
+    "kk": "тойымды",
+    "example": "A hearty meal."
+   },
+   {
+    "word": "manipulation",
+    "ipa": "/məˌnɪpjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "манипуляция",
+    "example": "Media manipulation."
+   },
+   {
+    "word": "constituted",
+    "ipa": "/ˈkɒnstɪtjuːtɪd/",
+    "pos": "verb",
+    "kk": "құрады",
+    "example": "They constituted a majority."
+   },
+   {
+    "word": "sinister",
+    "ipa": "/ˈsɪnɪstə/",
+    "pos": "adjective",
+    "kk": "қаскөй",
+    "example": "A sinister plan."
+   },
+   {
+    "word": "coup",
+    "ipa": "/kuː/",
+    "pos": "noun",
+    "kk": "төңкеріс",
+    "example": "A military coup."
+   },
+   {
+    "word": "pioneered",
+    "ipa": "/ˌpaɪəˈnɪəd/",
+    "pos": "verb",
+    "kk": "алғаш енгізді",
+    "example": "She pioneered the method."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-209",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Hamlet: why does he wait?",
+  "minutes": 13,
+  "text": [
+   "Shakespeare's 'Hamlet', written around 1600, is probably the most discussed play in world literature. At its centre lies a puzzle that has fascinated audiences, critics and actors for four centuries. Early in the play, the ghost of Hamlet's father tells him that he was murdered by his brother Claudius, who has since married Hamlet's mother and taken the throne of Denmark. Hamlet swears revenge. Yet for most of the play he does not act. Why?",
+   "One answer is that there is no real puzzle: the play is a revenge tragedy, a popular genre of the time, and the delay is necessary for the drama. Without it, the play would end in the first act. But this explanation has rarely satisfied readers, because Hamlet himself is tormented by his inaction. In several soliloquies, speeches in which he thinks aloud alone on stage, he accuses himself of cowardice and wonders why he can find words but not deeds.",
+   "The Romantic poets and critics of the early nineteenth century offered an influential answer. Samuel Taylor Coleridge and, in Germany, Goethe saw Hamlet as a man of excessive reflection, whose intellect paralysed his will. In Coleridge's view, Hamlet thinks so much about action that he cannot act. This reading made Hamlet a hero for sensitive, introspective readers who recognised themselves in him.",
+   "Other critics have stressed the genuine uncertainties Hamlet faces. How can he be sure the ghost is telling the truth? In Shakespeare's time, many believed that ghosts could be devils sent to tempt people into sin. Hamlet's decision to stage a play reenacting the murder, to observe Claudius's reaction, can be seen not as delay but as a rational attempt to obtain evidence. Moreover, killing a king was a grave crime, and doing so without proof would make Hamlet a murderer rather than an avenger.",
+   "In the twentieth century, the psychoanalyst Ernest Jones, following Freud, proposed a more controversial explanation. Hamlet cannot kill Claudius, Jones argued, because Claudius has done exactly what Hamlet unconsciously wished to do: kill his father and take his place with his mother. Punishing Claudius would mean confronting his own buried desires. Many critics find this reading speculative, but it shaped stage and film productions for decades.",
+   "Perhaps the enduring power of the play lies precisely in the fact that it does not resolve the question. Hamlet's famous soliloquy beginning 'To be, or not to be' is not only about revenge but about whether life itself is worth enduring, and about the uncertainty of what lies beyond death. Each age has found in Hamlet a reflection of its own anxieties, which may be the surest sign of a great work of art."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the central puzzle of Hamlet, according to the writer?",
+    "options": [
+     "Who killed Hamlet's father",
+     "Where the play is set",
+     "Who wrote the play",
+     "Why Hamlet delays his revenge"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Yet for most of the play he does not act. Why?",
+    "explain_kk": "Неге кек алуды кешіктіреді?"
+   },
+   {
+    "prompt": "Why has the 'revenge tragedy' explanation not satisfied readers?",
+    "options": [
+     "Shakespeare never wrote revenge tragedies",
+     "The play is too short",
+     "Hamlet himself is tormented by his inaction",
+     "There is no ghost"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "because Hamlet himself is tormented by his inaction",
+    "explain_kk": "Гамлеттің өзі әрекетсіздігінен азаптанады."
+   },
+   {
+    "prompt": "What is a soliloquy?",
+    "options": [
+     "A conversation between two characters",
+     "A speech in which a character thinks aloud alone on stage",
+     "A song",
+     "A letter"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "speeches in which he thinks aloud alone on stage",
+    "explain_kk": "Сахнада жалғыз ойлау."
+   },
+   {
+    "prompt": "What was the Romantic explanation of Hamlet's delay?",
+    "options": [
+     "His intellect paralysed his will",
+     "He was a coward",
+     "He loved Claudius",
+     "He did not believe the ghost"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "whose intellect paralysed his will",
+    "explain_kk": "Ойлау ерікті сал етті."
+   },
+   {
+    "prompt": "In Shakespeare's time, some people believed ghosts could be devils.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "many believed that ghosts could be devils sent to tempt people into sin"
+   },
+   {
+    "prompt": "How can Hamlet's play-within-a-play be interpreted?",
+    "options": [
+     "As a waste of time",
+     "As a celebration",
+     "As an attempt to entertain his mother",
+     "As a rational attempt to obtain evidence"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "a rational attempt to obtain evidence",
+    "explain_kk": "Дәлел жинау әрекеті."
+   },
+   {
+    "prompt": "Killing a king without proof was considered a minor offence.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ауыр қылмыс.",
+    "evidence": "killing a king was a grave crime"
+   },
+   {
+    "prompt": "What did Ernest Jones argue?",
+    "options": [
+     "Hamlet was mad",
+     "The ghost was a devil",
+     "Hamlet could not punish Claudius because of his own unconscious desires",
+     "Hamlet was a coward"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Claudius has done exactly what Hamlet unconsciously wished to do",
+    "explain_kk": "Бейсаналы тілектері кедергі."
+   },
+   {
+    "prompt": "How do many critics view Jones's reading?",
+    "options": [
+     "As obviously correct",
+     "As speculative",
+     "As the only explanation",
+     "As irrelevant to theatre"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "Many critics find this reading speculative",
+    "explain_kk": "Болжамды."
+   },
+   {
+    "prompt": "Jones's interpretation had no influence on productions of the play.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ықпал етті.",
+    "evidence": "it shaped stage and film productions for decades"
+   },
+   {
+    "prompt": "What does the writer suggest is the source of the play's enduring power?",
+    "options": [
+     "It leaves the central question open",
+     "Its happy ending",
+     "Its historical accuracy",
+     "Its short length"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "it does not resolve the question",
+    "explain_kk": "Сұрақты шешпей қалдырады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hamlet's father was murdered by his ___ Claudius. (1 word)",
+    "accept": [
+     "brother"
+    ],
+    "focus": "vocab",
+    "evidence": "he was murdered by his brother Claudius",
+    "explain_kk": "brother – інісі/ағасы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hamlet accuses himself of ___ in his soliloquies. (1 word)",
+    "accept": [
+     "cowardice"
+    ],
+    "focus": "vocab",
+    "evidence": "he accuses himself of cowardice",
+    "explain_kk": "cowardice – қорқақтық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fascinated",
+    "ipa": "/ˈfæsɪneɪtɪd/",
+    "pos": "verb",
+    "kk": "қызықтырды",
+    "example": "The story fascinated me."
+   },
+   {
+    "word": "revenge",
+    "ipa": "/rɪˈvendʒ/",
+    "pos": "noun",
+    "kk": "кек",
+    "example": "Seek revenge."
+   },
+   {
+    "word": "tormented",
+    "ipa": "/tɔːˈmentɪd/",
+    "pos": "adjective",
+    "kk": "азапталған",
+    "example": "A tormented soul."
+   },
+   {
+    "word": "inaction",
+    "ipa": "/ɪnˈækʃn/",
+    "pos": "noun",
+    "kk": "әрекетсіздік",
+    "example": "Political inaction."
+   },
+   {
+    "word": "soliloquies",
+    "ipa": "/səˈlɪləkwiz/",
+    "pos": "noun",
+    "kk": "монологтар (жалғыз)",
+    "example": "Famous soliloquies."
+   },
+   {
+    "word": "cowardice",
+    "ipa": "/ˈkaʊədɪs/",
+    "pos": "noun",
+    "kk": "қорқақтық",
+    "example": "An act of cowardice."
+   },
+   {
+    "word": "excessive",
+    "ipa": "/ɪkˈsesɪv/",
+    "pos": "adjective",
+    "kk": "шамадан тыс",
+    "example": "Excessive force."
+   },
+   {
+    "word": "paralysed",
+    "ipa": "/ˈpærəlaɪzd/",
+    "pos": "verb",
+    "kk": "сал етті",
+    "example": "Fear paralysed him."
+   },
+   {
+    "word": "introspective",
+    "ipa": "/ˌɪntrəˈspektɪv/",
+    "pos": "adjective",
+    "kk": "өз-өзіне үңілетін",
+    "example": "An introspective person."
+   },
+   {
+    "word": "tempt",
+    "ipa": "/tempt/",
+    "pos": "verb",
+    "kk": "азғыру",
+    "example": "Tempt someone."
+   },
+   {
+    "word": "speculative",
+    "ipa": "/ˈspekjələtɪv/",
+    "pos": "adjective",
+    "kk": "болжамды",
+    "example": "A speculative theory."
+   },
+   {
+    "word": "enduring",
+    "ipa": "/ɪnˈdjʊərɪŋ/",
+    "pos": "adjective",
+    "kk": "ұзаққа созылатын",
+    "example": "Enduring popularity."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-210",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Neuroplasticity: the brain that rewires itself",
+  "minutes": 13,
+  "text": [
+   "For much of the twentieth century, a firm belief dominated neuroscience: the adult brain was essentially fixed. The Spanish neuroscientist Santiago Ramón y Cajal, one of the founders of the field, wrote in 1913 that in the adult brain 'everything may die, nothing may be regenerated'. Children's brains could develop, but after a certain age, the structure was set, and damage was permanent. Today, this view has been overturned. The brain, we now know, changes throughout life in response to experience, a property known as neuroplasticity.",
+   "Some of the most striking early evidence came from studies of monkeys in the 1980s by Michael Merzenich and colleagues. When a monkey's finger was amputated, the area of the brain that had processed sensations from that finger did not remain silent. Within weeks, it was taken over by neighbouring fingers. The brain's 'maps' of the body, previously thought to be fixed, turned out to be constantly reshaped by use.",
+   "Studies of humans have confirmed that experience physically changes the brain. In a famous study published in 2000, Eleanor Maguire of University College London used brain scans to examine London taxi drivers, who must memorise a vast network of streets known as 'the Knowledge'. Their posterior hippocampi, regions involved in spatial memory, were larger than those of control subjects, and the difference grew with years of driving. Later studies followed trainee drivers and found that the changes appeared in those who passed the exam, suggesting that the learning caused the growth rather than the other way round.",
+   "Other research has shown that learning to juggle increases grey matter in visual-motor areas within months, and that the changes partly reverse when practice stops. Musicians who start training early show differences in areas related to hearing and finger control. Even the adult hippocampus, contrary to Cajal's view, may produce some new neurons, although the extent of this in humans remains disputed.",
+   "Neuroplasticity has transformed rehabilitation. After a stroke, patients were once told that lost abilities were unlikely to return after a few months. Therapies such as constraint-induced movement therapy, in which the healthy arm is restrained so that patients are forced to use the weaker one intensively, can help other parts of the brain take over lost functions.",
+   "However, the popularity of the concept has led to exaggeration. Commercial 'brain-training' games have claimed to improve general intelligence, but large reviews have found that people mostly improve at the specific tasks they practise, with little transfer to everyday life. In 2016, one company agreed to pay a two-million-dollar settlement to the US Federal Trade Commission over misleading advertising. Plasticity is also not always positive: chronic pain, addiction and some anxiety disorders may involve the brain learning patterns that are harmful.",
+   "The deeper lesson is that the brain is shaped by what we repeatedly do. In that sense, the old saying that practice makes perfect has a solid basis in neuroscience, as long as we remember that practice makes permanent, whatever it is we practise."
+  ],
+  "questions": [
+   {
+    "prompt": "What did most scientists believe about the adult brain in the early twentieth century?",
+    "options": [
+     "It changes constantly",
+     "It could regenerate easily",
+     "It grows throughout life",
+     "It was essentially fixed"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "the adult brain was essentially fixed",
+    "explain_kk": "Өзгермейді деп санаған."
+   },
+   {
+    "prompt": "Cajal believed that adult neurons could easily regenerate.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қалпына келмейді деген.",
+    "evidence": "everything may die, nothing may be regenerated"
+   },
+   {
+    "prompt": "What happened in the monkey studies when a finger was amputated?",
+    "options": [
+     "The brain area stayed silent",
+     "The monkey lost all sensation",
+     "Neighbouring fingers took over the area",
+     "The finger grew back"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "it was taken over by neighbouring fingers",
+    "explain_kk": "Көрші саусақтар алды."
+   },
+   {
+    "prompt": "Why were London taxi drivers studied?",
+    "options": [
+     "They drive long hours",
+     "They must memorise a vast network of streets",
+     "They have good eyesight",
+     "They are often stressed"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "must memorise a vast network of streets known as 'the Knowledge'",
+    "explain_kk": "Көшелерді жаттайды."
+   },
+   {
+    "prompt": "Why were the studies of trainee drivers important?",
+    "options": [
+     "They showed that the learning caused the brain changes",
+     "They proved taxi driving is dangerous",
+     "They showed women drive better",
+     "They found no changes"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "suggesting that the learning caused the growth rather than the other way round",
+    "explain_kk": "Үйрену өзгеріс тудырды."
+   },
+   {
+    "prompt": "The brain changes from juggling are permanent even if practice stops.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ішінара кері қайтады.",
+    "evidence": "the changes partly reverse when practice stops"
+   },
+   {
+    "prompt": "Scientists fully agree on how many new neurons the adult human hippocampus produces.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Талас бар.",
+    "evidence": "the extent of this in humans remains disputed"
+   },
+   {
+    "prompt": "How does constraint-induced movement therapy work?",
+    "options": [
+     "By using medication",
+     "By surgery",
+     "By resting the brain",
+     "By restraining the healthy arm to force use of the weaker one"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the healthy arm is restrained so that patients are forced to use the weaker one",
+    "explain_kk": "Сау қолды байлап, әлсізін жұмсату."
+   },
+   {
+    "prompt": "What have large reviews found about brain-training games?",
+    "options": [
+     "They raise general intelligence",
+     "They cure stroke",
+     "People improve mostly at the practised tasks only",
+     "They have no effect at all"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "people mostly improve at the specific tasks they practise",
+    "explain_kk": "Тек жаттыққан тапсырмада ғана."
+   },
+   {
+    "prompt": "Why does the writer mention chronic pain and addiction?",
+    "options": [
+     "To promote brain games",
+     "To show that plasticity can also be harmful",
+     "To criticise doctors",
+     "To explain taxi drivers"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Plasticity is also not always positive",
+    "explain_kk": "Пластикалық әрқашан жақсы емес."
+   },
+   {
+    "prompt": "What does 'practice makes permanent' suggest?",
+    "options": [
+     "Whatever we practise, good or bad, becomes fixed",
+     "Only good habits last",
+     "Practice is useless",
+     "Practice should be avoided"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "practice makes permanent, whatever it is we practise",
+    "explain_kk": "Не жаттықсақ, сол бекиді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The brain's ability to change throughout life is called ___. (1 word)",
+    "accept": [
+     "neuroplasticity"
+    ],
+    "focus": "vocab",
+    "evidence": "a property known as neuroplasticity",
+    "explain_kk": "neuroplasticity – нейропластикалық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The posterior ___ is involved in spatial memory. (1 word)",
+    "accept": [
+     "hippocampi",
+     "hippocampus"
+    ],
+    "focus": "vocab",
+    "evidence": "Their posterior hippocampi, regions involved in spatial memory",
+    "explain_kk": "hippocampus – гиппокамп."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "regenerated",
+    "ipa": "/rɪˈdʒenəreɪtɪd/",
+    "pos": "verb",
+    "kk": "қалпына келтірілді",
+    "example": "Tissue can be regenerated."
+   },
+   {
+    "word": "overturned",
+    "ipa": "/ˌəʊvəˈtɜːnd/",
+    "pos": "verb",
+    "kk": "жоққа шығарылды",
+    "example": "The decision was overturned."
+   },
+   {
+    "word": "amputated",
+    "ipa": "/ˈæmpjuteɪtɪd/",
+    "pos": "verb",
+    "kk": "кесіліп алынды",
+    "example": "His leg was amputated."
+   },
+   {
+    "word": "sensations",
+    "ipa": "/senˈseɪʃnz/",
+    "pos": "noun",
+    "kk": "түйсіктер",
+    "example": "Strange sensations."
+   },
+   {
+    "word": "spatial",
+    "ipa": "/ˈspeɪʃl/",
+    "pos": "adjective",
+    "kk": "кеңістіктік",
+    "example": "Spatial memory."
+   },
+   {
+    "word": "trainee",
+    "ipa": "/ˌtreɪˈniː/",
+    "pos": "adjective",
+    "kk": "оқудағы",
+    "example": "Trainee teachers."
+   },
+   {
+    "word": "juggle",
+    "ipa": "/ˈdʒʌɡl/",
+    "pos": "verb",
+    "kk": "жонглёрлық жасау",
+    "example": "Learn to juggle."
+   },
+   {
+    "word": "rehabilitation",
+    "ipa": "/ˌriːəˌbɪlɪˈteɪʃn/",
+    "pos": "noun",
+    "kk": "оңалту",
+    "example": "Physical rehabilitation."
+   },
+   {
+    "word": "restrained",
+    "ipa": "/rɪˈstreɪnd/",
+    "pos": "verb",
+    "kk": "шектелді",
+    "example": "He was restrained."
+   },
+   {
+    "word": "intensively",
+    "ipa": "/ɪnˈtensɪvli/",
+    "pos": "adverb",
+    "kk": "қарқынды",
+    "example": "Train intensively."
+   },
+   {
+    "word": "settlement",
+    "ipa": "/ˈsetlmənt/",
+    "pos": "noun",
+    "kk": "бітім (сотта)",
+    "example": "A legal settlement."
+   },
+   {
+    "word": "chronic",
+    "ipa": "/ˈkrɒnɪk/",
+    "pos": "adjective",
+    "kk": "созылмалы",
+    "example": "Chronic pain."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,760 @@
+[
+ {
+  "id": "a2-r-131",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "The Kazakh yurt",
+  "minutes": 6,
+  "text": [
+   "For hundreds of years, Kazakh families moved across the steppe with their animals. They needed a home that was warm in winter, cool in summer and easy to carry. Their answer was the yurt, or kiiz ui, which means 'felt house'.",
+   "A yurt has a round shape. Its walls, called kerege, are made of wooden poles in a criss-cross pattern that can fold up like a fence. Long curved poles, the uyk, go up from the walls to a wooden ring at the top. This ring is called the shanyrak. Thick pieces of felt, made from sheep's wool, cover the frame.",
+   "A family can put up a yurt in about one or two hours, and a few camels or horses can carry all its parts. In the past, a family could move its home several times a year to find fresh grass for its animals.",
+   "The round shape is very practical. Strong steppe winds move around it easily, and the heat from the stove in the centre spreads evenly. Smoke goes out through the opening in the shanyrak, which also lets in light. In hot weather, people can lift the bottom of the felt to let cool air in.",
+   "The shanyrak is very important in Kazakh culture. It was often passed from parents to the youngest son, and it is a symbol of family and home. Today you can see it on the state emblem of Kazakhstan.",
+   "Most Kazakhs now live in flats and houses, but yurts are still used at weddings, festivals like Nauryz, and in the mountains during summer."
+  ],
+  "questions": [
+   {
+    "prompt": "'Kiiz ui' means 'felt house'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Киіз үй – felt house.",
+    "evidence": "which means 'felt house'"
+   },
+   {
+    "prompt": "What are the kerege?",
+    "options": [
+     "The roof ring",
+     "The folding wooden walls",
+     "The felt covers",
+     "The door"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Its walls, called kerege",
+    "explain_kk": "Кереге – қабырға."
+   },
+   {
+    "prompt": "What is the shanyrak?",
+    "options": [
+     "A wooden ring at the top",
+     "A type of carpet",
+     "A stove",
+     "A camel"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a wooden ring at the top. This ring is called the shanyrak",
+    "explain_kk": "Шаңырақ – төбедегі шеңбер."
+   },
+   {
+    "prompt": "It takes several days to put up a yurt.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір-екі сағат.",
+    "evidence": "in about one or two hours"
+   },
+   {
+    "prompt": "Why did families move their homes several times a year?",
+    "options": [
+     "To visit cities",
+     "To escape enemies",
+     "To sell yurts",
+     "To find fresh grass for their animals"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "to find fresh grass for its animals",
+    "explain_kk": "Малға жаңа жайылым."
+   },
+   {
+    "prompt": "Why is the round shape practical?",
+    "options": [
+     "It is cheaper",
+     "It looks beautiful",
+     "Wind moves around it and heat spreads evenly",
+     "It is easy to paint"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Strong steppe winds move around it easily, and the heat from the stove in the centre spreads evenly",
+    "explain_kk": "Жел айналып өтеді, жылу тең таралады."
+   },
+   {
+    "prompt": "Smoke leaves the yurt through the door.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шаңырақ арқылы шығады.",
+    "evidence": "Smoke goes out through the opening in the shanyrak"
+   },
+   {
+    "prompt": "The shanyrak appears on the state emblem of Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Елтаңбада бар.",
+    "evidence": "you can see it on the state emblem of Kazakhstan"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The shanyrak is a ___ of family and home. (1 word)",
+    "accept": [
+     "symbol"
+    ],
+    "focus": "vocab",
+    "evidence": "it is a symbol of family and home",
+    "explain_kk": "symbol – нышан."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "steppe",
+    "ipa": "/step/",
+    "pos": "noun",
+    "kk": "дала",
+    "example": "Horses run across the steppe."
+   },
+   {
+    "word": "felt",
+    "ipa": "/felt/",
+    "pos": "noun",
+    "kk": "киіз",
+    "example": "The hat is made of felt."
+   },
+   {
+    "word": "poles",
+    "ipa": "/pəʊlz/",
+    "pos": "noun",
+    "kk": "сырықтар, бағаналар",
+    "example": "They put the poles in the ground."
+   },
+   {
+    "word": "fold",
+    "ipa": "/fəʊld/",
+    "pos": "verb",
+    "kk": "бүктеу",
+    "example": "Fold the paper in half."
+   },
+   {
+    "word": "frame",
+    "ipa": "/freɪm/",
+    "pos": "noun",
+    "kk": "қаңқа, жақтау",
+    "example": "The bike has a metal frame."
+   },
+   {
+    "word": "practical",
+    "ipa": "/ˈpræktɪkl/",
+    "pos": "adjective",
+    "kk": "ыңғайлы, тиімді",
+    "example": "Jeans are practical clothes."
+   },
+   {
+    "word": "evenly",
+    "ipa": "/ˈiːvnli/",
+    "pos": "adverb",
+    "kk": "біркелкі",
+    "example": "Spread the butter evenly."
+   },
+   {
+    "word": "emblem",
+    "ipa": "/ˈembləm/",
+    "pos": "noun",
+    "kk": "елтаңба, эмблема",
+    "example": "The eagle is on the emblem."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-132",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why is sugar bad for your teeth?",
+  "minutes": 6,
+  "text": [
+   "Everyone has heard that sweets are bad for your teeth. But sugar does not attack teeth directly. The real problem is the tiny bacteria that live in your mouth.",
+   "Your mouth is home to hundreds of types of bacteria. Most of them are harmless, but some of them love sugar. When you eat sweets, drink juice or have a fizzy drink, these bacteria eat the sugar too. As they digest it, they produce acid.",
+   "This acid attacks the enamel, the hard white surface of your teeth. Enamel is the hardest material in the human body, but acid can slowly dissolve its minerals. After many attacks, a small hole called a cavity can appear. If it is not treated, it can grow deeper and become painful.",
+   "Interestingly, how often you eat sugar matters more than how much. After each sweet snack, your mouth stays acidic for about twenty to thirty minutes. If you sip a sweet drink all afternoon, your teeth are under attack again and again. Your saliva helps to wash away the acid and repair the enamel, but it needs time between snacks.",
+   "So what can you do? Brush your teeth twice a day with fluoride toothpaste, because fluoride makes enamel stronger. Try to eat sweets with a meal instead of between meals. Drink water instead of sugary drinks, and visit a dentist regularly."
+  ],
+  "questions": [
+   {
+    "prompt": "Sugar attacks teeth directly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тікелей шабуыл жасамайды.",
+    "evidence": "sugar does not attack teeth directly"
+   },
+   {
+    "prompt": "All bacteria in the mouth are dangerous.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көпшілігі зиянсыз.",
+    "evidence": "Most of them are harmless"
+   },
+   {
+    "prompt": "What do bacteria produce when they digest sugar?",
+    "options": [
+     "Water",
+     "Acid",
+     "Vitamins",
+     "Salt"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "As they digest it, they produce acid",
+    "explain_kk": "Қышқыл."
+   },
+   {
+    "prompt": "What is enamel?",
+    "options": [
+     "The hard surface of teeth",
+     "A type of bacteria",
+     "A toothpaste",
+     "A small hole"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the enamel, the hard white surface of your teeth",
+    "explain_kk": "Тіс кіреукесі."
+   },
+   {
+    "prompt": "What is a cavity?",
+    "options": [
+     "A kind of sweet",
+     "A dentist's tool",
+     "Strong enamel",
+     "A small hole in a tooth"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a small hole called a cavity",
+    "explain_kk": "Тістегі тесік."
+   },
+   {
+    "prompt": "According to the text, what matters most?",
+    "options": [
+     "How much sugar you eat",
+     "The colour of sweets",
+     "How often you eat sugar",
+     "The time of year"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "how often you eat sugar matters more than how much",
+    "explain_kk": "Қаншалықты жиі жейтінің маңызды."
+   },
+   {
+    "prompt": "Saliva helps repair the enamel.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сілекей кіреукені қалпына келтіреді.",
+    "evidence": "Your saliva helps to wash away the acid and repair the enamel"
+   },
+   {
+    "prompt": "Why is it better to eat sweets with a meal?",
+    "options": [
+     "Sweets taste better",
+     "Teeth are attacked fewer times",
+     "Meals contain fluoride",
+     "Dentists are open then"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "your teeth are under attack again and again",
+    "explain_kk": "Шабуыл саны азаяды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "___ in toothpaste makes enamel stronger. (1 word)",
+    "accept": [
+     "Fluoride"
+    ],
+    "focus": "vocab",
+    "evidence": "fluoride makes enamel stronger",
+    "explain_kk": "fluoride – фтор."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bacteria",
+    "ipa": "/bækˈtɪəriə/",
+    "pos": "noun",
+    "kk": "бактериялар",
+    "example": "Wash your hands to remove bacteria."
+   },
+   {
+    "word": "digest",
+    "ipa": "/daɪˈdʒest/",
+    "pos": "verb",
+    "kk": "қорыту",
+    "example": "Some people cannot digest milk."
+   },
+   {
+    "word": "acid",
+    "ipa": "/ˈæsɪd/",
+    "pos": "noun",
+    "kk": "қышқыл",
+    "example": "Lemon juice contains acid."
+   },
+   {
+    "word": "enamel",
+    "ipa": "/ɪˈnæml/",
+    "pos": "noun",
+    "kk": "тіс кіреукесі",
+    "example": "Enamel protects your teeth."
+   },
+   {
+    "word": "dissolve",
+    "ipa": "/dɪˈzɒlv/",
+    "pos": "verb",
+    "kk": "еріту",
+    "example": "Sugar dissolves in tea."
+   },
+   {
+    "word": "cavity",
+    "ipa": "/ˈkævəti/",
+    "pos": "noun",
+    "kk": "тіс тесігі",
+    "example": "The dentist filled the cavity."
+   },
+   {
+    "word": "sip",
+    "ipa": "/sɪp/",
+    "pos": "verb",
+    "kk": "ұрттау",
+    "example": "She likes to sip hot tea."
+   },
+   {
+    "word": "saliva",
+    "ipa": "/səˈlaɪvə/",
+    "pos": "noun",
+    "kk": "сілекей",
+    "example": "Saliva helps us swallow food."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-133",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "How does a microwave oven work?",
+  "minutes": 6,
+  "text": [
+   "Most kitchens today have a microwave oven. In two minutes it can heat a cup of tea or a plate of soup. But how does it do this without any fire?",
+   "The microwave was invented almost by accident. In 1945, an American engineer named Percy Spencer was working with a machine that produced radio waves for radar. One day he noticed that a chocolate bar in his pocket had melted. He was curious, so he put some corn kernels near the machine, and they turned into popcorn. Soon his company built the first microwave oven. It was almost two metres tall and very expensive.",
+   "Inside a modern microwave, a part called a magnetron produces invisible waves. These waves are similar to radio waves, but shorter. When they pass through food, they make the water molecules in it move very quickly. This fast movement creates heat, and the food warms up from the inside and the outside at the same time.",
+   "This is why food with a lot of water, such as soup or vegetables, heats quickly, while dry food, like bread, can become hard. It is also why the plate inside turns around: it helps the food heat more evenly.",
+   "You should never put metal in a microwave. Metal reflects the waves and can make sparks. Some people worry that microwaves make food dangerous or radioactive. Scientists say this is a myth: the waves stop as soon as the oven is switched off, and they do not stay in the food."
+  ],
+  "questions": [
+   {
+    "prompt": "A microwave oven uses fire to heat food.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Отсыз.",
+    "evidence": "without any fire"
+   },
+   {
+    "prompt": "How was the microwave discovered?",
+    "options": [
+     "A chocolate bar in Spencer's pocket melted",
+     "Spencer was trying to make popcorn",
+     "A cook asked for a faster oven",
+     "It was found in a book"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a chocolate bar in his pocket had melted",
+    "explain_kk": "Қалтадағы шоколад еріген."
+   },
+   {
+    "prompt": "The first microwave oven was small and cheap.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Үлкен әрі қымбат болған.",
+    "evidence": "It was almost two metres tall and very expensive"
+   },
+   {
+    "prompt": "What does the magnetron do?",
+    "options": [
+     "It turns the plate",
+     "It cools the food",
+     "It measures time",
+     "It produces invisible waves"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a part called a magnetron produces invisible waves",
+    "explain_kk": "Көрінбейтін толқындар шығарады."
+   },
+   {
+    "prompt": "What makes food hot in a microwave?",
+    "options": [
+     "Hot air",
+     "Electric wires in the food",
+     "Fast-moving water molecules",
+     "Light"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "make the water molecules in it move very quickly. This fast movement creates heat",
+    "explain_kk": "Су молекулаларының жылдам қозғалысы."
+   },
+   {
+    "prompt": "Why does bread sometimes become hard?",
+    "options": [
+     "It has too much sugar",
+     "It has little water",
+     "The plate turns",
+     "The oven is too small"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "dry food, like bread, can become hard",
+    "explain_kk": "Құрғақ тағамда су аз."
+   },
+   {
+    "prompt": "Food from a microwave is radioactive.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұл миф.",
+    "evidence": "Scientists say this is a myth"
+   },
+   {
+    "prompt": "Percy Spencer became very rich from his invention.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Metal ___ the waves and can make sparks. (1 word)",
+    "accept": [
+     "reflects"
+    ],
+    "focus": "vocab",
+    "evidence": "Metal reflects the waves",
+    "explain_kk": "reflect – шағылыстыру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "invented",
+    "ipa": "/ɪnˈventɪd/",
+    "pos": "verb",
+    "kk": "ойлап тапты",
+    "example": "Who invented the telephone?"
+   },
+   {
+    "word": "accident",
+    "ipa": "/ˈæksɪdənt/",
+    "pos": "noun",
+    "kk": "кездейсоқтық; апат",
+    "example": "We met by accident."
+   },
+   {
+    "word": "melted",
+    "ipa": "/ˈmeltɪd/",
+    "pos": "verb",
+    "kk": "еріді",
+    "example": "The ice cream melted in the sun."
+   },
+   {
+    "word": "curious",
+    "ipa": "/ˈkjʊəriəs/",
+    "pos": "adjective",
+    "kk": "қызығушы",
+    "example": "Children are curious about everything."
+   },
+   {
+    "word": "invisible",
+    "ipa": "/ɪnˈvɪzəbl/",
+    "pos": "adjective",
+    "kk": "көрінбейтін",
+    "example": "Air is invisible."
+   },
+   {
+    "word": "evenly",
+    "ipa": "/ˈiːvnli/",
+    "pos": "adverb",
+    "kk": "біркелкі",
+    "example": "Cut the cake evenly."
+   },
+   {
+    "word": "sparks",
+    "ipa": "/spɑːks/",
+    "pos": "noun",
+    "kk": "ұшқындар",
+    "example": "Sparks flew from the fire."
+   },
+   {
+    "word": "radioactive",
+    "ipa": "/ˌreɪdiəʊˈæktɪv/",
+    "pos": "adjective",
+    "kk": "радиоактивті",
+    "example": "Uranium is radioactive."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-134",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The tulip's home is Kazakhstan",
+  "minutes": 6,
+  "text": [
+   "When people think of tulips, they usually imagine the Netherlands, with its huge fields of red, yellow and purple flowers. But the tulip's real home is much further east. Many of the world's wild tulips grow in the mountains and steppes of Central Asia, including southern Kazakhstan.",
+   "Kazakhstan has more than thirty kinds of wild tulips. Every spring, in April and May, the foothills of the Tian Shan mountains and the steppe near Shymkent and Taraz turn red and yellow. Two famous species are Greig's tulip, with dark red flowers and spotted leaves, and Schrenk's tulip, which can be white, yellow, pink or red.",
+   "Scientists believe that many garden tulips come from these wild Central Asian species. Traders and travellers carried tulip bulbs west along the Silk Road. The flowers became very popular in the Ottoman Empire, in what is now Turkey, and in the sixteenth century they arrived in Europe. The Dutch later developed thousands of new colours and shapes.",
+   "Today, wild tulips are in danger. People pick them to sell in bunches, cows and sheep eat them, and new farms and roads take their land. Some species are listed in Kazakhstan's Red Book of endangered plants, and picking them is not allowed.",
+   "Many people now travel to see the wild tulips in nature reserves like Aksu-Zhabagly. The best way to enjoy them, experts say, is to take photos, not flowers."
+  ],
+  "questions": [
+   {
+    "prompt": "Most people connect tulips with the Netherlands.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Нидерландымен байланыстырады.",
+    "evidence": "When people think of tulips, they usually imagine the Netherlands"
+   },
+   {
+    "prompt": "Kazakhstan has fewer than ten kinds of wild tulips.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Отыздан астам.",
+    "evidence": "Kazakhstan has more than thirty kinds of wild tulips"
+   },
+   {
+    "prompt": "When do wild tulips flower in Kazakhstan?",
+    "options": [
+     "In April and May",
+     "In winter",
+     "In August",
+     "All year"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "in April and May",
+    "explain_kk": "Сәуір-мамыр."
+   },
+   {
+    "prompt": "What is special about Greig's tulip?",
+    "options": [
+     "It is blue",
+     "It grows in water",
+     "It has no leaves",
+     "It has dark red flowers and spotted leaves"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "dark red flowers and spotted leaves",
+    "explain_kk": "Қою қызыл, теңбіл жапырақ."
+   },
+   {
+    "prompt": "How did tulip bulbs travel west?",
+    "options": [
+     "By plane",
+     "Through the sea",
+     "Along the Silk Road",
+     "By birds"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "carried tulip bulbs west along the Silk Road",
+    "explain_kk": "Жібек жолымен."
+   },
+   {
+    "prompt": "Which is NOT a danger for wild tulips?",
+    "options": [
+     "Picking them to sell",
+     "Too much rain",
+     "Animals eating them",
+     "New farms and roads"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "People pick them to sell in bunches, cows and sheep eat them",
+    "explain_kk": "Жаңбыр аталмаған."
+   },
+   {
+    "prompt": "Picking protected tulips is allowed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тыйым салынған.",
+    "evidence": "picking them is not allowed"
+   },
+   {
+    "prompt": "What do experts advise visitors to do?",
+    "options": [
+     "Take photos, not flowers",
+     "Pick a few flowers",
+     "Plant new tulips",
+     "Stay at home"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "take photos, not flowers",
+    "explain_kk": "Суретке түсір, гүл үзбе."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The ___ Book lists endangered plants. (1 word)",
+    "accept": [
+     "Red"
+    ],
+    "focus": "vocab",
+    "evidence": "Kazakhstan's Red Book of endangered plants",
+    "explain_kk": "Қызыл кітап."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "wild",
+    "ipa": "/waɪld/",
+    "pos": "adjective",
+    "kk": "жабайы",
+    "example": "Wild horses live on the steppe."
+   },
+   {
+    "word": "foothills",
+    "ipa": "/ˈfʊthɪlz/",
+    "pos": "noun",
+    "kk": "тау бөктері",
+    "example": "The village is in the foothills."
+   },
+   {
+    "word": "species",
+    "ipa": "/ˈspiːʃiːz/",
+    "pos": "noun",
+    "kk": "түр",
+    "example": "There are many species of birds."
+   },
+   {
+    "word": "spotted",
+    "ipa": "/ˈspɒtɪd/",
+    "pos": "adjective",
+    "kk": "теңбіл",
+    "example": "She wore a spotted dress."
+   },
+   {
+    "word": "bulbs",
+    "ipa": "/bʌlbz/",
+    "pos": "noun",
+    "kk": "пиязшықтар",
+    "example": "Plant the bulbs in autumn."
+   },
+   {
+    "word": "bunches",
+    "ipa": "/ˈbʌntʃɪz/",
+    "pos": "noun",
+    "kk": "шоқтар",
+    "example": "He bought two bunches of flowers."
+   },
+   {
+    "word": "endangered",
+    "ipa": "/ɪnˈdeɪndʒəd/",
+    "pos": "adjective",
+    "kk": "жойылып бара жатқан",
+    "example": "The snow leopard is endangered."
+   },
+   {
+    "word": "reserves",
+    "ipa": "/rɪˈzɜːvz/",
+    "pos": "noun",
+    "kk": "қорықтар",
+    "example": "Nature reserves protect animals."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

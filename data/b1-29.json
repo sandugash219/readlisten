@@ -1,0 +1,1157 @@
+[
+ {
+  "id": "b1-r-246",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Polar bears: life on the ice",
+  "minutes": 8,
+  "text": [
+   "The polar bear is the largest carnivore, or meat-eating animal, living on land. An adult male can weigh between 350 and 700 kilograms and, standing on its back legs, can be almost three metres tall. Polar bears live around the Arctic, in Canada, the United States (Alaska), Russia, Greenland and Norway.",
+   "Polar bears look white, but this is a kind of trick. Their skin is actually black, which helps it absorb heat from the sun. Their fur is not white either: each hair has no colour of its own and is transparent with a hollow centre. The hairs scatter light, so the fur appears white, especially in bright sunlight, which helps the bears hide against the snow. Under the skin, a layer of fat up to ten centimetres thick keeps them warm in temperatures that can fall below minus forty degrees.",
+   "Although they are born on land, scientists officially call polar bears marine mammals, because they spend most of their lives on the sea ice and depend on the ocean for food. They are excellent swimmers. In 2011, researchers followed a female bear that swam for nine days without stopping, covering almost 700 kilometres.",
+   "Their favourite food is seals, which are rich in fat. A polar bear's sense of smell is extraordinary: it can smell a seal under a layer of snow or from a long distance away. A common hunting method is to wait patiently next to a hole in the ice where seals come up to breathe. When a seal appears, the bear grabs it with its huge paws.",
+   "Polar bear cubs are born in the middle of winter in dens that their mothers dig in the snow. A newborn cub weighs only about half a kilogram, about the same as a small loaf of bread. The family stays in the den for several months, while the mother lives on her fat without eating.",
+   "Today, there are thought to be around twenty-five thousand polar bears in the wild. Their biggest problem is the loss of sea ice as the Arctic gets warmer. Without ice, bears cannot reach the seals they need, and they must spend longer periods on land with little food. For this reason, the polar bear has become one of the best-known symbols of climate change."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to visit the Arctic",
+     "The body, life and problems of polar bears",
+     "Seals in the ocean",
+     "Winter sports"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "The polar bear is the largest carnivore",
+    "explain_kk": "Ақ аюдың өмірі."
+   },
+   {
+    "prompt": "A polar bear's skin is white.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Терісі қара.",
+    "evidence": "Their skin is actually black"
+   },
+   {
+    "prompt": "Why does a polar bear's fur look white?",
+    "options": [
+     "The hairs scatter light",
+     "It contains white colour",
+     "It is covered in snow",
+     "It is very long"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The hairs scatter light, so the fur appears white",
+    "explain_kk": "Түктер жарықты шашыратады."
+   },
+   {
+    "prompt": "What keeps polar bears warm?",
+    "options": [
+     "Warm water",
+     "Their black eyes",
+     "Living in caves",
+     "A thick layer of fat"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a layer of fat up to ten centimetres thick keeps them warm",
+    "explain_kk": "Қалың май қабаты."
+   },
+   {
+    "prompt": "Why are polar bears called marine mammals?",
+    "options": [
+     "They are born in the sea",
+     "They cannot walk",
+     "They spend most of their lives on sea ice and depend on the ocean",
+     "They eat only fish"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "they spend most of their lives on the sea ice and depend on the ocean for food",
+    "explain_kk": "Мұхитқа тәуелді."
+   },
+   {
+    "prompt": "A female polar bear once swam for nine days without stopping.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "swam for nine days without stopping"
+   },
+   {
+    "prompt": "The word 'patiently' in paragraph 4 is closest in meaning to",
+    "options": [
+     "angrily",
+     "calmly, without hurrying",
+     "quickly",
+     "noisily"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "to wait patiently",
+    "explain_kk": "patiently – сабырмен."
+   },
+   {
+    "prompt": "How heavy is a newborn cub?",
+    "options": [
+     "About half a kilogram",
+     "About five kilograms",
+     "About fifty kilograms",
+     "About one gram"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "weighs only about half a kilogram",
+    "explain_kk": "Жарты келідей."
+   },
+   {
+    "prompt": "What is the biggest problem for polar bears today?",
+    "options": [
+     "Hunting by people",
+     "Too many seals",
+     "Cold winters",
+     "The loss of sea ice"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Their biggest problem is the loss of sea ice",
+    "explain_kk": "Мұздың азаюы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Polar bear cubs are born in ___ that their mothers dig in the snow. (1 word)",
+    "accept": [
+     "dens"
+    ],
+    "focus": "vocab",
+    "evidence": "in dens that their mothers dig in the snow",
+    "explain_kk": "dens – апан, ін."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Seals come up to ___ through holes in the ice. (1 word)",
+    "accept": [
+     "breathe"
+    ],
+    "focus": "vocab",
+    "evidence": "where seals come up to breathe",
+    "explain_kk": "breathe – тыныс алу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "carnivore",
+    "ipa": "/ˈkɑːnɪvɔː/",
+    "pos": "noun",
+    "kk": "жыртқыш",
+    "example": "A lion is a carnivore."
+   },
+   {
+    "word": "absorb",
+    "ipa": "/əbˈzɔːb/",
+    "pos": "verb",
+    "kk": "сіңіру",
+    "example": "Plants absorb water."
+   },
+   {
+    "word": "transparent",
+    "ipa": "/trænsˈpærənt/",
+    "pos": "adjective",
+    "kk": "мөлдір",
+    "example": "Transparent plastic."
+   },
+   {
+    "word": "hollow",
+    "ipa": "/ˈhɒləʊ/",
+    "pos": "adjective",
+    "kk": "қуыс",
+    "example": "A hollow tube."
+   },
+   {
+    "word": "scatter",
+    "ipa": "/ˈskætə/",
+    "pos": "verb",
+    "kk": "шашырату",
+    "example": "Scatter the seeds."
+   },
+   {
+    "word": "marine",
+    "ipa": "/məˈriːn/",
+    "pos": "adjective",
+    "kk": "теңіз",
+    "example": "Marine life."
+   },
+   {
+    "word": "seals",
+    "ipa": "/siːlz/",
+    "pos": "noun",
+    "kk": "итбалықтар",
+    "example": "Seals live in cold seas."
+   },
+   {
+    "word": "paws",
+    "ipa": "/pɔːz/",
+    "pos": "noun",
+    "kk": "табан, аяқ",
+    "example": "The cat's paws."
+   },
+   {
+    "word": "dens",
+    "ipa": "/denz/",
+    "pos": "noun",
+    "kk": "апандар",
+    "example": "Bears sleep in dens."
+   },
+   {
+    "word": "patiently",
+    "ipa": "/ˈpeɪʃntli/",
+    "pos": "adverb",
+    "kk": "сабырмен",
+    "example": "Wait patiently."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on zoological sources on polar bears, including Pagano et al. (2012)"
+  }
+ },
+ {
+  "id": "b1-r-247",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Jellyfish: the oldest travellers of the sea",
+  "minutes": 8,
+  "text": [
+   "Jellyfish were swimming in the oceans more than five hundred million years ago, long before the first dinosaurs or even the first fish with bones. They have survived several mass extinctions, and today they can be found in every ocean, from the surface to the deepest trenches.",
+   "For such successful animals, jellyfish have a surprisingly simple body. They have no brain, no heart, no bones and no blood. Their bodies are about ninety-five per cent water. Instead of a brain, they have a net of nerves that lets them sense light, touch and gravity and react to them. Most jellyfish swim by squeezing their bell-shaped body, pushing water out behind them, but they mostly drift with the currents.",
+   "Jellyfish catch their food with long tentacles covered in thousands of tiny stinging cells. When something touches a tentacle, each cell fires a microscopic harpoon in a fraction of a second, injecting venom into the prey. Most jellyfish stings are only painful for humans, but a few species, like some box jellyfish in the waters around Australia and Southeast Asia, are among the most venomous animals in the world.",
+   "One tiny species has an amazing ability. When Turritopsis dohrnii, often called the 'immortal jellyfish', is injured, old or hungry, it can turn its body back into an earlier stage of its life, called a polyp, and grow up all over again. In theory, it could repeat this cycle many times, although in the wild most are eaten or die from disease.",
+   "In some parts of the world, the number of jellyfish has grown dramatically. Scientists think that overfishing, which removes fish that compete with jellyfish for food, and warmer water may help them. Huge groups of jellyfish, called blooms, can damage fishing nets and have even blocked the water pipes of power stations, forcing them to shut down.",
+   "Jellyfish are also an important food for other animals. Sea turtles love to eat them, but sometimes confuse plastic bags floating in the water with jellyfish, which can kill them. In some Asian countries, people eat jellyfish too, usually dried and served in salads."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to treat a jellyfish sting",
+     "Dinosaurs in the ocean",
+     "The simple but successful life of jellyfish",
+     "Fishing in Asia"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "For such successful animals, jellyfish have a surprisingly simple body",
+    "explain_kk": "Медузаның қарапайым, бірақ табысты өмірі."
+   },
+   {
+    "prompt": "Jellyfish existed before the first dinosaurs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "long before the first dinosaurs"
+   },
+   {
+    "prompt": "What do jellyfish have instead of a brain?",
+    "options": [
+     "A heart",
+     "A net of nerves",
+     "Bones",
+     "Blood"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they have a net of nerves",
+    "explain_kk": "Жүйке торы."
+   },
+   {
+    "prompt": "How do jellyfish catch food?",
+    "options": [
+     "With stinging cells on their tentacles",
+     "With their teeth",
+     "By chasing fish",
+     "With nets"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "long tentacles covered in thousands of tiny stinging cells",
+    "explain_kk": "Шағатын жасушалар."
+   },
+   {
+    "prompt": "All jellyfish stings are deadly to humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбі тек ауыртады.",
+    "evidence": "Most jellyfish stings are only painful for humans"
+   },
+   {
+    "prompt": "What can the 'immortal jellyfish' do?",
+    "options": [
+     "Live without water",
+     "Change colour",
+     "Fly",
+     "Turn back into an earlier life stage"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "turn its body back into an earlier stage of its life",
+    "explain_kk": "Ерте сатыға қайту."
+   },
+   {
+    "prompt": "The word 'dramatically' in paragraph 5 is closest in meaning to",
+    "options": [
+     "slowly",
+     "a little",
+     "by a very large amount",
+     "secretly"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "has grown dramatically",
+    "explain_kk": "dramatically – күрт."
+   },
+   {
+    "prompt": "Why might overfishing help jellyfish?",
+    "options": [
+     "It makes water colder",
+     "It removes fish that compete with them for food",
+     "It cleans the sea",
+     "It creates more plastic"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "removes fish that compete with jellyfish for food",
+    "explain_kk": "Бәсекелес балықтар азаяды."
+   },
+   {
+    "prompt": "Why are plastic bags dangerous for sea turtles?",
+    "options": [
+     "Turtles confuse them with jellyfish",
+     "They block the sun",
+     "They make water warm",
+     "They attract sharks"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "confuse plastic bags floating in the water with jellyfish",
+    "explain_kk": "Медуза деп шатастырады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Huge groups of jellyfish are called ___. (1 word)",
+    "accept": [
+     "blooms"
+    ],
+    "focus": "vocab",
+    "evidence": "Huge groups of jellyfish, called blooms",
+    "explain_kk": "blooms – жаппай көбеюі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A jellyfish's body is about ninety-five per cent ___. (1 word)",
+    "accept": [
+     "water"
+    ],
+    "focus": "vocab",
+    "evidence": "about ninety-five per cent water",
+    "explain_kk": "water – су."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "extinctions",
+    "ipa": "/ɪkˈstɪŋkʃnz/",
+    "pos": "noun",
+    "kk": "жойылулар",
+    "example": "Mass extinctions."
+   },
+   {
+    "word": "trenches",
+    "ipa": "/ˈtrentʃɪz/",
+    "pos": "noun",
+    "kk": "терең ойпаттар",
+    "example": "Ocean trenches."
+   },
+   {
+    "word": "gravity",
+    "ipa": "/ˈɡrævəti/",
+    "pos": "noun",
+    "kk": "тартылыс күші",
+    "example": "The force of gravity."
+   },
+   {
+    "word": "drift",
+    "ipa": "/drɪft/",
+    "pos": "verb",
+    "kk": "ағыспен жүзу",
+    "example": "Boats drift at sea."
+   },
+   {
+    "word": "tentacles",
+    "ipa": "/ˈtentəklz/",
+    "pos": "noun",
+    "kk": "қармалауыштар",
+    "example": "An octopus has eight tentacles."
+   },
+   {
+    "word": "harpoon",
+    "ipa": "/hɑːˈpuːn/",
+    "pos": "noun",
+    "kk": "гарпун",
+    "example": "A whaling harpoon."
+   },
+   {
+    "word": "venom",
+    "ipa": "/ˈvenəm/",
+    "pos": "noun",
+    "kk": "у",
+    "example": "Snake venom."
+   },
+   {
+    "word": "immortal",
+    "ipa": "/ɪˈmɔːtl/",
+    "pos": "adjective",
+    "kk": "өлмейтін",
+    "example": "Immortal heroes."
+   },
+   {
+    "word": "compete",
+    "ipa": "/kəmˈpiːt/",
+    "pos": "verb",
+    "kk": "бәсекелесу",
+    "example": "Compete for food."
+   },
+   {
+    "word": "confuse",
+    "ipa": "/kənˈfjuːz/",
+    "pos": "verb",
+    "kk": "шатастыру",
+    "example": "Don't confuse the twins."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on marine biology sources on jellyfish"
+  }
+ },
+ {
+  "id": "b1-r-248",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why does hair turn grey?",
+  "minutes": 8,
+  "text": [
+   "Sooner or later, most people find their first grey hair. For some it happens in their twenties, for others not until their fifties. But what actually happens when hair loses its colour?",
+   "Hair gets its colour from a pigment called melanin, the same substance that gives colour to our skin and eyes. Each hair grows from a tiny pocket in the skin called a follicle. Inside the follicle, special cells called melanocytes produce melanin and add it to the growing hair. Different amounts and types of melanin create black, brown, blonde or red hair.",
+   "As we get older, the follicles gradually lose the stem cells that create new melanocytes. With fewer melanocytes, less melanin goes into each new hair, and it grows without colour. Such a hair is actually white or transparent, not grey. Hair looks 'grey' when white hairs are mixed with coloured ones. A study published in 2023 suggested that the stem cells can become 'stuck' in the wrong part of the follicle as we age, so they can no longer mature and do their job.",
+   "Genes play a big role in when greying begins. On average, people of European background start going grey in their mid-thirties, people of Asian background in their late thirties, and people of African background in their mid-forties, although there are large differences between individuals. In 2016, scientists identified a gene linked to early greying, the first one found in humans.",
+   "What about stress? Many people believe that stress makes hair turn grey, and there may be some truth in this. In 2020, a study at Harvard University found that stress in mice damaged the stem cells that produce pigment, causing their fur to turn white. A later study of human hair found that in a few people, grey hairs regained some colour during calmer periods of their lives.",
+   "However, a famous story is almost certainly a myth: hair cannot turn white overnight. The part of the hair that we see is already dead, so it cannot change colour. New colourless hairs need weeks or months to grow. Stories of people whose hair 'turned white' after a terrible shock may be explained by sudden hair loss, in which coloured hairs fall out and the grey ones remain.",
+   "So far, there is no proven way to stop greying, apart from hair dye. Perhaps the best approach is the one many people now choose: simply to accept it."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to dye hair",
+     "Hair fashion",
+     "How to reduce stress",
+     "Why and how hair turns grey"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "what actually happens when hair loses its colour",
+    "explain_kk": "Шаш неге ағарады."
+   },
+   {
+    "prompt": "What gives hair its colour?",
+    "options": [
+     "Water",
+     "Blood",
+     "A pigment called melanin",
+     "Vitamins"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a pigment called melanin",
+    "explain_kk": "Меланин."
+   },
+   {
+    "prompt": "What is a follicle?",
+    "options": [
+     "A type of shampoo",
+     "A tiny pocket in the skin where hair grows",
+     "A gene",
+     "A kind of pigment"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a tiny pocket in the skin called a follicle",
+    "explain_kk": "Шаш өсетін қалта."
+   },
+   {
+    "prompt": "A hair without colour is actually white or transparent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Such a hair is actually white or transparent, not grey"
+   },
+   {
+    "prompt": "Why does hair look 'grey'?",
+    "options": [
+     "White hairs are mixed with coloured ones",
+     "Grey pigment is produced",
+     "Hair gets dirty",
+     "Hair becomes thinner"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "when white hairs are mixed with coloured ones",
+    "explain_kk": "Ақ және боялған шаштар араласады."
+   },
+   {
+    "prompt": "The word 'mature' in paragraph 3 is closest in meaning to",
+    "options": [
+     "disappear",
+     "move",
+     "multiply",
+     "fully develop"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "they can no longer mature",
+    "explain_kk": "mature – жетілу."
+   },
+   {
+    "prompt": "On average, people of African background start going grey earliest.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең кеш.",
+    "evidence": "people of African background in their mid-forties"
+   },
+   {
+    "prompt": "What did the 2020 Harvard study find?",
+    "options": [
+     "Stress has no effect on hair",
+     "Grey hair causes stress",
+     "Stress damaged pigment stem cells in mice",
+     "Mice cannot go grey"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "stress in mice damaged the stem cells that produce pigment",
+    "explain_kk": "Стресс тышқандарда пигмент жасушаларын зақымдады."
+   },
+   {
+    "prompt": "Hair can turn white overnight.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір түнде ағармайды.",
+    "evidence": "hair cannot turn white overnight"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Sudden hair ___ may explain stories of hair 'turning white'. (1 word)",
+    "accept": [
+     "loss"
+    ],
+    "focus": "vocab",
+    "evidence": "sudden hair loss",
+    "explain_kk": "loss – түсу, жоғалу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Apart from hair ___, there is no proven way to stop greying. (1 word)",
+    "accept": [
+     "dye"
+    ],
+    "focus": "vocab",
+    "evidence": "apart from hair dye",
+    "explain_kk": "dye – бояу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pigment",
+    "ipa": "/ˈpɪɡmənt/",
+    "pos": "noun",
+    "kk": "пигмент, бояу зат",
+    "example": "Skin pigment."
+   },
+   {
+    "word": "follicle",
+    "ipa": "/ˈfɒlɪkl/",
+    "pos": "noun",
+    "kk": "түбір қалта (фолликула)",
+    "example": "A hair follicle."
+   },
+   {
+    "word": "gradually",
+    "ipa": "/ˈɡrædʒuəli/",
+    "pos": "adverb",
+    "kk": "біртіндеп",
+    "example": "Gradually improve."
+   },
+   {
+    "word": "stem cells",
+    "ipa": "/ˈstem selz/",
+    "pos": "noun",
+    "kk": "бағаналы жасушалар",
+    "example": "Stem cells can become other cells."
+   },
+   {
+    "word": "mature",
+    "ipa": "/məˈtʃʊə/",
+    "pos": "verb",
+    "kk": "жетілу",
+    "example": "Fruit matures in summer."
+   },
+   {
+    "word": "identified",
+    "ipa": "/aɪˈdentɪfaɪd/",
+    "pos": "verb",
+    "kk": "анықтады",
+    "example": "They identified the problem."
+   },
+   {
+    "word": "regained",
+    "ipa": "/rɪˈɡeɪnd/",
+    "pos": "verb",
+    "kk": "қайта алды",
+    "example": "She regained her strength."
+   },
+   {
+    "word": "overnight",
+    "ipa": "/ˌəʊvəˈnaɪt/",
+    "pos": "adverb",
+    "kk": "бір түнде",
+    "example": "Things don't change overnight."
+   },
+   {
+    "word": "shock",
+    "ipa": "/ʃɒk/",
+    "pos": "noun",
+    "kk": "күйзеліс, соққы",
+    "example": "It was a terrible shock."
+   },
+   {
+    "word": "dye",
+    "ipa": "/daɪ/",
+    "pos": "noun",
+    "kk": "бояу",
+    "example": "Hair dye."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on dermatology research, including Zhang et al. (2020) and Sun et al. (2023)"
+  }
+ },
+ {
+  "id": "b1-r-249",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "The tomato: from 'poison apple' to pizza",
+  "minutes": 8,
+  "text": [
+   "Can you imagine Italian food without tomatoes, or a summer salad without them? Yet for most of history, people in Europe and Asia had never seen a tomato. This popular food has had a long and surprising journey.",
+   "The wild ancestors of the tomato grow in western South America, in the Andes mountains of countries like Peru and Ecuador. Their fruits are tiny, about the size of peas. People in Mexico later domesticated the plant and grew bigger fruits. The Aztecs called it 'tomatl', which gave us the word 'tomato'.",
+   "In the sixteenth century, Spanish explorers brought tomatoes to Europe. The first ones to arrive in Italy were probably yellow, which may explain their Italian name, 'pomodoro', meaning 'golden apple'. However, many Europeans were suspicious of the new plant. Tomatoes belong to the same plant family as deadly nightshade, a very poisonous plant, and their leaves and stems do contain toxic substances. For many years, especially in Britain and northern Europe, tomatoes were grown mainly as decorative plants, and some people called them 'poison apples'.",
+   "Slowly, attitudes changed. Cooks in southern Italy and Spain began to use tomatoes in sauces, and by the nineteenth century they had become an important part of Mediterranean cooking. According to a popular story, a pizza maker in Naples created a pizza with tomato, mozzarella cheese and basil in 1889 to honour Queen Margherita, because its colours matched the Italian flag. Historians are not sure the story is completely true, but the pizza still carries her name.",
+   "Is a tomato a fruit or a vegetable? For scientists, it is a fruit, because it grows from a flower and contains seeds. But in 1893, the Supreme Court of the United States decided that tomatoes should be treated as vegetables for tax purposes, because people usually eat them as part of a main meal rather than as a dessert.",
+   "Tomatoes get their red colour from a substance called lycopene, which some studies link to health benefits. Today, more tomatoes are grown in China than in any other country, and they are among the most widely grown vegetables, or fruits, on the planet."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to make pizza",
+     "The history and surprising facts of the tomato",
+     "Italian geography",
+     "Healthy diets"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "This popular food has had a long and surprising journey",
+    "explain_kk": "Қызанақтың тарихы."
+   },
+   {
+    "prompt": "Wild tomatoes come from the Andes mountains.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "in the Andes mountains of countries like Peru and Ecuador"
+   },
+   {
+    "prompt": "How big are wild tomato fruits?",
+    "options": [
+     "About the size of peas",
+     "As big as apples",
+     "As big as melons",
+     "Like potatoes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "about the size of peas",
+    "explain_kk": "Бұршақтай."
+   },
+   {
+    "prompt": "Where does the word 'tomato' come from?",
+    "options": [
+     "Italian",
+     "Spanish",
+     "Latin",
+     "The Aztec word 'tomatl'"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The Aztecs called it 'tomatl'",
+    "explain_kk": "Ацтек сөзі."
+   },
+   {
+    "prompt": "Why may the Italian name mean 'golden apple'?",
+    "options": [
+     "Tomatoes were very expensive",
+     "They grew on apple trees",
+     "The first tomatoes in Italy were probably yellow",
+     "Kings ate them"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The first ones to arrive in Italy were probably yellow",
+    "explain_kk": "Алғашқылары сары болған."
+   },
+   {
+    "prompt": "Why were many Europeans suspicious of tomatoes?",
+    "options": [
+     "They tasted bad",
+     "They are related to a very poisonous plant",
+     "They were too expensive",
+     "They grew too slowly"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "belong to the same plant family as deadly nightshade",
+    "explain_kk": "Улы өсімдікпен туыс."
+   },
+   {
+    "prompt": "The word 'decorative' in paragraph 3 is closest in meaning to",
+    "options": [
+     "used to look attractive",
+     "used as food",
+     "dangerous",
+     "wild"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "grown mainly as decorative plants",
+    "explain_kk": "decorative – сәндік."
+   },
+   {
+    "prompt": "Historians are certain that the Queen Margherita story is true.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сенімді емес.",
+    "evidence": "Historians are not sure the story is completely true"
+   },
+   {
+    "prompt": "Why did the US Supreme Court call tomatoes vegetables?",
+    "options": [
+     "They contain no seeds",
+     "They grow underground",
+     "Scientists said so",
+     "People usually eat them in main meals, not desserts"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "people usually eat them as part of a main meal rather than as a dessert",
+    "explain_kk": "Негізгі тағамда жейді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Tomatoes get their red colour from a substance called ___. (1 word)",
+    "accept": [
+     "lycopene"
+    ],
+    "focus": "vocab",
+    "evidence": "a substance called lycopene",
+    "explain_kk": "lycopene – ликопин."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Today, more tomatoes are grown in ___ than in any other country. (1 word)",
+    "accept": [
+     "China"
+    ],
+    "focus": "vocab",
+    "evidence": "more tomatoes are grown in China",
+    "explain_kk": "China – Қытай."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ancestors",
+    "ipa": "/ˈænsestəz/",
+    "pos": "noun",
+    "kk": "арғы тектер",
+    "example": "Wild ancestors."
+   },
+   {
+    "word": "domesticated",
+    "ipa": "/dəˈmestɪkeɪtɪd/",
+    "pos": "verb",
+    "kk": "қолға үйретті",
+    "example": "Humans domesticated wheat."
+   },
+   {
+    "word": "explorers",
+    "ipa": "/ɪkˈsplɔːrəz/",
+    "pos": "noun",
+    "kk": "зерттеушілер, саяхатшылар",
+    "example": "Famous explorers."
+   },
+   {
+    "word": "suspicious",
+    "ipa": "/səˈspɪʃəs/",
+    "pos": "adjective",
+    "kk": "күдікті",
+    "example": "Suspicious of strangers."
+   },
+   {
+    "word": "poisonous",
+    "ipa": "/ˈpɔɪzənəs/",
+    "pos": "adjective",
+    "kk": "улы",
+    "example": "Poisonous mushrooms."
+   },
+   {
+    "word": "decorative",
+    "ipa": "/ˈdekərətɪv/",
+    "pos": "adjective",
+    "kk": "сәндік",
+    "example": "Decorative plates."
+   },
+   {
+    "word": "attitudes",
+    "ipa": "/ˈætɪtjuːdz/",
+    "pos": "noun",
+    "kk": "көзқарастар",
+    "example": "Changing attitudes."
+   },
+   {
+    "word": "sauces",
+    "ipa": "/ˈsɔːsɪz/",
+    "pos": "noun",
+    "kk": "тұздықтар",
+    "example": "Tomato sauces."
+   },
+   {
+    "word": "honour",
+    "ipa": "/ˈɒnə/",
+    "pos": "verb",
+    "kk": "құрмет көрсету",
+    "example": "Honour a hero."
+   },
+   {
+    "word": "purposes",
+    "ipa": "/ˈpɜːpəsɪz/",
+    "pos": "noun",
+    "kk": "мақсаттар",
+    "example": "For tax purposes."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on food history sources on the tomato"
+  }
+ },
+ {
+  "id": "b1-r-250",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why do people have different eye colours?",
+  "minutes": 8,
+  "text": [
+   "Look into a crowd of people and you will see eyes of many colours: dark brown, light brown, green, grey and blue. The coloured part of the eye is called the iris, and its colour depends mainly on one substance: melanin, the same brown pigment found in skin and hair.",
+   "Brown is by far the most common eye colour in the world. Most people in Africa, Asia and South America have brown eyes, and experts estimate that around seventy to eighty per cent of all people do. Brown eyes have a lot of melanin in the front layer of the iris.",
+   "Blue eyes are different. Surprisingly, they contain no blue pigment at all. They have very little melanin in the front of the iris. When light enters, the tiny fibres in the iris scatter blue light more than other colours, in a similar way to how the sky looks blue. So blue eyes are, in a sense, a kind of optical effect. Green eyes, which are quite rare, come from a small amount of melanin combined with this scattering.",
+   "Where did blue eyes come from? In 2008, scientists in Copenhagen, Denmark, studied the DNA of people with blue eyes from several countries. They concluded that all of them shared the same small genetic change, which probably appeared in one person between about six thousand and ten thousand years ago. If this is correct, all blue-eyed people may be distant relatives of that one ancestor.",
+   "Many babies of European background are born with blue or grey eyes that later turn green or brown. This happens because melanin in the iris develops during the first months or years of life. A baby's final eye colour is often not clear until around the age of one or later.",
+   "At school, many people learn a simple rule: two blue-eyed parents cannot have a brown-eyed child. In reality, eye colour is controlled by many different genes, not just one, so the rule does not always work, although it is a good general guide.",
+   "A few people have eyes of two different colours, or two colours in one eye. This is called heterochromia. It is usually harmless and can be present from birth, but if it appears suddenly in an adult, it is a good idea to see a doctor."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to protect your eyes",
+     "Famous people with blue eyes",
+     "Why eye colours differ and where they come from",
+     "How glasses work"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "its colour depends mainly on one substance",
+    "explain_kk": "Көз түсінің себебі."
+   },
+   {
+    "prompt": "What is the coloured part of the eye called?",
+    "options": [
+     "The pupil",
+     "The iris",
+     "The lens",
+     "The retina"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The coloured part of the eye is called the iris",
+    "explain_kk": "Нұрлы қабық (iris)."
+   },
+   {
+    "prompt": "Brown is the most common eye colour in the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Brown is by far the most common eye colour in the world"
+   },
+   {
+    "prompt": "Blue eyes contain a lot of blue pigment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көк пигмент жоқ.",
+    "evidence": "they contain no blue pigment at all"
+   },
+   {
+    "prompt": "Why do blue eyes look blue?",
+    "options": [
+     "Fibres in the iris scatter blue light",
+     "They contain blue pigment",
+     "They reflect the sky",
+     "They have lots of melanin"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the tiny fibres in the iris scatter blue light more than other colours",
+    "explain_kk": "Көк жарықты шашыратады."
+   },
+   {
+    "prompt": "What did the 2008 Copenhagen study conclude?",
+    "options": [
+     "Blue eyes appeared millions of years ago",
+     "Blue eyes are caused by diet",
+     "Only Danish people have blue eyes",
+     "All blue-eyed people share the same small genetic change"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "all of them shared the same small genetic change",
+    "explain_kk": "Бірдей генетикалық өзгеріс."
+   },
+   {
+    "prompt": "The word 'distant' in paragraph 4 is closest in meaning to",
+    "options": [
+     "angry",
+     "young",
+     "far away, not close",
+     "famous"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "distant relatives",
+    "explain_kk": "distant – алыс."
+   },
+   {
+    "prompt": "Why can a baby's eye colour change?",
+    "options": [
+     "Babies' eyes are damaged",
+     "Melanin develops in the first months or years",
+     "Light changes the colour",
+     "Parents' genes change"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "melanin in the iris develops during the first months or years of life",
+    "explain_kk": "Меланин дамиды."
+   },
+   {
+    "prompt": "Eye colour is controlled by only one gene.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көп ген.",
+    "evidence": "eye colour is controlled by many different genes, not just one"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Having eyes of two different colours is called ___. (1 word)",
+    "accept": [
+     "heterochromia"
+    ],
+    "focus": "vocab",
+    "evidence": "This is called heterochromia",
+    "explain_kk": "heterochromia – гетерохромия."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "If heterochromia appears suddenly in an adult, it is a good idea to see a ___. (1 word)",
+    "accept": [
+     "doctor"
+    ],
+    "focus": "vocab",
+    "evidence": "see a doctor",
+    "explain_kk": "doctor – дәрігер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "crowd",
+    "ipa": "/kraʊd/",
+    "pos": "noun",
+    "kk": "тобыр",
+    "example": "A large crowd."
+   },
+   {
+    "word": "iris",
+    "ipa": "/ˈaɪrɪs/",
+    "pos": "noun",
+    "kk": "көздің нұрлы қабығы",
+    "example": "The iris of the eye."
+   },
+   {
+    "word": "estimate",
+    "ipa": "/ˈestɪmeɪt/",
+    "pos": "verb",
+    "kk": "бағалау, шамалау",
+    "example": "Experts estimate the cost."
+   },
+   {
+    "word": "layer",
+    "ipa": "/ˈleɪə/",
+    "pos": "noun",
+    "kk": "қабат",
+    "example": "A layer of dust."
+   },
+   {
+    "word": "fibres",
+    "ipa": "/ˈfaɪbəz/",
+    "pos": "noun",
+    "kk": "талшықтар",
+    "example": "Muscle fibres."
+   },
+   {
+    "word": "optical",
+    "ipa": "/ˈɒptɪkl/",
+    "pos": "adjective",
+    "kk": "оптикалық",
+    "example": "An optical illusion."
+   },
+   {
+    "word": "concluded",
+    "ipa": "/kənˈkluːdɪd/",
+    "pos": "verb",
+    "kk": "қорытынды жасады",
+    "example": "They concluded the test."
+   },
+   {
+    "word": "distant",
+    "ipa": "/ˈdɪstənt/",
+    "pos": "adjective",
+    "kk": "алыс",
+    "example": "Distant relatives."
+   },
+   {
+    "word": "relatives",
+    "ipa": "/ˈrelətɪvz/",
+    "pos": "noun",
+    "kk": "туыстар",
+    "example": "Visit relatives."
+   },
+   {
+    "word": "harmless",
+    "ipa": "/ˈhɑːmləs/",
+    "pos": "adjective",
+    "kk": "зиянсыз",
+    "example": "A harmless joke."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on genetics research, including Eiberg et al. (2008)"
+  }
+ }
+]

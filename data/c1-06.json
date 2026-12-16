@@ -1,0 +1,1339 @@
+[
+ {
+  "id": "c1-r-126",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Time is not the same for everyone",
+  "minutes": 13,
+  "text": [
+   "Few ideas in physics seem as counter-intuitive as the claim that time itself can run at different rates. Common sense tells us that a second is a second, whether we are sitting at home or flying across the world. Yet more than a century of experiments has confirmed what Albert Einstein predicted: time is not absolute. How fast it passes depends on how fast you are moving and how strong the gravity around you is.",
+   "Einstein's special theory of relativity, published in 1905, starts from two principles: the laws of physics are the same for all observers moving at constant speed, and the speed of light in a vacuum is the same for all of them, regardless of their own motion. If both principles are true, something else must give way, and that something is time. A clock moving relative to an observer is measured by that observer to tick more slowly than an identical clock at rest. The effect, known as time dilation, is negligible at everyday speeds but becomes dramatic as one approaches the speed of light.",
+   "Nature provides an elegant demonstration. When cosmic rays strike the upper atmosphere, they produce particles called muons, which decay, on average, in about two millionths of a second. Even travelling at close to the speed of light, they should cover only a few hundred metres before disappearing, far too little to reach the ground. Yet detectors at sea level register large numbers of them. The explanation is time dilation: from our point of view, the muons' internal clocks run slowly, so they survive long enough to complete the journey.",
+   "Einstein's general theory of relativity, completed in 1915, added a second effect: clocks in stronger gravitational fields run more slowly than those in weaker ones. In 1971 the physicists Joseph Hafele and Richard Keating flew highly accurate atomic clocks around the world on commercial aircraft and compared them with clocks left on the ground. The differences, measured in billionths of a second, matched the predictions of both theories combined.",
+   "These effects are not merely curiosities. The satellites of the Global Positioning System orbit at high speed, which slows their clocks, but they are also further from the Earth's gravity, which speeds them up. The second effect is larger, so overall their clocks gain roughly 38 microseconds a day relative to clocks on the ground. That sounds tiny, but because GPS calculates positions from the travel time of radio signals moving at the speed of light, an uncorrected error of this size would cause positions to drift by around ten kilometres a day. Engineers build the relativistic corrections into the system.",
+   "The most famous thought experiment, the 'twin paradox', imagines one twin travelling to a distant star at near-light speed and returning to find the other twin much older. It is not truly a paradox, because the travelling twin changes direction and therefore does not remain in a single steady state of motion. But it captures the strangeness of a universe in which time is woven together with space, and in which every observer carries a clock of their own."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main claim of the first paragraph?",
+    "options": [
+     "Time always passes at the same rate",
+     "The rate of time depends on motion and gravity",
+     "Einstein's ideas are unproven",
+     "Common sense is always reliable"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "How fast it passes depends on how fast you are moving and how strong the gravity around you is",
+    "explain_kk": "Уақыт қозғалыс пен гравитацияға тәуелді."
+   },
+   {
+    "prompt": "According to special relativity, the speed of light depends on the observer's motion.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бақылаушыға тәуелсіз.",
+    "evidence": "the speed of light in a vacuum is the same for all of them, regardless of their own motion"
+   },
+   {
+    "prompt": "What does 'something else must give way' suggest?",
+    "options": [
+     "Our usual idea of time must change",
+     "Light must slow down",
+     "The laws of physics break",
+     "Observers must stop moving"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "and that something is time",
+    "explain_kk": "Уақыт туралы түсінік өзгеруі керек."
+   },
+   {
+    "prompt": "Time dilation is noticeable at everyday speeds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күнделікті жылдамдықта елеусіз.",
+    "evidence": "negligible at everyday speeds"
+   },
+   {
+    "prompt": "Why is the arrival of muons at sea level surprising?",
+    "options": [
+     "They are too heavy",
+     "They are invisible",
+     "They travel slowly",
+     "They decay so quickly that they should not reach the ground"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "far too little to reach the ground",
+    "explain_kk": "Тез ыдырайды, жерге жетпеуі керек."
+   },
+   {
+    "prompt": "How does time dilation explain the muons?",
+    "options": [
+     "They speed up in the atmosphere",
+     "They are created near the ground",
+     "Their clocks run slowly from our point of view",
+     "Gravity pulls them faster"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the muons' internal clocks run slowly",
+    "explain_kk": "Ішкі сағаттары баяу жүреді."
+   },
+   {
+    "prompt": "General relativity states that clocks run more slowly in stronger gravity.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Күшті гравитацияда баяу.",
+    "evidence": "clocks in stronger gravitational fields run more slowly"
+   },
+   {
+    "prompt": "Hafele and Keating used military jets.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Коммерциялық ұшақтар.",
+    "evidence": "on commercial aircraft"
+   },
+   {
+    "prompt": "Why do GPS satellite clocks gain time overall?",
+    "options": [
+     "Their speed effect is larger",
+     "The weaker gravity effect is larger than the speed effect",
+     "They are badly made",
+     "They are switched off at night"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "The second effect is larger",
+    "explain_kk": "Әлсіз гравитация әсері басым."
+   },
+   {
+    "prompt": "What would happen without relativistic corrections?",
+    "options": [
+     "Positions would drift by around ten kilometres a day",
+     "GPS would work perfectly",
+     "Satellites would fall",
+     "Signals would stop"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "cause positions to drift by around ten kilometres a day",
+    "explain_kk": "Күніне ~10 км қате."
+   },
+   {
+    "prompt": "The writer considers the twin paradox a genuine logical contradiction.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шынайы парадокс емес.",
+    "evidence": "It is not truly a paradox"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Muons ___, or break down, in about two millionths of a second. (1 word)",
+    "accept": [
+     "decay"
+    ],
+    "focus": "vocab",
+    "evidence": "which decay, on average",
+    "explain_kk": "decay – ыдырау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In relativity, time is ___ together with space. (1 word)",
+    "accept": [
+     "woven"
+    ],
+    "focus": "vocab",
+    "evidence": "time is woven together with space",
+    "explain_kk": "woven – тоқылған, біте қайнасқан."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "counter-intuitive",
+    "ipa": "/ˌkaʊntər ɪnˈtjuːɪtɪv/",
+    "pos": "adjective",
+    "kk": "түйсікке қайшы",
+    "example": "The result seems counter-intuitive."
+   },
+   {
+    "word": "absolute",
+    "ipa": "/ˈæbsəluːt/",
+    "pos": "adjective",
+    "kk": "абсолютті",
+    "example": "There is no absolute truth here."
+   },
+   {
+    "word": "vacuum",
+    "ipa": "/ˈvækjuːm/",
+    "pos": "noun",
+    "kk": "вакуум",
+    "example": "Sound cannot travel in a vacuum."
+   },
+   {
+    "word": "regardless",
+    "ipa": "/rɪˈɡɑːdləs/",
+    "pos": "adverb",
+    "kk": "қарамастан",
+    "example": "She went regardless of the rain."
+   },
+   {
+    "word": "dilation",
+    "ipa": "/daɪˈleɪʃn/",
+    "pos": "noun",
+    "kk": "созылу, кеңею",
+    "example": "Time dilation was tested with clocks."
+   },
+   {
+    "word": "elegant",
+    "ipa": "/ˈelɪɡənt/",
+    "pos": "adjective",
+    "kk": "әсем, ұтымды",
+    "example": "It is an elegant solution."
+   },
+   {
+    "word": "decay",
+    "ipa": "/dɪˈkeɪ/",
+    "pos": "verb",
+    "kk": "ыдырау",
+    "example": "Radioactive atoms decay over time."
+   },
+   {
+    "word": "detectors",
+    "ipa": "/dɪˈtektəz/",
+    "pos": "noun",
+    "kk": "детекторлар",
+    "example": "Smoke detectors save lives."
+   },
+   {
+    "word": "gravitational",
+    "ipa": "/ˌɡrævɪˈteɪʃənl/",
+    "pos": "adjective",
+    "kk": "гравитациялық",
+    "example": "The Moon's gravitational pull causes tides."
+   },
+   {
+    "word": "curiosities",
+    "ipa": "/ˌkjʊəriˈɒsətiz/",
+    "pos": "noun",
+    "kk": "қызық нәрселер",
+    "example": "The museum is full of curiosities."
+   },
+   {
+    "word": "drift",
+    "ipa": "/drɪft/",
+    "pos": "verb",
+    "kk": "ауытқу, жылжу",
+    "example": "The boat began to drift."
+   },
+   {
+    "word": "woven",
+    "ipa": "/ˈwəʊvn/",
+    "pos": "verb",
+    "kk": "тоқылған",
+    "example": "The basket is woven from grass."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-127",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Who looks after what belongs to everyone?",
+  "minutes": 13,
+  "text": [
+   "In 1968, the ecologist Garrett Hardin published an essay that would become one of the most cited in the social sciences. He asked his readers to imagine a pasture open to all herders. Each herder gains the full benefit of adding one more animal, while the cost of overgrazing is shared among everyone. Acting rationally, each adds more animals, and the pasture is eventually destroyed. Hardin called this 'the tragedy of the commons', and concluded that shared resources must be either privatised or controlled by the state.",
+   "The argument was elegant and influential. It seemed to explain the collapse of fisheries, the pollution of rivers and the overuse of groundwater. It also shaped policy: in many developing countries, governments and international agencies converted communal lands into private or state property, sometimes displacing communities that had used them for generations.",
+   "The political scientist Elinor Ostrom spent decades challenging Hardin's conclusion, not by rejecting his logic, but by looking closely at what real communities actually do. She and her colleagues studied cases around the world: Swiss villages that had managed high mountain pastures collectively for centuries, Japanese villages sharing forests, irrigation systems in Spain and the Philippines, and fishing communities in many countries. Many of these commons had not collapsed. On the contrary, some had been sustained for hundreds of years.",
+   "From these cases, Ostrom identified a set of conditions that successful commons tended to share. The boundaries of the resource and of the group entitled to use it were clearly defined. Rules were adapted to local conditions and were made, at least partly, by the users themselves. Use was monitored, often by the users or by people accountable to them, and violations met with graduated sanctions, mild at first and stricter if repeated. Cheap and accessible ways of resolving conflicts existed, and higher authorities recognised the community's right to organise itself.",
+   "Hardin's original scenario, Ostrom noted, assumed that herders could not communicate or make agreements. In reality, people who depend on a shared resource often talk, build trust and develop norms. Where these institutions are destroyed, for example by sudden privatisation, rapid population change or outside interference, tragedy becomes much more likely. For this work Ostrom became, in 2009, the first woman to receive the Nobel Memorial Prize in Economic Sciences.",
+   "Her insights have practical relevance for countries such as Kazakhstan, where vast areas of pasture are used by many livestock owners and degradation is a concern. They also raise questions about global commons such as the atmosphere and the oceans, where the number of users is enormous and trust is harder to build. Ostrom herself warned against 'panaceas', single solutions applied everywhere. Neither the market nor the state, she argued, is automatically the answer; what matters is designing institutions that fit the people and the place."
+  ],
+  "questions": [
+   {
+    "prompt": "In Hardin's example, why does each herder add more animals?",
+    "options": [
+     "They want to destroy the pasture",
+     "The state forces them",
+     "Animals are cheap",
+     "They gain fully while the costs are shared"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Each herder gains the full benefit of adding one more animal, while the cost of overgrazing is shared",
+    "explain_kk": "Пайда – өзіне, шығын – ортақ."
+   },
+   {
+    "prompt": "Hardin recommended leaving shared resources to communities.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жекешелендіру не мемлекет бақылауы.",
+    "evidence": "must be either privatised or controlled by the state"
+   },
+   {
+    "prompt": "What was one consequence of Hardin's influence on policy?",
+    "options": [
+     "Communities received more land",
+     "Fisheries recovered",
+     "Communal lands were converted into private or state property",
+     "Rivers were cleaned"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "converted communal lands into private or state property",
+    "explain_kk": "Ортақ жер жекеге/мемлекетке өтті."
+   },
+   {
+    "prompt": "How did Ostrom challenge Hardin?",
+    "options": [
+     "By rejecting his mathematics",
+     "By studying how real communities manage resources",
+     "By running computer simulations",
+     "By supporting privatisation"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "by looking closely at what real communities actually do",
+    "explain_kk": "Нақты қауымдарды зерттеп."
+   },
+   {
+    "prompt": "All the commons Ostrom studied had collapsed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбі сақталған.",
+    "evidence": "Many of these commons had not collapsed"
+   },
+   {
+    "prompt": "What are 'graduated sanctions'?",
+    "options": [
+     "Punishments that become stricter if violations are repeated",
+     "Rewards for good behaviour",
+     "Fines paid to the state",
+     "University degrees"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "mild at first and stricter if repeated",
+    "explain_kk": "Бірте-бірте қатаңдайтын жаза."
+   },
+   {
+    "prompt": "Which condition is NOT listed by Ostrom?",
+    "options": [
+     "Clear boundaries",
+     "Users helping to make rules",
+     "Monitoring of use",
+     "Unlimited access for outsiders"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The boundaries of the resource and of the group entitled to use it were clearly defined",
+    "explain_kk": "Бөгделерге шексіз қол жеткізу – жоқ."
+   },
+   {
+    "prompt": "What assumption in Hardin's scenario did Ostrom question?",
+    "options": [
+     "That pastures exist",
+     "That animals eat grass",
+     "That herders could not communicate or agree",
+     "That the state is fair"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "assumed that herders could not communicate or make agreements",
+    "explain_kk": "Сөйлесіп келісе алмайды деген болжам."
+   },
+   {
+    "prompt": "Ostrom was the first woman to win the Nobel economics prize.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Алғашқы әйел.",
+    "evidence": "the first woman to receive the Nobel Memorial Prize in Economic Sciences"
+   },
+   {
+    "prompt": "Why are global commons like the atmosphere harder to manage?",
+    "options": [
+     "They are smaller",
+     "There are enormous numbers of users and trust is harder to build",
+     "Nobody uses them",
+     "They belong to one country"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the number of users is enormous and trust is harder to build",
+    "explain_kk": "Пайдаланушы көп, сенім қиын."
+   },
+   {
+    "prompt": "Ostrom believed the market is always the best solution.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нарық та, мемлекет те автоматты шешім емес.",
+    "evidence": "Neither the market nor the state, she argued, is automatically the answer"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ostrom warned against ___, single solutions applied everywhere. (1 word)",
+    "accept": [
+     "panaceas"
+    ],
+    "focus": "vocab",
+    "evidence": "warned against 'panaceas'",
+    "explain_kk": "panacea – барлық дертке ем."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Pasture ___ is a concern in Kazakhstan. (1 word)",
+    "accept": [
+     "degradation"
+    ],
+    "focus": "vocab",
+    "evidence": "degradation is a concern",
+    "explain_kk": "degradation – тозу, нашарлау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pasture",
+    "ipa": "/ˈpɑːstʃə/",
+    "pos": "noun",
+    "kk": "жайылым",
+    "example": "Cows graze in the pasture."
+   },
+   {
+    "word": "herders",
+    "ipa": "/ˈhɜːdəz/",
+    "pos": "noun",
+    "kk": "малшылар",
+    "example": "Herders moved their sheep."
+   },
+   {
+    "word": "privatised",
+    "ipa": "/ˈpraɪvətaɪzd/",
+    "pos": "verb",
+    "kk": "жекешелендірілді",
+    "example": "The railway was privatised."
+   },
+   {
+    "word": "communal",
+    "ipa": "/kəˈmjuːnl/",
+    "pos": "adjective",
+    "kk": "ортақ, қауымдық",
+    "example": "They share a communal kitchen."
+   },
+   {
+    "word": "displacing",
+    "ipa": "/dɪsˈpleɪsɪŋ/",
+    "pos": "verb",
+    "kk": "ығыстыру",
+    "example": "The dam is displacing villages."
+   },
+   {
+    "word": "collectively",
+    "ipa": "/kəˈlektɪvli/",
+    "pos": "adverb",
+    "kk": "ұжымдық түрде",
+    "example": "They decided collectively."
+   },
+   {
+    "word": "entitled",
+    "ipa": "/ɪnˈtaɪtld/",
+    "pos": "adjective",
+    "kk": "құқылы",
+    "example": "You are entitled to a refund."
+   },
+   {
+    "word": "accountable",
+    "ipa": "/əˈkaʊntəbl/",
+    "pos": "adjective",
+    "kk": "есеп беретін",
+    "example": "Leaders must be accountable."
+   },
+   {
+    "word": "sanctions",
+    "ipa": "/ˈsæŋkʃnz/",
+    "pos": "noun",
+    "kk": "санкциялар, жазалар",
+    "example": "The rules include sanctions."
+   },
+   {
+    "word": "norms",
+    "ipa": "/nɔːmz/",
+    "pos": "noun",
+    "kk": "нормалар",
+    "example": "Social norms guide behaviour."
+   },
+   {
+    "word": "degradation",
+    "ipa": "/ˌdeɡrəˈdeɪʃn/",
+    "pos": "noun",
+    "kk": "тозу",
+    "example": "Soil degradation is a problem."
+   },
+   {
+    "word": "panaceas",
+    "ipa": "/ˌpænəˈsiːəz/",
+    "pos": "noun",
+    "kk": "барлық дертке ем",
+    "example": "There are no panaceas in education."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-128",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The persistent myth of learning styles",
+  "minutes": 13,
+  "text": [
+   "Ask a group of teachers whether students learn better when lessons match their preferred 'learning style' and a large majority will probably say yes. Surveys in many countries have found that around nine out of ten educators agree with the claim. The idea is intuitively appealing: some pupils are said to be 'visual learners', others 'auditory' or 'kinaesthetic', and teaching should be adapted accordingly. There is just one problem. Decades of research have failed to find convincing evidence that it works.",
+   "It is important to be precise about what the theory claims. Few would deny that people have preferences: some enjoy diagrams, others prefer to listen. Nor is anyone disputing that some content is better suited to particular formats; geography is easier with maps, and pronunciation must be heard. The learning styles hypothesis makes a stronger claim, sometimes called the 'meshing hypothesis': that a given student will learn more if instruction matches his or her individual style than if it does not.",
+   "In 2008, a team of cognitive psychologists led by Harold Pashler reviewed the literature for the journal Psychological Science in the Public Interest. They specified what kind of evidence would be needed: students classified by style, randomly assigned to different teaching methods, and then tested in the same way. The meshing hypothesis predicts a crossover result, with visual learners doing better with visual teaching and auditory learners with auditory teaching. The reviewers found very few studies with an appropriate design, and those that existed mostly contradicted the hypothesis.",
+   "Why does the belief persist? Part of the reason is that it flatters both students and teachers, suggesting that everyone has a hidden strength waiting to be unlocked. It also offers a ready explanation for failure: the student did not learn because the method did not match their style. Commercial interests have played a role too, with questionnaires, training courses and books built around the concept. Moreover, the theory contains a grain of truth that makes it feel plausible, since variety in teaching often does help, though for other reasons.",
+   "Researchers argue that the myth is not harmless. Classifying children as one type of learner may discourage them from engaging with other forms of information, and time spent diagnosing styles could be used for strategies with stronger evidence. These include retrieval practice, spacing study over time, and dual coding: combining words with relevant images, which seems to benefit almost all learners, not only those labelled 'visual'.",
+   "None of this means that teachers should ignore their students' differences. Prior knowledge, interest and motivation vary widely and genuinely affect learning. The lesson of the learning styles debate is rather that intuitions, however widely shared, need to be tested, and that education, like medicine, benefits from asking not only whether an idea sounds right, but whether it has been shown to work."
+  ],
+  "questions": [
+   {
+    "prompt": "Surveys show that most teachers believe in learning styles.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Онның тоғызы сенеді.",
+    "evidence": "around nine out of ten educators agree with the claim"
+   },
+   {
+    "prompt": "What does the writer say about the research evidence?",
+    "options": [
+     "It has failed to find convincing support",
+     "It strongly supports learning styles",
+     "It has not been done",
+     "It shows visual learners are smarter"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Decades of research have failed to find convincing evidence that it works",
+    "explain_kk": "Сенімді дәлел табылмаған."
+   },
+   {
+    "prompt": "The writer denies that people have learning preferences.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қалау бар екенін мойындайды.",
+    "evidence": "Few would deny that people have preferences"
+   },
+   {
+    "prompt": "What is the 'meshing hypothesis'?",
+    "options": [
+     "All students learn the same way",
+     "Content should match the subject",
+     "Mixing methods confuses students",
+     "Students learn more when teaching matches their individual style"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a given student will learn more if instruction matches his or her individual style",
+    "explain_kk": "Оқыту стильге сәйкес келсе, көбірек үйренеді."
+   },
+   {
+    "prompt": "What kind of result would support the meshing hypothesis?",
+    "options": [
+     "All students improve equally",
+     "Visual teaching is always best",
+     "A crossover, where each type does best with its matching method",
+     "No difference between groups"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The meshing hypothesis predicts a crossover result",
+    "explain_kk": "Қиылысу нәтижесі."
+   },
+   {
+    "prompt": "Pashler's team found many well-designed studies supporting the hypothesis.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аз және көбі қайшы.",
+    "evidence": "found very few studies with an appropriate design, and those that existed mostly contradicted the hypothesis"
+   },
+   {
+    "prompt": "Which is NOT given as a reason why the belief persists?",
+    "options": [
+     "It flatters students and teachers",
+     "It is required by law",
+     "It explains failure",
+     "Commercial products promote it"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Commercial interests have played a role too",
+    "explain_kk": "Заң талабы аталмаған."
+   },
+   {
+    "prompt": "What 'grain of truth' makes the theory plausible?",
+    "options": [
+     "Variety in teaching often helps",
+     "Visual learners exist",
+     "Tests are unfair",
+     "Students dislike lectures"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "variety in teaching often does help, though for other reasons",
+    "explain_kk": "Әртүрлі әдіс пайдалы, бірақ басқа себеппен."
+   },
+   {
+    "prompt": "Why do researchers say the myth is not harmless?",
+    "options": [
+     "It costs nothing",
+     "It improves results",
+     "Teachers enjoy it",
+     "Labels may discourage students from other forms of information"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "may discourage them from engaging with other forms of information",
+    "explain_kk": "Басқа ақпарат түрлерінен алшақтатады."
+   },
+   {
+    "prompt": "Dual coding appears to help only visual learners.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Барлығына пайдалы.",
+    "evidence": "seems to benefit almost all learners, not only those labelled 'visual'"
+   },
+   {
+    "prompt": "What is the writer's final message?",
+    "options": [
+     "Teachers should ignore student differences",
+     "Learning styles should be banned",
+     "Intuitions in education must be tested",
+     "Medicine is more reliable than education"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "intuitions, however widely shared, need to be tested",
+    "explain_kk": "Түйсікті тексеру керек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Combining words with relevant images is called dual ___. (1 word)",
+    "accept": [
+     "coding"
+    ],
+    "focus": "vocab",
+    "evidence": "dual coding",
+    "explain_kk": "dual coding – қос кодтау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The theory ___ both students and teachers by suggesting hidden strengths. (1 word)",
+    "accept": [
+     "flatters"
+    ],
+    "focus": "vocab",
+    "evidence": "it flatters both students and teachers",
+    "explain_kk": "flatter – мақтау, көңіл аулау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "intuitively",
+    "ipa": "/ɪnˈtjuːɪtɪvli/",
+    "pos": "adverb",
+    "kk": "түйсікпен",
+    "example": "It feels intuitively right."
+   },
+   {
+    "word": "appealing",
+    "ipa": "/əˈpiːlɪŋ/",
+    "pos": "adjective",
+    "kk": "тартымды",
+    "example": "The idea is very appealing."
+   },
+   {
+    "word": "kinaesthetic",
+    "ipa": "/ˌkɪnəsˈθetɪk/",
+    "pos": "adjective",
+    "kk": "кинестетикалық, қозғалыс арқылы",
+    "example": "Kinaesthetic activities involve movement."
+   },
+   {
+    "word": "accordingly",
+    "ipa": "/əˈkɔːdɪŋli/",
+    "pos": "adverb",
+    "kk": "соған сәйкес",
+    "example": "Read the rules and act accordingly."
+   },
+   {
+    "word": "disputing",
+    "ipa": "/dɪˈspjuːtɪŋ/",
+    "pos": "verb",
+    "kk": "даулау",
+    "example": "Nobody is disputing the facts."
+   },
+   {
+    "word": "hypothesis",
+    "ipa": "/haɪˈpɒθəsɪs/",
+    "pos": "noun",
+    "kk": "гипотеза",
+    "example": "The data supports the hypothesis."
+   },
+   {
+    "word": "cognitive",
+    "ipa": "/ˈkɒɡnətɪv/",
+    "pos": "adjective",
+    "kk": "когнитивтік",
+    "example": "Cognitive skills develop with age."
+   },
+   {
+    "word": "contradicted",
+    "ipa": "/ˌkɒntrəˈdɪktɪd/",
+    "pos": "verb",
+    "kk": "қайшы келді",
+    "example": "The evidence contradicted his story."
+   },
+   {
+    "word": "flatters",
+    "ipa": "/ˈflætəz/",
+    "pos": "verb",
+    "kk": "мақтайды, көңілін көтереді",
+    "example": "The photo flatters her."
+   },
+   {
+    "word": "plausible",
+    "ipa": "/ˈplɔːzəbl/",
+    "pos": "adjective",
+    "kk": "сенімді көрінетін",
+    "example": "It is a plausible excuse."
+   },
+   {
+    "word": "diagnosing",
+    "ipa": "/ˈdaɪəɡnəʊzɪŋ/",
+    "pos": "verb",
+    "kk": "диагноз қою",
+    "example": "Diagnosing the problem took time."
+   },
+   {
+    "word": "motivation",
+    "ipa": "/ˌməʊtɪˈveɪʃn/",
+    "pos": "noun",
+    "kk": "мотивация, ынта",
+    "example": "Motivation is key to learning."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-129",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Magzhan Zhumabayev: the poet who was silenced",
+  "minutes": 13,
+  "text": [
+   "For half a century, the name of Magzhan Zhumabayev was almost erased from Kazakh public life. His books were banned, his poems were removed from libraries and textbooks, and few young people knew who he was. Today he is celebrated as one of the founders of modern Kazakh poetry. His story illustrates both the creative energy of the early twentieth century and the tragedy that followed.",
+   "Magzhan was born in 1893 in the north of what is now Kazakhstan, into a prosperous family. He received a traditional Muslim education and then studied at the Galiya madrasa in Ufa, a progressive institution that attracted young Tatar and Kazakh intellectuals. He began publishing poems as a teenager, and his first collection appeared in 1912, when he was not yet twenty.",
+   "His poetry brought something new to Kazakh literature. While drawing deeply on the oral tradition of the steppe, with its imagery of horses, wide skies and heroic ancestors, he also absorbed influences from Russian and European poetry, especially the Symbolists. He experimented with new rhythms and forms, and wrote about inner emotional states, love, longing and the fate of his people with a musicality that readers still admire. Many critics see in his work a bridge between the traditional and the modern.",
+   "Magzhan was also closely associated with the Alash movement, a group of Kazakh intellectuals who in the early twentieth century campaigned for education, cultural revival and political autonomy. After the establishment of Soviet power, members of the movement came under increasing suspicion. Magzhan's poems about the past glories of the Turkic peoples and the suffering of the Kazakhs were condemned as 'nationalist'. He was arrested in 1929 and spent several years in labour camps. Released briefly in the mid-1930s, partly thanks to appeals by the writer Maxim Gorky's circle, he was arrested again in 1937 and shot in 1938, during the wave of repression that destroyed a large part of the Kazakh intelligentsia.",
+   "For decades afterwards, even owning his books could be dangerous. It was only in 1988, during the period of glasnost, that he was officially rehabilitated and his works were republished. Since independence, his poems have returned to school curricula, and a district in the North Kazakhstan region bears his name.",
+   "Reading Magzhan today raises questions that go beyond literature. How much of a nation's culture can be lost when its writers are silenced? And what does it mean for later generations to recover voices that were meant to disappear? His poems, once hidden, are now part of the shared memory that he believed literature should preserve."
+  ],
+  "questions": [
+   {
+    "prompt": "Magzhan's books were freely available throughout the Soviet period.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тыйым салынған.",
+    "evidence": "His books were banned"
+   },
+   {
+    "prompt": "Where did Magzhan study after his traditional education?",
+    "options": [
+     "In Moscow",
+     "At the Galiya madrasa in Ufa",
+     "In Almaty",
+     "In Istanbul"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "studied at the Galiya madrasa in Ufa",
+    "explain_kk": "Уфадағы Ғалия медресесі."
+   },
+   {
+    "prompt": "His first collection was published when he was over thirty.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жиырмаға толмай.",
+    "evidence": "his first collection appeared in 1912, when he was not yet twenty"
+   },
+   {
+    "prompt": "What made his poetry new for Kazakh literature?",
+    "options": [
+     "It combined steppe tradition with Russian and European influences",
+     "It ignored the oral tradition",
+     "It was written only in Russian",
+     "It contained no emotions"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "he also absorbed influences from Russian and European poetry",
+    "explain_kk": "Дәстүр мен еуропалық әсерді ұштастырды."
+   },
+   {
+    "prompt": "Why do critics call his work 'a bridge'?",
+    "options": [
+     "He wrote about bridges",
+     "He was an engineer",
+     "He translated many books",
+     "It links the traditional and the modern"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "a bridge between the traditional and the modern",
+    "explain_kk": "Дәстүрлі мен заманауиды жалғайды."
+   },
+   {
+    "prompt": "What did the Alash movement campaign for?",
+    "options": [
+     "Military expansion",
+     "Soviet collectivisation",
+     "Education, cultural revival and political autonomy",
+     "Closing schools"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "campaigned for education, cultural revival and political autonomy",
+    "explain_kk": "Білім, мәдени жаңғыру, автономия."
+   },
+   {
+    "prompt": "Magzhan was arrested only once.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екі рет қамалған.",
+    "evidence": "he was arrested again in 1937"
+   },
+   {
+    "prompt": "Why were his poems condemned?",
+    "options": [
+     "They were too short",
+     "They were considered 'nationalist'",
+     "They were written in Arabic",
+     "They criticised Gorky"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "were condemned as 'nationalist'",
+    "explain_kk": "«Ұлтшыл» деп айыпталған."
+   },
+   {
+    "prompt": "Magzhan was officially rehabilitated in 1988.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1988 ж. ақталған.",
+    "evidence": "It was only in 1988, during the period of glasnost, that he was officially rehabilitated"
+   },
+   {
+    "prompt": "A university in Almaty is named after Magzhan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде тек СҚО ауданы айтылған."
+   },
+   {
+    "prompt": "What question does the final paragraph raise?",
+    "options": [
+     "How much culture is lost when writers are silenced",
+     "Which poet was the best",
+     "Whether poetry should rhyme",
+     "Why Ufa was important"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "How much of a nation's culture can be lost when its writers are silenced?",
+    "explain_kk": "Жазушылар үнсіз қалса, мәдениет қаншалық жоғалады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Repression destroyed a large part of the Kazakh ___, the educated class. (1 word)",
+    "accept": [
+     "intelligentsia"
+    ],
+    "focus": "vocab",
+    "evidence": "a large part of the Kazakh intelligentsia",
+    "explain_kk": "intelligentsia – зиялы қауым."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "His poems have returned to school ___. (1 word)",
+    "accept": [
+     "curricula"
+    ],
+    "focus": "vocab",
+    "evidence": "returned to school curricula",
+    "explain_kk": "curricula – оқу бағдарламалары."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "erased",
+    "ipa": "/ɪˈreɪzd/",
+    "pos": "verb",
+    "kk": "өшірілді",
+    "example": "His name was erased from history."
+   },
+   {
+    "word": "prosperous",
+    "ipa": "/ˈprɒspərəs/",
+    "pos": "adjective",
+    "kk": "ауқатты",
+    "example": "They were a prosperous family."
+   },
+   {
+    "word": "progressive",
+    "ipa": "/prəˈɡresɪv/",
+    "pos": "adjective",
+    "kk": "прогрессивті",
+    "example": "It was a progressive school."
+   },
+   {
+    "word": "imagery",
+    "ipa": "/ˈɪmɪdʒəri/",
+    "pos": "noun",
+    "kk": "бейнелілік",
+    "example": "The poem is full of imagery."
+   },
+   {
+    "word": "musicality",
+    "ipa": "/ˌmjuːzɪˈkæləti/",
+    "pos": "noun",
+    "kk": "әуезділік",
+    "example": "The musicality of his verse is famous."
+   },
+   {
+    "word": "revival",
+    "ipa": "/rɪˈvaɪvl/",
+    "pos": "noun",
+    "kk": "жаңғыру",
+    "example": "A revival of traditional crafts."
+   },
+   {
+    "word": "autonomy",
+    "ipa": "/ɔːˈtɒnəmi/",
+    "pos": "noun",
+    "kk": "автономия, дербестік",
+    "example": "The region gained autonomy."
+   },
+   {
+    "word": "condemned",
+    "ipa": "/kənˈdemd/",
+    "pos": "verb",
+    "kk": "айыпталды",
+    "example": "The attack was condemned."
+   },
+   {
+    "word": "repression",
+    "ipa": "/rɪˈpreʃn/",
+    "pos": "noun",
+    "kk": "қуғын-сүргін",
+    "example": "Many suffered during the repression."
+   },
+   {
+    "word": "intelligentsia",
+    "ipa": "/ɪnˌtelɪˈdʒentsiə/",
+    "pos": "noun",
+    "kk": "зиялы қауым",
+    "example": "The intelligentsia led the reforms."
+   },
+   {
+    "word": "rehabilitated",
+    "ipa": "/ˌriːəˈbɪlɪteɪtɪd/",
+    "pos": "verb",
+    "kk": "ақталды",
+    "example": "He was rehabilitated after his death."
+   },
+   {
+    "word": "curricula",
+    "ipa": "/kəˈrɪkjələ/",
+    "pos": "noun",
+    "kk": "оқу бағдарламалары",
+    "example": "Schools updated their curricula."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-130",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Can we trust a machine that cannot explain itself?",
+  "minutes": 13,
+  "text": [
+   "Modern artificial intelligence systems can recognise faces, translate languages, detect tumours in medical scans and write fluent text. Yet in many cases, even the engineers who built them cannot fully explain why a particular decision was made. This is often called the 'black box' problem, and as AI is used in increasingly important areas, it has become one of the central questions in the field.",
+   "The difficulty arises from the way such systems learn. A deep neural network is not programmed with explicit rules. Instead, it adjusts millions or even billions of numerical parameters during training, gradually becoming better at a task by processing enormous quantities of examples. The resulting knowledge is distributed across these parameters in a way that does not correspond neatly to human concepts. Asking which parameter encodes the idea of 'cat' is a little like asking which neuron in your brain stores your grandmother's face.",
+   "Why does this matter, if the system performs well? A famous example from research published in 2016 illustrates the risk. A model trained to distinguish huskies from wolves appeared to perform impressively, until researchers used an explanation technique to see which parts of the images it relied on. The model had largely learned to detect snow in the background, because most of the wolf photographs in its training data had been taken in snowy landscapes. It was right for the wrong reasons, and it would fail on a husky photographed in snow.",
+   "In low-stakes applications, such errors may be tolerable. But when AI helps decide who receives a loan, which job applicants are interviewed or how a patient should be treated, people affected by those decisions may reasonably want to know why. Hidden reliance on irrelevant or discriminatory features, such as postcode as a proxy for ethnicity, can reproduce unfairness on a large scale while appearing objective.",
+   "Researchers in the field of 'explainable AI' are developing tools to address this. Some methods highlight which parts of an input most influenced an output; others build simpler, interpretable models that approximate the behaviour of a complex one in a particular case. Critics warn, however, that explanations can themselves be misleading, offering a plausible story that does not faithfully reflect what the model actually computed. There is also debate about whether we should prefer simpler, fully transparent models in high-stakes settings, even at some cost in accuracy.",
+   "Regulators have begun to respond. The European Union's AI Act, adopted in 2024, imposes transparency and documentation requirements on systems classified as high-risk. Whether such rules can keep pace with the technology remains to be seen. What is clear is that trust in AI cannot rest on performance alone. As with human experts, we need some way to examine the reasoning behind a decision, especially when it shapes people's lives."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the 'black box' problem?",
+    "options": [
+     "AI systems are physically black",
+     "AI cannot recognise faces",
+     "Computers are too slow",
+     "Even engineers cannot fully explain why AI makes a decision"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "even the engineers who built them cannot fully explain why a particular decision was made",
+    "explain_kk": "Шешімнің себебін түсіндіру қиын."
+   },
+   {
+    "prompt": "Deep neural networks are programmed with explicit rules.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нақты ережелермен бағдарламаланбайды.",
+    "evidence": "A deep neural network is not programmed with explicit rules"
+   },
+   {
+    "prompt": "Why does the writer mention a grandmother's face?",
+    "options": [
+     "To show that AI recognises families",
+     "To explain how memory fails",
+     "To illustrate that knowledge is spread across many parts",
+     "To describe a famous experiment"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Asking which parameter encodes the idea of 'cat' is a little like asking which neuron in your brain stores your grandmother's face",
+    "explain_kk": "Білім көп бөлікке таралған."
+   },
+   {
+    "prompt": "What had the husky-wolf model actually learned?",
+    "options": [
+     "To recognise wolves' ears",
+     "To detect snow in the background",
+     "To count legs",
+     "To identify colours"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The model had largely learned to detect snow in the background",
+    "explain_kk": "Фондағы қарды анықтаған."
+   },
+   {
+    "prompt": "The husky-wolf model would correctly identify a husky in snow.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қате анықтайды.",
+    "evidence": "it would fail on a husky photographed in snow"
+   },
+   {
+    "prompt": "What does 'right for the wrong reasons' mean here?",
+    "options": [
+     "The model was accurate on test data but relied on irrelevant features",
+     "The model was always wrong",
+     "The researchers made a mistake",
+     "The data was perfect"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "It was right for the wrong reasons",
+    "explain_kk": "Дұрыс жауап, бірақ қате себеппен."
+   },
+   {
+    "prompt": "In which situation does the writer say explanations matter most?",
+    "options": [
+     "Recommending music",
+     "Choosing a film",
+     "Playing chess",
+     "Deciding who receives a loan"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "when AI helps decide who receives a loan",
+    "explain_kk": "Маңызды шешімдерде."
+   },
+   {
+    "prompt": "Using postcode can act as a hidden proxy for ethnicity.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Пошта индексі жанама белгі бола алады.",
+    "evidence": "postcode as a proxy for ethnicity"
+   },
+   {
+    "prompt": "What concern do critics raise about explanation tools?",
+    "options": [
+     "They are too expensive",
+     "They slow down computers",
+     "Their explanations may not reflect what the model actually computed",
+     "They are illegal"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "offering a plausible story that does not faithfully reflect what the model actually computed",
+    "explain_kk": "Шынайы есептеуді көрсетпеуі мүмкін."
+   },
+   {
+    "prompt": "The EU AI Act was adopted in 2024.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2024 ж.",
+    "evidence": "adopted in 2024"
+   },
+   {
+    "prompt": "The writer believes performance alone is enough for trust.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек нәтиже жеткіліксіз.",
+    "evidence": "trust in AI cannot rest on performance alone"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some methods build simpler, ___ models that humans can understand. (1 word)",
+    "accept": [
+     "interpretable"
+    ],
+    "focus": "vocab",
+    "evidence": "simpler, interpretable models",
+    "explain_kk": "interpretable – түсіндіруге болатын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hidden reliance on ___ features can reproduce unfairness. (1 word)",
+    "accept": [
+     "discriminatory",
+     "irrelevant"
+    ],
+    "focus": "vocab",
+    "evidence": "irrelevant or discriminatory features",
+    "explain_kk": "discriminatory – кемсітуші."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tumours",
+    "ipa": "/ˈtjuːməz/",
+    "pos": "noun",
+    "kk": "ісіктер",
+    "example": "Doctors found two small tumours."
+   },
+   {
+    "word": "fluent",
+    "ipa": "/ˈfluːənt/",
+    "pos": "adjective",
+    "kk": "еркін, жатық",
+    "example": "She is fluent in English."
+   },
+   {
+    "word": "explicit",
+    "ipa": "/ɪkˈsplɪsɪt/",
+    "pos": "adjective",
+    "kk": "анық, ашық",
+    "example": "Give explicit instructions."
+   },
+   {
+    "word": "parameters",
+    "ipa": "/pəˈræmɪtəz/",
+    "pos": "noun",
+    "kk": "параметрлер",
+    "example": "Change the parameters of the test."
+   },
+   {
+    "word": "distributed",
+    "ipa": "/dɪˈstrɪbjuːtɪd/",
+    "pos": "verb",
+    "kk": "таратылған",
+    "example": "Food was distributed to families."
+   },
+   {
+    "word": "encodes",
+    "ipa": "/ɪnˈkəʊdz/",
+    "pos": "verb",
+    "kk": "кодтайды",
+    "example": "DNA encodes genetic information."
+   },
+   {
+    "word": "tolerable",
+    "ipa": "/ˈtɒlərəbl/",
+    "pos": "adjective",
+    "kk": "төзуге болатын",
+    "example": "The pain was tolerable."
+   },
+   {
+    "word": "discriminatory",
+    "ipa": "/dɪˈskrɪmɪnətəri/",
+    "pos": "adjective",
+    "kk": "кемсітушілік",
+    "example": "The law was discriminatory."
+   },
+   {
+    "word": "interpretable",
+    "ipa": "/ɪnˈtɜːprɪtəbl/",
+    "pos": "adjective",
+    "kk": "түсіндірілетін",
+    "example": "The model is easily interpretable."
+   },
+   {
+    "word": "approximate",
+    "ipa": "/əˈprɒksɪmeɪt/",
+    "pos": "verb",
+    "kk": "жуықтау",
+    "example": "The drawing approximates the real shape."
+   },
+   {
+    "word": "faithfully",
+    "ipa": "/ˈfeɪθfəli/",
+    "pos": "adverb",
+    "kk": "адал, дәл",
+    "example": "The film faithfully follows the book."
+   },
+   {
+    "word": "transparency",
+    "ipa": "/trænsˈpærənsi/",
+    "pos": "noun",
+    "kk": "ашықтық",
+    "example": "We need more transparency."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

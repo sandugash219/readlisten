@@ -1,0 +1,1353 @@
+[
+ {
+  "id": "c1-r-246",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Pareidolia: why we see faces everywhere",
+  "minutes": 13,
+  "text": [
+   "Look at the front of a car, an electrical socket or a slice of burnt toast, and you may find a face looking back at you, sometimes even with a recognisable expression: a surprised socket, a grumpy car, a cheerful cloud. This tendency to perceive meaningful patterns, especially faces, where none exist is known as pareidolia, from Greek words meaning 'beside' and 'image'.",
+   "Pareidolia has produced some famous episodes. In 1976, a NASA spacecraft photographed a region of Mars that appeared to show an enormous human face carved into the landscape. The image fuelled decades of speculation about ancient Martian civilisations, until later, higher-resolution photographs revealed an ordinary eroded hill whose shadows had created the illusion. In 2004, a ten-year-old grilled cheese sandwich, said to bear the image of the Virgin Mary, was sold at an online auction for 28,000 dollars.",
+   "Neuroscience suggests that these experiences are not merely imaginative games but reflect the way our brains are built. Humans possess specialised regions, most notably the fusiform face area, that respond strongly to faces. Studies using brain imaging have found that objects perceived as faces can activate face-processing regions remarkably quickly, within a fraction of a second, almost as quickly as real faces do. Research led by Susan Wardle in Australia has shown that the brain does not simply detect such illusory faces and then dismiss them; it also reads emotional expressions in them, much as it does with genuine faces.",
+   "Why would evolution favour such an error-prone system? A widely cited explanation is based on the unequal costs of mistakes. For our ancestors, mistaking a rock or a shadow for a face was a trivial error, while failing to notice a real face, whether of a predator, a rival or a friend, could be costly or even fatal. A detector that is slightly too sensitive is therefore safer than one that is too cautious. The astronomer Carl Sagan made a similar argument, suggesting that our readiness to see faces is a by-product of how essential face recognition is to a social species.",
+   "The tendency appears early and is not uniquely human. Newborn babies prefer to look at simple face-like arrangements of shapes over the same shapes scrambled, and rhesus monkeys have been shown to look longer at objects that humans describe as having faces. Interestingly, one study found that people tend to see illusory faces as male rather than female, revealing a curious bias in the way the brain interprets ambiguous information.",
+   "Individual differences exist as well. Some research suggests that people who report stronger belief in paranormal phenomena, or who are more anxious, may detect faces in random patterns more readily. Pareidolia thus sits at an intriguing crossroads of perception, emotion and belief.",
+   "Far from being a malfunction, then, seeing faces in clouds may be a harmless side effect of one of the brain's most vital skills, a reminder that perception is less a passive recording of reality than an active, and occasionally overenthusiastic, act of interpretation."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Faces on Mars prove ancient life",
+     "Seeing faces in objects reflects how the brain is built to detect faces",
+     "Pareidolia is a mental illness",
+     "Babies cannot recognise faces"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "reflect the way our brains are built",
+    "explain_kk": "Мидың бет-әлпетті тануға бейімділігі."
+   },
+   {
+    "prompt": "What did later photographs of the 'Face on Mars' reveal?",
+    "options": [
+     "An ordinary eroded hill",
+     "A carved statue",
+     "An ancient city",
+     "A crater full of ice"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "revealed an ordinary eroded hill",
+    "explain_kk": "Эрозияға ұшыраған төбе."
+   },
+   {
+    "prompt": "The word 'fuelled' in paragraph 2 is closest in meaning to",
+    "options": [
+     "ended",
+     "proved",
+     "hid",
+     "encouraged or increased"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "The image fuelled decades of speculation",
+    "explain_kk": "fuelled – өршітті."
+   },
+   {
+    "prompt": "Illusory faces can activate face-processing regions almost as quickly as real faces.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "almost as quickly as real faces do"
+   },
+   {
+    "prompt": "What did Susan Wardle's research show?",
+    "options": [
+     "The brain ignores illusory faces",
+     "Only children see illusory faces",
+     "The brain reads emotional expressions in illusory faces",
+     "Illusory faces cause anxiety"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "it also reads emotional expressions in them",
+    "explain_kk": "Эмоцияны оқиды."
+   },
+   {
+    "prompt": "According to the 'unequal costs' explanation, why is an oversensitive face detector useful?",
+    "options": [
+     "It saves energy",
+     "Missing a real face could be far more costly than a false alarm",
+     "It improves eyesight",
+     "It helps us recognise colours"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "failing to notice a real face, whether of a predator, a rival or a friend, could be costly or even fatal",
+    "explain_kk": "Шын бетті байқамау қымбатқа түседі."
+   },
+   {
+    "prompt": "The word 'trivial' in paragraph 4 is closest in meaning to",
+    "options": [
+     "unimportant",
+     "dangerous",
+     "frequent",
+     "deliberate"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "a trivial error",
+    "explain_kk": "trivial – елеусіз."
+   },
+   {
+    "prompt": "Pareidolia has been observed only in humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек адамда емес.",
+    "evidence": "is not uniquely human"
+   },
+   {
+    "prompt": "What does the study on illusory faces and gender suggest?",
+    "options": [
+     "People see them mostly as female",
+     "Gender cannot be seen in objects",
+     "Children see more female faces",
+     "People tend to see them as male, revealing a bias"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "people tend to see illusory faces as male",
+    "explain_kk": "Ер адам ретінде қабылданады."
+   },
+   {
+    "prompt": "Which group may detect faces in random patterns more readily?",
+    "options": [
+     "Professional artists",
+     "Elderly people",
+     "People with strong paranormal beliefs",
+     "People who wear glasses"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "people who report stronger belief in paranormal phenomena",
+    "explain_kk": "Паранормальға сенетіндер."
+   },
+   {
+    "prompt": "How does the writer view pareidolia in the final paragraph?",
+    "options": [
+     "As a dangerous malfunction",
+     "As a harmless side effect of a vital skill",
+     "As proof of the supernatural",
+     "As a rare disorder"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "a harmless side effect of one of the brain's most vital skills",
+    "explain_kk": "Зиянсыз жанама әсер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The grilled cheese sandwich was sold at an online ___. (1 word)",
+    "accept": [
+     "auction"
+    ],
+    "focus": "vocab",
+    "evidence": "sold at an online auction",
+    "explain_kk": "auction – аукцион."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The brain region that responds strongly to faces is the fusiform face ___. (1 word)",
+    "accept": [
+     "area"
+    ],
+    "focus": "vocab",
+    "evidence": "the fusiform face area",
+    "explain_kk": "area – аймақ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "grumpy",
+    "ipa": "/ˈɡrʌmpi/",
+    "pos": "adjective",
+    "kk": "қабағы қатулы",
+    "example": "A grumpy old man."
+   },
+   {
+    "word": "perceive",
+    "ipa": "/pəˈsiːv/",
+    "pos": "verb",
+    "kk": "қабылдау",
+    "example": "Perceive danger."
+   },
+   {
+    "word": "fuelled",
+    "ipa": "/ˈfjuːəld/",
+    "pos": "verb",
+    "kk": "өршітті",
+    "example": "Rumours fuelled fear."
+   },
+   {
+    "word": "speculation",
+    "ipa": "/ˌspekjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "болжам, жорамал",
+    "example": "Pure speculation."
+   },
+   {
+    "word": "eroded",
+    "ipa": "/ɪˈrəʊdɪd/",
+    "pos": "adjective",
+    "kk": "мүжілген",
+    "example": "Eroded cliffs."
+   },
+   {
+    "word": "illusory",
+    "ipa": "/ɪˈluːsəri/",
+    "pos": "adjective",
+    "kk": "елес, жалған",
+    "example": "An illusory hope."
+   },
+   {
+    "word": "dismiss",
+    "ipa": "/dɪsˈmɪs/",
+    "pos": "verb",
+    "kk": "елемеу",
+    "example": "Dismiss the idea."
+   },
+   {
+    "word": "trivial",
+    "ipa": "/ˈtrɪviəl/",
+    "pos": "adjective",
+    "kk": "елеусіз",
+    "example": "A trivial matter."
+   },
+   {
+    "word": "scrambled",
+    "ipa": "/ˈskræmbld/",
+    "pos": "adjective",
+    "kk": "араласқан, шатасқан",
+    "example": "Scrambled letters."
+   },
+   {
+    "word": "ambiguous",
+    "ipa": "/æmˈbɪɡjuəs/",
+    "pos": "adjective",
+    "kk": "екіұшты",
+    "example": "An ambiguous answer."
+   },
+   {
+    "word": "malfunction",
+    "ipa": "/mælˈfʌŋkʃn/",
+    "pos": "noun",
+    "kk": "ақау",
+    "example": "A computer malfunction."
+   },
+   {
+    "word": "overenthusiastic",
+    "ipa": "/ˌəʊvərɪnˌθjuːziˈæstɪk/",
+    "pos": "adjective",
+    "kk": "шамадан тыс ынталы",
+    "example": "An overenthusiastic fan."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-247",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Chernobyl's unexpected wildlife",
+  "minutes": 13,
+  "text": [
+   "When reactor number four at the Chernobyl nuclear power plant exploded in April 1986, it released enormous quantities of radioactive material across Ukraine, Belarus and much of Europe. Hundreds of thousands of people were eventually moved from their homes, and an exclusion zone of roughly 2,600 square kilometres was created on the Ukrainian side, with a similar protected area across the border in Belarus. Many expected the area to become a lifeless wasteland for centuries.",
+   "Nearly four decades later, the picture is far more complicated, and in some ways surprising. Without farms, roads full of traffic, hunting or industry, large parts of the zone have been reclaimed by forest and wetland. Wolves, elk, roe deer, wild boar and lynx roam through abandoned villages, and brown bears, which had not been seen in the region for a century, have returned. Endangered Przewalski's horses, released into the zone in the late 1990s as an experiment, have established a breeding population.",
+   "In 2015, a study based on helicopter surveys and long-term data concluded that populations of large mammals in the Belarusian part of the zone were similar to those in uncontaminated nature reserves, while wolf numbers were around seven times higher. The authors argued that, for many species, the absence of humans had outweighed the harmful effects of radiation.",
+   "Not all scientists accept this optimistic view. Researchers led by Timothy Mousseau and Anders Møller have spent years documenting the effects of radiation in the most contaminated areas. They report fewer birds, insects and spiders in radioactive hotspots, higher rates of cataracts and abnormalities in some birds, and slower decomposition of fallen leaves, possibly because the microbes and insects that break them down have been harmed. The truth may be that the zone is both a refuge and a place of hidden damage, depending on the species and the level of contamination.",
+   "Some findings hint at evolution in action. Eastern tree frogs inside the zone are significantly darker than those outside it. Researchers suggest that frogs with more of the dark pigment melanin, which can help to protect cells from radiation, may have survived better in the years immediately after the accident, passing this trait to later generations.",
+   "The zone has also faced new threats. Forest fires have periodically stirred up radioactive particles, and in 2022 the area was occupied by troops during the war in Ukraine, who dug trenches in some of the most contaminated soil.",
+   "Chernobyl does not show that radiation is harmless; it was a catastrophe for the people whose lives it destroyed. What it does reveal, uncomfortably, is how heavily ordinary human activity weighs on the natural world, and how quickly many species can recover when given space."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main focus of the text?",
+    "options": [
+     "How wildlife has fared in the Chernobyl exclusion zone",
+     "How the Chernobyl reactor exploded",
+     "Radiation safety rules",
+     "The war in Ukraine"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "the picture is far more complicated, and in some ways surprising",
+    "explain_kk": "Чернобыль аймағындағы жабайы табиғат."
+   },
+   {
+    "prompt": "Many people expected the area to become lifeless.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Many expected the area to become a lifeless wasteland"
+   },
+   {
+    "prompt": "Why has wildlife been able to return to the zone?",
+    "options": [
+     "Radiation has disappeared",
+     "Animals were fed by scientists",
+     "The climate became warmer",
+     "There are no farms, traffic, hunting or industry"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Without farms, roads full of traffic, hunting or industry",
+    "explain_kk": "Адам әрекеті жоқ."
+   },
+   {
+    "prompt": "Przewalski's horses were naturally present in the zone before 1986.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тәжірибе ретінде жіберілген.",
+    "evidence": "released into the zone in the late 1990s as an experiment"
+   },
+   {
+    "prompt": "What did the 2015 study conclude?",
+    "options": [
+     "Large mammals had disappeared",
+     "Wolves were extinct",
+     "Mammal populations were similar to those in uncontaminated reserves",
+     "Only small animals survived"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "similar to those in uncontaminated nature reserves",
+    "explain_kk": "Қорықтардағыдай."
+   },
+   {
+    "prompt": "The word 'outweighed' in paragraph 3 is closest in meaning to",
+    "options": [
+     "been equal to",
+     "been more important than",
+     "been caused by",
+     "hidden"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the absence of humans had outweighed the harmful effects",
+    "explain_kk": "outweigh – басым түсу."
+   },
+   {
+    "prompt": "What have Mousseau and Møller reported?",
+    "options": [
+     "Fewer birds, insects and spiders in radioactive hotspots",
+     "More birds in hotspots",
+     "No effects of radiation",
+     "Faster decomposition of leaves"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "fewer birds, insects and spiders in radioactive hotspots",
+    "explain_kk": "Ластанған жерде азырақ."
+   },
+   {
+    "prompt": "Why might fallen leaves decompose more slowly in contaminated areas?",
+    "options": [
+     "The leaves are thicker",
+     "It rains less",
+     "Animals eat the leaves",
+     "Microbes and insects that break them down may be harmed"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the microbes and insects that break them down have been harmed",
+    "explain_kk": "Ыдыратушылар зардап шеккен."
+   },
+   {
+    "prompt": "What does the writer suggest about the two scientific views?",
+    "options": [
+     "Only one can be correct",
+     "Both are wrong",
+     "The zone may be both a refuge and a place of hidden damage",
+     "Scientists have stopped studying it"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the zone is both a refuge and a place of hidden damage",
+    "explain_kk": "Екеуі де ішінара дұрыс."
+   },
+   {
+    "prompt": "Why are frogs in the zone darker?",
+    "options": [
+     "They live in caves",
+     "More melanin may have helped them survive radiation",
+     "They eat different food",
+     "Scientists painted them"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "frogs with more of the dark pigment melanin",
+    "explain_kk": "Меланин қорғаған."
+   },
+   {
+    "prompt": "Troops dug trenches in contaminated soil in 2022.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "who dug trenches in some of the most contaminated soil"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Brown bears had not been seen in the region for a ___. (1 word)",
+    "accept": [
+     "century"
+    ],
+    "focus": "vocab",
+    "evidence": "had not been seen in the region for a century",
+    "explain_kk": "century – ғасыр."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Forest ___ have periodically stirred up radioactive particles. (1 word)",
+    "accept": [
+     "fires"
+    ],
+    "focus": "vocab",
+    "evidence": "Forest fires have periodically stirred up",
+    "explain_kk": "fires – өрттер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "reactor",
+    "ipa": "/riˈæktə/",
+    "pos": "noun",
+    "kk": "реактор",
+    "example": "A nuclear reactor."
+   },
+   {
+    "word": "radioactive",
+    "ipa": "/ˌreɪdiəʊˈæktɪv/",
+    "pos": "adjective",
+    "kk": "радиоактивті",
+    "example": "Radioactive waste."
+   },
+   {
+    "word": "exclusion",
+    "ipa": "/ɪkˈskluːʒn/",
+    "pos": "noun",
+    "kk": "оқшаулау, шеттету",
+    "example": "An exclusion zone."
+   },
+   {
+    "word": "wasteland",
+    "ipa": "/ˈweɪstlænd/",
+    "pos": "noun",
+    "kk": "қаңырап бос жер",
+    "example": "A desert wasteland."
+   },
+   {
+    "word": "reclaimed",
+    "ipa": "/rɪˈkleɪmd/",
+    "pos": "verb",
+    "kk": "қайтарып алды",
+    "example": "Nature reclaimed the land."
+   },
+   {
+    "word": "roam",
+    "ipa": "/rəʊm/",
+    "pos": "verb",
+    "kk": "кезіп жүру",
+    "example": "Horses roam freely."
+   },
+   {
+    "word": "uncontaminated",
+    "ipa": "/ˌʌnkənˈtæmɪneɪtɪd/",
+    "pos": "adjective",
+    "kk": "ластанбаған",
+    "example": "Uncontaminated water."
+   },
+   {
+    "word": "outweighed",
+    "ipa": "/ˌaʊtˈweɪd/",
+    "pos": "verb",
+    "kk": "басым түсті",
+    "example": "Benefits outweighed costs."
+   },
+   {
+    "word": "cataracts",
+    "ipa": "/ˈkætərækts/",
+    "pos": "noun",
+    "kk": "катаракта",
+    "example": "Surgery for cataracts."
+   },
+   {
+    "word": "decomposition",
+    "ipa": "/ˌdiːkɒmpəˈzɪʃn/",
+    "pos": "noun",
+    "kk": "ыдырау",
+    "example": "Decomposition of leaves."
+   },
+   {
+    "word": "refuge",
+    "ipa": "/ˈrefjuːdʒ/",
+    "pos": "noun",
+    "kk": "пана",
+    "example": "A wildlife refuge."
+   },
+   {
+    "word": "trenches",
+    "ipa": "/ˈtrentʃɪz/",
+    "pos": "noun",
+    "kk": "ормен, траншеялар",
+    "example": "Soldiers in trenches."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-248",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The golden ratio: mathematics, beauty and myth",
+  "minutes": 13,
+  "text": [
+   "Few numbers have attracted as much admiration, or as much exaggeration, as the golden ratio. Approximately equal to 1.618, it is the ratio obtained when a line is divided so that the whole line relates to the longer part exactly as the longer part relates to the shorter. The ancient Greek mathematician Euclid described this division more than two thousand years ago, calling it the 'extreme and mean ratio'. The more romantic name 'golden' became popular only in the nineteenth century.",
+   "The number has genuinely fascinating mathematical properties. It is closely linked to the Fibonacci sequence, in which each number is the sum of the two before it: 1, 1, 2, 3, 5, 8, 13, 21 and so on. As the sequence continues, the ratio between neighbouring numbers comes ever closer to 1.618.",
+   "It also appears in nature in a precise and well-documented way. In many plants, new leaves, petals or seeds emerge at an angle of about 137.5 degrees from the previous one, an angle derived from the golden ratio. This arrangement packs seeds efficiently and ensures that leaves do not shade each other excessively. It produces the striking interlocking spirals seen in sunflower heads and pine cones, whose numbers are frequently consecutive Fibonacci numbers.",
+   "Unfortunately, the golden ratio has also become the subject of numerous myths. It is often claimed that the Parthenon in Athens was designed using it, but there is no evidence that its builders intended this, and depending on which points are measured, a wide range of ratios can be found. Similar claims about the Egyptian pyramids and Leonardo da Vinci's Mona Lisa rest largely on selective measurement. The spiral shell of the nautilus, widely shown on posters as a perfect golden spiral, in fact grows according to a noticeably different ratio.",
+   "The astrophysicist Mario Livio, who examined many of these claims in a book on the subject, concluded that a great number of them are based on wishful thinking. If you search for a particular ratio among enough measurements of a complicated object, you will almost inevitably find something close to it.",
+   "What about the idea that golden rectangles are inherently the most beautiful? In the 1870s, the German psychologist Gustav Fechner asked people to choose their favourite rectangles and reported a preference for proportions near the golden ratio. Later studies, however, have produced inconsistent results, with preferences varying between individuals and depending on how the question is asked.",
+   "Some artists and architects, such as the Swiss-French architect Le Corbusier, did deliberately use the golden ratio in their work, so it is genuinely present in certain modern designs. The lesson is not that the golden ratio is meaningless, but that its real mathematical beauty does not need to be decorated with legends. Distinguishing between the two is a useful exercise in critical thinking."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the writer's main purpose?",
+    "options": [
+     "To separate genuine facts about the golden ratio from myths",
+     "To prove that the golden ratio explains all beauty",
+     "To teach how to draw rectangles",
+     "To describe the history of Athens"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "has also become the subject of numerous myths",
+    "explain_kk": "Шындық пен аңызды ажырату."
+   },
+   {
+    "prompt": "When did the name 'golden' become popular?",
+    "options": [
+     "In ancient Greece",
+     "In the Renaissance",
+     "In the twentieth century",
+     "In the nineteenth century"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "became popular only in the nineteenth century",
+    "explain_kk": "XIX ғасырда."
+   },
+   {
+    "prompt": "Ratios between neighbouring Fibonacci numbers approach 1.618.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the ratio between neighbouring numbers comes ever closer to 1.618"
+   },
+   {
+    "prompt": "Why is the 137.5-degree angle useful to plants?",
+    "options": [
+     "It attracts birds",
+     "It makes leaves grow faster",
+     "It packs seeds efficiently and reduces shading",
+     "It protects against disease"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "packs seeds efficiently and ensures that leaves do not shade each other excessively",
+    "explain_kk": "Тиімді орналасу."
+   },
+   {
+    "prompt": "The word 'consecutive' in paragraph 3 is closest in meaning to",
+    "options": [
+     "very large",
+     "following one after another",
+     "randomly chosen",
+     "equal"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "frequently consecutive Fibonacci numbers",
+    "explain_kk": "consecutive – қатарынан келетін."
+   },
+   {
+    "prompt": "There is clear evidence that the Parthenon's builders used the golden ratio.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлел жоқ.",
+    "evidence": "there is no evidence that its builders intended this"
+   },
+   {
+    "prompt": "What does the writer say about the nautilus shell?",
+    "options": [
+     "It grows according to a noticeably different ratio",
+     "It is a perfect golden spiral",
+     "It has no spiral",
+     "It was designed by Leonardo"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "grows according to a noticeably different ratio",
+    "explain_kk": "Басқа қатынас."
+   },
+   {
+    "prompt": "According to Livio, why do people 'find' the golden ratio so often?",
+    "options": [
+     "It is everywhere in nature",
+     "Ancient builders hid it everywhere",
+     "Computers create it",
+     "Searching among enough measurements will almost always find something close"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "you will almost inevitably find something close to it",
+    "explain_kk": "Көп өлшемнен міндетті түрде табасың."
+   },
+   {
+    "prompt": "What have later studies found about preferences for golden rectangles?",
+    "options": [
+     "They confirm Fechner completely",
+     "Everyone prefers squares",
+     "Results are inconsistent",
+     "No one has studied it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Later studies, however, have produced inconsistent results",
+    "explain_kk": "Нәтижелер сәйкессіз."
+   },
+   {
+    "prompt": "Le Corbusier deliberately used the golden ratio.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "did deliberately use the golden ratio in their work"
+   },
+   {
+    "prompt": "What is the writer's overall attitude to the golden ratio?",
+    "options": [
+     "It is meaningless",
+     "It is mathematically beautiful but surrounded by unnecessary legends",
+     "It is the key to all art",
+     "It is dangerous to study"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "its real mathematical beauty does not need to be decorated with legends",
+    "explain_kk": "Әдемі, бірақ аңызсыз да жеткілікті."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Euclid called the division the 'extreme and ___ ratio'. (1 word)",
+    "accept": [
+     "mean"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'extreme and mean ratio'",
+    "explain_kk": "mean – орта."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Distinguishing myth from fact is a useful exercise in ___ thinking. (1 word)",
+    "accept": [
+     "critical"
+    ],
+    "focus": "vocab",
+    "evidence": "a useful exercise in critical thinking",
+    "explain_kk": "critical – сыни."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "admiration",
+    "ipa": "/ˌædməˈreɪʃn/",
+    "pos": "noun",
+    "kk": "сүйсіну",
+    "example": "Full of admiration."
+   },
+   {
+    "word": "approximately",
+    "ipa": "/əˈprɒksɪmətli/",
+    "pos": "adverb",
+    "kk": "шамамен",
+    "example": "Approximately ten people."
+   },
+   {
+    "word": "sequence",
+    "ipa": "/ˈsiːkwəns/",
+    "pos": "noun",
+    "kk": "тізбек",
+    "example": "A sequence of numbers."
+   },
+   {
+    "word": "well-documented",
+    "ipa": "/ˌwel ˈdɒkjumentɪd/",
+    "pos": "adjective",
+    "kk": "жақсы құжатталған",
+    "example": "A well-documented case."
+   },
+   {
+    "word": "derived",
+    "ipa": "/dɪˈraɪvd/",
+    "pos": "verb",
+    "kk": "шығарылған",
+    "example": "Derived from Latin."
+   },
+   {
+    "word": "excessively",
+    "ipa": "/ɪkˈsesɪvli/",
+    "pos": "adverb",
+    "kk": "шамадан тыс",
+    "example": "Excessively long."
+   },
+   {
+    "word": "interlocking",
+    "ipa": "/ˌɪntəˈlɒkɪŋ/",
+    "pos": "adjective",
+    "kk": "бір-біріне кірігетін",
+    "example": "Interlocking pieces."
+   },
+   {
+    "word": "consecutive",
+    "ipa": "/kənˈsekjətɪv/",
+    "pos": "adjective",
+    "kk": "қатарынан",
+    "example": "Three consecutive wins."
+   },
+   {
+    "word": "selective",
+    "ipa": "/sɪˈlektɪv/",
+    "pos": "adjective",
+    "kk": "іріктемелі",
+    "example": "Selective memory."
+   },
+   {
+    "word": "inevitably",
+    "ipa": "/ɪnˈevɪtəbli/",
+    "pos": "adverb",
+    "kk": "сөзсіз",
+    "example": "Inevitably, prices rose."
+   },
+   {
+    "word": "inherently",
+    "ipa": "/ɪnˈhɪərəntli/",
+    "pos": "adverb",
+    "kk": "табиғатынан",
+    "example": "Inherently risky."
+   },
+   {
+    "word": "deliberately",
+    "ipa": "/dɪˈlɪbərətli/",
+    "pos": "adverb",
+    "kk": "әдейі",
+    "example": "He deliberately lied."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-249",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Sourdough: the bread that is alive",
+  "minutes": 13,
+  "text": [
+   "For most of human history, bread did not rise thanks to neat packets of yeast bought in a shop. Instead, bakers relied on a living, bubbling mixture of flour and water known as a sourdough starter, a miniature ecosystem of wild yeasts and bacteria. Today, sourdough has become fashionable again, but it also offers scientists a fascinating window onto the relationship between humans and microbes.",
+   "Making a starter is deceptively simple. Flour and water are mixed and left at room temperature, then 'fed' with fresh flour and water every day or so. Over about a week, microbes naturally present in the flour, the air and the baker's surroundings compete and settle into a stable community. Two groups dominate. Wild yeasts produce carbon dioxide, whose bubbles make the dough rise. Lactic acid bacteria, far more numerous, produce acids that give sourdough its characteristic tang and help to keep the bread from spoiling.",
+   "Bread itself is astonishingly old. In 2018, archaeologists reported finding charred remains of flatbread at a site called Shubayqa 1 in north-eastern Jordan, made around 14,400 years ago by hunter-gatherers using wild cereals and plant roots, some four thousand years before the beginnings of farming. Some researchers have even speculated that the desire for bread may have encouraged people to cultivate cereals in the first place. When leavened bread first appeared is uncertain, but there is good evidence that ancient Egyptians were producing it several thousand years ago, possibly with help from the yeasts used in brewing beer.",
+   "In recent years, scientists have begun to study starters systematically. A large project led by researchers in the United States analysed around five hundred starters sent in by bakers, mostly home bakers, from four continents. Surprisingly, geography explained relatively little about which microbes a starter contained; starters from the same city could be very different. An earlier study had found something even more intriguing: the microbes on bakers' hands tended to resemble those in their starters, suggesting that bakers and their starters exchange microbes over time, so that each loaf carries a trace of the person who made it.",
+   "Starters can be kept alive for remarkably long periods. Some bakeries claim that their cultures have been fed continuously for over a century, and gold prospectors in nineteenth-century Alaska and northern Canada carried starters so faithfully that experienced miners became known as 'sourdoughs'.",
+   "Sourdough is sometimes promoted as a health food. The long fermentation does break down some substances in flour, and some people find the bread easier to digest, but scientific evidence for broader health claims is limited. Importantly, traditional sourdough made from wheat is still not safe for people with coeliac disease.",
+   "Whatever its health benefits, sourdough is a reminder that some of our most familiar foods are the product of an ancient partnership with invisible organisms, one that each baker renews every time they feed their jar."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Sourdough is a living microbial culture with a long history and scientific interest",
+     "Sourdough is the healthiest food",
+     "How to buy yeast in a shop",
+     "Bread caused the start of farming"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "a miniature ecosystem of wild yeasts and bacteria",
+    "explain_kk": "Тірі микробтық қоспа."
+   },
+   {
+    "prompt": "What makes sourdough rise?",
+    "options": [
+     "Lactic acid bacteria",
+     "Added sugar",
+     "Baking powder",
+     "Carbon dioxide produced by wild yeasts"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Wild yeasts produce carbon dioxide, whose bubbles make the dough rise",
+    "explain_kk": "Ашытқылар бөлетін CO2."
+   },
+   {
+    "prompt": "What role do lactic acid bacteria play?",
+    "options": [
+     "They make the dough rise",
+     "They make the bread sweet",
+     "They produce acids that give flavour and help prevent spoiling",
+     "They kill the yeast"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "produce acids that give sourdough its characteristic tang",
+    "explain_kk": "Дәм мен сақталуды қамтамасыз етеді."
+   },
+   {
+    "prompt": "The word 'tang' in paragraph 2 is closest in meaning to",
+    "options": [
+     "a soft texture",
+     "a sharp flavour",
+     "a pleasant smell",
+     "a dark colour"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "its characteristic tang",
+    "explain_kk": "tang – қышқылтым дәм."
+   },
+   {
+    "prompt": "The bread found at Shubayqa 1 was made before farming began.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "some four thousand years before the beginnings of farming"
+   },
+   {
+    "prompt": "What have some researchers speculated about bread?",
+    "options": [
+     "The desire for bread may have encouraged cereal cultivation",
+     "It was invented in Egypt",
+     "It was first made by farmers",
+     "It contained no cereals"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the desire for bread may have encouraged people to cultivate cereals",
+    "explain_kk": "Нанға құмарлық егіншілікке түрткі болған."
+   },
+   {
+    "prompt": "It is certain exactly when leavened bread first appeared.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгісіз.",
+    "evidence": "When leavened bread first appeared is uncertain"
+   },
+   {
+    "prompt": "What surprised researchers in the large starter project?",
+    "options": [
+     "All starters were identical",
+     "Only professional bakers took part",
+     "Starters had no bacteria",
+     "Geography explained relatively little about starter microbes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "geography explained relatively little",
+    "explain_kk": "География аз әсер етеді."
+   },
+   {
+    "prompt": "What did the earlier study suggest?",
+    "options": [
+     "Bakers' hands are always clean",
+     "Starters make bakers ill",
+     "Bakers and starters exchange microbes",
+     "Hands contain no microbes"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "bakers and their starters exchange microbes over time",
+    "explain_kk": "Микроб алмасады."
+   },
+   {
+    "prompt": "How does the writer present health claims about sourdough?",
+    "options": [
+     "As fully proven",
+     "As limited in scientific evidence",
+     "As completely false",
+     "As dangerous"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "scientific evidence for broader health claims is limited",
+    "explain_kk": "Дәлелі шектеулі."
+   },
+   {
+    "prompt": "Wheat sourdough is safe for people with coeliac disease.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қауіпсіз емес.",
+    "evidence": "is still not safe for people with coeliac disease"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Experienced gold miners became known as '___'. (1 word)",
+    "accept": [
+     "sourdoughs"
+    ],
+    "focus": "vocab",
+    "evidence": "became known as 'sourdoughs'",
+    "explain_kk": "sourdoughs – «қамыр-ашытқылар» (лақап)."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The flatbread at Shubayqa 1 was made by hunter-___. (1 word)",
+    "accept": [
+     "gatherers"
+    ],
+    "focus": "vocab",
+    "evidence": "by hunter-gatherers",
+    "explain_kk": "gatherers – терімшілер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "starter",
+    "ipa": "/ˈstɑːtə/",
+    "pos": "noun",
+    "kk": "ашытқы (закваска)",
+    "example": "A sourdough starter."
+   },
+   {
+    "word": "miniature",
+    "ipa": "/ˈmɪnətʃə/",
+    "pos": "adjective",
+    "kk": "кішкентай, шағын",
+    "example": "A miniature garden."
+   },
+   {
+    "word": "dominate",
+    "ipa": "/ˈdɒmɪneɪt/",
+    "pos": "verb",
+    "kk": "басым болу",
+    "example": "Two teams dominate."
+   },
+   {
+    "word": "tang",
+    "ipa": "/tæŋ/",
+    "pos": "noun",
+    "kk": "қышқылтым дәм",
+    "example": "A lemony tang."
+   },
+   {
+    "word": "spoiling",
+    "ipa": "/ˈspɔɪlɪŋ/",
+    "pos": "verb",
+    "kk": "бұзылу",
+    "example": "Food spoiling in the heat."
+   },
+   {
+    "word": "charred",
+    "ipa": "/tʃɑːd/",
+    "pos": "adjective",
+    "kk": "күйген",
+    "example": "Charred wood."
+   },
+   {
+    "word": "cultivate",
+    "ipa": "/ˈkʌltɪveɪt/",
+    "pos": "verb",
+    "kk": "өсіру",
+    "example": "Cultivate wheat."
+   },
+   {
+    "word": "leavened",
+    "ipa": "/ˈlevnd/",
+    "pos": "adjective",
+    "kk": "ашытылған",
+    "example": "Leavened bread."
+   },
+   {
+    "word": "systematically",
+    "ipa": "/ˌsɪstəˈmætɪkli/",
+    "pos": "adverb",
+    "kk": "жүйелі түрде",
+    "example": "Study systematically."
+   },
+   {
+    "word": "prospectors",
+    "ipa": "/prəˈspektəz/",
+    "pos": "noun",
+    "kk": "алтын іздеушілер",
+    "example": "Gold prospectors."
+   },
+   {
+    "word": "faithfully",
+    "ipa": "/ˈfeɪθfəli/",
+    "pos": "adverb",
+    "kk": "адал, мұқият",
+    "example": "Faithfully kept."
+   },
+   {
+    "word": "renews",
+    "ipa": "/rɪˈnjuːz/",
+    "pos": "verb",
+    "kk": "жаңартады",
+    "example": "She renews her passport."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-250",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Does cold weather really give you a cold?",
+  "minutes": 13,
+  "text": [
+   "'Put your coat on or you'll catch a cold!' Generations of parents have issued this warning, and the very name of the illness seems to support it. Yet for much of the twentieth century, many doctors dismissed the idea as an old wives' tale. Colds, they pointed out, are caused by viruses, not by low temperatures. The latest research suggests that the truth lies somewhere between these two positions.",
+   "The common cold is not a single disease. It can be caused by more than two hundred different viruses, the most frequent being rhinoviruses, which infect the nose and throat. Since a virus is required, cold weather alone cannot cause a cold. Nevertheless, colds are clearly more common in the colder months in many parts of the world, and scientists have proposed several explanations.",
+   "Some reasons are behavioural. In winter, people spend more time indoors, in poorly ventilated rooms, close to one another, which makes it easier for viruses to spread. Schools reopening after summer holidays also contribute to seasonal waves. Dry winter air, both outdoors and in heated buildings, may help some viruses survive longer and may dry out the protective mucus in our noses.",
+   "But temperature itself also appears to matter. Rhinoviruses reproduce more efficiently at the slightly cooler temperatures found inside the nose, around 33 degrees Celsius, than at the 37 degrees of the body's core. A 2015 study at Yale University found that at these cooler temperatures, the immune response of infected cells was weaker, allowing the virus to multiply more easily.",
+   "In 2022, researchers in Boston described another mechanism. When the nose detects a virus, it releases tiny particles called extracellular vesicles, which act as decoys, binding to viruses before they can infect cells. When volunteers breathed cold air and the temperature inside their noses dropped by about five degrees, this defensive response fell by nearly half.",
+   "There have also been direct experiments on chilling. Britain's Common Cold Unit, which operated from 1946 to 1989, invited volunteers to stay in isolation and be deliberately infected. Results from its chilling experiments were mixed. A later study at Cardiff University asked some volunteers to sit with their feet in cold water for twenty minutes; in the following days, they were significantly more likely to report cold symptoms than a comparison group. The researchers suggested that chilling may allow viruses already present in the nose, but held in check, to cause illness.",
+   "So the advice of generations of parents was not entirely wrong. Cold weather does not create the virus, but it may give viruses an advantage. Washing hands, ventilating rooms and, yes, wearing a warm scarf over the nose and mouth may all play a small part in keeping winter colds away."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Whether and how cold weather contributes to catching colds",
+     "How to cure a cold",
+     "The history of medicine in Britain",
+     "Why people wear scarves"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "The latest research suggests that the truth lies somewhere between these two positions",
+    "explain_kk": "Суық ауа райы мен тұмаудың байланысы."
+   },
+   {
+    "prompt": "How did many twentieth-century doctors view the parental warning?",
+    "options": [
+     "As scientifically proven",
+     "As dangerous advice",
+     "As useful only for children",
+     "As an old wives' tale"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "many doctors dismissed the idea as an old wives' tale",
+    "explain_kk": "Ескі ертегі деп санады."
+   },
+   {
+    "prompt": "The common cold is caused by a single virus.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "200-ден астам вирус.",
+    "evidence": "more than two hundred different viruses"
+   },
+   {
+    "prompt": "Which is a behavioural reason for more colds in winter?",
+    "options": [
+     "Viruses grow in snow",
+     "The sun is weaker",
+     "People spend more time indoors close to one another",
+     "People drink more water"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "people spend more time indoors, in poorly ventilated rooms, close to one another",
+    "explain_kk": "Үйде көбірек, жақын отырады."
+   },
+   {
+    "prompt": "The word 'contribute' in paragraph 3 is closest in meaning to",
+    "options": [
+     "prevent",
+     "help to cause",
+     "measure",
+     "delay"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "also contribute to seasonal waves",
+    "explain_kk": "contribute – үлес қосу."
+   },
+   {
+    "prompt": "What did the 2015 Yale study find?",
+    "options": [
+     "The immune response was weaker at cooler temperatures",
+     "Viruses die in cool temperatures",
+     "Colds are caused by bacteria",
+     "The nose is warmer than the body"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the immune response of infected cells was weaker",
+    "explain_kk": "Иммундық жауап әлсіз."
+   },
+   {
+    "prompt": "What do extracellular vesicles do?",
+    "options": [
+     "They warm the nose",
+     "They produce mucus",
+     "They spread viruses",
+     "They act as decoys that bind to viruses"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "act as decoys, binding to viruses before they can infect cells",
+    "explain_kk": "Вирусты алдап ұстайды."
+   },
+   {
+    "prompt": "Breathing cold air reduced the nose's defensive response by nearly half.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "this defensive response fell by nearly half"
+   },
+   {
+    "prompt": "The Common Cold Unit's chilling experiments produced clear, consistent results.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аралас нәтиже.",
+    "evidence": "Results from its chilling experiments were mixed"
+   },
+   {
+    "prompt": "How did the Cardiff researchers explain their results?",
+    "options": [
+     "Cold water contains viruses",
+     "The volunteers were already ill",
+     "Chilling may let viruses already in the nose cause illness",
+     "Feet produce mucus"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "chilling may allow viruses already present in the nose, but held in check, to cause illness",
+    "explain_kk": "Мұрындағы вирус белсенеді."
+   },
+   {
+    "prompt": "What is the writer's final conclusion?",
+    "options": [
+     "Parents were completely wrong",
+     "Cold weather may give viruses an advantage",
+     "Cold weather creates viruses",
+     "Scarves cure colds"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "it may give viruses an advantage",
+    "explain_kk": "Вирусқа артықшылық береді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The most frequent cold viruses are called ___. (1 word)",
+    "accept": [
+     "rhinoviruses"
+    ],
+    "focus": "vocab",
+    "evidence": "the most frequent being rhinoviruses",
+    "explain_kk": "rhinoviruses – риновирустар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Volunteers sat with their feet in cold water for twenty ___. (1 word)",
+    "accept": [
+     "minutes"
+    ],
+    "focus": "vocab",
+    "evidence": "for twenty minutes",
+    "explain_kk": "minutes – минут."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "issued",
+    "ipa": "/ˈɪʃuːd/",
+    "pos": "verb",
+    "kk": "жариялады, берді",
+    "example": "They issued a warning."
+   },
+   {
+    "word": "old wives' tale",
+    "ipa": "/ˌəʊld ˈwaɪvz teɪl/",
+    "pos": "noun",
+    "kk": "ескі ырым, жалған наным",
+    "example": "It's just an old wives' tale."
+   },
+   {
+    "word": "ventilated",
+    "ipa": "/ˈventɪleɪtɪd/",
+    "pos": "adjective",
+    "kk": "желдетілген",
+    "example": "A well-ventilated room."
+   },
+   {
+    "word": "mucus",
+    "ipa": "/ˈmjuːkəs/",
+    "pos": "noun",
+    "kk": "шырыш",
+    "example": "Mucus in the nose."
+   },
+   {
+    "word": "reproduce",
+    "ipa": "/ˌriːprəˈdjuːs/",
+    "pos": "verb",
+    "kk": "көбею",
+    "example": "Bacteria reproduce quickly."
+   },
+   {
+    "word": "multiply",
+    "ipa": "/ˈmʌltɪplaɪ/",
+    "pos": "verb",
+    "kk": "көбею",
+    "example": "Germs multiply."
+   },
+   {
+    "word": "decoys",
+    "ipa": "/ˈdiːkɔɪz/",
+    "pos": "noun",
+    "kk": "алдамшы нысаналар",
+    "example": "Wooden duck decoys."
+   },
+   {
+    "word": "binding",
+    "ipa": "/ˈbaɪndɪŋ/",
+    "pos": "verb",
+    "kk": "байланысу",
+    "example": "Binding to cells."
+   },
+   {
+    "word": "isolation",
+    "ipa": "/ˌaɪsəˈleɪʃn/",
+    "pos": "noun",
+    "kk": "оқшаулау",
+    "example": "Patients in isolation."
+   },
+   {
+    "word": "chilling",
+    "ipa": "/ˈtʃɪlɪŋ/",
+    "pos": "noun",
+    "kk": "тоңазу, суыту",
+    "example": "The effects of chilling."
+   },
+   {
+    "word": "held in check",
+    "ipa": "/held ɪn tʃek/",
+    "pos": "phrase",
+    "kk": "тежелген",
+    "example": "Prices were held in check."
+   },
+   {
+    "word": "symptoms",
+    "ipa": "/ˈsɪmptəmz/",
+    "pos": "noun",
+    "kk": "белгілер",
+    "example": "Flu symptoms."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

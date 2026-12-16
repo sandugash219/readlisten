@@ -1,0 +1,1343 @@
+[
+ {
+  "id": "c1-r-121",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Tunguska: the explosion without a crater",
+  "minutes": 13,
+  "text": [
+   "On the morning of 30 June 1908, people living near the Podkamennaya Tunguska River in central Siberia saw a column of bluish light move across the sky, almost as bright as the Sun. Moments later, a flash and a shock wave followed. A man sitting on the porch of a trading post some sixty kilometres away later described being thrown from his chair and feeling such heat that it seemed his shirt was on fire. Barometers as far away as Britain recorded the pressure wave.",
+   "The remoteness of the region meant that no scientific expedition reached the site for almost two decades. When the mineralogist Leonid Kulik finally arrived in 1927, he expected to find a huge meteorite crater. Instead he found something stranger: an area of more than two thousand square kilometres in which an estimated eighty million trees had been flattened, lying in a radial pattern pointing away from a central zone. At the very centre, trees were still standing, but stripped of their branches. There was no crater, and no large fragments of rock or metal were ever found.",
+   "The absence of a crater fuelled decades of speculation, some of it decidedly unscientific. Proposed explanations ranged from a small black hole passing through the Earth to a crashing alien spacecraft. Mainstream scientists, however, gradually converged on a more ordinary, though still alarming, conclusion: a stony asteroid or a fragment of a comet, perhaps fifty to sixty metres across, entered the atmosphere at tremendous speed and exploded several kilometres above the ground.",
+   "Such an 'airburst' explains the evidence remarkably well. As the object plunged into increasingly dense air, the pressure on its front surface rose until it shattered and vaporised almost instantly, releasing its energy as a blast wave. Trees directly below were hit from above, which is why they remained upright while losing their branches; trees further away were struck from the side and knocked down. Most of the object's material was turned to dust, although later researchers have reported microscopic particles in the soil that may come from it.",
+   "For most of the twentieth century, Tunguska was treated as a curiosity. That changed on 15 February 2013, when a much smaller object, about twenty metres wide, exploded over the Russian city of Chelyabinsk. Although no one was killed, the shock wave shattered windows across the city, and around 1,500 people were injured, mostly by flying glass. The event was captured by countless dashboard cameras and provided scientists with unprecedented data about airbursts.",
+   "Together, the two events have reshaped how space agencies think about planetary defence. Large asteroids capable of global catastrophe are relatively easy to detect and are tracked carefully. Smaller objects of the Tunguska class are far harder to spot, yet they strike much more often and could devastate a city. In 2022, NASA's DART mission deliberately crashed a spacecraft into a small asteroid and successfully altered its orbit, the first demonstration that humanity might one day deflect a threatening object rather than simply wait for it."
+  ],
+  "questions": [
+   {
+    "prompt": "The Tunguska explosion was recorded by instruments in Britain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Британиядағы барометрлер тіркеген.",
+    "evidence": "Barometers as far away as Britain recorded the pressure wave"
+   },
+   {
+    "prompt": "Why did it take so long to investigate the site?",
+    "options": [
+     "Scientists were not interested",
+     "The region was very remote",
+     "The government banned visits",
+     "The site was underwater"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The remoteness of the region meant that no scientific expedition reached the site for almost two decades",
+    "explain_kk": "Өте шалғай аймақ."
+   },
+   {
+    "prompt": "Kulik found the crater he expected.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кратер болмаған.",
+    "evidence": "There was no crater"
+   },
+   {
+    "prompt": "What was unusual about the trees at the centre?",
+    "options": [
+     "They were standing but had lost their branches",
+     "They were burned to ash",
+     "They were untouched",
+     "They had been uprooted"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "At the very centre, trees were still standing, but stripped of their branches",
+    "explain_kk": "Тік тұрған, бұтақсыз."
+   },
+   {
+    "prompt": "What does the writer suggest about some early explanations?",
+    "options": [
+     "They were well supported",
+     "They were proposed by Kulik",
+     "They were confirmed in 2013",
+     "Some were far from scientific"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "some of it decidedly unscientific",
+    "explain_kk": "Кейбірі мүлдем ғылыми емес."
+   },
+   {
+    "prompt": "What do most scientists now believe caused the event?",
+    "options": [
+     "A black hole",
+     "An alien spacecraft",
+     "An asteroid or comet fragment exploding in the air",
+     "A volcanic eruption"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "exploded several kilometres above the ground",
+    "explain_kk": "Ауада жарылған астероид немесе комета бөлігі."
+   },
+   {
+    "prompt": "How does the airburst theory explain the pattern of fallen trees?",
+    "options": [
+     "The fire spread in circles",
+     "Trees below were hit from above, those further away from the side",
+     "The ground shook unevenly",
+     "Wind came from the north"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Trees directly below were hit from above",
+    "explain_kk": "Төменде – жоғарыдан, алыста – бүйірден соққы."
+   },
+   {
+    "prompt": "Large fragments of the object were later found and displayed in museums.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ірі бөліктер табылмаған.",
+    "evidence": "no large fragments of rock or metal were ever found"
+   },
+   {
+    "prompt": "Several people died in the Chelyabinsk event.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешкім қаза болмаған.",
+    "evidence": "Although no one was killed"
+   },
+   {
+    "prompt": "Why was the Chelyabinsk event especially useful to scientists?",
+    "options": [
+     "It was filmed by many cameras",
+     "It created a large crater",
+     "It happened at night",
+     "It was predicted in advance"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "was captured by countless dashboard cameras",
+    "explain_kk": "Көп камера түсірген."
+   },
+   {
+    "prompt": "According to the final paragraph, why are Tunguska-class objects a concern?",
+    "options": [
+     "They are easy to detect",
+     "They only fall in Siberia",
+     "They cause global extinction",
+     "They are hard to spot but hit relatively often"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "far harder to spot, yet they strike much more often",
+    "explain_kk": "Байқау қиын, бірақ жиі соғылады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The object did not hit the ground; it ___ almost instantly. (1 word)",
+    "accept": [
+     "vaporised",
+     "vaporized"
+    ],
+    "focus": "vocab",
+    "evidence": "shattered and vaporised almost instantly",
+    "explain_kk": "vaporise – буға айналу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The DART mission showed that we might one day ___ a dangerous asteroid. (1 word)",
+    "accept": [
+     "deflect"
+    ],
+    "focus": "vocab",
+    "evidence": "might one day deflect a threatening object",
+    "explain_kk": "deflect – бағытын өзгерту."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "porch",
+    "ipa": "/pɔːtʃ/",
+    "pos": "noun",
+    "kk": "кіреберіс",
+    "example": "They sat on the porch."
+   },
+   {
+    "word": "remoteness",
+    "ipa": "/rɪˈməʊtnəs/",
+    "pos": "noun",
+    "kk": "шалғайлық",
+    "example": "The remoteness of the village attracts tourists."
+   },
+   {
+    "word": "flattened",
+    "ipa": "/ˈflætnd/",
+    "pos": "verb",
+    "kk": "жапырылды",
+    "example": "The storm flattened the crops."
+   },
+   {
+    "word": "radial",
+    "ipa": "/ˈreɪdiəl/",
+    "pos": "adjective",
+    "kk": "радиалды",
+    "example": "The streets have a radial pattern."
+   },
+   {
+    "word": "fragments",
+    "ipa": "/ˈfræɡmənts/",
+    "pos": "noun",
+    "kk": "сынықтар",
+    "example": "Fragments of glass lay on the floor."
+   },
+   {
+    "word": "speculation",
+    "ipa": "/ˌspekjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "болжам, жорамал",
+    "example": "There is much speculation about his plans."
+   },
+   {
+    "word": "converged",
+    "ipa": "/kənˈvɜːdʒd/",
+    "pos": "verb",
+    "kk": "тоғысты, бір пікірге келді",
+    "example": "The roads converged in the square."
+   },
+   {
+    "word": "plunged",
+    "ipa": "/plʌndʒd/",
+    "pos": "verb",
+    "kk": "құлдырады, сүңгіді",
+    "example": "The plane plunged into the sea."
+   },
+   {
+    "word": "shattered",
+    "ipa": "/ˈʃætəd/",
+    "pos": "verb",
+    "kk": "быт-шыт болды",
+    "example": "The vase shattered on the floor."
+   },
+   {
+    "word": "unprecedented",
+    "ipa": "/ʌnˈpresɪdentɪd/",
+    "pos": "adjective",
+    "kk": "бұрын-соңды болмаған",
+    "example": "The crisis was unprecedented."
+   },
+   {
+    "word": "devastate",
+    "ipa": "/ˈdevəsteɪt/",
+    "pos": "verb",
+    "kk": "қиратып жою",
+    "example": "A flood could devastate the town."
+   },
+   {
+    "word": "deflect",
+    "ipa": "/dɪˈflekt/",
+    "pos": "verb",
+    "kk": "бағытын бұру",
+    "example": "He deflected the ball with his hand."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-122",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "The problem of induction",
+  "minutes": 13,
+  "text": [
+   "Every morning a chicken on a farm is fed by the farmer. Day after day, the pattern holds, and the chicken, if it could reason, would become increasingly confident that the arrival of the farmer means breakfast. Then one morning the farmer arrives and wrings its neck. Bertrand Russell used this grim little story to illustrate one of the oldest puzzles in philosophy: what justifies our belief that the future will resemble the past?",
+   "The puzzle was given its classic form in the eighteenth century by the Scottish philosopher David Hume. Hume observed that almost all of our practical knowledge relies on induction: reasoning from observed cases to general conclusions or to predictions about unobserved ones. We have always seen bread nourish and fire burn, so we expect them to continue doing so. But Hume asked what grounds this expectation. It cannot be logic alone, because there is no contradiction in imagining that tomorrow bread might poison us. Nor can it be experience, because any appeal to experience, such as 'induction has worked well so far', itself relies on induction and is therefore circular.",
+   "Hume's conclusion was unsettling. Our reliance on induction, he argued, is not ultimately rational but a matter of custom or habit: nature has built us to expect regularity, and we cannot help doing so. He did not recommend abandoning induction, which would make life impossible, but he denied that it could be given a non-circular justification.",
+   "The problem has troubled philosophers of science ever since, because science seems to depend on generalising from evidence. In the twentieth century, Karl Popper proposed a bold response. Science, he argued, does not actually proceed by induction at all. No number of observations can prove a universal law, but a single contrary observation can refute it. Europeans had seen countless white swans and concluded that all swans were white, until Dutch explorers encountered black swans in Australia in 1697. For Popper, good scientific theories are those that make risky predictions that could, in principle, be falsified, and science advances by eliminating errors rather than by accumulating confirmations.",
+   "Popper's view captured something important about scientific practice, but critics argue that it does not fully escape Hume's problem. When engineers build a bridge, they rely on theories that have survived many tests, and they act as though those theories will continue to hold. This confidence looks very much like induction under another name. Other philosophers have attempted probabilistic solutions, arguing that evidence can make hypotheses more likely even if it can never make them certain, though these approaches face difficulties of their own.",
+   "Few philosophers today believe the problem has been definitively solved. Yet its value may lie less in a solution than in the humility it encourages. Russell's chicken was not foolish; it simply lacked the wider knowledge that would have revealed the farmer's purpose. The lesson is that even long, consistent experience is compatible with surprise."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the chicken story illustrate?",
+    "options": [
+     "That farmers are cruel",
+     "That animals can reason",
+     "That past patterns may not justify predictions",
+     "That habits are healthy"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "what justifies our belief that the future will resemble the past",
+    "explain_kk": "Өткен заңдылық болашақты кепілдемейді."
+   },
+   {
+    "prompt": "Bertrand Russell first formulated the problem of induction.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Классикалық түрін Юм берген.",
+    "evidence": "The puzzle was given its classic form in the eighteenth century by the Scottish philosopher David Hume"
+   },
+   {
+    "prompt": "How does the text define induction?",
+    "options": [
+     "Reasoning from general rules to specific cases",
+     "Reasoning from observed cases to general conclusions",
+     "Logical proof",
+     "Experimental testing"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "reasoning from observed cases to general conclusions",
+    "explain_kk": "Бақылаудан жалпы қорытындыға."
+   },
+   {
+    "prompt": "Why can't experience justify induction, according to Hume?",
+    "options": [
+     "Appealing to past success is itself inductive",
+     "Experience is always false",
+     "Experience is too limited",
+     "People forget experience"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "itself relies on induction and is therefore circular",
+    "explain_kk": "Шеңберлі дәлел."
+   },
+   {
+    "prompt": "Hume recommended that people stop using induction.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бас тартуды ұсынбаған.",
+    "evidence": "He did not recommend abandoning induction"
+   },
+   {
+    "prompt": "What did Hume believe our reliance on induction comes from?",
+    "options": [
+     "Logical proof",
+     "Religious faith",
+     "Scientific training",
+     "Custom or habit"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a matter of custom or habit",
+    "explain_kk": "Әдет."
+   },
+   {
+    "prompt": "According to Popper, what can a single observation do?",
+    "options": [
+     "Prove a universal law",
+     "Confirm many theories",
+     "Refute a universal law",
+     "Replace experiments"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a single contrary observation can refute it",
+    "explain_kk": "Бір қарсы бақылау жоққа шығарады."
+   },
+   {
+    "prompt": "Black swans were found by Dutch explorers in Australia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1697 жылы Австралияда.",
+    "evidence": "Dutch explorers encountered black swans in Australia in 1697"
+   },
+   {
+    "prompt": "What makes a theory 'good' for Popper?",
+    "options": [
+     "It has many confirmations",
+     "It makes risky predictions that could be falsified",
+     "It is accepted by most scientists",
+     "It is simple"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "make risky predictions that could, in principle, be falsified",
+    "explain_kk": "Тәуекелді, жоққа шығарылатын болжам."
+   },
+   {
+    "prompt": "What criticism of Popper is given?",
+    "options": [
+     "Relying on well-tested theories still resembles induction",
+     "He ignored experiments",
+     "He was not a scientist",
+     "He supported Hume completely"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "This confidence looks very much like induction under another name",
+    "explain_kk": "Бұл да индукцияға ұқсайды."
+   },
+   {
+    "prompt": "Most philosophers today believe the problem is fully solved.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аз ғана.",
+    "evidence": "Few philosophers today believe the problem has been definitively solved"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "According to the writer, the problem's value may lie in the ___ it encourages. (1 word)",
+    "accept": [
+     "humility"
+    ],
+    "focus": "vocab",
+    "evidence": "the humility it encourages",
+    "explain_kk": "humility – кішіпейілділік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Popper argued that science advances by eliminating errors rather than accumulating ___. (1 word)",
+    "accept": [
+     "confirmations"
+    ],
+    "focus": "vocab",
+    "evidence": "rather than by accumulating confirmations",
+    "explain_kk": "confirmation – растау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "grim",
+    "ipa": "/ɡrɪm/",
+    "pos": "adjective",
+    "kk": "түнерген, қорқынышты",
+    "example": "The news was grim."
+   },
+   {
+    "word": "justifies",
+    "ipa": "/ˈdʒʌstɪfaɪz/",
+    "pos": "verb",
+    "kk": "негіздейді, ақтайды",
+    "example": "Nothing justifies violence."
+   },
+   {
+    "word": "resemble",
+    "ipa": "/rɪˈzembl/",
+    "pos": "verb",
+    "kk": "ұқсау",
+    "example": "She resembles her mother."
+   },
+   {
+    "word": "nourish",
+    "ipa": "/ˈnʌrɪʃ/",
+    "pos": "verb",
+    "kk": "қоректендіру",
+    "example": "Milk nourishes the body."
+   },
+   {
+    "word": "contradiction",
+    "ipa": "/ˌkɒntrəˈdɪkʃn/",
+    "pos": "noun",
+    "kk": "қайшылық",
+    "example": "There is a contradiction in his words."
+   },
+   {
+    "word": "circular",
+    "ipa": "/ˈsɜːkjələ/",
+    "pos": "adjective",
+    "kk": "шеңберлі (дәлел)",
+    "example": "That is a circular argument."
+   },
+   {
+    "word": "unsettling",
+    "ipa": "/ʌnˈsetlɪŋ/",
+    "pos": "adjective",
+    "kk": "мазасыздандыратын",
+    "example": "The film was unsettling."
+   },
+   {
+    "word": "refute",
+    "ipa": "/rɪˈfjuːt/",
+    "pos": "verb",
+    "kk": "жоққа шығару",
+    "example": "She refuted the claim with data."
+   },
+   {
+    "word": "falsified",
+    "ipa": "/ˈfɔːlsɪfaɪd/",
+    "pos": "verb",
+    "kk": "жалғандығы дәлелденді",
+    "example": "The theory was falsified by new data."
+   },
+   {
+    "word": "hypotheses",
+    "ipa": "/haɪˈpɒθəsiːz/",
+    "pos": "noun",
+    "kk": "гипотезалар",
+    "example": "Scientists test hypotheses."
+   },
+   {
+    "word": "definitively",
+    "ipa": "/dɪˈfɪnətɪvli/",
+    "pos": "adverb",
+    "kk": "түпкілікті",
+    "example": "The question was definitively answered."
+   },
+   {
+    "word": "humility",
+    "ipa": "/hjuːˈmɪləti/",
+    "pos": "noun",
+    "kk": "кішіпейілділік",
+    "example": "Great scientists show humility."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-123",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "When a measure becomes a target",
+  "minutes": 13,
+  "text": [
+   "In 1975, the British economist Charles Goodhart made an observation about monetary policy that has since escaped economics and become a general law of organisations. In the popular formulation later offered by the anthropologist Marilyn Strathern, Goodhart's law states: 'When a measure becomes a target, it ceases to be a good measure.'",
+   "The logic is simple. Numbers are useful because they summarise something we care about but cannot observe directly: the quality of a school, the efficiency of a hospital, the productivity of a worker. As long as no one is rewarded or punished according to the number, it tends to move together with the underlying reality. Once it becomes a target, however, people have an incentive to improve the number itself, and the cheapest ways of doing so often have little to do with the reality it was meant to capture.",
+   "Examples are everywhere. A frequently told story, possibly apocryphal, describes colonial officials in Delhi who offered a reward for every dead cobra in order to reduce the snake population, only to find that enterprising residents had begun breeding cobras for the bounty. When the scheme was cancelled, the breeders released their now worthless snakes, leaving the city with more cobras than before. Whether or not it happened exactly like this, the story has given its name to the 'cobra effect'.",
+   "Better-documented cases are less colourful but more instructive. When hospitals in England were set targets for the maximum time patients should wait in emergency departments, waiting times fell, but investigations also found practices designed to stop the clock, such as keeping patients in ambulances outside the building. Schools judged by exam results may concentrate on pupils just below a pass mark while neglecting those far above or below it, and may teach narrowly to the test. In academic research, the use of publication and citation counts to evaluate scientists has been linked to the splitting of studies into many small papers and to networks of researchers citing one another.",
+   "None of this means that measurement is useless. Without numbers, organisations would be run on impression and favouritism, which carry their own dangers. The problem lies in relying on a single indicator, rewarding it heavily, and forgetting that it is only a proxy. Researchers who study the issue suggest several remedies: using a variety of measures rather than one, combining numbers with professional judgement, changing indicators periodically so that they cannot easily be gamed, and involving the people being measured in designing the system.",
+   "Perhaps the deepest lesson of Goodhart's law concerns human nature. People are not passive objects of measurement; they respond intelligently to the incentives placed in front of them. Any system that forgets this will be surprised, again and again, by how creatively its targets are met."
+  ],
+  "questions": [
+   {
+    "prompt": "Goodhart's law was originally about monetary policy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ақша-несие саясаты туралы.",
+    "evidence": "made an observation about monetary policy"
+   },
+   {
+    "prompt": "Charles Goodhart wrote the popular version of the law himself.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Танымал нұсқасы Стратернге тиесілі.",
+    "evidence": "In the popular formulation later offered by the anthropologist Marilyn Strathern"
+   },
+   {
+    "prompt": "Why are numbers useful before they become targets?",
+    "options": [
+     "They are always accurate",
+     "They are easy to manipulate",
+     "They reduce costs",
+     "They summarise things we cannot observe directly"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Numbers are useful because they summarise something we care about but cannot observe directly",
+    "explain_kk": "Тікелей көрінбейтінді қорытады."
+   },
+   {
+    "prompt": "What happens once a number becomes a target?",
+    "options": [
+     "People improve the reality it measures",
+     "The number stops changing",
+     "People are motivated to improve the number itself",
+     "Nobody pays attention"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "people have an incentive to improve the number itself",
+    "explain_kk": "Санның өзін жақсартуға ынталанады."
+   },
+   {
+    "prompt": "The writer is certain that the cobra story is historically accurate.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мүмкін ойдан шығарылған.",
+    "evidence": "possibly apocryphal"
+   },
+   {
+    "prompt": "What was the result of the cobra scheme, according to the story?",
+    "options": [
+     "Fewer snakes in the city",
+     "More snakes than before",
+     "No change",
+     "Snakes left the city"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "leaving the city with more cobras than before",
+    "explain_kk": "Жылан көбейді."
+   },
+   {
+    "prompt": "What problem was found with emergency department targets?",
+    "options": [
+     "Some practices were designed to stop the clock",
+     "Waiting times increased",
+     "Doctors refused to work",
+     "Patients stopped coming"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "practices designed to stop the clock",
+    "explain_kk": "Уақытты «тоқтату» амалдары."
+   },
+   {
+    "prompt": "Which students might schools neglect when judged by results?",
+    "options": [
+     "Those just below the pass mark",
+     "Only the best students",
+     "New students",
+     "Those far above or below the pass mark"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "neglecting those far above or below it",
+    "explain_kk": "Шекарадан алыс оқушылар."
+   },
+   {
+    "prompt": "The writer argues that measurement should be abandoned.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өлшеу пайдасыз емес.",
+    "evidence": "None of this means that measurement is useless"
+   },
+   {
+    "prompt": "Which remedy is NOT suggested?",
+    "options": [
+     "Using several measures",
+     "Adding professional judgement",
+     "Keeping indicators secret from managers",
+     "Changing indicators periodically"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "changing indicators periodically so that they cannot easily be gamed",
+    "explain_kk": "Менеджерлерден жасыру айтылмаған."
+   },
+   {
+    "prompt": "What is the deepest lesson, according to the writer?",
+    "options": [
+     "Numbers are always misleading",
+     "People respond intelligently to incentives",
+     "Economists understand people best",
+     "Targets should be very high"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "they respond intelligently to the incentives placed in front of them",
+    "explain_kk": "Адамдар ынталандыруға ақылмен жауап береді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A number that stands for something else is only a ___. (1 word)",
+    "accept": [
+     "proxy"
+    ],
+    "focus": "vocab",
+    "evidence": "it is only a proxy",
+    "explain_kk": "proxy – жанама көрсеткіш."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Breeders raised cobras to collect the ___, or reward. (1 word)",
+    "accept": [
+     "bounty"
+    ],
+    "focus": "vocab",
+    "evidence": "breeding cobras for the bounty",
+    "explain_kk": "bounty – сыйақы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "monetary",
+    "ipa": "/ˈmʌnɪtri/",
+    "pos": "adjective",
+    "kk": "ақша-несиелік",
+    "example": "The bank sets monetary policy."
+   },
+   {
+    "word": "ceases",
+    "ipa": "/ˈsiːsɪz/",
+    "pos": "verb",
+    "kk": "тоқтайды",
+    "example": "The offer ceases at midnight."
+   },
+   {
+    "word": "incentive",
+    "ipa": "/ɪnˈsentɪv/",
+    "pos": "noun",
+    "kk": "ынталандыру",
+    "example": "Bonuses are an incentive to work harder."
+   },
+   {
+    "word": "apocryphal",
+    "ipa": "/əˈpɒkrɪfl/",
+    "pos": "adjective",
+    "kk": "күмәнді, ойдан шыққан",
+    "example": "The story is probably apocryphal."
+   },
+   {
+    "word": "enterprising",
+    "ipa": "/ˈentəpraɪzɪŋ/",
+    "pos": "adjective",
+    "kk": "іскер, тапқыр",
+    "example": "An enterprising student started a business."
+   },
+   {
+    "word": "bounty",
+    "ipa": "/ˈbaʊnti/",
+    "pos": "noun",
+    "kk": "сыйақы",
+    "example": "They offered a bounty for the wolf."
+   },
+   {
+    "word": "instructive",
+    "ipa": "/ɪnˈstrʌktɪv/",
+    "pos": "adjective",
+    "kk": "тағылымды",
+    "example": "The visit was very instructive."
+   },
+   {
+    "word": "neglecting",
+    "ipa": "/nɪˈɡlektɪŋ/",
+    "pos": "verb",
+    "kk": "елемеу",
+    "example": "He is neglecting his health."
+   },
+   {
+    "word": "favouritism",
+    "ipa": "/ˈfeɪvərɪtɪzəm/",
+    "pos": "noun",
+    "kk": "біреуді артық көру",
+    "example": "The teacher was accused of favouritism."
+   },
+   {
+    "word": "proxy",
+    "ipa": "/ˈprɒksi/",
+    "pos": "noun",
+    "kk": "жанама көрсеткіш; өкіл",
+    "example": "Income is a proxy for wealth."
+   },
+   {
+    "word": "gamed",
+    "ipa": "/ɡeɪmd/",
+    "pos": "verb",
+    "kk": "айла жасалды",
+    "example": "The system was easily gamed."
+   },
+   {
+    "word": "passive",
+    "ipa": "/ˈpæsɪv/",
+    "pos": "adjective",
+    "kk": "енжар",
+    "example": "Don't be a passive learner."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-124",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Library of Alexandria: what really happened?",
+  "minutes": 13,
+  "text": [
+   "Few losses in history have been mourned as intensely as the destruction of the Library of Alexandria. In the popular imagination, a single great fire consumed the accumulated wisdom of the ancient world in one terrible night, setting human knowledge back by centuries. The image is powerful, but historians increasingly argue that it is largely a myth, and that the real story is slower, less dramatic and, in some ways, more troubling.",
+   "The library was founded in the early third century BC under the Ptolemies, the Greek-speaking dynasty that ruled Egypt after the death of Alexander the Great. It was part of a larger research institution known as the Mouseion, where scholars were supported by the state to study, write and teach. The Ptolemies were ambitious collectors. According to one famous account, ships arriving in Alexandria's harbour were searched for books, which were copied; the library kept the originals and returned the copies to their owners. Ancient estimates of the collection range from tens of thousands to several hundred thousand scrolls, though these figures cannot be verified.",
+   "Scholars working in Alexandria achieved remarkable things. Eratosthenes estimated the circumference of the Earth with surprising accuracy; others produced standard editions of Homer and pioneered methods of textual criticism. For several generations, Alexandria was arguably the intellectual capital of the Mediterranean world.",
+   "The most frequently cited moment of destruction is 48 BC, when Julius Caesar, besieged in the city, set fire to ships in the harbour. Ancient writers report that the fire spread and destroyed books, but it is unclear whether these were in the library itself or in warehouses near the docks, and the library seems to have continued functioning afterwards. Another popular story, that the Caliph Omar ordered the books burned after the Arab conquest in 642 AD, first appears in sources written centuries later, and most historians regard it as unreliable.",
+   "What does seem clear is that the library declined over a long period. In 145 BC, King Ptolemy VIII expelled many intellectuals from Alexandria during a political conflict, and the city never fully regained its scholarly prestige. Under Roman rule, funding and royal patronage became less dependable. Papyrus scrolls also decay and must be recopied regularly; a collection that is not actively maintained gradually disappears even without a fire. Later conflicts in the city in the third and fourth centuries AD probably destroyed whatever remained.",
+   "Why does the myth of the single fire persist? Partly because it makes a better story, with a clear villain and a single moment of loss. But the more plausible version carries a more uncomfortable lesson. Great centres of learning are rarely destroyed in a day. More often they fade through neglect, political hostility and the slow withdrawal of support, a process that can happen in any age, including our own."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the popular image of the library's end?",
+    "options": [
+     "A single great fire",
+     "A slow decline",
+     "A flood",
+     "A peaceful closure"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a single great fire consumed the accumulated wisdom",
+    "explain_kk": "Бір үлкен өрт."
+   },
+   {
+    "prompt": "Historians increasingly see the single-fire story as largely a myth.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Көбіне миф деп санайды.",
+    "evidence": "historians increasingly argue that it is largely a myth"
+   },
+   {
+    "prompt": "The library was founded by Julius Caesar.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Птолемейлер кезінде.",
+    "evidence": "founded in the early third century BC under the Ptolemies"
+   },
+   {
+    "prompt": "What happened to books found on ships, according to one account?",
+    "options": [
+     "They were destroyed",
+     "They were sold",
+     "They were returned untouched",
+     "They were copied, and the library kept the originals"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the library kept the originals and returned the copies",
+    "explain_kk": "Түпнұсқасын қалдырған."
+   },
+   {
+    "prompt": "The exact size of the collection is known.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тексеру мүмкін емес.",
+    "evidence": "these figures cannot be verified"
+   },
+   {
+    "prompt": "What did Eratosthenes do?",
+    "options": [
+     "Edited Homer",
+     "Founded the library",
+     "Estimated the Earth's circumference",
+     "Burned the ships"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Eratosthenes estimated the circumference of the Earth",
+    "explain_kk": "Жер шеңберін есептеді."
+   },
+   {
+    "prompt": "What is uncertain about the fire of 48 BC?",
+    "options": [
+     "Whether Caesar was in Alexandria",
+     "Whether the burned books were in the library or in warehouses",
+     "Whether ships existed",
+     "Whether the fire happened at night"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "it is unclear whether these were in the library itself or in warehouses near the docks",
+    "explain_kk": "Кітапхана ма, қойма ма – белгісіз."
+   },
+   {
+    "prompt": "Most historians regard the story about Caliph Omar as reliable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сенімсіз деп санайды.",
+    "evidence": "most historians regard it as unreliable"
+   },
+   {
+    "prompt": "What happened in 145 BC?",
+    "options": [
+     "Many intellectuals were expelled",
+     "The library was founded",
+     "Caesar arrived",
+     "The Arabs conquered Egypt"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "King Ptolemy VIII expelled many intellectuals",
+    "explain_kk": "Зиялылар қуылды."
+   },
+   {
+    "prompt": "Why would a collection disappear even without a fire?",
+    "options": [
+     "Scholars stole them",
+     "Romans banned reading",
+     "Papyrus is fireproof",
+     "Scrolls decay and must be recopied"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Papyrus scrolls also decay and must be recopied regularly",
+    "explain_kk": "Папирус шіриді."
+   },
+   {
+    "prompt": "What uncomfortable lesson does the writer draw?",
+    "options": [
+     "Fires are the main danger",
+     "Libraries are unnecessary",
+     "Centres of learning usually fade through neglect and lack of support",
+     "Myths are always false"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "they fade through neglect, political hostility and the slow withdrawal of support",
+    "explain_kk": "Немқұрайдылық пен қолдаудың азаюы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Royal ___, or financial support from rulers, became less dependable under Rome. (1 word)",
+    "accept": [
+     "patronage"
+    ],
+    "focus": "vocab",
+    "evidence": "royal patronage became less dependable",
+    "explain_kk": "patronage – демеушілік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The city never fully regained its scholarly ___. (1 word)",
+    "accept": [
+     "prestige"
+    ],
+    "focus": "vocab",
+    "evidence": "never fully regained its scholarly prestige",
+    "explain_kk": "prestige – бедел."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "mourned",
+    "ipa": "/mɔːnd/",
+    "pos": "verb",
+    "kk": "қайғырды",
+    "example": "The nation mourned its hero."
+   },
+   {
+    "word": "consumed",
+    "ipa": "/kənˈsjuːmd/",
+    "pos": "verb",
+    "kk": "жалмады (өрт)",
+    "example": "The fire consumed the house."
+   },
+   {
+    "word": "dynasty",
+    "ipa": "/ˈdɪnəsti/",
+    "pos": "noun",
+    "kk": "әулет",
+    "example": "The dynasty ruled for 300 years."
+   },
+   {
+    "word": "scrolls",
+    "ipa": "/skrəʊlz/",
+    "pos": "noun",
+    "kk": "орама қолжазбалар",
+    "example": "Ancient scrolls were kept in jars."
+   },
+   {
+    "word": "circumference",
+    "ipa": "/səˈkʌmfərəns/",
+    "pos": "noun",
+    "kk": "шеңбер ұзындығы",
+    "example": "Measure the circumference of the circle."
+   },
+   {
+    "word": "pioneered",
+    "ipa": "/ˌpaɪəˈnɪəd/",
+    "pos": "verb",
+    "kk": "алғаш енгізді",
+    "example": "She pioneered a new method."
+   },
+   {
+    "word": "besieged",
+    "ipa": "/bɪˈsiːdʒd/",
+    "pos": "adjective",
+    "kk": "қоршауда қалған",
+    "example": "The besieged city ran out of food."
+   },
+   {
+    "word": "expelled",
+    "ipa": "/ɪkˈspeld/",
+    "pos": "verb",
+    "kk": "қуып шығарды",
+    "example": "He was expelled from school."
+   },
+   {
+    "word": "prestige",
+    "ipa": "/preˈstiːʒ/",
+    "pos": "noun",
+    "kk": "бедел",
+    "example": "The university has great prestige."
+   },
+   {
+    "word": "patronage",
+    "ipa": "/ˈpætrənɪdʒ/",
+    "pos": "noun",
+    "kk": "демеушілік",
+    "example": "Art flourished under royal patronage."
+   },
+   {
+    "word": "decay",
+    "ipa": "/dɪˈkeɪ/",
+    "pos": "verb",
+    "kk": "шіру, ыдырау",
+    "example": "Old books decay over time."
+   },
+   {
+    "word": "hostility",
+    "ipa": "/hɒˈstɪləti/",
+    "pos": "noun",
+    "kk": "дұшпандық",
+    "example": "There was open hostility between them."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-125",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "art",
+  "title": "Why music gives us chills",
+  "minutes": 13,
+  "text": [
+   "Many people know the sensation. A song builds slowly, a voice rises, an orchestra suddenly swells, and a shiver runs down the spine; the hairs on the arms may even stand up. Psychologists call this response 'frisson', or more informally, musical chills. It is a curious phenomenon. Goosebumps evolved in our ancestors as a response to cold or threat, so why should a pattern of sounds, which poses no physical danger, provoke the same reaction?",
+   "The first brain-imaging study of musical chills was published in 2001 by Anne Blood and Robert Zatorre at McGill University in Montreal. They asked volunteers to bring pieces of music that reliably gave them chills and scanned their brains while they listened. The regions that became active were those involved in reward and pleasure, the same systems that respond to food, sex and certain drugs. A decade later, a follow-up study from the same laboratory, led by Valorie Salimpoor, showed that dopamine, a chemical messenger associated with reward, was released at two distinct moments: during the peak of emotional intensity and, interestingly, in the seconds just before it, while listeners were anticipating what was coming.",
+   "This finding fits a broader theory about why music moves us. Music, according to this view, is a game of expectation. As we listen, our brains constantly predict what will come next, based on our knowledge of the musical conventions of our culture. Composers and songwriters manipulate these predictions, delaying a resolution, adding an unexpected harmony or suddenly increasing volume. Chills often occur at such moments of violated or long-delayed expectation, when the music surprises us in a way that still makes sense.",
+   "Not everyone experiences frisson. Surveys suggest that a substantial proportion of people rarely or never feel musical chills, and the reasons are not fully understood. Some research has linked the tendency to a personality trait called openness to experience, which involves curiosity, imagination and appreciation of art. People who score highly on this trait are more likely to report chills, though the relationship is far from absolute.",
+   "Context matters too. Chills are more common when people listen to music they already know and love, perhaps because familiarity allows them to anticipate the emotional climax. They are also influenced by personal memories: a song associated with an important moment in someone's life can trigger a response that a stranger would not feel at all.",
+   "Some researchers speculate that the chills response may connect to music's social origins. Group singing and dancing appear in virtually every human culture, and the strong emotions they produce may once have helped bind communities together. Whether or not that theory is correct, the shiver down the spine reminds us that music, though invisible and intangible, can act on the body as powerfully as anything we can touch."
+  ],
+  "questions": [
+   {
+    "prompt": "Why does the writer describe frisson as 'curious'?",
+    "options": [
+     "It only happens in cold weather",
+     "A harmless stimulus produces a response linked to cold or threat",
+     "Only musicians feel it",
+     "It is very rare"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "why should a pattern of sounds, which poses no physical danger, provoke the same reaction",
+    "explain_kk": "Қауіпсіз дыбыс қорғаныс реакциясын тудырады."
+   },
+   {
+    "prompt": "The first brain-imaging study of chills was carried out in Montreal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Монреальда.",
+    "evidence": "at McGill University in Montreal"
+   },
+   {
+    "prompt": "Which brain systems were active during chills?",
+    "options": [
+     "Systems for reward and pleasure",
+     "Systems for movement",
+     "Systems for language",
+     "Systems for vision"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "those involved in reward and pleasure",
+    "explain_kk": "Марапат және ләззат жүйелері."
+   },
+   {
+    "prompt": "When was dopamine released, according to Salimpoor's study?",
+    "options": [
+     "Only after the music ended",
+     "Only at the beginning of the song",
+     "Only during silence",
+     "Both before and during the emotional peak"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "released at two distinct moments",
+    "explain_kk": "Шыңнан бұрын да, шыңда да."
+   },
+   {
+    "prompt": "Dopamine is released only at the moment of greatest intensity.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күту кезінде де бөлінеді.",
+    "evidence": "in the seconds just before it, while listeners were anticipating"
+   },
+   {
+    "prompt": "According to the theory, music is essentially a game of…",
+    "options": [
+     "memory",
+     "rhythm",
+     "expectation",
+     "volume"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Music, according to this view, is a game of expectation.",
+    "explain_kk": "Күту ойыны."
+   },
+   {
+    "prompt": "When do chills often occur?",
+    "options": [
+     "When music is completely predictable",
+     "When expectations are surprised in a way that still makes sense",
+     "When music is very quiet",
+     "When the listener is tired"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "when the music surprises us in a way that still makes sense",
+    "explain_kk": "Мағыналы тосынсый кезінде."
+   },
+   {
+    "prompt": "Everyone experiences musical chills.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бәрі емес.",
+    "evidence": "Not everyone experiences frisson."
+   },
+   {
+    "prompt": "Which trait has been linked to experiencing chills?",
+    "options": [
+     "Openness to experience",
+     "Shyness",
+     "Competitiveness",
+     "Impatience"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a personality trait called openness to experience",
+    "explain_kk": "Тәжірибеге ашықтық."
+   },
+   {
+    "prompt": "Chills are more common with unfamiliar music.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Таныс музыкада жиірек.",
+    "evidence": "Chills are more common when people listen to music they already know and love"
+   },
+   {
+    "prompt": "What does the final paragraph suggest about the origins of the chills response?",
+    "options": [
+     "It came from listening alone",
+     "It developed recently",
+     "It comes from fear of loud noise",
+     "It may be linked to music's role in bonding communities"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "may once have helped bind communities together",
+    "explain_kk": "Қауымды біріктіру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "While listening, we are ___ what is coming, which also releases dopamine. (1 word)",
+    "accept": [
+     "anticipating"
+    ],
+    "focus": "vocab",
+    "evidence": "while listeners were anticipating what was coming",
+    "explain_kk": "anticipate – алдын ала күту."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Music is invisible and ___, meaning it cannot be touched. (1 word)",
+    "accept": [
+     "intangible"
+    ],
+    "focus": "vocab",
+    "evidence": "invisible and intangible",
+    "explain_kk": "intangible – қолмен ұстауға келмейтін."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sensation",
+    "ipa": "/senˈseɪʃn/",
+    "pos": "noun",
+    "kk": "сезім, түйсік",
+    "example": "I had a strange sensation in my hand."
+   },
+   {
+    "word": "swells",
+    "ipa": "/swelz/",
+    "pos": "verb",
+    "kk": "күшейеді, ұлғаяды",
+    "example": "The music swells at the end."
+   },
+   {
+    "word": "shiver",
+    "ipa": "/ˈʃɪvə/",
+    "pos": "noun",
+    "kk": "діріл, тітіркену",
+    "example": "A shiver ran down my back."
+   },
+   {
+    "word": "provoke",
+    "ipa": "/prəˈvəʊk/",
+    "pos": "verb",
+    "kk": "туғызу",
+    "example": "His words may provoke anger."
+   },
+   {
+    "word": "reliably",
+    "ipa": "/rɪˈlaɪəbli/",
+    "pos": "adverb",
+    "kk": "сенімді түрде",
+    "example": "This method works reliably."
+   },
+   {
+    "word": "anticipating",
+    "ipa": "/ænˈtɪsɪpeɪtɪŋ/",
+    "pos": "verb",
+    "kk": "алдын ала күту",
+    "example": "We are anticipating a big crowd."
+   },
+   {
+    "word": "conventions",
+    "ipa": "/kənˈvenʃnz/",
+    "pos": "noun",
+    "kk": "қалыптасқан ережелер",
+    "example": "Every genre has its conventions."
+   },
+   {
+    "word": "resolution",
+    "ipa": "/ˌrezəˈluːʃn/",
+    "pos": "noun",
+    "kk": "шешім; (муз.) тұрақтану",
+    "example": "The chord gives a sense of resolution."
+   },
+   {
+    "word": "violated",
+    "ipa": "/ˈvaɪəleɪtɪd/",
+    "pos": "adjective",
+    "kk": "бұзылған",
+    "example": "The violated rule caused problems."
+   },
+   {
+    "word": "substantial",
+    "ipa": "/səbˈstænʃl/",
+    "pos": "adjective",
+    "kk": "едәуір",
+    "example": "A substantial number of people agreed."
+   },
+   {
+    "word": "climax",
+    "ipa": "/ˈklaɪmæks/",
+    "pos": "noun",
+    "kk": "шарықтау шегі",
+    "example": "The climax of the film is exciting."
+   },
+   {
+    "word": "intangible",
+    "ipa": "/ɪnˈtændʒəbl/",
+    "pos": "adjective",
+    "kk": "материалдық емес",
+    "example": "Trust is an intangible asset."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

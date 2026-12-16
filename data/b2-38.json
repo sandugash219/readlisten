@@ -1,0 +1,1319 @@
+[
+ {
+  "id": "b2-r-286",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Hangry: why hunger makes us angry",
+  "minutes": 11,
+  "text": [
+   "Most people have experienced it: you have skipped lunch, the afternoon drags on, and suddenly small things, a slow queue, a noisy colleague, a question from a family member, seem unbearably annoying. The word 'hangry', a combination of 'hungry' and 'angry', describes this state so well that the Oxford English Dictionary officially added it in 2018. But is it a real phenomenon, or just a convenient excuse?",
+   "For a long time, the evidence came mostly from laboratory experiments and everyday experience. In 2022, however, psychologists from Britain and Austria published one of the first studies to examine hanger in daily life. Sixty-four adults used a smartphone app to report their levels of hunger and emotions several times a day over three weeks. The results were clear: greater hunger was associated with higher levels of anger and irritability and with lower levels of pleasure. The researchers estimated that hunger was linked to around a third of the variation in people's irritability and anger, even after taking factors such as age and diet into account.",
+   "Why should an empty stomach affect our mood? Part of the explanation lies in blood sugar. The brain depends heavily on glucose for energy, and when levels drop, self-control, which requires mental effort, may become harder to maintain. At the same time, the body releases stress hormones such as cortisol and adrenaline to help raise blood sugar, and these hormones are also involved in the 'fight or flight' response. Hunger is also signalled by a hormone called ghrelin, which is linked to stress-related brain areas.",
+   "Another factor is how we interpret our feelings. Research by the psychologist Jennifer MacCormack suggests that hunger is more likely to turn into anger when people are not aware of why they feel bad. In her experiments, hungry volunteers who were encouraged to focus on their own emotions were less likely to react negatively in an annoying situation. Simply recognising 'I'm hungry, not angry' may reduce the effect.",
+   "Some researchers have suggested that hunger may even influence important decisions. A widely discussed study of judges in Israel reported that they made more favourable decisions on parole applications after food breaks than just before them. Other experts, however, argue that the pattern may be explained by the order in which cases were scheduled, so the result remains controversial.",
+   "The practical message is simple. If you notice yourself becoming irritable before a meal, a healthy snack may help more than an argument. And if a friend seems unusually grumpy, it may be worth asking: 'When did you last eat?'"
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to cook quick meals",
+     "The link between hunger and anger",
+     "The history of the Oxford dictionary",
+     "Judges in Israel"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "is it a real phenomenon, or just a convenient excuse?",
+    "explain_kk": "Аштық пен ашудың байланысы."
+   },
+   {
+    "prompt": "The word 'hangry' was added to the Oxford English Dictionary in 2018.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "officially added it in 2018"
+   },
+   {
+    "prompt": "How did the 2022 study collect data?",
+    "options": [
+     "Participants reported hunger and emotions on a smartphone app",
+     "Through laboratory experiments only",
+     "Using brain scans",
+     "By observing children at school"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "used a smartphone app to report their levels of hunger and emotions",
+    "explain_kk": "Смартфон қосымшасы арқылы."
+   },
+   {
+    "prompt": "What did the 2022 study find?",
+    "options": [
+     "Hunger made people happier",
+     "There was no connection",
+     "Only women became hangry",
+     "Hunger was linked to more anger and irritability"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "greater hunger was associated with higher levels of anger and irritability",
+    "explain_kk": "Аштық ашуды күшейтеді."
+   },
+   {
+    "prompt": "Why might low blood sugar affect self-control?",
+    "options": [
+     "Sugar makes people angry",
+     "The stomach controls emotions",
+     "Self-control requires mental effort, and the brain depends on glucose",
+     "Blood sugar affects eyesight"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "self-control, which requires mental effort, may become harder to maintain",
+    "explain_kk": "Өзін-өзі ұстау энергия қажет етеді."
+   },
+   {
+    "prompt": "The word 'maintain' in paragraph 3 is closest in meaning to",
+    "options": [
+     "lose",
+     "keep up",
+     "measure",
+     "avoid"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "may become harder to maintain",
+    "explain_kk": "maintain – сақтау, ұстап тұру."
+   },
+   {
+    "prompt": "Ghrelin is a hormone that signals hunger.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Hunger is also signalled by a hormone called ghrelin"
+   },
+   {
+    "prompt": "According to MacCormack, when is hunger more likely to turn into anger?",
+    "options": [
+     "When people are not aware of why they feel bad",
+     "When people eat too much",
+     "When people are with friends",
+     "In the morning"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "when people are not aware of why they feel bad",
+    "explain_kk": "Себебін түсінбегенде."
+   },
+   {
+    "prompt": "What may reduce the 'hangry' effect?",
+    "options": [
+     "Drinking coffee",
+     "Avoiding breakfast",
+     "Arguing",
+     "Recognising that you are hungry, not angry"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Simply recognising 'I'm hungry, not angry' may reduce the effect",
+    "explain_kk": "Аш екеніңді мойындау."
+   },
+   {
+    "prompt": "How does the writer describe the study of judges?",
+    "options": [
+     "As definitive proof",
+     "As irrelevant",
+     "As controversial",
+     "As fraudulent"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "the result remains controversial",
+    "explain_kk": "Даулы."
+   },
+   {
+    "prompt": "Hungry people make better financial decisions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When blood sugar drops, the body releases stress hormones such as cortisol and ___. (1 word)",
+    "accept": [
+     "adrenaline"
+    ],
+    "focus": "vocab",
+    "evidence": "cortisol and adrenaline",
+    "explain_kk": "adrenaline – адреналин."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Judges reportedly made more favourable decisions on ___ applications after breaks. (1 word)",
+    "accept": [
+     "parole"
+    ],
+    "focus": "vocab",
+    "evidence": "decisions on parole applications",
+    "explain_kk": "parole – шартты түрде босату."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "unbearably",
+    "ipa": "/ʌnˈbeərəbli/",
+    "pos": "adverb",
+    "kk": "шыдатпастай",
+    "example": "Unbearably hot."
+   },
+   {
+    "word": "convenient",
+    "ipa": "/kənˈviːniənt/",
+    "pos": "adjective",
+    "kk": "ыңғайлы",
+    "example": "A convenient excuse."
+   },
+   {
+    "word": "irritability",
+    "ipa": "/ˌɪrɪtəˈbɪləti/",
+    "pos": "noun",
+    "kk": "тітіркенгіштік",
+    "example": "Signs of irritability."
+   },
+   {
+    "word": "variation",
+    "ipa": "/ˌveəriˈeɪʃn/",
+    "pos": "noun",
+    "kk": "өзгеріс, ауытқу",
+    "example": "Price variation."
+   },
+   {
+    "word": "glucose",
+    "ipa": "/ˈɡluːkəʊs/",
+    "pos": "noun",
+    "kk": "глюкоза",
+    "example": "Blood glucose."
+   },
+   {
+    "word": "maintain",
+    "ipa": "/meɪnˈteɪn/",
+    "pos": "verb",
+    "kk": "сақтау",
+    "example": "Maintain your speed."
+   },
+   {
+    "word": "signalled",
+    "ipa": "/ˈsɪɡnəld/",
+    "pos": "verb",
+    "kk": "белгі берілді",
+    "example": "Danger was signalled."
+   },
+   {
+    "word": "interpret",
+    "ipa": "/ɪnˈtɜːprɪt/",
+    "pos": "verb",
+    "kk": "түсіндіру, пайымдау",
+    "example": "Interpret the data."
+   },
+   {
+    "word": "favourable",
+    "ipa": "/ˈfeɪvərəbl/",
+    "pos": "adjective",
+    "kk": "қолайлы, оң",
+    "example": "A favourable decision."
+   },
+   {
+    "word": "scheduled",
+    "ipa": "/ˈʃedjuːld/",
+    "pos": "verb",
+    "kk": "жоспарланды",
+    "example": "The meeting was scheduled."
+   },
+   {
+    "word": "grumpy",
+    "ipa": "/ˈɡrʌmpi/",
+    "pos": "adjective",
+    "kk": "қабағы қатулы",
+    "example": "A grumpy child."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Swami et al. (2022) in PLOS ONE and research by Jennifer MacCormack"
+  }
+ },
+ {
+  "id": "b2-r-287",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "1816: the year without a summer",
+  "minutes": 11,
+  "text": [
+   "In June 1816, snow fell in New England in the north-eastern United States. Frosts killed crops in July and August. Across Europe, the summer was cold, dark and extremely wet; harvests failed, food prices soared and hungry people rioted in several countries. In parts of China, unusually cold weather damaged rice crops in the province of Yunnan, leading to famine. People at the time had no idea why the weather had gone so wrong.",
+   "The cause was a volcano on the other side of the world. In April 1815, Mount Tambora, on the Indonesian island of Sumbawa, exploded in the most powerful volcanic eruption in recorded history. The blast was heard more than two thousand kilometres away, and the mountain lost over a kilometre of its height. Tens of thousands of people on Sumbawa and nearby islands died, either directly from the eruption or from the famine and disease that followed.",
+   "Tambora also sent huge quantities of ash and sulphur gas high into the stratosphere, the layer of the atmosphere above the clouds. There, the sulphur formed a thin haze of tiny droplets that spread around the planet and reflected part of the sunlight back into space. As a result, average global temperatures fell by roughly half a degree to one degree Celsius, enough to disrupt weather patterns and growing seasons in many regions for more than a year.",
+   "The 'year without a summer' had surprising cultural effects. In June 1816, a group of young writers, including Mary Shelley and Lord Byron, was staying beside Lake Geneva in Switzerland. Trapped indoors by constant storms, they challenged each other to write ghost stories. Mary Shelley's contribution grew into the novel 'Frankenstein', one of the most influential works of science fiction ever written.",
+   "Some historians have suggested other connections. The German inventor Karl Drais created an early two-wheeled 'running machine', an ancestor of the bicycle, in 1817. One theory links it to the crisis: because oats were scarce and expensive, many horses died or were slaughtered, and people needed a new way to travel. The theory is attractive but not proven. Art historians have also noted that the brilliant orange and red sunsets in some paintings of the period, including works by the English artist J. M. W. Turner, may reflect the volcanic particles in the sky.",
+   "Today, Tambora is studied as a warning. A similar eruption in the modern world, with its global trade and dependence on a small number of major food-producing regions, could cause serious disruptions to food supplies. Scientists monitor volcanoes closely, but they cannot prevent an eruption, only prepare for its consequences."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to grow crops in cold weather",
+     "The causes and consequences of the cold year of 1816",
+     "The life of Mary Shelley",
+     "How volcanoes form"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "The cause was a volcano on the other side of the world",
+    "explain_kk": "1816 жылдың себебі мен салдары."
+   },
+   {
+    "prompt": "Snow fell in New England in June 1816.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "In June 1816, snow fell in New England"
+   },
+   {
+    "prompt": "Which volcano caused the cold weather?",
+    "options": [
+     "Mount Tambora",
+     "Vesuvius",
+     "Krakatoa",
+     "Mount Fuji"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Mount Tambora, on the Indonesian island of Sumbawa",
+    "explain_kk": "Тамбора."
+   },
+   {
+    "prompt": "How far away was the blast heard?",
+    "options": [
+     "About ten kilometres",
+     "Only on Sumbawa",
+     "Around the whole world",
+     "More than two thousand kilometres"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "heard more than two thousand kilometres away",
+    "explain_kk": "2000 км-ден астам."
+   },
+   {
+    "prompt": "How did the volcano lower global temperatures?",
+    "options": [
+     "Ash covered the oceans",
+     "It caused earthquakes",
+     "Sulphur droplets in the stratosphere reflected sunlight",
+     "It cooled the sea directly"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "reflected part of the sunlight back into space",
+    "explain_kk": "Күн сәулесін шағылыстырды."
+   },
+   {
+    "prompt": "Global temperatures fell by about five degrees.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "0,5-1 градус.",
+    "evidence": "by roughly half a degree to one degree Celsius"
+   },
+   {
+    "prompt": "Why did the writers at Lake Geneva write ghost stories?",
+    "options": [
+     "They were paid by a publisher",
+     "They were trapped indoors by storms and challenged each other",
+     "They were studying volcanoes",
+     "They were bored at university"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Trapped indoors by constant storms, they challenged each other",
+    "explain_kk": "Дауылдан үйде қамалды."
+   },
+   {
+    "prompt": "The word 'scarce' in paragraph 5 is closest in meaning to",
+    "options": [
+     "in short supply",
+     "cheap",
+     "plentiful",
+     "fresh"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "oats were scarce and expensive",
+    "explain_kk": "scarce – тапшы."
+   },
+   {
+    "prompt": "How does the writer describe the theory about Drais's invention?",
+    "options": [
+     "As proven",
+     "As ridiculous",
+     "As the main cause",
+     "As attractive but not proven"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "The theory is attractive but not proven",
+    "explain_kk": "Тартымды, бірақ дәлелденбеген."
+   },
+   {
+    "prompt": "Why might Turner's sunsets be bright orange and red?",
+    "options": [
+     "He used new paints",
+     "He painted in Africa",
+     "Volcanic particles in the sky",
+     "He was colour-blind"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "may reflect the volcanic particles in the sky",
+    "explain_kk": "Вулкан бөлшектері."
+   },
+   {
+    "prompt": "Why is Tambora studied as a warning today?",
+    "options": [
+     "Volcanoes are becoming more common",
+     "A similar eruption could seriously disrupt global food supplies",
+     "It may erupt next year",
+     "It destroyed modern cities"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "could cause serious disruptions to food supplies",
+    "explain_kk": "Азық-түлікке қауіп."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The sulphur gas reached the ___, the layer above the clouds. (1 word)",
+    "accept": [
+     "stratosphere"
+    ],
+    "focus": "vocab",
+    "evidence": "high into the stratosphere",
+    "explain_kk": "stratosphere – стратосфера."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mary Shelley's story grew into the novel '___'. (1 word)",
+    "accept": [
+     "Frankenstein"
+    ],
+    "focus": "vocab",
+    "evidence": "the novel 'Frankenstein'",
+    "explain_kk": "Frankenstein – Франкенштейн."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "frosts",
+    "ipa": "/frɒsts/",
+    "pos": "noun",
+    "kk": "үсіктер",
+    "example": "Early frosts."
+   },
+   {
+    "word": "harvests",
+    "ipa": "/ˈhɑːvɪsts/",
+    "pos": "noun",
+    "kk": "өнімдер, егін",
+    "example": "Good harvests."
+   },
+   {
+    "word": "soared",
+    "ipa": "/sɔːd/",
+    "pos": "verb",
+    "kk": "күрт өсті",
+    "example": "Prices soared."
+   },
+   {
+    "word": "rioted",
+    "ipa": "/ˈraɪətɪd/",
+    "pos": "verb",
+    "kk": "бүлік шығарды",
+    "example": "Fans rioted."
+   },
+   {
+    "word": "famine",
+    "ipa": "/ˈfæmɪn/",
+    "pos": "noun",
+    "kk": "ашаршылық",
+    "example": "A terrible famine."
+   },
+   {
+    "word": "haze",
+    "ipa": "/heɪz/",
+    "pos": "noun",
+    "kk": "мұнар",
+    "example": "A haze of smoke."
+   },
+   {
+    "word": "disrupt",
+    "ipa": "/dɪsˈrʌpt/",
+    "pos": "verb",
+    "kk": "бұзу",
+    "example": "Disrupt traffic."
+   },
+   {
+    "word": "influential",
+    "ipa": "/ˌɪnfluˈenʃl/",
+    "pos": "adjective",
+    "kk": "ықпалды",
+    "example": "An influential writer."
+   },
+   {
+    "word": "scarce",
+    "ipa": "/skeəs/",
+    "pos": "adjective",
+    "kk": "тапшы",
+    "example": "Water is scarce."
+   },
+   {
+    "word": "slaughtered",
+    "ipa": "/ˈslɔːtəd/",
+    "pos": "verb",
+    "kk": "сойылды",
+    "example": "Animals were slaughtered."
+   },
+   {
+    "word": "monitor",
+    "ipa": "/ˈmɒnɪtə/",
+    "pos": "verb",
+    "kk": "бақылау",
+    "example": "Monitor the situation."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical and climate research on the 1815 Tambora eruption"
+  }
+ },
+ {
+  "id": "b2-r-288",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Bowerbirds: the artists of the bird world",
+  "minutes": 11,
+  "text": [
+   "In the forests of Australia and New Guinea, some male birds do something that looks remarkably like art. Instead of attracting females with bright feathers alone, male bowerbirds build elaborate structures called bowers and decorate them with carefully chosen objects. The bower is not a nest; females build their own nests elsewhere and raise the chicks alone. Its only purpose is to impress.",
+   "There are around twenty species of bowerbird, and their constructions vary widely. Some build avenues of sticks, two parallel walls with a path between them. Others construct tall towers of twigs around a sapling, or hut-like structures with roofs, sometimes more than a metre high. In front of the bower, the male arranges his collection of decorations, which may include flowers, berries, shells, stones, beetle wings and, increasingly, human objects such as bottle tops, pieces of plastic and pens.",
+   "Each species has its own taste. The male satin bowerbird, whose feathers are a glossy blue-black, is famous for collecting blue objects. He gathers blue flowers, feathers and berries, and in areas near people, blue clothes pegs and drinking straws. Some males even paint the walls of their bowers, crushing berries or charcoal and applying the colour with their beaks, occasionally using a small piece of bark as a tool.",
+   "One of the most surprising discoveries concerns the great bowerbird. In 2010, researchers led by John Endler found that males arrange grey and white stones and bones in front of their bowers so that objects become larger the further they are from the entrance. For a female standing inside the bower and looking out, this creates an optical illusion called forced perspective, making the display area look smaller and more even, and perhaps making the male look bigger. Males that created a stronger illusion seemed to have more success with females.",
+   "Females are demanding judges. A female typically visits several bowers, inspecting the structure and decorations and watching the male's display, which may include dancing, wing movements and remarkable vocal imitations of other birds or even mechanical sounds. She may take days or weeks to choose. Males, in turn, compete fiercely, sometimes stealing decorations from rivals or destroying their bowers.",
+   "Why did such behaviour evolve? Scientists believe it is driven by sexual selection, the process Charles Darwin described, in which features evolve because they help individuals attract mates rather than survive. A well-built, well-decorated bower may signal that the male is healthy, intelligent and skilled, qualities that may be passed on to his offspring."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How male bowerbirds build and decorate structures to attract females",
+     "How birds build nests for their chicks",
+     "Bird migration in Australia",
+     "How to make bird houses"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Its only purpose is to impress",
+    "explain_kk": "Еркек құстардың сәндік құрылыстары."
+   },
+   {
+    "prompt": "Male bowerbirds use their bowers as nests for their chicks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ұя емес.",
+    "evidence": "The bower is not a nest"
+   },
+   {
+    "prompt": "What are 'avenues' in paragraph 2?",
+    "options": [
+     "Tall towers around a tree",
+     "Holes in the ground",
+     "Nests in trees",
+     "Two parallel walls of sticks with a path between"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "two parallel walls with a path between them",
+    "explain_kk": "Екі параллель қабырға."
+   },
+   {
+    "prompt": "What objects does the satin bowerbird prefer?",
+    "options": [
+     "Red objects",
+     "Green leaves",
+     "Blue objects",
+     "White stones"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "is famous for collecting blue objects",
+    "explain_kk": "Көк заттар."
+   },
+   {
+    "prompt": "Some males paint the walls of their bowers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Some males even paint the walls of their bowers"
+   },
+   {
+    "prompt": "What did Endler's team discover about the great bowerbird?",
+    "options": [
+     "It builds the tallest bowers",
+     "It arranges objects to create forced perspective",
+     "It only uses plastic",
+     "It sings human songs"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "creates an optical illusion called forced perspective",
+    "explain_kk": "Перспектива иллюзиясы."
+   },
+   {
+    "prompt": "How are the objects arranged by great bowerbirds?",
+    "options": [
+     "Larger objects further from the entrance",
+     "Randomly",
+     "Smaller objects further away",
+     "By colour only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "objects become larger the further they are from the entrance",
+    "explain_kk": "Алыстаған сайын үлкейеді."
+   },
+   {
+    "prompt": "The word 'demanding' in paragraph 5 is closest in meaning to",
+    "options": [
+     "friendly",
+     "lazy",
+     "quiet",
+     "hard to satisfy"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Females are demanding judges",
+    "explain_kk": "demanding – талапшыл."
+   },
+   {
+    "prompt": "What might males do to rivals?",
+    "options": [
+     "Help them build bowers",
+     "Share food",
+     "Steal their decorations or destroy their bowers",
+     "Sing to them"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "sometimes stealing decorations from rivals or destroying their bowers",
+    "explain_kk": "Әшекейін ұрлайды."
+   },
+   {
+    "prompt": "According to scientists, what drives bower-building?",
+    "options": [
+     "The need to stay warm",
+     "Sexual selection",
+     "Protection from predators",
+     "Food storage"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "it is driven by sexual selection",
+    "explain_kk": "Жыныстық сұрыпталу."
+   },
+   {
+    "prompt": "Bowerbirds live for more than thirty years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some males crush berries or ___ to paint their bowers. (1 word)",
+    "accept": [
+     "charcoal"
+    ],
+    "focus": "vocab",
+    "evidence": "crushing berries or charcoal",
+    "explain_kk": "charcoal – көмір."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A good bower may signal qualities that may be passed on to the male's ___. (1 word)",
+    "accept": [
+     "offspring"
+    ],
+    "focus": "vocab",
+    "evidence": "passed on to his offspring",
+    "explain_kk": "offspring – ұрпақ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "elaborate",
+    "ipa": "/ɪˈlæbərət/",
+    "pos": "adjective",
+    "kk": "күрделі, мұқият жасалған",
+    "example": "An elaborate design."
+   },
+   {
+    "word": "impress",
+    "ipa": "/ɪmˈpres/",
+    "pos": "verb",
+    "kk": "әсер қалдыру",
+    "example": "Trying to impress."
+   },
+   {
+    "word": "parallel",
+    "ipa": "/ˈpærəlel/",
+    "pos": "adjective",
+    "kk": "параллель",
+    "example": "Parallel lines."
+   },
+   {
+    "word": "sapling",
+    "ipa": "/ˈsæplɪŋ/",
+    "pos": "noun",
+    "kk": "жас ағаш",
+    "example": "An oak sapling."
+   },
+   {
+    "word": "glossy",
+    "ipa": "/ˈɡlɒsi/",
+    "pos": "adjective",
+    "kk": "жылтыр",
+    "example": "Glossy hair."
+   },
+   {
+    "word": "clothes pegs",
+    "ipa": "/ˈkləʊðz peɡz/",
+    "pos": "noun",
+    "kk": "кір қыстырғыштар",
+    "example": "Hang it with clothes pegs."
+   },
+   {
+    "word": "charcoal",
+    "ipa": "/ˈtʃɑːkəʊl/",
+    "pos": "noun",
+    "kk": "көмір",
+    "example": "Drawing with charcoal."
+   },
+   {
+    "word": "illusion",
+    "ipa": "/ɪˈluːʒn/",
+    "pos": "noun",
+    "kk": "елес, иллюзия",
+    "example": "An optical illusion."
+   },
+   {
+    "word": "demanding",
+    "ipa": "/dɪˈmɑːndɪŋ/",
+    "pos": "adjective",
+    "kk": "талапшыл",
+    "example": "A demanding boss."
+   },
+   {
+    "word": "fiercely",
+    "ipa": "/ˈfɪəsli/",
+    "pos": "adverb",
+    "kk": "қатты, қызу",
+    "example": "Fiercely competitive."
+   },
+   {
+    "word": "offspring",
+    "ipa": "/ˈɒfsprɪŋ/",
+    "pos": "noun",
+    "kk": "ұрпақ",
+    "example": "Parents and offspring."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on ornithological research, including Endler et al. (2010)"
+  }
+ },
+ {
+  "id": "b2-r-289",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The Dead Sea: a sea that is dying",
+  "minutes": 11,
+  "text": [
+   "Floating in the Dead Sea is one of the world's most famous travel experiences. Visitors lie back on the water and read a newspaper without sinking, a photo that has appeared in countless holiday albums. But behind this playful image lies a remarkable natural wonder, and a growing environmental crisis.",
+   "The Dead Sea, bordered by Jordan, Israel and the West Bank, is not really a sea but a salt lake. Its shore lies more than four hundred metres below sea level, making it the lowest point on dry land anywhere on Earth. Water flows in, mainly from the River Jordan, but no river flows out. In the hot, dry climate, water evaporates rapidly, leaving the salts behind. As a result, the lake is around ten times saltier than the ocean.",
+   "This extreme saltiness explains both its name and its famous buoyancy. The dense, salty water pushes up strongly on anything placed in it, so people float easily. Fish and plants cannot survive in such conditions, which is why it was called 'dead'. However, scientists have discovered that it is not entirely lifeless: certain microorganisms, including some bacteria and algae, can live in it, and after unusually rainy winters the surface water has sometimes even turned red as microscopic life suddenly multiplied.",
+   "For thousands of years, people have valued the Dead Sea's resources. Ancient Egyptians are said to have used materials from the region, and today companies extract minerals such as potash, used in fertilisers, from its waters. The mineral-rich mud is popular in skincare products and spa treatments.",
+   "Yet the Dead Sea is shrinking fast. Its surface has been falling by more than a metre a year, and the level is now dozens of metres lower than in the 1960s. The main reason is human activity: much of the water that once flowed in from the River Jordan is now diverted for farming and drinking water in the surrounding countries, while mineral industries pump water into evaporation ponds. As the water retreats, underground salt layers are dissolved by fresh groundwater, causing the ground to collapse. Thousands of sinkholes have opened along the shore, swallowing roads, farms and even parts of buildings.",
+   "Various solutions have been proposed, including a plan to bring water from the Red Sea through a long canal or pipeline. However, such projects are enormously expensive and raise concerns about how mixing different waters might affect the lake's unique chemistry. For now, the future of the Dead Sea remains uncertain, and its situation shows how human demand for water can reshape even the most extraordinary natural features."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The Dead Sea's unique features and the threats it faces",
+     "How to float in water",
+     "Tourism in Jordan",
+     "The history of fertilisers"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "a remarkable natural wonder, and a growing environmental crisis",
+    "explain_kk": "Өлі теңіздің ерекшелігі мен қаупі."
+   },
+   {
+    "prompt": "The Dead Sea is actually a salt lake.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "is not really a sea but a salt lake"
+   },
+   {
+    "prompt": "Why is the Dead Sea so salty?",
+    "options": [
+     "Salt is added by companies",
+     "It is connected to the ocean",
+     "It never rains",
+     "Water evaporates rapidly and no river flows out"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "no river flows out",
+    "explain_kk": "Ағып шықпайды, буланады."
+   },
+   {
+    "prompt": "Why can people float easily in the Dead Sea?",
+    "options": [
+     "The water is warm",
+     "The lake is shallow",
+     "The dense, salty water pushes up strongly",
+     "There are no waves"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The dense, salty water pushes up strongly on anything placed in it",
+    "explain_kk": "Тұзды су қатты итереді."
+   },
+   {
+    "prompt": "No living organisms at all can survive in the Dead Sea.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Микроорганизмдер бар.",
+    "evidence": "certain microorganisms, including some bacteria and algae, can live in it"
+   },
+   {
+    "prompt": "What is potash used for?",
+    "options": [
+     "Medicines",
+     "Fertilisers",
+     "Building roads",
+     "Making glass"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "potash, used in fertilisers",
+    "explain_kk": "Тыңайтқыш."
+   },
+   {
+    "prompt": "How fast has the surface been falling?",
+    "options": [
+     "More than a metre a year",
+     "A few centimetres a century",
+     "It has been rising",
+     "About ten metres a year"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "falling by more than a metre a year",
+    "explain_kk": "Жылына бір метрден көп."
+   },
+   {
+    "prompt": "What is the main reason for the shrinking?",
+    "options": [
+     "Climate change only",
+     "Earthquakes",
+     "Tourists",
+     "Water from the River Jordan is diverted for human use"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "is now diverted for farming and drinking water",
+    "explain_kk": "Суды адамдар бұрып алады."
+   },
+   {
+    "prompt": "The word 'diverted' in paragraph 5 is closest in meaning to",
+    "options": [
+     "cleaned",
+     "frozen",
+     "sent in a different direction",
+     "increased"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "is now diverted for farming",
+    "explain_kk": "divert – басқа жаққа бұру."
+   },
+   {
+    "prompt": "What causes the sinkholes?",
+    "options": [
+     "Volcanic activity",
+     "Underground salt layers dissolved by fresh groundwater",
+     "Heavy traffic",
+     "Mining explosions"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "underground salt layers are dissolved by fresh groundwater",
+    "explain_kk": "Тұз қабаттарын тұщы су ерітеді."
+   },
+   {
+    "prompt": "What concern is raised about the Red Sea plan?",
+    "options": [
+     "Mixing waters might affect the lake's unique chemistry",
+     "It is too cheap",
+     "It would flood Jordan",
+     "It would create new fish"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "how mixing different waters might affect the lake's unique chemistry",
+    "explain_kk": "Химиясы өзгеруі мүмкін."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The lowest point on dry land lies more than four hundred metres below ___ level. (1 word)",
+    "accept": [
+     "sea"
+    ],
+    "focus": "vocab",
+    "evidence": "more than four hundred metres below sea level",
+    "explain_kk": "sea – теңіз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Thousands of ___ have opened along the shore. (1 word)",
+    "accept": [
+     "sinkholes"
+    ],
+    "focus": "vocab",
+    "evidence": "Thousands of sinkholes have opened",
+    "explain_kk": "sinkholes – жер опырылымдары."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "countless",
+    "ipa": "/ˈkaʊntləs/",
+    "pos": "adjective",
+    "kk": "сансыз",
+    "example": "Countless times."
+   },
+   {
+    "word": "bordered",
+    "ipa": "/ˈbɔːdəd/",
+    "pos": "verb",
+    "kk": "шектесті",
+    "example": "Bordered by mountains."
+   },
+   {
+    "word": "evaporates",
+    "ipa": "/ɪˈvæpəreɪts/",
+    "pos": "verb",
+    "kk": "буланады",
+    "example": "Water evaporates."
+   },
+   {
+    "word": "buoyancy",
+    "ipa": "/ˈbɔɪənsi/",
+    "pos": "noun",
+    "kk": "қалқымалылық",
+    "example": "The buoyancy of salt water."
+   },
+   {
+    "word": "dense",
+    "ipa": "/dens/",
+    "pos": "adjective",
+    "kk": "тығыз",
+    "example": "Dense fog."
+   },
+   {
+    "word": "algae",
+    "ipa": "/ˈældʒiː/",
+    "pos": "noun",
+    "kk": "балдырлар",
+    "example": "Green algae."
+   },
+   {
+    "word": "extract",
+    "ipa": "/ɪkˈstrækt/",
+    "pos": "verb",
+    "kk": "бөліп алу",
+    "example": "Extract oil."
+   },
+   {
+    "word": "diverted",
+    "ipa": "/daɪˈvɜːtɪd/",
+    "pos": "verb",
+    "kk": "бұрылды",
+    "example": "Traffic was diverted."
+   },
+   {
+    "word": "retreats",
+    "ipa": "/rɪˈtriːts/",
+    "pos": "verb",
+    "kk": "шегінеді",
+    "example": "The sea retreats."
+   },
+   {
+    "word": "sinkholes",
+    "ipa": "/ˈsɪŋkhəʊlz/",
+    "pos": "noun",
+    "kk": "опырылымдар",
+    "example": "Sinkholes appeared."
+   },
+   {
+    "word": "reshape",
+    "ipa": "/ˌriːˈʃeɪp/",
+    "pos": "verb",
+    "kk": "қайта пішіндеу",
+    "example": "Reshape the city."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on hydrological and geological sources on the Dead Sea"
+  }
+ },
+ {
+  "id": "b2-r-290",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Saffron: the spice worth more than its weight in silver",
+  "minutes": 11,
+  "text": [
+   "Gram for gram, saffron is the most expensive spice in the world. High-quality saffron can cost several thousand dollars per kilogram, more than many precious metals. Yet it comes from a small, purple flower that blooms for only a few weeks each autumn.",
+   "Saffron consists of the dried stigmas, the thin red threads at the centre of the flower, of a plant called Crocus sativus. Each flower has only three of them, and they must be picked by hand, usually early in the morning before the flowers open fully in the heat of the day. Producing just one kilogram of saffron requires roughly 150,000 flowers and many hours of careful work. This explains its extraordinary price.",
+   "Interestingly, the saffron crocus cannot reproduce from seeds. It is sterile, so new plants grow only from underground bulbs that farmers divide and replant. Scientists believe it was developed thousands of years ago, probably in the eastern Mediterranean or western Asia, from a wild relative.",
+   "Saffron has a long history. A wall painting more than 3,500 years old, discovered on the Greek island of Santorini, shows young women gathering saffron flowers. The ancient Persians, Greeks and Romans used it as a dye, a perfume, a medicine and a flavouring. Its brilliant golden-yellow colour, produced by a substance called crocin, made it valuable for colouring clothes and food.",
+   "Today, Iran produces the vast majority of the world's saffron, with other important producers including Afghanistan, Spain, India (in the region of Kashmir) and Greece. It is an essential ingredient in Persian rice dishes, Spanish paella, Italian risotto and Indian biryani, as well as in sweets and drinks across the Middle East and Central Asia.",
+   "Because it is so valuable, saffron has always attracted fraud. Sellers have mixed it with cheaper substances such as safflower petals or coloured threads, or even added weight with oil or honey. In medieval Germany, people caught selling fake saffron could face severe punishment. Experts suggest a simple test: real saffron releases its colour slowly when placed in warm water, while fakes often colour the water immediately.",
+   "Researchers have also studied saffron's possible health effects. Some small clinical trials have suggested that saffron supplements may help to improve mild depression, but scientists stress that larger and longer studies are needed before firm conclusions can be drawn."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to cook paella",
+     "Flowers that grow in autumn",
+     "Fake food in Germany",
+     "Saffron: its production, history and value"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "saffron is the most expensive spice in the world",
+    "explain_kk": "Шафран туралы."
+   },
+   {
+    "prompt": "What part of the flower is saffron?",
+    "options": [
+     "The petals",
+     "The roots",
+     "The dried stigmas",
+     "The leaves"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Saffron consists of the dried stigmas",
+    "explain_kk": "Аналықтың аузы (стигма)."
+   },
+   {
+    "prompt": "Why are flowers usually picked early in the morning?",
+    "options": [
+     "They are easier to see",
+     "Before they open fully in the heat",
+     "Workers prefer cool weather",
+     "They smell stronger"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "before the flowers open fully in the heat of the day",
+    "explain_kk": "Толық ашылмай тұрып."
+   },
+   {
+    "prompt": "About 150,000 flowers are needed for one kilogram of saffron.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "requires roughly 150,000 flowers"
+   },
+   {
+    "prompt": "How does the saffron crocus reproduce?",
+    "options": [
+     "From underground bulbs divided and replanted",
+     "From seeds",
+     "Through insects",
+     "By wind"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "grow only from underground bulbs",
+    "explain_kk": "Пияздан (жуашықтан)."
+   },
+   {
+    "prompt": "The word 'sterile' in paragraph 3 is closest in meaning to",
+    "options": [
+     "very clean",
+     "expensive",
+     "wild",
+     "unable to produce seeds or offspring"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "It is sterile",
+    "explain_kk": "sterile – ұрықсыз."
+   },
+   {
+    "prompt": "A wall painting showing saffron gathering was found in Spain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Грекияда.",
+    "evidence": "discovered on the Greek island of Santorini"
+   },
+   {
+    "prompt": "What gives saffron its golden-yellow colour?",
+    "options": [
+     "Chlorophyll",
+     "Melanin",
+     "Crocin",
+     "Sugar"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "produced by a substance called crocin",
+    "explain_kk": "Кроцин."
+   },
+   {
+    "prompt": "Which country produces most of the world's saffron?",
+    "options": [
+     "Spain",
+     "Iran",
+     "India",
+     "Greece"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Iran produces the vast majority",
+    "explain_kk": "Иран."
+   },
+   {
+    "prompt": "How can you test whether saffron is real?",
+    "options": [
+     "Real saffron releases colour slowly in warm water",
+     "Real saffron sinks immediately",
+     "Fakes smell sweeter",
+     "Real saffron is blue"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "real saffron releases its colour slowly when placed in warm water",
+    "explain_kk": "Түсін баяу береді."
+   },
+   {
+    "prompt": "How does the writer present saffron's effects on depression?",
+    "options": [
+     "As proven",
+     "As dangerous",
+     "As a myth",
+     "As possible, but more research is needed"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "larger and longer studies are needed",
+    "explain_kk": "Көбірек зерттеу керек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Sellers have mixed saffron with ___ petals. (1 word)",
+    "accept": [
+     "safflower"
+    ],
+    "focus": "vocab",
+    "evidence": "such as safflower petals",
+    "explain_kk": "safflower – мақсары."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Saffron is an essential ingredient in Indian ___. (1 word)",
+    "accept": [
+     "biryani"
+    ],
+    "focus": "vocab",
+    "evidence": "Indian biryani",
+    "explain_kk": "biryani – бирияни."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "precious",
+    "ipa": "/ˈpreʃəs/",
+    "pos": "adjective",
+    "kk": "асыл, бағалы",
+    "example": "Precious stones."
+   },
+   {
+    "word": "blooms",
+    "ipa": "/bluːmz/",
+    "pos": "verb",
+    "kk": "гүлдейді",
+    "example": "The rose blooms in June."
+   },
+   {
+    "word": "stigmas",
+    "ipa": "/ˈstɪɡməz/",
+    "pos": "noun",
+    "kk": "аналық аузы (стигмалар)",
+    "example": "Flower stigmas."
+   },
+   {
+    "word": "threads",
+    "ipa": "/θredz/",
+    "pos": "noun",
+    "kk": "жіптер",
+    "example": "Red threads."
+   },
+   {
+    "word": "sterile",
+    "ipa": "/ˈsteraɪl/",
+    "pos": "adjective",
+    "kk": "ұрықсыз",
+    "example": "A sterile plant."
+   },
+   {
+    "word": "bulbs",
+    "ipa": "/bʌlbz/",
+    "pos": "noun",
+    "kk": "жуашықтар, пияздар",
+    "example": "Tulip bulbs."
+   },
+   {
+    "word": "dye",
+    "ipa": "/daɪ/",
+    "pos": "noun",
+    "kk": "бояу",
+    "example": "Natural dye."
+   },
+   {
+    "word": "vast majority",
+    "ipa": "/ˌvɑːst məˈdʒɒrəti/",
+    "pos": "noun",
+    "kk": "басым көпшілік",
+    "example": "The vast majority agreed."
+   },
+   {
+    "word": "fraud",
+    "ipa": "/frɔːd/",
+    "pos": "noun",
+    "kk": "алаяқтық",
+    "example": "Credit card fraud."
+   },
+   {
+    "word": "supplements",
+    "ipa": "/ˈsʌplɪmənts/",
+    "pos": "noun",
+    "kk": "қоспалар",
+    "example": "Vitamin supplements."
+   },
+   {
+    "word": "conclusions",
+    "ipa": "/kənˈkluːʒnz/",
+    "pos": "noun",
+    "kk": "қорытындылар",
+    "example": "Draw conclusions."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on botanical, historical and food-science sources on saffron"
+  }
+ }
+]

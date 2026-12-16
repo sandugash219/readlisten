@@ -1,0 +1,1151 @@
+[
+ {
+  "id": "b1-r-171",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "How do bats see in the dark?",
+  "minutes": 8,
+  "text": [
+   "Bats are the only mammals that can truly fly, and most of them hunt at night. Many catch tiny insects in complete darkness, flying fast between trees and branches without hitting anything. For a long time, people could not understand how they did it. Some believed that bats were blind, which is why English has the expression 'as blind as a bat'. In fact, bats can see, and some see quite well. But many of them rely mainly on a different sense: hearing.",
+   "In the eighteenth century, the Italian scientist Lazzaro Spallanzani carried out experiments with bats. He found that bats with covered eyes could still fly around obstacles, but bats with blocked ears crashed into things. He concluded that bats somehow used their ears to 'see', but he could not explain how.",
+   "The answer was found in the 1930s and 1940s by the American scientist Donald Griffin. Using special equipment, he discovered that bats produce very high-pitched sounds, too high for humans to hear. These sounds travel through the air, hit objects and bounce back as echoes. By listening to the echoes, a bat can tell how far away an object is, how big it is, and even which way an insect is moving. This method is called echolocation.",
+   "Echolocation is extremely precise. Some bats can detect a wire as thin as a human hair. When a bat gets close to an insect, it makes sounds much more quickly, up to two hundred times per second, to follow its prey exactly. This final burst of sound is sometimes called the 'feeding buzz'.",
+   "Some insects have developed defences. Certain moths can hear bat calls and immediately drop or fly in zigzags to escape. A few moths even produce their own clicking sounds, which may confuse the bats.",
+   "Humans have copied the idea. Ships use sonar, which works in a similar way, and some blind people have learned to move around by clicking their tongues and listening to the echoes."
+  ],
+  "questions": [
+   {
+    "prompt": "Bats are the only mammals that can truly fly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ұшатын жалғыз сүтқоректі.",
+    "evidence": "Bats are the only mammals that can truly fly"
+   },
+   {
+    "prompt": "All bats are completely blind.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көре алады.",
+    "evidence": "In fact, bats can see"
+   },
+   {
+    "prompt": "What did Spallanzani discover?",
+    "options": [
+     "Bats with covered eyes crashed",
+     "Bats with blocked ears crashed into things",
+     "Bats cannot fly at night",
+     "Bats eat only fruit"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "bats with blocked ears crashed into things",
+    "explain_kk": "Құлағы бітелгенде соқтығысты."
+   },
+   {
+    "prompt": "Who explained how bats find their way?",
+    "options": [
+     "Donald Griffin",
+     "Spallanzani",
+     "Charles Darwin",
+     "A sailor"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The answer was found in the 1930s and 1940s by the American scientist Donald Griffin",
+    "explain_kk": "Дональд Гриффин."
+   },
+   {
+    "prompt": "Why can't humans hear most bat sounds?",
+    "options": [
+     "They are too quiet",
+     "They are underwater",
+     "They are too short",
+     "They are too high-pitched"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "very high-pitched sounds, too high for humans to hear",
+    "explain_kk": "Тым жоғары."
+   },
+   {
+    "prompt": "What can a bat learn from echoes?",
+    "options": [
+     "The colour of an insect",
+     "The temperature",
+     "Distance, size and direction of movement",
+     "The time of day"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "how far away an object is, how big it is, and even which way an insect is moving",
+    "explain_kk": "Қашықтық, өлшем, бағыт."
+   },
+   {
+    "prompt": "What is the 'feeding buzz'?",
+    "options": [
+     "A sound made by insects",
+     "A fast burst of bat calls when close to prey",
+     "A type of moth",
+     "A bat's song"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "This final burst of sound is sometimes called the 'feeding buzz'",
+    "explain_kk": "Соңғы жылдам дыбыстар."
+   },
+   {
+    "prompt": "Some moths can hear bat calls.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Естиді.",
+    "evidence": "Certain moths can hear bat calls"
+   },
+   {
+    "prompt": "Bats live longer than most other small mammals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Using echoes to find objects is called ___. (1 word)",
+    "accept": [
+     "echolocation"
+    ],
+    "focus": "vocab",
+    "evidence": "This method is called echolocation",
+    "explain_kk": "echolocation – эхолокация."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ships use ___, which works in a similar way. (1 word)",
+    "accept": [
+     "sonar"
+    ],
+    "focus": "vocab",
+    "evidence": "Ships use sonar",
+    "explain_kk": "sonar – сонар, гидролокатор."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "mammals",
+    "ipa": "/ˈmæmlz/",
+    "pos": "noun",
+    "kk": "сүтқоректілер",
+    "example": "Whales are mammals."
+   },
+   {
+    "word": "branches",
+    "ipa": "/ˈbrɑːntʃɪz/",
+    "pos": "noun",
+    "kk": "бұтақтар",
+    "example": "Birds sit on branches."
+   },
+   {
+    "word": "rely",
+    "ipa": "/rɪˈlaɪ/",
+    "pos": "verb",
+    "kk": "сүйену",
+    "example": "I rely on my friends."
+   },
+   {
+    "word": "obstacles",
+    "ipa": "/ˈɒbstəklz/",
+    "pos": "noun",
+    "kk": "кедергілер",
+    "example": "Avoid obstacles."
+   },
+   {
+    "word": "crashed",
+    "ipa": "/kræʃt/",
+    "pos": "verb",
+    "kk": "соқтығысты",
+    "example": "The car crashed."
+   },
+   {
+    "word": "equipment",
+    "ipa": "/ɪˈkwɪpmənt/",
+    "pos": "noun",
+    "kk": "жабдық",
+    "example": "Sports equipment."
+   },
+   {
+    "word": "echoes",
+    "ipa": "/ˈekəʊz/",
+    "pos": "noun",
+    "kk": "жаңғырықтар",
+    "example": "Echoes in the cave."
+   },
+   {
+    "word": "precise",
+    "ipa": "/prɪˈsaɪs/",
+    "pos": "adjective",
+    "kk": "дәл",
+    "example": "Precise measurements."
+   },
+   {
+    "word": "prey",
+    "ipa": "/preɪ/",
+    "pos": "noun",
+    "kk": "олжа",
+    "example": "The lion caught its prey."
+   },
+   {
+    "word": "zigzags",
+    "ipa": "/ˈzɪɡzæɡz/",
+    "pos": "noun",
+    "kk": "иректер",
+    "example": "The road went in zigzags."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-172",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "Medeu: the ice rink in the mountains",
+  "minutes": 8,
+  "text": [
+   "High in the mountains above Almaty, at about 1,690 metres above sea level, lies one of the most famous ice rinks in the world. Medeu is surrounded by snowy peaks and fir trees, and on a clear winter day, skaters glide across the ice under a bright blue sky. For many people in Almaty, a trip to Medeu is a favourite winter tradition.",
+   "The modern rink opened in 1972. It was built as a high-altitude training centre for speed skaters, and it quickly became famous for fast times. Over the years, more than a hundred world records were set there. There are several reasons for this. The air at high altitude is thinner, so there is less air resistance for skaters to push against. In addition, the ice at Medeu is made from pure mountain water, which many skaters say makes it especially smooth and hard.",
+   "Medeu is also known for something less obvious: a huge dam. In 1973, just a year after the rink opened, a powerful mudflow came down the mountains towards Almaty. Mudflows, called sel in Kazakh, are fast rivers of mud, rocks and water that can destroy everything in their path. A dam built above Medeu in the 1960s stopped the mudflow and protected the city. Afterwards, the dam was made even higher.",
+   "Today Medeu is open to the public. In winter, thousands of people come to skate, listen to music and drink hot tea. The rink has hosted international competitions, including events of the 2011 Asian Winter Games. Higher up the road is Shymbulak, a popular ski resort reached by cable car.",
+   "For visitors, the best time to come is on a weekday morning, when the ice is fresh and the rink is quiet. And remember to bring warm gloves: even on sunny days, the mountain air can be very cold."
+  ],
+  "questions": [
+   {
+    "prompt": "How high is Medeu above sea level?",
+    "options": [
+     "About 1,690 metres",
+     "About 690 metres",
+     "About 3,000 metres",
+     "About 169 metres"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "at about 1,690 metres above sea level",
+    "explain_kk": "1690 м."
+   },
+   {
+    "prompt": "The modern rink opened in 1972.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1972.",
+    "evidence": "The modern rink opened in 1972"
+   },
+   {
+    "prompt": "Why have so many records been set at Medeu?",
+    "options": [
+     "The rink is very long",
+     "It is always warm",
+     "Skaters train longer there",
+     "Thin air and smooth, hard ice"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The air at high altitude is thinner",
+    "explain_kk": "Жұқа ауа және тегіс мұз."
+   },
+   {
+    "prompt": "Fewer than ten world records have been set at Medeu.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жүзден астам.",
+    "evidence": "more than a hundred world records were set there"
+   },
+   {
+    "prompt": "What is a 'sel'?",
+    "options": [
+     "A type of skate",
+     "A mountain lake",
+     "A fast river of mud, rocks and water",
+     "A ski resort"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "Mudflows, called sel in Kazakh, are fast rivers of mud, rocks and water",
+    "explain_kk": "Сел."
+   },
+   {
+    "prompt": "What happened in 1973?",
+    "options": [
+     "The rink closed",
+     "A mudflow was stopped by the dam",
+     "The Asian Games were held",
+     "A new rink opened"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "A dam built above Medeu in the 1960s stopped the mudflow",
+    "explain_kk": "Сел тоқтатылды."
+   },
+   {
+    "prompt": "The dam was made higher after 1973.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Биіктетілді.",
+    "evidence": "Afterwards, the dam was made even higher"
+   },
+   {
+    "prompt": "Which event did Medeu host in 2011?",
+    "options": [
+     "Events of the Asian Winter Games",
+     "The Winter Olympics",
+     "The World Cup",
+     "A music festival"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "including events of the 2011 Asian Winter Games",
+    "explain_kk": "Азия ойындары."
+   },
+   {
+    "prompt": "Entry to Medeu is free for everyone.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "When is the best time to visit, according to the writer?",
+    "options": [
+     "Saturday evening",
+     "At midnight",
+     "In summer",
+     "A weekday morning"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the best time to come is on a weekday morning",
+    "explain_kk": "Жұмыс күні таңертең."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Shymbulak is reached by ___ car. (1 word)",
+    "accept": [
+     "cable"
+    ],
+    "focus": "vocab",
+    "evidence": "reached by cable car",
+    "explain_kk": "cable car – аспалы жол."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "rink",
+    "ipa": "/rɪŋk/",
+    "pos": "noun",
+    "kk": "мұз айдыны",
+    "example": "An ice rink."
+   },
+   {
+    "word": "peaks",
+    "ipa": "/piːks/",
+    "pos": "noun",
+    "kk": "шыңдар",
+    "example": "Snowy peaks."
+   },
+   {
+    "word": "glide",
+    "ipa": "/ɡlaɪd/",
+    "pos": "verb",
+    "kk": "сырғанау",
+    "example": "Skaters glide on ice."
+   },
+   {
+    "word": "altitude",
+    "ipa": "/ˈæltɪtjuːd/",
+    "pos": "noun",
+    "kk": "биіктік",
+    "example": "High altitude."
+   },
+   {
+    "word": "resistance",
+    "ipa": "/rɪˈzɪstəns/",
+    "pos": "noun",
+    "kk": "кедергі, қарсылық",
+    "example": "Air resistance."
+   },
+   {
+    "word": "smooth",
+    "ipa": "/smuːð/",
+    "pos": "adjective",
+    "kk": "тегіс",
+    "example": "Smooth ice."
+   },
+   {
+    "word": "dam",
+    "ipa": "/dæm/",
+    "pos": "noun",
+    "kk": "бөгет",
+    "example": "The dam stopped the water."
+   },
+   {
+    "word": "mudflow",
+    "ipa": "/ˈmʌdfləʊ/",
+    "pos": "noun",
+    "kk": "сел",
+    "example": "A dangerous mudflow."
+   },
+   {
+    "word": "destroy",
+    "ipa": "/dɪˈstrɔɪ/",
+    "pos": "verb",
+    "kk": "қирату",
+    "example": "Floods destroy homes."
+   },
+   {
+    "word": "resort",
+    "ipa": "/rɪˈzɔːt/",
+    "pos": "noun",
+    "kk": "курорт",
+    "example": "A ski resort."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on facts about the Medeu skating rink"
+  }
+ },
+ {
+  "id": "b1-r-173",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "The cables under the sea",
+  "minutes": 8,
+  "text": [
+   "When you send a message to a friend in another country or watch a video from the USA, the data probably does not travel through space. Most people imagine that satellites carry international internet traffic, but in fact around ninety-five per cent or more of data between continents travels through cables lying on the bottom of the ocean.",
+   "There are more than five hundred of these undersea cables around the world, and together they are over a million kilometres long. Many are surprisingly thin, about the size of a garden hose. Inside are optical fibres, thin threads of glass that carry information as pulses of light. Around the fibres are layers of protection: plastic, steel wires and, near the coast, thicker armour against ships' anchors and fishing nets.",
+   "The idea is not new. The first cable across the Atlantic Ocean was completed in 1858 to send telegraph messages between Britain and North America. Queen Victoria sent a message to the American president, but the cable stopped working after only a few weeks. A lasting connection was achieved in 1866.",
+   "Laying a modern cable is a huge job. Special ships carry thousands of kilometres of cable and slowly lower it to the sea floor, sometimes at depths of several kilometres. In deep water, the cable simply lies on the bottom. Near the coast, it is often buried to protect it.",
+   "Cables do break, usually because of ships' anchors, fishing equipment or underwater earthquakes. There are stories about sharks biting cables, and this has happened, but it is rare. When a cable is damaged, a repair ship must find the broken section, lift it to the surface and join it again, which can take days or weeks. Because there are many cables, data can usually travel by another route in the meantime.",
+   "Today, large technology companies such as Google and Meta own or share many new cables. Some experts worry that these cables, so important for the world economy, are not well protected."
+  ],
+  "questions": [
+   {
+    "prompt": "Most international internet data travels by satellite.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кабель арқылы.",
+    "evidence": "in fact around ninety-five per cent or more of data between continents travels through cables"
+   },
+   {
+    "prompt": "How many undersea cables are there?",
+    "options": [
+     "About fifty",
+     "Exactly one thousand",
+     "More than five hundred",
+     "Ten"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "There are more than five hundred of these undersea cables",
+    "explain_kk": "500-ден астам."
+   },
+   {
+    "prompt": "What are optical fibres made of?",
+    "options": [
+     "Copper",
+     "Glass",
+     "Steel",
+     "Rubber"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "thin threads of glass",
+    "explain_kk": "Шыны."
+   },
+   {
+    "prompt": "How do optical fibres carry information?",
+    "options": [
+     "As pulses of light",
+     "As sound",
+     "As electricity only",
+     "As radio waves"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "carry information as pulses of light",
+    "explain_kk": "Жарық импульстері."
+   },
+   {
+    "prompt": "Why are cables near the coast more protected?",
+    "options": [
+     "The water is colder",
+     "There are more fish",
+     "Cables are thinner there",
+     "There is danger from anchors and fishing nets"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "thicker armour against ships' anchors and fishing nets",
+    "explain_kk": "Якорь мен ау."
+   },
+   {
+    "prompt": "The first transatlantic cable worked for many years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше апта.",
+    "evidence": "the cable stopped working after only a few weeks"
+   },
+   {
+    "prompt": "When was a lasting transatlantic connection achieved?",
+    "options": [
+     "1858",
+     "1900",
+     "1866",
+     "1950"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "A lasting connection was achieved in 1866",
+    "explain_kk": "1866."
+   },
+   {
+    "prompt": "Shark bites are the main reason cables break.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек.",
+    "evidence": "this has happened, but it is rare"
+   },
+   {
+    "prompt": "Why does internet usually keep working when one cable breaks?",
+    "options": [
+     "Satellites take over all traffic",
+     "Data can travel by another route",
+     "Cables repair themselves",
+     "The internet stops"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "data can usually travel by another route",
+    "explain_kk": "Басқа жол."
+   },
+   {
+    "prompt": "Google built the first undersea cable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1858 жылғы кабель.",
+    "evidence": "The first cable across the Atlantic Ocean was completed in 1858"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Many cables are about the size of a garden ___. (1 word)",
+    "accept": [
+     "hose"
+    ],
+    "focus": "vocab",
+    "evidence": "about the size of a garden hose",
+    "explain_kk": "hose – шланг."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "traffic",
+    "ipa": "/ˈtræfɪk/",
+    "pos": "noun",
+    "kk": "трафик",
+    "example": "Internet traffic."
+   },
+   {
+    "word": "continents",
+    "ipa": "/ˈkɒntɪnənts/",
+    "pos": "noun",
+    "kk": "құрлықтар",
+    "example": "Seven continents."
+   },
+   {
+    "word": "optical",
+    "ipa": "/ˈɒptɪkl/",
+    "pos": "adjective",
+    "kk": "оптикалық",
+    "example": "Optical fibres."
+   },
+   {
+    "word": "pulses",
+    "ipa": "/ˈpʌlsɪz/",
+    "pos": "noun",
+    "kk": "импульстер",
+    "example": "Pulses of light."
+   },
+   {
+    "word": "armour",
+    "ipa": "/ˈɑːmə/",
+    "pos": "noun",
+    "kk": "сауыт, қорғаныш",
+    "example": "Steel armour."
+   },
+   {
+    "word": "anchors",
+    "ipa": "/ˈæŋkəz/",
+    "pos": "noun",
+    "kk": "якорьлар",
+    "example": "Ships' anchors."
+   },
+   {
+    "word": "telegraph",
+    "ipa": "/ˈtelɪɡrɑːf/",
+    "pos": "noun",
+    "kk": "телеграф",
+    "example": "A telegraph message."
+   },
+   {
+    "word": "buried",
+    "ipa": "/ˈberid/",
+    "pos": "verb",
+    "kk": "көмілген",
+    "example": "The cable is buried."
+   },
+   {
+    "word": "section",
+    "ipa": "/ˈsekʃn/",
+    "pos": "noun",
+    "kk": "бөлік",
+    "example": "A broken section."
+   },
+   {
+    "word": "meantime",
+    "ipa": "/ˈmiːntaɪm/",
+    "pos": "noun",
+    "kk": "аралық уақыт",
+    "example": "In the meantime, wait here."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-174",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "growth",
+  "title": "Why do New Year's resolutions fail?",
+  "minutes": 8,
+  "text": [
+   "Every January, millions of people promise themselves that this year will be different. They will exercise more, eat healthier food, learn a language or spend less time on their phones. By February, many of these promises have already been forgotten. Why is it so difficult to keep New Year's resolutions, and what can we do about it?",
+   "One problem is that resolutions are often too big and too vague. 'Get fit' or 'be more organised' sounds good, but it does not tell you what to do on a Monday evening when you are tired. Psychologists recommend turning big goals into specific actions: not 'learn English', but 'read one English article every day after dinner'.",
+   "Another problem is the way goals are phrased. A Swedish study published in 2020 followed more than a thousand people for a year. It found that people who set 'approach' goals, which describe something to start doing, such as 'eat more fruit', were more successful than people with 'avoidance' goals, which describe something to stop, such as 'stop eating sweets'. After one year, about 59 per cent of the first group considered themselves successful, compared with about 47 per cent of the second.",
+   "The same study also found that people who received some support, such as regular advice and encouragement, did better than those who tried alone. Telling a friend about your goal, or finding a partner with a similar goal, can help.",
+   "Experts also warn against the 'all-or-nothing' trap. Many people give up completely after one bad day: 'I ate a cake, so my diet is over.' But habits are built over weeks and months, and missing one day makes very little difference. What matters is returning to the habit the next day.",
+   "Finally, there is nothing magical about 1 January. A new week, a new month or even tomorrow can be a fresh start."
+  ],
+  "questions": [
+   {
+    "prompt": "Many resolutions are forgotten by February.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ақпанға дейін ұмытылады.",
+    "evidence": "By February, many of these promises have already been forgotten"
+   },
+   {
+    "prompt": "What is wrong with a goal like 'get fit'?",
+    "options": [
+     "It is too vague to guide daily action",
+     "It is too small",
+     "It is too expensive",
+     "It is too specific"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it does not tell you what to do on a Monday evening",
+    "explain_kk": "Тым бұлдыр."
+   },
+   {
+    "prompt": "Which is an example of a specific action?",
+    "options": [
+     "Learn English",
+     "Be better",
+     "Get organised",
+     "Read one English article every day after dinner"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "read one English article every day after dinner",
+    "explain_kk": "Нақты әрекет."
+   },
+   {
+    "prompt": "What is an 'approach' goal?",
+    "options": [
+     "A goal to stop something",
+     "A goal set by others",
+     "A goal to start doing something",
+     "A very difficult goal"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "describe something to start doing",
+    "explain_kk": "Бір нәрсені бастау."
+   },
+   {
+    "prompt": "People with avoidance goals were more successful in the Swedish study.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Approach мақсаттар табыстырақ.",
+    "evidence": "people who set 'approach' goals"
+   },
+   {
+    "prompt": "About what percentage of the 'approach' group felt successful after a year?",
+    "options": [
+     "47%",
+     "59%",
+     "90%",
+     "25%"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "about 59 per cent of the first group",
+    "explain_kk": "59%."
+   },
+   {
+    "prompt": "What else helped people succeed in the study?",
+    "options": [
+     "Support such as advice and encouragement",
+     "Expensive equipment",
+     "Working alone",
+     "Strict punishments"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "people who received some support",
+    "explain_kk": "Қолдау."
+   },
+   {
+    "prompt": "What is the 'all-or-nothing' trap?",
+    "options": [
+     "Setting too many goals",
+     "Never starting",
+     "Working too hard",
+     "Giving up completely after one bad day"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Many people give up completely after one bad day",
+    "explain_kk": "Бір күннен кейін бәрін тастау."
+   },
+   {
+    "prompt": "Missing one day destroys a habit.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аз әсер етеді.",
+    "evidence": "missing one day makes very little difference"
+   },
+   {
+    "prompt": "What is the message of the final paragraph?",
+    "options": [
+     "Only 1 January works",
+     "Resolutions are useless",
+     "Any day can be a fresh start",
+     "Wait until next year"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "A new week, a new month or even tomorrow can be a fresh start",
+    "explain_kk": "Кез келген күн жаңа бастама."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Telling a ___ about your goal can help. (1 word)",
+    "accept": [
+     "friend"
+    ],
+    "focus": "vocab",
+    "evidence": "Telling a friend about your goal",
+    "explain_kk": "friend – дос."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "resolutions",
+    "ipa": "/ˌrezəˈluːʃnz/",
+    "pos": "noun",
+    "kk": "уәделер, шешімдер",
+    "example": "New Year's resolutions."
+   },
+   {
+    "word": "promise",
+    "ipa": "/ˈprɒmɪs/",
+    "pos": "verb",
+    "kk": "уәде беру",
+    "example": "I promise to help."
+   },
+   {
+    "word": "vague",
+    "ipa": "/veɪɡ/",
+    "pos": "adjective",
+    "kk": "бұлдыр",
+    "example": "A vague answer."
+   },
+   {
+    "word": "specific",
+    "ipa": "/spəˈsɪfɪk/",
+    "pos": "adjective",
+    "kk": "нақты",
+    "example": "A specific plan."
+   },
+   {
+    "word": "phrased",
+    "ipa": "/freɪzd/",
+    "pos": "verb",
+    "kk": "тұжырымдалған",
+    "example": "The question was phrased badly."
+   },
+   {
+    "word": "avoidance",
+    "ipa": "/əˈvɔɪdəns/",
+    "pos": "noun",
+    "kk": "аулақ болу",
+    "example": "Avoidance of risk."
+   },
+   {
+    "word": "encouragement",
+    "ipa": "/ɪnˈkʌrɪdʒmənt/",
+    "pos": "noun",
+    "kk": "қолдау, демеу",
+    "example": "Thanks for the encouragement."
+   },
+   {
+    "word": "partner",
+    "ipa": "/ˈpɑːtnə/",
+    "pos": "noun",
+    "kk": "серіктес",
+    "example": "A study partner."
+   },
+   {
+    "word": "trap",
+    "ipa": "/træp/",
+    "pos": "noun",
+    "kk": "тұзақ",
+    "example": "A mental trap."
+   },
+   {
+    "word": "habits",
+    "ipa": "/ˈhæbɪts/",
+    "pos": "noun",
+    "kk": "әдеттер",
+    "example": "Good habits."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-175",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Berkutchi: hunting with golden eagles",
+  "minutes": 8,
+  "text": [
+   "In winter, on the snowy hills of Kazakhstan and western Mongolia, you may see a rider on horseback with a large bird sitting on his arm. The bird is a golden eagle, and the rider is a berkutchi, an eagle hunter. Hunting with eagles is an ancient tradition among the Kazakhs and other peoples of Central Asia, and it is still practised today.",
+   "Golden eagles are powerful birds. Their wings can be more than two metres wide, and their claws are strong enough to catch foxes, hares and, in the past, even wolves. Hunters usually use female eagles, because they are larger and stronger than males.",
+   "Traditionally, a hunter takes a young eagle from its nest or catches a young bird. Training requires a lot of patience. At first, the eagle wears a leather hood over its eyes to keep it calm. The hunter spends many hours with the bird, feeding it by hand and talking to it, so that it learns to trust him. Later, the eagle is trained to fly to the hunter's arm and to attack an animal skin pulled along the ground. Because an adult eagle can weigh six or seven kilograms, hunters often rest their arm on a wooden support attached to the saddle.",
+   "The hunting season usually lasts during the coldest months, when fox fur is thickest. The hunter and eagle ride to a high place. When a fox appears, the hunter removes the hood and the eagle flies after it at great speed.",
+   "Many hunters keep their eagles for about ten years and then release them back into the wild, so that they can have families of their own. This custom shows deep respect for the birds.",
+   "Today, eagle hunting attracts tourists. Festivals in Kazakhstan and in the Bayan-Ölgii region of Mongolia, where many Kazakhs live, show the skills of hunters and their birds. In recent years, more girls have also begun to learn this traditional art."
+  ],
+  "questions": [
+   {
+    "prompt": "What is a berkutchi?",
+    "options": [
+     "A horse breeder",
+     "An eagle hunter",
+     "A bird seller",
+     "A tourist guide"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the rider is a berkutchi, an eagle hunter",
+    "explain_kk": "Бүркітші."
+   },
+   {
+    "prompt": "Eagle hunting is no longer practised today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі бар.",
+    "evidence": "it is still practised today"
+   },
+   {
+    "prompt": "Why do hunters usually choose female eagles?",
+    "options": [
+     "They are larger and stronger",
+     "They are calmer",
+     "They live longer",
+     "They are cheaper"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "because they are larger and stronger than males",
+    "explain_kk": "Ірі әрі күшті."
+   },
+   {
+    "prompt": "Why does the eagle wear a hood at first?",
+    "options": [
+     "To keep it warm",
+     "To protect it from the sun",
+     "For decoration",
+     "To keep it calm"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a leather hood over its eyes to keep it calm",
+    "explain_kk": "Тыныштандыру."
+   },
+   {
+    "prompt": "How does the eagle learn to trust the hunter?",
+    "options": [
+     "By being punished",
+     "By living in a cage",
+     "By being fed by hand and spoken to",
+     "By watching other eagles"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "feeding it by hand and talking to it",
+    "explain_kk": "Қолдан жем беріп, сөйлесу."
+   },
+   {
+    "prompt": "Why do hunters use a wooden support on the saddle?",
+    "options": [
+     "It looks beautiful",
+     "The eagle is very heavy",
+     "To keep the eagle warm",
+     "To hold food"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "an adult eagle can weigh six or seven kilograms",
+    "explain_kk": "Бүркіт ауыр."
+   },
+   {
+    "prompt": "Why does the hunting season take place in the coldest months?",
+    "options": [
+     "Fox fur is thickest",
+     "Foxes are slower",
+     "Eagles are hungrier",
+     "There are fewer tourists"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "when fox fur is thickest",
+    "explain_kk": "Түлкі терісі қалың."
+   },
+   {
+    "prompt": "Hunters usually keep their eagles until the birds die.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Табиғатқа жібереді.",
+    "evidence": "then release them back into the wild"
+   },
+   {
+    "prompt": "What does releasing eagles show?",
+    "options": [
+     "The hunters are tired",
+     "The birds are useless",
+     "A new law",
+     "Deep respect for the birds"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "This custom shows deep respect for the birds",
+    "explain_kk": "Құрмет."
+   },
+   {
+    "prompt": "Eagle hunting festivals are held in Mongolia's Bayan-Ölgii region.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Баян-Өлгий.",
+    "evidence": "in the Bayan-Ölgii region of Mongolia"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Golden eagles have claws strong enough to catch foxes and ___. (1 word)",
+    "accept": [
+     "hares"
+    ],
+    "focus": "vocab",
+    "evidence": "catch foxes, hares",
+    "explain_kk": "hare – қоян."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "eagle",
+    "ipa": "/ˈiːɡl/",
+    "pos": "noun",
+    "kk": "бүркіт",
+    "example": "A golden eagle."
+   },
+   {
+    "word": "ancient",
+    "ipa": "/ˈeɪnʃənt/",
+    "pos": "adjective",
+    "kk": "ежелгі",
+    "example": "An ancient tradition."
+   },
+   {
+    "word": "claws",
+    "ipa": "/klɔːz/",
+    "pos": "noun",
+    "kk": "тырнақтар",
+    "example": "The cat's claws."
+   },
+   {
+    "word": "nest",
+    "ipa": "/nest/",
+    "pos": "noun",
+    "kk": "ұя",
+    "example": "A bird's nest."
+   },
+   {
+    "word": "hood",
+    "ipa": "/hʊd/",
+    "pos": "noun",
+    "kk": "томаға",
+    "example": "The eagle wears a hood."
+   },
+   {
+    "word": "leather",
+    "ipa": "/ˈleðə/",
+    "pos": "noun",
+    "kk": "былғары",
+    "example": "A leather bag."
+   },
+   {
+    "word": "trust",
+    "ipa": "/trʌst/",
+    "pos": "verb",
+    "kk": "сену",
+    "example": "Trust your friends."
+   },
+   {
+    "word": "saddle",
+    "ipa": "/ˈsædl/",
+    "pos": "noun",
+    "kk": "ер-тоқым",
+    "example": "A horse saddle."
+   },
+   {
+    "word": "release",
+    "ipa": "/rɪˈliːs/",
+    "pos": "verb",
+    "kk": "босату",
+    "example": "Release the bird."
+   },
+   {
+    "word": "custom",
+    "ipa": "/ˈkʌstəm/",
+    "pos": "noun",
+    "kk": "салт",
+    "example": "An old custom."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the tradition of eagle hunting"
+  }
+ }
+]

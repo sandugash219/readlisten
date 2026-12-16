@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "c1-r-161",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Elinor Ostrom and the tragedy of the commons",
+  "minutes": 13,
+  "text": [
+   "In 1968 the ecologist Garrett Hardin published an essay in the journal Science that would shape debates about the environment for decades. Its title was 'The Tragedy of the Commons'. Hardin asked readers to imagine a pasture open to all. Each herder, he argued, gains the full benefit of adding another animal to the field, while the cost of overgrazing is shared among everyone. Rational individuals will therefore keep adding animals until the pasture is ruined. 'Freedom in a commons', he concluded, 'brings ruin to all.'",
+   "Hardin's argument was not entirely new; a similar point had been made by the English economist William Forster Lloyd in 1833. But the vivid image caught on, and it seemed to leave only two solutions. Either shared resources should be divided into private property, so that owners bear the costs of their own decisions, or they should be controlled by the state, which could impose limits from above.",
+   "The political economist Elinor Ostrom spent much of her career showing that this choice was too narrow. Studying fisheries, forests, pastures and irrigation systems around the world, she found many communities that had managed common resources sustainably for generations without either privatisation or central control. Farmers in the Swiss village of Törbel had shared alpine meadows since the Middle Ages under rules that limited how many cows each family could graze. In Valencia, in Spain, a water tribunal has settled disputes between irrigators for centuries, meeting every Thursday outside the city's cathedral.",
+   "In her 1990 book 'Governing the Commons', Ostrom identified principles that successful arrangements tended to share. The boundaries of the resource and the group entitled to use it were clearly defined. Rules were adapted to local conditions, and those affected by them could take part in changing them. Users monitored one another, and penalties for breaking the rules were graduated, starting small and increasing for repeat offenders. Cheap, accessible ways of resolving conflicts existed, and outside authorities respected the community's right to organise itself.",
+   "Critics of Hardin have pointed out that his imaginary pasture was not really a commons at all but an open-access resource, one with no rules and no community. Real commons, Ostrom showed, are social institutions as much as physical places. Their failure is possible, but it is not inevitable.",
+   "In 2009 Ostrom became the first woman to receive the Nobel Memorial Prize in Economic Sciences. Her work has influenced thinking about problems far larger than village meadows, including the management of the internet and the global atmosphere. She herself warned, however, against treating any single solution as a panacea: what works depends on the particular resource and the people who rely on it."
+  ],
+  "questions": [
+   {
+    "prompt": "Hardin's essay was published in the journal Science.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Science журналында.",
+    "evidence": "published an essay in the journal Science"
+   },
+   {
+    "prompt": "According to Hardin, why would herders overgraze the pasture?",
+    "options": [
+     "They do not understand farming",
+     "Each gains fully from an extra animal while the costs are shared",
+     "The state forces them to",
+     "They want to harm their neighbours"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Each herder, he argued, gains the full benefit of adding another animal to the field, while the cost of overgrazing is shared among everyone",
+    "explain_kk": "Пайда жеке, шығын ортақ."
+   },
+   {
+    "prompt": "Hardin was the first person ever to make this argument.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ллойд бұрын айтқан.",
+    "evidence": "a similar point had been made by the English economist William Forster Lloyd in 1833"
+   },
+   {
+    "prompt": "What two solutions did Hardin's argument seem to allow?",
+    "options": [
+     "Private property or state control",
+     "Education and religion",
+     "Trade and migration",
+     "Technology and science"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Either shared resources should be divided into private property",
+    "explain_kk": "Жеке меншік немесе мемлекет."
+   },
+   {
+    "prompt": "What did Ostrom's research mainly show?",
+    "options": [
+     "Communities always destroy shared resources",
+     "Only governments can protect nature",
+     "Private ownership is the only solution",
+     "Many communities manage shared resources well without privatisation or state control"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "managed common resources sustainably for generations without either privatisation or central control",
+    "explain_kk": "Қауымдар өздері басқара алады."
+   },
+   {
+    "prompt": "The Valencia water tribunal meets inside the cathedral.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Собордың сыртында.",
+    "evidence": "meeting every Thursday outside the city's cathedral"
+   },
+   {
+    "prompt": "What does 'graduated' penalties mean here?",
+    "options": [
+     "Penalties given only to graduates",
+     "Penalties decided by universities",
+     "Penalties that start small and grow for repeat offences",
+     "Equal penalties for everyone"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "starting small and increasing for repeat offenders",
+    "explain_kk": "Біртіндеп ауырлайтын жаза."
+   },
+   {
+    "prompt": "In successful commons, users take part in changing the rules.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ережені өзгертуге қатысады.",
+    "evidence": "those affected by them could take part in changing them"
+   },
+   {
+    "prompt": "What is the critics' main objection to Hardin's example?",
+    "options": [
+     "It exaggerates the number of cows",
+     "It describes an open-access resource, not a true commons",
+     "It ignores the role of money",
+     "It is set in the wrong country"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "his imaginary pasture was not really a commons at all but an open-access resource",
+    "explain_kk": "Ашық қолжетімді ресурс."
+   },
+   {
+    "prompt": "What does the writer imply by calling commons 'social institutions'?",
+    "options": [
+     "They depend on rules and relationships, not just land",
+     "They are owned by the government",
+     "They are always successful",
+     "They exist only in Europe"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Real commons, Ostrom showed, are social institutions as much as physical places",
+    "explain_kk": "Ережелер мен қауым маңызды."
+   },
+   {
+    "prompt": "Ostrom shared her Nobel prize with her husband.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ostrom became the first woman to receive the Nobel Memorial Prize in Economic ___. (1 word)",
+    "accept": [
+     "Sciences"
+    ],
+    "focus": "vocab",
+    "evidence": "Nobel Memorial Prize in Economic Sciences",
+    "explain_kk": "Economic Sciences – экономика ғылымдары."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ostrom warned against treating any single solution as a ___. (1 word)",
+    "accept": [
+     "panacea"
+    ],
+    "focus": "vocab",
+    "evidence": "against treating any single solution as a panacea",
+    "explain_kk": "panacea – әмбебап ем."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "overgrazing",
+    "ipa": "/ˌəʊvəˈɡreɪzɪŋ/",
+    "pos": "noun",
+    "kk": "шамадан тыс жайылу",
+    "example": "Overgrazing destroys grassland."
+   },
+   {
+    "word": "vivid",
+    "ipa": "/ˈvɪvɪd/",
+    "pos": "adjective",
+    "kk": "айқын, жарқын",
+    "example": "A vivid image."
+   },
+   {
+    "word": "impose",
+    "ipa": "/ɪmˈpəʊz/",
+    "pos": "verb",
+    "kk": "міндеттеу, таңу",
+    "example": "Impose limits."
+   },
+   {
+    "word": "sustainably",
+    "ipa": "/səˈsteɪnəbli/",
+    "pos": "adverb",
+    "kk": "тұрақты түрде",
+    "example": "Use resources sustainably."
+   },
+   {
+    "word": "tribunal",
+    "ipa": "/traɪˈbjuːnl/",
+    "pos": "noun",
+    "kk": "трибунал, сот",
+    "example": "A water tribunal."
+   },
+   {
+    "word": "entitled",
+    "ipa": "/ɪnˈtaɪtld/",
+    "pos": "adjective",
+    "kk": "құқығы бар",
+    "example": "Entitled to use it."
+   },
+   {
+    "word": "monitored",
+    "ipa": "/ˈmɒnɪtəd/",
+    "pos": "verb",
+    "kk": "бақылады",
+    "example": "Users monitored one another."
+   },
+   {
+    "word": "graduated",
+    "ipa": "/ˈɡrædʒueɪtɪd/",
+    "pos": "adjective",
+    "kk": "сатылы, біртіндеп",
+    "example": "Graduated penalties."
+   },
+   {
+    "word": "offenders",
+    "ipa": "/əˈfendəz/",
+    "pos": "noun",
+    "kk": "құқық бұзушылар",
+    "example": "Repeat offenders."
+   },
+   {
+    "word": "inevitable",
+    "ipa": "/ɪnˈevɪtəbl/",
+    "pos": "adjective",
+    "kk": "сөзсіз, болмай қоймайтын",
+    "example": "Failure is not inevitable."
+   },
+   {
+    "word": "atmosphere",
+    "ipa": "/ˈætməsfɪə/",
+    "pos": "noun",
+    "kk": "атмосфера",
+    "example": "The global atmosphere."
+   },
+   {
+    "word": "panacea",
+    "ipa": "/ˌpænəˈsiːə/",
+    "pos": "noun",
+    "kk": "барлық дертке ем",
+    "example": "No single panacea."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-162",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Hume's problem of induction",
+  "minutes": 13,
+  "text": [
+   "Every morning you expect the sun to rise, the floor to hold your weight and bread to nourish rather than poison you. These expectations seem perfectly reasonable. Yet in the eighteenth century the Scottish philosopher David Hume asked a disarmingly simple question: what justifies them? His answer, or rather his lack of one, created a problem that philosophers have been struggling with ever since.",
+   "The problem concerns induction, the kind of reasoning that moves from observed cases to unobserved ones. We have seen the sun rise thousands of times, so we conclude it will rise tomorrow. We have tested a medicine on many patients, so we assume it will work for the next one. Such inferences are indispensable to science and to everyday life, but Hume noticed that they are not logically guaranteed. There is no contradiction in supposing that the future will be unlike the past.",
+   "Any attempt to justify induction, Hume argued, runs into a circle. We might say that induction is reliable because it has worked well in the past. But that argument is itself inductive: it uses past success to predict future success, assuming precisely what it is meant to prove. Alternatively, we might appeal to a principle that nature is uniform. Yet our only evidence for that principle is, again, past experience.",
+   "Hume did not conclude that we should stop reasoning inductively; he thought that was psychologically impossible. Instead he argued that our expectations rest on custom or habit rather than reason. Having repeatedly seen one event followed by another, the mind simply comes to expect the second whenever it sees the first. This was a sceptical conclusion, but not a paralysing one.",
+   "The philosopher Bertrand Russell later illustrated the danger with a memorable image. A chicken fed every day by a farmer comes to expect food whenever the farmer appears, until the day the farmer wrings its neck instead. More uniform experience, Russell observed, does not necessarily make a prediction safer. A similar lesson is often drawn from black swans: Europeans long assumed that all swans were white, until Dutch explorers encountered black ones in Australia in 1697.",
+   "In the twentieth century Karl Popper proposed one of the boldest responses. Science, he argued, does not actually depend on induction. Scientists propose bold hypotheses and then try to refute them; a theory that survives severe tests is not proved true but merely not yet falsified. Many philosophers doubt that this fully escapes Hume's problem, since we still rely on well-tested theories to build bridges and prescribe drugs. Nearly three centuries later, the question Hume posed remains open, and its very persistence is a reminder of how much of our knowledge rests on trust rather than proof."
+  ],
+  "questions": [
+   {
+    "prompt": "What question did Hume ask about everyday expectations?",
+    "options": [
+     "Whether they are useful",
+     "Whether they are shared by animals",
+     "Where they come from historically",
+     "What justifies them"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "what justifies them",
+    "explain_kk": "Оларды не негіздейді."
+   },
+   {
+    "prompt": "What is induction, according to the text?",
+    "options": [
+     "Reasoning from general rules to specific cases",
+     "A type of mathematical proof",
+     "Reasoning from observed cases to unobserved ones",
+     "Guessing randomly"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "reasoning that moves from observed cases to unobserved ones",
+    "explain_kk": "Байқалғаннан байқалмағанға."
+   },
+   {
+    "prompt": "Hume believed inductive conclusions are logically guaranteed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Логикалық кепілдік жоқ.",
+    "evidence": "they are not logically guaranteed"
+   },
+   {
+    "prompt": "Why is justifying induction by its past success circular?",
+    "options": [
+     "Because the past is unknown",
+     "Because it uses induction to prove induction",
+     "Because science rejects it",
+     "Because it ignores mathematics"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "that argument is itself inductive",
+    "explain_kk": "Индукцияны индукциямен дәлелдеу."
+   },
+   {
+    "prompt": "Hume recommended that people stop reasoning inductively.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тоқтату мүмкін емес деп ойлады.",
+    "evidence": "Hume did not conclude that we should stop reasoning inductively"
+   },
+   {
+    "prompt": "According to Hume, what is the real basis of our expectations?",
+    "options": [
+     "Custom or habit",
+     "Reason",
+     "Religious faith",
+     "Mathematics"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "our expectations rest on custom or habit rather than reason",
+    "explain_kk": "Әдет."
+   },
+   {
+    "prompt": "What does 'paralysing' mean in paragraph 4?",
+    "options": [
+     "Very surprising",
+     "Easy to understand",
+     "Painful",
+     "Making action impossible"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "This was a sceptical conclusion, but not a paralysing one",
+    "explain_kk": "Әрекетті тоқтататын."
+   },
+   {
+    "prompt": "What is the point of Russell's chicken example?",
+    "options": [
+     "Farmers are cruel",
+     "Chickens are intelligent",
+     "More repeated experience does not guarantee a safer prediction",
+     "Food should be given regularly"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "More uniform experience, Russell observed, does not necessarily make a prediction safer",
+    "explain_kk": "Көп тәжірибе кепілдік емес."
+   },
+   {
+    "prompt": "Black swans were first seen by Europeans in Australia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Австралияда, 1697.",
+    "evidence": "until Dutch explorers encountered black ones in Australia in 1697"
+   },
+   {
+    "prompt": "Popper believed that science relies heavily on induction.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Индукцияға тәуелді емес деді.",
+    "evidence": "Science, he argued, does not actually depend on induction"
+   },
+   {
+    "prompt": "Popper's ideas were widely taught in Scottish universities.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "For Popper, a theory that survives severe tests is merely not yet ___. (1 word)",
+    "accept": [
+     "falsified"
+    ],
+    "focus": "vocab",
+    "evidence": "merely not yet falsified",
+    "explain_kk": "falsified – жоққа шығарылған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Inductive inferences are ___ to science and everyday life. (1 word)",
+    "accept": [
+     "indispensable"
+    ],
+    "focus": "vocab",
+    "evidence": "Such inferences are indispensable to science",
+    "explain_kk": "indispensable – таптырмайтын, қажетті."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "disarmingly",
+    "ipa": "/dɪsˈɑːmɪŋli/",
+    "pos": "adverb",
+    "kk": "таңғаларлықтай (қарапайым)",
+    "example": "A disarmingly simple question."
+   },
+   {
+    "word": "induction",
+    "ipa": "/ɪnˈdʌkʃn/",
+    "pos": "noun",
+    "kk": "индукция",
+    "example": "The problem of induction."
+   },
+   {
+    "word": "inferences",
+    "ipa": "/ˈɪnfərənsɪz/",
+    "pos": "noun",
+    "kk": "қорытындылар",
+    "example": "Draw inferences."
+   },
+   {
+    "word": "indispensable",
+    "ipa": "/ˌɪndɪˈspensəbl/",
+    "pos": "adjective",
+    "kk": "таптырмайтын",
+    "example": "Indispensable tools."
+   },
+   {
+    "word": "contradiction",
+    "ipa": "/ˌkɒntrəˈdɪkʃn/",
+    "pos": "noun",
+    "kk": "қайшылық",
+    "example": "There is no contradiction."
+   },
+   {
+    "word": "uniform",
+    "ipa": "/ˈjuːnɪfɔːm/",
+    "pos": "adjective",
+    "kk": "біркелкі",
+    "example": "Nature is uniform."
+   },
+   {
+    "word": "custom",
+    "ipa": "/ˈkʌstəm/",
+    "pos": "noun",
+    "kk": "әдет, дағды",
+    "example": "Custom or habit."
+   },
+   {
+    "word": "sceptical",
+    "ipa": "/ˈskeptɪkl/",
+    "pos": "adjective",
+    "kk": "күмәнді",
+    "example": "A sceptical conclusion."
+   },
+   {
+    "word": "wrings",
+    "ipa": "/rɪŋz/",
+    "pos": "verb",
+    "kk": "бұрап сындырады",
+    "example": "Wrings its neck."
+   },
+   {
+    "word": "hypotheses",
+    "ipa": "/haɪˈpɒθəsiːz/",
+    "pos": "noun",
+    "kk": "болжамдар, гипотезалар",
+    "example": "Bold hypotheses."
+   },
+   {
+    "word": "refute",
+    "ipa": "/rɪˈfjuːt/",
+    "pos": "verb",
+    "kk": "теріске шығару",
+    "example": "Try to refute them."
+   },
+   {
+    "word": "persistence",
+    "ipa": "/pəˈsɪstəns/",
+    "pos": "noun",
+    "kk": "табандылық, сақталу",
+    "example": "Its very persistence."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-163",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The Great Oxidation Event",
+  "minutes": 13,
+  "text": [
+   "The air we breathe is about 21 per cent oxygen, and it is easy to assume that it has always been this way. In fact, for roughly the first half of Earth's history, the atmosphere contained almost no free oxygen at all. The transformation that changed this, known as the Great Oxidation Event, began around 2.4 billion years ago and was arguably the most important environmental change our planet has ever undergone.",
+   "The source of the oxygen was life itself. Cyanobacteria, tiny organisms sometimes misleadingly called blue-green algae, had developed a form of photosynthesis that used sunlight to split water, releasing oxygen as a waste product. For a long time, however, this oxygen did not accumulate in the air. It reacted instead with iron dissolved in the oceans and with gases released by volcanoes. Evidence of this process survives in banded iron formations, striped rocks rich in iron oxides that are today an important source of iron ore.",
+   "Eventually these oxygen 'sinks' could no longer absorb everything that was produced, and oxygen began to build up in the atmosphere. Geologists detect the change through several clues. Certain minerals that are destroyed in the presence of oxygen disappear from river sediments, while rusty red soils begin to appear. Subtle signatures in sulphur isotopes, which can only form in an atmosphere without oxygen, vanish from the rock record at about the same time.",
+   "For many organisms, the change was a disaster. Most early life was anaerobic, adapted to an environment without oxygen, for which oxygen is toxic. Some scientists therefore speak of an 'oxygen catastrophe', though it is hard to estimate how many lineages disappeared, since microbes leave few fossils. Oxygen may also have triggered dramatic climate change. By reacting with methane, a powerful greenhouse gas, it may have helped to cool the planet, and some researchers link the event to a series of severe glaciations that followed.",
+   "Yet the event also opened new possibilities. Organisms that could use oxygen gained access to a far more efficient way of releasing energy from food. Oxygen in the upper atmosphere formed ozone, which began to shield the surface from harmful ultraviolet radiation. Over time, these changes helped make complex life possible.",
+   "Many questions remain. Some evidence suggests that cyanobacteria may have existed for hundreds of millions of years before oxygen accumulated, and why the delay was so long is still debated. Moreover, oxygen levels after the event stayed far below today's; a second major rise did not occur until much later, shortly before the first large animals appeared. The story is a reminder that living things do not merely adapt to their environment: on a planetary scale, they can transform it."
+  ],
+  "questions": [
+   {
+    "prompt": "Earth's atmosphere has always contained about 21 per cent oxygen.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Алғашында оттегі жоқ.",
+    "evidence": "for roughly the first half of Earth's history, the atmosphere contained almost no free oxygen"
+   },
+   {
+    "prompt": "Where did the oxygen come from?",
+    "options": [
+     "Volcanoes",
+     "Photosynthesis by cyanobacteria",
+     "Meteorites",
+     "Melting ice"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Cyanobacteria, tiny organisms",
+    "explain_kk": "Цианобактериялар."
+   },
+   {
+    "prompt": "Why does the writer say the name 'blue-green algae' is misleading?",
+    "options": [
+     "Cyanobacteria are bacteria, not algae",
+     "Cyanobacteria are not actually blue",
+     "Algae do not photosynthesise",
+     "The name is too long"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "sometimes misleadingly called blue-green algae",
+    "explain_kk": "Олар – бактерия."
+   },
+   {
+    "prompt": "Why did oxygen not accumulate in the air at first?",
+    "options": [
+     "It escaped into space",
+     "Plants absorbed it",
+     "It froze",
+     "It reacted with dissolved iron and volcanic gases"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "It reacted instead with iron dissolved in the oceans and with gases released by volcanoes",
+    "explain_kk": "Темір мен газдармен әрекеттесті."
+   },
+   {
+    "prompt": "Banded iron formations are a source of iron ore today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Темір кені.",
+    "evidence": "today an important source of iron ore"
+   },
+   {
+    "prompt": "What do oxygen 'sinks' refer to?",
+    "options": [
+     "Deep ocean trenches",
+     "Machines that produce oxygen",
+     "Places where oxygen is absorbed or used up",
+     "Clouds"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "these oxygen 'sinks' could no longer absorb everything",
+    "explain_kk": "Оттегін сіңіретін орындар."
+   },
+   {
+    "prompt": "Rusty red soils appeared as oxygen accumulated.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қызыл топырақ пайда болды.",
+    "evidence": "rusty red soils begin to appear"
+   },
+   {
+    "prompt": "Why is it hard to know how many lineages died out?",
+    "options": [
+     "Scientists have not looked",
+     "Microbes leave few fossils",
+     "The records were destroyed by ice",
+     "Oxygen destroyed all rocks"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "since microbes leave few fossils",
+    "explain_kk": "Микробтар аз қазба қалдырады."
+   },
+   {
+    "prompt": "How might oxygen have cooled the planet?",
+    "options": [
+     "By reacting with methane, a greenhouse gas",
+     "By blocking sunlight",
+     "By creating clouds",
+     "By increasing volcanoes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "By reacting with methane, a powerful greenhouse gas",
+    "explain_kk": "Метанмен әрекеттесу."
+   },
+   {
+    "prompt": "Ozone formed by oxygen protects the surface from ultraviolet radiation.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Озон қорғайды.",
+    "evidence": "formed ozone, which began to shield the surface from harmful ultraviolet radiation"
+   },
+   {
+    "prompt": "Oxygen levels after the event quickly reached today's level.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлдеқайда төмен қалды.",
+    "evidence": "oxygen levels after the event stayed far below today's"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Most early life was ___, adapted to an environment without oxygen. (1 word)",
+    "accept": [
+     "anaerobic"
+    ],
+    "focus": "vocab",
+    "evidence": "Most early life was anaerobic",
+    "explain_kk": "anaerobic – анаэробты, оттегісіз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some scientists speak of an 'oxygen ___'. (1 word)",
+    "accept": [
+     "catastrophe"
+    ],
+    "focus": "vocab",
+    "evidence": "an 'oxygen catastrophe'",
+    "explain_kk": "catastrophe – апат."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "arguably",
+    "ipa": "/ˈɑːɡjuəbli/",
+    "pos": "adverb",
+    "kk": "дәлелдеуге болатындай",
+    "example": "Arguably the most important."
+   },
+   {
+    "word": "photosynthesis",
+    "ipa": "/ˌfəʊtəʊˈsɪnθəsɪs/",
+    "pos": "noun",
+    "kk": "фотосинтез",
+    "example": "Plants use photosynthesis."
+   },
+   {
+    "word": "accumulate",
+    "ipa": "/əˈkjuːmjəleɪt/",
+    "pos": "verb",
+    "kk": "жиналу",
+    "example": "Dust accumulates."
+   },
+   {
+    "word": "dissolved",
+    "ipa": "/dɪˈzɒlvd/",
+    "pos": "adjective",
+    "kk": "еріген",
+    "example": "Dissolved iron."
+   },
+   {
+    "word": "sediments",
+    "ipa": "/ˈsedɪmənts/",
+    "pos": "noun",
+    "kk": "шөгінділер",
+    "example": "River sediments."
+   },
+   {
+    "word": "isotopes",
+    "ipa": "/ˈaɪsətəʊps/",
+    "pos": "noun",
+    "kk": "изотоптар",
+    "example": "Sulphur isotopes."
+   },
+   {
+    "word": "anaerobic",
+    "ipa": "/ˌænəˈrəʊbɪk/",
+    "pos": "adjective",
+    "kk": "анаэробты",
+    "example": "Anaerobic bacteria."
+   },
+   {
+    "word": "toxic",
+    "ipa": "/ˈtɒksɪk/",
+    "pos": "adjective",
+    "kk": "улы",
+    "example": "A toxic gas."
+   },
+   {
+    "word": "lineages",
+    "ipa": "/ˈlɪniɪdʒɪz/",
+    "pos": "noun",
+    "kk": "тегі, тармақтар",
+    "example": "Many lineages disappeared."
+   },
+   {
+    "word": "glaciations",
+    "ipa": "/ˌɡleɪsiˈeɪʃnz/",
+    "pos": "noun",
+    "kk": "мұз басулар",
+    "example": "Severe glaciations."
+   },
+   {
+    "word": "shield",
+    "ipa": "/ʃiːld/",
+    "pos": "verb",
+    "kk": "қорғау",
+    "example": "Shield the surface."
+   },
+   {
+    "word": "transform",
+    "ipa": "/trænsˈfɔːm/",
+    "pos": "verb",
+    "kk": "өзгерту",
+    "example": "Transform the planet."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-164",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Lysenko and the danger of politicised science",
+  "minutes": 13,
+  "text": [
+   "In the 1930s and 1940s, a Soviet agronomist named Trofim Lysenko rose from obscurity to become the most powerful figure in Soviet biology. His career is now remembered as one of the clearest examples of what happens when political loyalty replaces evidence as the test of scientific truth.",
+   "Lysenko first attracted attention with a technique called vernalisation: exposing seeds to cold and moisture before planting in order to change when the plants flowered. The method itself had been known before, and it had some limited uses. But Lysenko promised enormous increases in harvests at a time when Soviet agriculture was in crisis after forced collectivisation. Newspapers celebrated him as a self-taught genius of peasant origin, a living rebuke to 'ivory-tower' scientists.",
+   "Encouraged by this success, Lysenko went much further. He rejected Mendelian genetics, the well-established science of how traits are passed on through genes, as a 'bourgeois' and idealist doctrine. Instead he claimed that organisms could be reshaped by their environment and pass the acquired changes to their offspring. His experiments were poorly controlled, and his results could rarely be reproduced, yet he enjoyed the support of Stalin, and critics found themselves accused of political disloyalty.",
+   "The consequences were tragic. Nikolai Vavilov, a brilliant botanist who had travelled the world collecting seeds and had built one of the largest seed collections of his time, was arrested in 1940. He died in prison in 1943, reportedly of starvation, the man who had devoted his life to feeding humanity. Other geneticists lost their jobs, their freedom or their lives. In August 1948, at a meeting of the Soviet Academy of Agricultural Sciences, genetics was officially condemned, and teaching and research in the field were effectively banned.",
+   "Lysenko's influence survived Stalin's death and was only seriously broken in the mid-1960s, after Nikita Khrushchev was removed from power. By then Soviet biology had fallen a generation behind the rest of the world, at the very moment when the discovery of the structure of DNA was transforming the field elsewhere. Lysenkoist ideas were also adopted in China, where historians believe they contributed to the agricultural disasters of the late 1950s.",
+   "Today the word 'Lysenkoism' is used for any situation in which scientific conclusions are dictated by ideology rather than evidence. The episode is sometimes cited as proof that science must be completely separated from politics. A more careful reading suggests a subtler lesson. Science inevitably interacts with society; what it cannot survive is a system in which disagreement is punished and results are judged by whether they please those in power."
+  ],
+  "questions": [
+   {
+    "prompt": "Why is Lysenko's career remembered today?",
+    "options": [
+     "As an example of excellent agricultural science",
+     "As the start of modern genetics",
+     "As a successful reform of farming",
+     "As an example of political loyalty replacing evidence"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "what happens when political loyalty replaces evidence as the test of scientific truth",
+    "explain_kk": "Саясат дәлелдің орнын басқанда."
+   },
+   {
+    "prompt": "Lysenko invented vernalisation himself.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұрыннан белгілі болған.",
+    "evidence": "The method itself had been known before"
+   },
+   {
+    "prompt": "Why was Lysenko's promise especially attractive at the time?",
+    "options": [
+     "Scientists were very popular",
+     "There was a surplus of grain",
+     "Agriculture was in crisis after collectivisation",
+     "Stalin disliked peasants"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Soviet agriculture was in crisis after forced collectivisation",
+    "explain_kk": "Ауыл шаруашылығы дағдарысы."
+   },
+   {
+    "prompt": "What does 'a living rebuke to ivory-tower scientists' suggest?",
+    "options": [
+     "He worked in a tower",
+     "He was presented as proof that academic scientists were out of touch",
+     "He criticised peasants",
+     "He was a university professor"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "a living rebuke to 'ivory-tower' scientists",
+    "explain_kk": "Академиялық ғалымдарға қарсы бейне."
+   },
+   {
+    "prompt": "Lysenko accepted Mendelian genetics.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қабылдамады.",
+    "evidence": "He rejected Mendelian genetics"
+   },
+   {
+    "prompt": "What did Lysenko claim about acquired changes?",
+    "options": [
+     "Organisms could pass them on to their offspring",
+     "They cannot be inherited",
+     "They only happen in animals",
+     "They are caused by genes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "pass the acquired changes to their offspring",
+    "explain_kk": "Ұрпаққа беріледі деді."
+   },
+   {
+    "prompt": "Lysenko's results were easy for other scientists to reproduce.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек қайталанды.",
+    "evidence": "his results could rarely be reproduced"
+   },
+   {
+    "prompt": "What is ironic about Vavilov's death, according to the writer?",
+    "options": [
+     "He died rich",
+     "He died abroad",
+     "He died young",
+     "He died of starvation after devoting his life to feeding humanity"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "reportedly of starvation, the man who had devoted his life to feeding humanity",
+    "explain_kk": "Аштан өлді – адамзатты тамақтандыруға өмірін арнаған."
+   },
+   {
+    "prompt": "Genetics was officially condemned at a meeting in 1948.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1948 жылы.",
+    "evidence": "In August 1948, at a meeting of the Soviet Academy of Agricultural Sciences, genetics was officially condemned"
+   },
+   {
+    "prompt": "Lysenko lost his influence immediately after Stalin died.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сталиннен кейін де сақталды.",
+    "evidence": "Lysenko's influence survived Stalin's death"
+   },
+   {
+    "prompt": "What 'subtler lesson' does the writer draw?",
+    "options": [
+     "Science must ignore society completely",
+     "Politicians should run laboratories",
+     "Science cannot survive when disagreement is punished",
+     "Ideology always improves science"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "what it cannot survive is a system in which disagreement is punished",
+    "explain_kk": "Келіспеушілікке жаза – ғылымға қауіп."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Vavilov was a brilliant ___ who collected seeds around the world. (1 word)",
+    "accept": [
+     "botanist"
+    ],
+    "focus": "vocab",
+    "evidence": "a brilliant botanist",
+    "explain_kk": "botanist – ботаник."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Lysenkoism describes conclusions dictated by ___ rather than evidence. (1 word)",
+    "accept": [
+     "ideology"
+    ],
+    "focus": "vocab",
+    "evidence": "dictated by ideology rather than evidence",
+    "explain_kk": "ideology – идеология."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "agronomist",
+    "ipa": "/əˈɡrɒnəmɪst/",
+    "pos": "noun",
+    "kk": "агроном",
+    "example": "A Soviet agronomist."
+   },
+   {
+    "word": "obscurity",
+    "ipa": "/əbˈskjʊərəti/",
+    "pos": "noun",
+    "kk": "белгісіздік",
+    "example": "Rose from obscurity."
+   },
+   {
+    "word": "vernalisation",
+    "ipa": "/ˌvɜːnəlaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "яровизация",
+    "example": "A technique called vernalisation."
+   },
+   {
+    "word": "collectivisation",
+    "ipa": "/kəˌlektɪvaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "ұжымдастыру",
+    "example": "Forced collectivisation."
+   },
+   {
+    "word": "rebuke",
+    "ipa": "/rɪˈbjuːk/",
+    "pos": "noun",
+    "kk": "сөгіс, айып",
+    "example": "A sharp rebuke."
+   },
+   {
+    "word": "doctrine",
+    "ipa": "/ˈdɒktrɪn/",
+    "pos": "noun",
+    "kk": "доктрина, ілім",
+    "example": "A political doctrine."
+   },
+   {
+    "word": "offspring",
+    "ipa": "/ˈɒfsprɪŋ/",
+    "pos": "noun",
+    "kk": "ұрпақ",
+    "example": "Parents and offspring."
+   },
+   {
+    "word": "reproduced",
+    "ipa": "/ˌriːprəˈdjuːst/",
+    "pos": "verb",
+    "kk": "қайталанды",
+    "example": "Results were reproduced."
+   },
+   {
+    "word": "botanist",
+    "ipa": "/ˈbɒtənɪst/",
+    "pos": "noun",
+    "kk": "ботаник",
+    "example": "A famous botanist."
+   },
+   {
+    "word": "condemned",
+    "ipa": "/kənˈdemd/",
+    "pos": "verb",
+    "kk": "айыпталды",
+    "example": "Officially condemned."
+   },
+   {
+    "word": "ideology",
+    "ipa": "/ˌaɪdiˈɒlədʒi/",
+    "pos": "noun",
+    "kk": "идеология",
+    "example": "Political ideology."
+   },
+   {
+    "word": "subtler",
+    "ipa": "/ˈsʌtlə/",
+    "pos": "adjective",
+    "kk": "нәзігірек, күрделірек",
+    "example": "A subtler lesson."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-165",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "The Chinese Room: can a machine understand?",
+  "minutes": 13,
+  "text": [
+   "Imagine that you are locked in a room. You do not speak a word of Chinese. Through a slot in the door, people pass you cards covered in Chinese characters. You have a large rulebook, written in English, that tells you exactly which characters to send back in response to any combination you receive. You follow the instructions carefully, and the people outside, who are native speakers, find your answers perfectly sensible. To them, it seems obvious that someone inside the room understands Chinese. But do you?",
+   "This thought experiment was published in 1980 by the American philosopher John Searle, and it remains one of the most debated arguments about artificial intelligence. Searle's target was what he called 'strong AI': the claim that a suitably programmed computer does not merely simulate a mind but literally has one, with genuine understanding. A computer running a program, he pointed out, does exactly what the person in the room does. It manipulates symbols according to formal rules, without any grasp of what they mean.",
+   "Searle summarised his conclusion in a slogan: syntax is not sufficient for semantics. Syntax refers to the form and arrangement of symbols; semantics refers to their meaning. However complex the program, Searle argued, shuffling symbols cannot by itself produce understanding. He did not deny that machines could be useful or that the brain is, in some sense, a machine. His claim was narrower: running a program is not enough to create a mind.",
+   "Critics responded with a series of replies. The most famous, the 'systems reply', accepts that the person in the room does not understand Chinese but argues that the whole system, the person together with the rulebook and the room, does. Searle answered that the person could memorise the entire rulebook and work outside the room, and would still not understand a word. Others proposed the 'robot reply': if the computer were placed in a robot that could see, move and interact with the world, its symbols might acquire real meaning. Searle insisted that adding sensors would merely provide more symbols.",
+   "The debate has gained new urgency with the arrival of large language models, which produce fluent text on almost any subject by predicting likely sequences of words. Some see them as a real-world Chinese Room, impressively fluent but empty inside. Others argue that the analogy is misleading, since understanding may itself be a matter of degree that emerges from sufficiently rich patterns of use.",
+   "No consensus has been reached, partly because there is no agreed definition of understanding. Yet the Chinese Room has forced generations of thinkers to clarify their assumptions. Its lasting value may lie less in settling the question than in showing how difficult it is to say what we mean when we claim that anyone, human or machine, understands."
+  ],
+  "questions": [
+   {
+    "prompt": "The person in the room speaks some Chinese.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қытайша мүлдем білмейді.",
+    "evidence": "You do not speak a word of Chinese"
+   },
+   {
+    "prompt": "The rulebook is written in English.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ағылшынша.",
+    "evidence": "written in English"
+   },
+   {
+    "prompt": "What do the people outside conclude?",
+    "options": [
+     "The answers make no sense",
+     "Someone inside understands Chinese",
+     "The room is empty",
+     "A machine is inside"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "it seems obvious that someone inside the room understands Chinese",
+    "explain_kk": "Іште біреу түсінеді деп ойлайды."
+   },
+   {
+    "prompt": "What is 'strong AI', according to Searle?",
+    "options": [
+     "The claim that a programmed computer literally has a mind",
+     "AI that is physically powerful",
+     "AI used by the military",
+     "Very fast computers"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a suitably programmed computer does not merely simulate a mind but literally has one",
+    "explain_kk": "Компьютерде шын ақыл бар деген пікір."
+   },
+   {
+    "prompt": "What does 'syntax is not sufficient for semantics' mean?",
+    "options": [
+     "Grammar is more important than meaning",
+     "Computers cannot use grammar",
+     "Meaning is easy to program",
+     "Manipulating the form of symbols does not create meaning"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "shuffling symbols cannot by itself produce understanding",
+    "explain_kk": "Таңбаларды өңдеу мағына тудырмайды."
+   },
+   {
+    "prompt": "Searle denied that the brain is in any sense a machine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жоққа шығармады.",
+    "evidence": "He did not deny that machines could be useful or that the brain is, in some sense, a machine"
+   },
+   {
+    "prompt": "What does the 'systems reply' claim?",
+    "options": [
+     "Nobody understands anything",
+     "The rulebook is wrong",
+     "The whole system, not the person alone, understands",
+     "The room should be bigger"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the whole system, the person together with the rulebook and the room, does",
+    "explain_kk": "Бүкіл жүйе түсінеді."
+   },
+   {
+    "prompt": "How did Searle answer the systems reply?",
+    "options": [
+     "He agreed with it",
+     "The person could memorise the rulebook and still not understand",
+     "He changed the language to Japanese",
+     "He said the room understands"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the person could memorise the entire rulebook and work outside the room",
+    "explain_kk": "Ережені жаттап алса да түсінбейді."
+   },
+   {
+    "prompt": "What did Searle think adding sensors would do?",
+    "options": [
+     "Merely provide more symbols",
+     "Create understanding",
+     "Make the robot conscious",
+     "Improve translation"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "adding sensors would merely provide more symbols",
+    "explain_kk": "Тек көбірек таңба."
+   },
+   {
+    "prompt": "How do some critics view the comparison with large language models?",
+    "options": [
+     "As completely accurate",
+     "As proof that machines think",
+     "As irrelevant to AI",
+     "As misleading, because understanding may be a matter of degree"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Others argue that the analogy is misleading",
+    "explain_kk": "Ұқсастық жаңылыстырады."
+   },
+   {
+    "prompt": "Searle later changed his mind about the Chinese Room.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Large language models produce ___ text on almost any subject. (1 word)",
+    "accept": [
+     "fluent"
+    ],
+    "focus": "vocab",
+    "evidence": "produce fluent text on almost any subject",
+    "explain_kk": "fluent – еркін, жатық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "No ___ has been reached, partly because understanding has no agreed definition. (1 word)",
+    "accept": [
+     "consensus"
+    ],
+    "focus": "vocab",
+    "evidence": "No consensus has been reached",
+    "explain_kk": "consensus – ортақ келісім."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "slot",
+    "ipa": "/slɒt/",
+    "pos": "noun",
+    "kk": "саңылау",
+    "example": "A slot in the door."
+   },
+   {
+    "word": "characters",
+    "ipa": "/ˈkærəktəz/",
+    "pos": "noun",
+    "kk": "иероглифтер, таңбалар",
+    "example": "Chinese characters."
+   },
+   {
+    "word": "simulate",
+    "ipa": "/ˈsɪmjuleɪt/",
+    "pos": "verb",
+    "kk": "еліктеу, модельдеу",
+    "example": "Simulate a mind."
+   },
+   {
+    "word": "manipulates",
+    "ipa": "/məˈnɪpjuleɪts/",
+    "pos": "verb",
+    "kk": "басқарады, өңдейді",
+    "example": "Manipulates symbols."
+   },
+   {
+    "word": "syntax",
+    "ipa": "/ˈsɪntæks/",
+    "pos": "noun",
+    "kk": "синтаксис",
+    "example": "Rules of syntax."
+   },
+   {
+    "word": "semantics",
+    "ipa": "/sɪˈmæntɪks/",
+    "pos": "noun",
+    "kk": "семантика, мағына",
+    "example": "Syntax and semantics."
+   },
+   {
+    "word": "shuffling",
+    "ipa": "/ˈʃʌflɪŋ/",
+    "pos": "noun",
+    "kk": "араластыру",
+    "example": "Shuffling symbols."
+   },
+   {
+    "word": "memorise",
+    "ipa": "/ˈmeməraɪz/",
+    "pos": "verb",
+    "kk": "жаттау",
+    "example": "Memorise the rulebook."
+   },
+   {
+    "word": "sensors",
+    "ipa": "/ˈsensəz/",
+    "pos": "noun",
+    "kk": "сенсорлар",
+    "example": "Adding sensors."
+   },
+   {
+    "word": "urgency",
+    "ipa": "/ˈɜːdʒənsi/",
+    "pos": "noun",
+    "kk": "өзектілік",
+    "example": "New urgency."
+   },
+   {
+    "word": "analogy",
+    "ipa": "/əˈnælədʒi/",
+    "pos": "noun",
+    "kk": "ұқсастық",
+    "example": "A misleading analogy."
+   },
+   {
+    "word": "consensus",
+    "ipa": "/kənˈsensəs/",
+    "pos": "noun",
+    "kk": "келісім",
+    "example": "No consensus."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

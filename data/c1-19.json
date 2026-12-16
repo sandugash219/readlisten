@@ -1,0 +1,1340 @@
+[
+ {
+  "id": "c1-r-191",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Karl Popper and the art of being proved wrong",
+  "minutes": 13,
+  "text": [
+   "In 1919, a seventeen-year-old student in Vienna named Karl Popper noticed something that troubled him. Among his friends were enthusiastic followers of Marxism and of the psychoanalytic theories of Sigmund Freud and Alfred Adler. What struck him was not that these theories were wrong, but that they seemed impossible to prove wrong. Whatever happened, a devoted Marxist or Freudian could explain it. A man who pushed a child into water and a man who sacrificed his life to save one could both be interpreted, Popper observed, in terms of the same theory.",
+   "In the same year, by contrast, observations made during a solar eclipse tested a risky prediction of Einstein's general theory of relativity: that starlight passing close to the Sun would be bent by a specific amount. Had the measurements shown no such bending, the theory would have been in serious trouble. Einstein had exposed his theory to the possibility of failure, and it survived.",
+   "From this contrast Popper developed his most famous idea. What distinguishes a scientific theory, he argued, is not that it can be confirmed, since confirmations are easy to find for almost any theory if we look for them, but that it can be falsified. A genuinely scientific claim forbids certain things from happening, and so makes itself vulnerable to refutation. The claim 'all swans are white' can never be proved by observing white swans, however many we see, but a single black swan is enough to disprove it.",
+   "This criterion of falsifiability, set out in 'The Logic of Scientific Discovery' in 1934, turned the traditional picture of science upside down. Science, for Popper, does not proceed by piling up confirming evidence until a theory is proven. It proceeds by bold conjectures and determined attempts to refute them. Theories that survive these attempts are not thereby shown to be true; they are merely the best we have so far.",
+   "Popper's ideas have been enormously influential, especially among working scientists, many of whom found in them a flattering portrait of their own critical attitude. Philosophers, however, have raised significant objections. Thomas Kuhn argued that real scientists rarely abandon a theory at the first contrary result; they treat anomalies as puzzles to be solved within the theory. Others pointed out that any test involves auxiliary assumptions, about instruments, for example, so a failed prediction never tells us with certainty which assumption is at fault.",
+   "Despite these difficulties, Popper's central insight retains its force. A theory that can explain everything explains nothing, and an intellectual culture that welcomes criticism, in science and in politics alike, is more likely to correct its mistakes. That conviction also underlay his later defence of what he called the 'open society'."
+  ],
+  "questions": [
+   {
+    "prompt": "What troubled the young Popper about Marxism and psychoanalysis?",
+    "options": [
+     "They were too complicated",
+     "They seemed impossible to prove wrong",
+     "They were unpopular",
+     "They contradicted each other"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "they seemed impossible to prove wrong",
+    "explain_kk": "Жоққа шығару мүмкін емес сияқты."
+   },
+   {
+    "prompt": "What is the point of the example of the two men and the child?",
+    "options": [
+     "The same theory could explain opposite actions",
+     "Psychoanalysis is cruel",
+     "People rarely save children",
+     "Adler disagreed with Freud"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "could both be interpreted, Popper observed, in terms of the same theory",
+    "explain_kk": "Қарама-қарсы әрекеттерді бірдей түсіндіреді."
+   },
+   {
+    "prompt": "Einstein's theory made a prediction that could have failed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сәтсіздікке ұшырау мүмкіндігі болған.",
+    "evidence": "Einstein had exposed his theory to the possibility of failure"
+   },
+   {
+    "prompt": "The eclipse observations showed that starlight was not bent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Теория расталды.",
+    "evidence": "and it survived"
+   },
+   {
+    "prompt": "According to Popper, what makes a theory scientific?",
+    "options": [
+     "It has many confirmations",
+     "It is mathematical",
+     "It is accepted by experts",
+     "It can be falsified"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "but that it can be falsified",
+    "explain_kk": "Жоққа шығарылуы мүмкін."
+   },
+   {
+    "prompt": "What does the swan example illustrate?",
+    "options": [
+     "Observation is unreliable",
+     "Black swans are rare",
+     "A universal claim can be disproved by one case but never proved",
+     "Biology is not a science"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "a single black swan is enough to disprove it",
+    "explain_kk": "Бір ғана мысал теріске шығарады."
+   },
+   {
+    "prompt": "Popper believed that surviving theories are proven true.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлелденген болып саналмайды.",
+    "evidence": "Theories that survive these attempts are not thereby shown to be true"
+   },
+   {
+    "prompt": "Why, according to the writer, did many scientists like Popper's ideas?",
+    "options": [
+     "They made science easier",
+     "They presented scientists' critical attitude favourably",
+     "They were simple to teach",
+     "They supported Marxism"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "a flattering portrait of their own critical attitude",
+    "explain_kk": "Өздерін жақсы жағынан көрсетті."
+   },
+   {
+    "prompt": "What was Kuhn's objection?",
+    "options": [
+     "Scientists do not abandon theories at the first contrary result",
+     "Falsifiability is too weak",
+     "Theories can be proven",
+     "Experiments are always reliable"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "real scientists rarely abandon a theory at the first contrary result",
+    "explain_kk": "Бірінші қарсы нәтижеде бас тартпайды."
+   },
+   {
+    "prompt": "The word 'auxiliary' in paragraph 5 is closest in meaning to",
+    "options": [
+     "false",
+     "central",
+     "unknown",
+     "additional and supporting"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "involves auxiliary assumptions",
+    "explain_kk": "auxiliary – көмекші."
+   },
+   {
+    "prompt": "Popper won the Nobel Prize for his work on falsifiability.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A theory that can explain ___ explains nothing. (1 word)",
+    "accept": [
+     "everything"
+    ],
+    "focus": "vocab",
+    "evidence": "A theory that can explain everything explains nothing",
+    "explain_kk": "everything – бәрін."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Popper later defended what he called the 'open ___'. (1 word)",
+    "accept": [
+     "society"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'open society'",
+    "explain_kk": "society – қоғам."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "psychoanalytic",
+    "ipa": "/ˌsaɪkəʊænəˈlɪtɪk/",
+    "pos": "adjective",
+    "kk": "психоаналитикалық",
+    "example": "Psychoanalytic theory."
+   },
+   {
+    "word": "devoted",
+    "ipa": "/dɪˈvəʊtɪd/",
+    "pos": "adjective",
+    "kk": "берілген",
+    "example": "A devoted fan."
+   },
+   {
+    "word": "distinguishes",
+    "ipa": "/dɪˈstɪŋɡwɪʃɪz/",
+    "pos": "verb",
+    "kk": "ажыратады",
+    "example": "What distinguishes us."
+   },
+   {
+    "word": "falsified",
+    "ipa": "/ˈfɔːlsɪfaɪd/",
+    "pos": "verb",
+    "kk": "жоққа шығарылды",
+    "example": "The claim was falsified."
+   },
+   {
+    "word": "vulnerable",
+    "ipa": "/ˈvʌlnərəbl/",
+    "pos": "adjective",
+    "kk": "осал",
+    "example": "Vulnerable to attack."
+   },
+   {
+    "word": "refutation",
+    "ipa": "/ˌrefjuˈteɪʃn/",
+    "pos": "noun",
+    "kk": "теріске шығару",
+    "example": "A clear refutation."
+   },
+   {
+    "word": "criterion",
+    "ipa": "/kraɪˈtɪəriən/",
+    "pos": "noun",
+    "kk": "өлшем",
+    "example": "The main criterion."
+   },
+   {
+    "word": "conjectures",
+    "ipa": "/kənˈdʒektʃəz/",
+    "pos": "noun",
+    "kk": "болжамдар",
+    "example": "Bold conjectures."
+   },
+   {
+    "word": "flattering",
+    "ipa": "/ˈflætərɪŋ/",
+    "pos": "adjective",
+    "kk": "мақтаулы, жағымды",
+    "example": "A flattering photo."
+   },
+   {
+    "word": "anomalies",
+    "ipa": "/əˈnɒməliz/",
+    "pos": "noun",
+    "kk": "ауытқулар",
+    "example": "Strange anomalies."
+   },
+   {
+    "word": "auxiliary",
+    "ipa": "/ɔːɡˈzɪliəri/",
+    "pos": "adjective",
+    "kk": "көмекші",
+    "example": "Auxiliary staff."
+   },
+   {
+    "word": "retains",
+    "ipa": "/rɪˈteɪnz/",
+    "pos": "verb",
+    "kk": "сақтайды",
+    "example": "It retains heat."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-192",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "When prophecy fails: the theory of cognitive dissonance",
+  "minutes": 13,
+  "text": [
+   "In December 1954, a small group of believers gathered in a house in a suburb of Chicago to await the end of the world. Their leader, a woman named Dorothy Martin, claimed to have received messages from beings on a planet called Clarion, warning that a great flood would destroy much of the Earth before dawn on 21 December. The faithful would be rescued by a flying saucer at midnight. Some members had given up their jobs, sold their possessions and left their families.",
+   "Among the group, unknown to the others, were several observers working with the social psychologist Leon Festinger. Festinger wanted to test a prediction. What would happen, he asked, when the prophecy failed? Common sense suggests that the believers would admit their mistake and abandon their beliefs. Festinger predicted the opposite: that the most committed members would believe more strongly than ever, and would start trying to persuade others.",
+   "Midnight passed, and no spaceship arrived. Dawn came, and there was no flood. After hours of distress, Martin announced a new message: the small group's faith had spread so much light that God had saved the world. The members who had invested most in the prophecy, far from giving up, now contacted newspapers and began actively seeking converts, something they had previously avoided.",
+   "Festinger explained this behaviour with the theory of cognitive dissonance, which he published in 1957. When people hold two beliefs that conflict, or when their actions contradict their beliefs, they experience an uncomfortable mental tension. They are then motivated to reduce it, often not by changing the belief that is most costly to abandon, but by changing how they interpret the evidence. For someone who has sacrificed a career for a prophecy, admitting the prophecy was false would mean admitting the sacrifice was pointless; reinterpreting the failure is far less painful.",
+   "In a famous experiment in 1959, Festinger and James Carlsmith asked students to perform an extremely boring task and then tell the next participant it had been enjoyable. Some were paid one dollar for this lie, others twenty dollars. Later, those paid only one dollar rated the task as more enjoyable. With twenty dollars, the lie was easy to justify; with one dollar, the students resolved the dissonance by persuading themselves that the task had not been so bad.",
+   "The theory has been refined and challenged; some researchers argue that the effects depend heavily on whether people feel personally responsible for their choices. Yet it remains one of the most influential ideas in social psychology, helping to explain why smokers minimise health risks, why we value things more after working hard for them, and why evidence alone so rarely changes deeply held convictions."
+  ],
+  "questions": [
+   {
+    "prompt": "What had some members of the group done before December 21?",
+    "options": [
+     "Moved to another planet",
+     "Written to newspapers",
+     "Given up jobs and possessions",
+     "Built a spaceship"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Some members had given up their jobs, sold their possessions",
+    "explain_kk": "Жұмыс пен мүліктен бас тартқан."
+   },
+   {
+    "prompt": "The group's members knew that Festinger's observers were among them.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Білмеген.",
+    "evidence": "unknown to the others"
+   },
+   {
+    "prompt": "What did Festinger predict would happen when the prophecy failed?",
+    "options": [
+     "Members would abandon their beliefs",
+     "The most committed would believe more strongly",
+     "The group would disappear quietly",
+     "Martin would apologise"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the most committed members would believe more strongly than ever",
+    "explain_kk": "Сенімдері күшейеді."
+   },
+   {
+    "prompt": "How did Martin explain the failure of the prophecy?",
+    "options": [
+     "The group's faith had saved the world",
+     "She had misread the date",
+     "The aliens had been delayed",
+     "The flood had happened elsewhere"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the small group's faith had spread so much light that God had saved the world",
+    "explain_kk": "Топтың сенімі әлемді құтқарды."
+   },
+   {
+    "prompt": "Before the prophecy failed, the group had actively looked for new members.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұрын бұдан қашқан.",
+    "evidence": "something they had previously avoided"
+   },
+   {
+    "prompt": "According to the theory, how do people often reduce dissonance?",
+    "options": [
+     "By changing the most costly belief",
+     "By avoiding all decisions",
+     "By asking experts",
+     "By reinterpreting the evidence"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "by changing how they interpret the evidence",
+    "explain_kk": "Дәлелді басқаша түсіндіреді."
+   },
+   {
+    "prompt": "Why would admitting the prophecy was false be especially painful for some members?",
+    "options": [
+     "They would lose money from newspapers",
+     "They would be arrested",
+     "It would mean their sacrifices were pointless",
+     "Martin would punish them"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "admitting the sacrifice was pointless",
+    "explain_kk": "Құрбандықтары мағынасыз болар еді."
+   },
+   {
+    "prompt": "In the 1959 experiment, students paid twenty dollars rated the task as more enjoyable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір доллар алғандар.",
+    "evidence": "those paid only one dollar rated the task as more enjoyable"
+   },
+   {
+    "prompt": "Why did the one-dollar group rate the task more positively?",
+    "options": [
+     "They had actually enjoyed it",
+     "They had little external justification for lying",
+     "They wanted more money",
+     "They misunderstood the task"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "with one dollar, the students resolved the dissonance by persuading themselves",
+    "explain_kk": "Өтірікті ақтайтын себеп аз болды."
+   },
+   {
+    "prompt": "The word 'refined' in the final paragraph is closest in meaning to",
+    "options": [
+     "improved in detail",
+     "rejected",
+     "forgotten",
+     "simplified"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "The theory has been refined and challenged",
+    "explain_kk": "refine – жетілдіру."
+   },
+   {
+    "prompt": "Dorothy Martin later became a psychologist.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The believers expected to be rescued by a flying ___. (1 word)",
+    "accept": [
+     "saucer"
+    ],
+    "focus": "vocab",
+    "evidence": "rescued by a flying saucer",
+    "explain_kk": "flying saucer – ұшатын тәрелке."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Dissonance theory helps explain why smokers ___ health risks. (1 word)",
+    "accept": [
+     "minimise"
+    ],
+    "focus": "vocab",
+    "evidence": "why smokers minimise health risks",
+    "explain_kk": "minimise – азайтып көрсету."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "suburb",
+    "ipa": "/ˈsʌbɜːb/",
+    "pos": "noun",
+    "kk": "қала шеті",
+    "example": "A quiet suburb."
+   },
+   {
+    "word": "faithful",
+    "ipa": "/ˈfeɪθfl/",
+    "pos": "noun",
+    "kk": "сенушілер",
+    "example": "The faithful gathered."
+   },
+   {
+    "word": "possessions",
+    "ipa": "/pəˈzeʃnz/",
+    "pos": "noun",
+    "kk": "мүлік",
+    "example": "Personal possessions."
+   },
+   {
+    "word": "prophecy",
+    "ipa": "/ˈprɒfəsi/",
+    "pos": "noun",
+    "kk": "көріпкелдік, болжам",
+    "example": "An ancient prophecy."
+   },
+   {
+    "word": "committed",
+    "ipa": "/kəˈmɪtɪd/",
+    "pos": "adjective",
+    "kk": "берілген",
+    "example": "A committed teacher."
+   },
+   {
+    "word": "distress",
+    "ipa": "/dɪˈstres/",
+    "pos": "noun",
+    "kk": "күйзеліс",
+    "example": "In great distress."
+   },
+   {
+    "word": "converts",
+    "ipa": "/ˈkɒnvɜːts/",
+    "pos": "noun",
+    "kk": "жаңа сенушілер",
+    "example": "Win converts."
+   },
+   {
+    "word": "motivated",
+    "ipa": "/ˈməʊtɪveɪtɪd/",
+    "pos": "adjective",
+    "kk": "ынталанған",
+    "example": "Highly motivated."
+   },
+   {
+    "word": "reinterpreting",
+    "ipa": "/ˌriːɪnˈtɜːprɪtɪŋ/",
+    "pos": "verb",
+    "kk": "қайта түсіндіру",
+    "example": "Reinterpreting the data."
+   },
+   {
+    "word": "justify",
+    "ipa": "/ˈdʒʌstɪfaɪ/",
+    "pos": "verb",
+    "kk": "ақтау",
+    "example": "Justify a decision."
+   },
+   {
+    "word": "refined",
+    "ipa": "/rɪˈfaɪnd/",
+    "pos": "verb",
+    "kk": "жетілдірілді",
+    "example": "The method was refined."
+   },
+   {
+    "word": "minimise",
+    "ipa": "/ˈmɪnɪmaɪz/",
+    "pos": "verb",
+    "kk": "азайту",
+    "example": "Minimise the risk."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-193",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Keynes and the paradox of thrift",
+  "minutes": 13,
+  "text": [
+   "Saving money is usually considered a virtue. Parents teach children to put coins in a piggy bank, and governments encourage citizens to prepare for old age. Yet the British economist John Maynard Keynes drew attention to a disturbing possibility: what is wise for each household may, in certain circumstances, be harmful for the economy as a whole. The idea, known as the paradox of thrift, became central to his 'General Theory of Employment, Interest and Money', published in 1936 during the Great Depression.",
+   "The reasoning starts from a simple observation: one person's spending is another person's income. If a family decides to spend less on restaurants and clothes in order to save, the family becomes better off. But if millions of families do the same at the same time, restaurants and shops see their sales fall. They respond by cutting jobs and wages. The workers who lose income then spend less in turn, deepening the decline. In the end, total income in the economy may fall so far that the total amount saved does not rise at all, and may even fall.",
+   "Classical economists before Keynes had generally assumed that this could not happen for long. Money that was saved, they argued, would be deposited in banks and lent to businesses for investment; if there was too much saving, interest rates would fall until borrowing and investment rose to match it. Keynes rejected this reassuring picture. In a depression, he argued, businesses facing falling sales have little reason to invest, however cheap borrowing becomes. Savings may simply sit idle.",
+   "From this analysis came Keynes's most controversial recommendation. When private spending collapses, the government should step in, increasing its own spending or cutting taxes, even if this means borrowing, to support demand until confidence returns. Spending during a slump was not reckless, in his view, but a way of preventing a temporary fall in demand from turning into prolonged mass unemployment.",
+   "Keynesian ideas dominated economic policy in many Western countries in the decades after the Second World War. They fell out of favour in the 1970s, when high inflation and unemployment appeared together, something simple Keynesian models struggled to explain. Critics also warned that governments find it easier to increase spending in bad times than to cut it in good times.",
+   "Yet the paradox of thrift returned to prominence after the financial crisis of 2008 and again during the pandemic of 2020, when governments around the world spent heavily to prevent collapse. The debate continues over how much such spending helps and what its long-term costs are. Keynes's essential insight, however, that an economy is not simply a household writ large, remains difficult to dismiss."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the 'paradox of thrift'?",
+    "options": [
+     "Saving is always harmful",
+     "Governments should never save",
+     "Households cannot save during depressions",
+     "What is wise for individuals may harm the whole economy"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "what is wise for each household may, in certain circumstances, be harmful for the economy as a whole",
+    "explain_kk": "Жеке тиімді нәрсе жалпыға зиян болуы мүмкін."
+   },
+   {
+    "prompt": "Keynes's General Theory was published during the Great Depression.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "published in 1936 during the Great Depression"
+   },
+   {
+    "prompt": "Why does the writer mention that 'one person's spending is another person's income'?",
+    "options": [
+     "To argue against saving",
+     "To describe banking",
+     "To explain how reduced spending spreads through the economy",
+     "To show that families are selfish"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "one person's spending is another person's income",
+    "explain_kk": "Шығынның азаюы тізбекпен тарайды."
+   },
+   {
+    "prompt": "According to the paradox, total savings will always rise if everyone saves more.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өспеуі, тіпті азаюы мүмкін.",
+    "evidence": "the total amount saved does not rise at all, and may even fall"
+   },
+   {
+    "prompt": "What did classical economists believe would happen to excess savings?",
+    "options": [
+     "They would be lost",
+     "Falling interest rates would encourage investment to match them",
+     "Governments would tax them",
+     "They would cause inflation"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "interest rates would fall until borrowing and investment rose to match it",
+    "explain_kk": "Пайыз төмендеп, инвестиция өседі."
+   },
+   {
+    "prompt": "Why, according to Keynes, might cheap borrowing fail in a depression?",
+    "options": [
+     "Businesses with falling sales have little reason to invest",
+     "Banks refuse to lend",
+     "Interest rates rise",
+     "Governments forbid it"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "businesses facing falling sales have little reason to invest",
+    "explain_kk": "Инвестицияға себеп жоқ."
+   },
+   {
+    "prompt": "The word 'idle' in paragraph 3 is closest in meaning to",
+    "options": [
+     "stolen",
+     "lost",
+     "growing",
+     "unused"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Savings may simply sit idle",
+    "explain_kk": "idle – пайдаланылмай жатқан."
+   },
+   {
+    "prompt": "Keynes recommended that governments cut spending during a slump.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шығынды арттыру керек деді.",
+    "evidence": "the government should step in, increasing its own spending"
+   },
+   {
+    "prompt": "Why did Keynesian ideas lose popularity in the 1970s?",
+    "options": [
+     "Unemployment disappeared",
+     "Keynes changed his mind",
+     "High inflation and unemployment occurred together",
+     "The war ended"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "high inflation and unemployment appeared together",
+    "explain_kk": "Инфляция мен жұмыссыздық қатар."
+   },
+   {
+    "prompt": "What concern do critics raise about government spending?",
+    "options": [
+     "It always causes war",
+     "It is easier to increase than to cut later",
+     "It is illegal",
+     "It never helps"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "governments find it easier to increase spending in bad times than to cut it in good times",
+    "explain_kk": "Кейін қысқарту қиын."
+   },
+   {
+    "prompt": "Keynes was awarded a Nobel Prize for the General Theory.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Keynes argued that an economy is not simply a ___ writ large. (1 word)",
+    "accept": [
+     "household"
+    ],
+    "focus": "vocab",
+    "evidence": "an economy is not simply a household writ large",
+    "explain_kk": "household – үй шаруашылығы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Government spending during a slump aims to prevent prolonged mass ___. (1 word)",
+    "accept": [
+     "unemployment"
+    ],
+    "focus": "vocab",
+    "evidence": "prolonged mass unemployment",
+    "explain_kk": "unemployment – жұмыссыздық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "virtue",
+    "ipa": "/ˈvɜːtʃuː/",
+    "pos": "noun",
+    "kk": "ізгілік",
+    "example": "Patience is a virtue."
+   },
+   {
+    "word": "disturbing",
+    "ipa": "/dɪˈstɜːbɪŋ/",
+    "pos": "adjective",
+    "kk": "мазасыздандыратын",
+    "example": "Disturbing news."
+   },
+   {
+    "word": "thrift",
+    "ipa": "/θrɪft/",
+    "pos": "noun",
+    "kk": "үнемшілдік",
+    "example": "Thrift and hard work."
+   },
+   {
+    "word": "deepening",
+    "ipa": "/ˈdiːpənɪŋ/",
+    "pos": "verb",
+    "kk": "тереңдету",
+    "example": "Deepening the crisis."
+   },
+   {
+    "word": "deposited",
+    "ipa": "/dɪˈpɒzɪtɪd/",
+    "pos": "verb",
+    "kk": "салынды (банкке)",
+    "example": "Money was deposited."
+   },
+   {
+    "word": "reassuring",
+    "ipa": "/ˌriːəˈʃʊərɪŋ/",
+    "pos": "adjective",
+    "kk": "жұбататын",
+    "example": "A reassuring smile."
+   },
+   {
+    "word": "idle",
+    "ipa": "/ˈaɪdl/",
+    "pos": "adjective",
+    "kk": "пайдаланылмаған",
+    "example": "Idle machines."
+   },
+   {
+    "word": "slump",
+    "ipa": "/slʌmp/",
+    "pos": "noun",
+    "kk": "құлдырау",
+    "example": "An economic slump."
+   },
+   {
+    "word": "reckless",
+    "ipa": "/ˈrekləs/",
+    "pos": "adjective",
+    "kk": "абайсыз",
+    "example": "Reckless driving."
+   },
+   {
+    "word": "prolonged",
+    "ipa": "/prəˈlɒŋd/",
+    "pos": "adjective",
+    "kk": "ұзаққа созылған",
+    "example": "A prolonged illness."
+   },
+   {
+    "word": "prominence",
+    "ipa": "/ˈprɒmɪnəns/",
+    "pos": "noun",
+    "kk": "көрнекілік",
+    "example": "Rise to prominence."
+   },
+   {
+    "word": "dismiss",
+    "ipa": "/dɪsˈmɪs/",
+    "pos": "verb",
+    "kk": "елемеу, жоққа шығару",
+    "example": "Dismiss an idea."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-194",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Smallpox: how humanity defeated a disease",
+  "minutes": 13,
+  "text": [
+   "For thousands of years, smallpox was one of humanity's most feared diseases. Caused by the variola virus, it killed roughly three in ten of those it infected and left many survivors scarred or blind. In the twentieth century alone, it is estimated to have killed around three hundred million people. Today it exists only in two closely guarded laboratories. The story of how it was eliminated is one of the great achievements of modern medicine, and of international cooperation.",
+   "Long before the virus was understood, people noticed that survivors never caught the disease again. In China, India and the Ottoman Empire, a practice called variolation developed: material from a patient's sores was deliberately introduced into a healthy person, usually causing a milder infection that gave lifelong protection. It was risky, as about one or two per cent of those treated died, but far safer than catching smallpox naturally. Lady Mary Wortley Montagu, the wife of the British ambassador in Constantinople, had her son variolated in 1718 and helped introduce the method to England.",
+   "In 1796, the English doctor Edward Jenner tested a popular belief that milkmaids who had caught cowpox, a mild disease of cattle, were protected against smallpox. He took material from a cowpox sore on a milkmaid's hand and introduced it into an eight-year-old boy, James Phipps. Weeks later, Jenner exposed the boy to smallpox; he did not fall ill. The procedure became known as vaccination, from the Latin vacca, meaning cow. Whatever its ethical problems by modern standards, it was far safer than variolation and spread rapidly around the world.",
+   "Even so, smallpox continued to kill millions in poorer countries. In 1967, the World Health Organization launched an intensified eradication programme. Mass vaccination alone proved difficult in densely populated regions, so the programme adopted a strategy called surveillance and containment: whenever a case was reported, teams rushed to the area, isolated the patient and vaccinated everyone around them, creating a ring of immunity. A simple new tool, the bifurcated needle, made vaccination quicker and required far less vaccine.",
+   "The last natural case occurred in Somalia in 1977, in a hospital cook named Ali Maow Maalin, who recovered and later worked as a vaccinator in the campaign against polio. In 1980, the World Health Assembly declared smallpox eradicated, the first and so far only human disease to be eliminated worldwide.",
+   "Several factors made this success possible: smallpox infects only humans, so there is no animal reservoir; its symptoms are easy to recognise; and the vaccine is highly effective. Other diseases lack some of these features, which helps explain why the campaign against polio, launched in 1988, has yet to be completed."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the first paragraph?",
+    "options": [
+     "To show how deadly smallpox was and introduce its eradication",
+     "To describe the variola virus in detail",
+     "To criticise laboratories",
+     "To compare smallpox with polio"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "The story of how it was eliminated is one of the great achievements",
+    "explain_kk": "Аурудың қауіптілігі мен жойылуы."
+   },
+   {
+    "prompt": "Smallpox killed most of the people it infected.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шамамен 30%.",
+    "evidence": "it killed roughly three in ten of those it infected"
+   },
+   {
+    "prompt": "What was variolation?",
+    "options": [
+     "Using cowpox material",
+     "A type of medicine",
+     "Isolating patients",
+     "Introducing material from smallpox sores into healthy people"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "material from a patient's sores was deliberately introduced into a healthy person",
+    "explain_kk": "Шешек жарасындағы затты дені сау адамға енгізу."
+   },
+   {
+    "prompt": "Variolation carried no risk of death.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1–2% қайтыс болған.",
+    "evidence": "about one or two per cent of those treated died"
+   },
+   {
+    "prompt": "What role did Lady Mary Wortley Montagu play?",
+    "options": [
+     "She invented vaccination",
+     "She discovered cowpox",
+     "She helped bring variolation to England",
+     "She led the WHO programme"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "helped introduce the method to England",
+    "explain_kk": "Англияға енгізуге көмектесті."
+   },
+   {
+    "prompt": "Where does the word 'vaccination' come from?",
+    "options": [
+     "Jenner's surname",
+     "The Latin word for cow",
+     "The Greek word for needle",
+     "A Turkish word"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "from the Latin vacca, meaning cow",
+    "explain_kk": "Латынша vacca – сиыр."
+   },
+   {
+    "prompt": "What does the writer imply about Jenner's experiment?",
+    "options": [
+     "It would raise ethical concerns today",
+     "It failed",
+     "It was illegal at the time",
+     "It was performed on adults"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Whatever its ethical problems by modern standards",
+    "explain_kk": "Бүгінгі этикалық тұрғыдан күмәнді."
+   },
+   {
+    "prompt": "What was the 'surveillance and containment' strategy?",
+    "options": [
+     "Vaccinating the whole world at once",
+     "Closing borders",
+     "Building new hospitals",
+     "Isolating cases and vaccinating everyone around them"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "isolated the patient and vaccinated everyone around them",
+    "explain_kk": "Ауруды оқшаулап, айналасын егу."
+   },
+   {
+    "prompt": "The word 'intensified' in paragraph 4 is closest in meaning to",
+    "options": [
+     "cancelled",
+     "delayed",
+     "strengthened",
+     "simplified"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "an intensified eradication programme",
+    "explain_kk": "intensify – күшейту."
+   },
+   {
+    "prompt": "Ali Maow Maalin died from smallpox in 1977.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сауығып кетті.",
+    "evidence": "who recovered"
+   },
+   {
+    "prompt": "Why was smallpox easier to eradicate than some other diseases?",
+    "options": [
+     "It had no symptoms",
+     "It infected only humans",
+     "It spread slowly",
+     "It only existed in Africa"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "smallpox infects only humans, so there is no animal reservoir",
+    "explain_kk": "Тек адамды жұқтырады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A new tool, the ___ needle, made vaccination quicker. (1 word)",
+    "accept": [
+     "bifurcated"
+    ],
+    "focus": "vocab",
+    "evidence": "the bifurcated needle",
+    "explain_kk": "bifurcated – екі ашалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Because smallpox infects only humans, there is no animal ___. (1 word)",
+    "accept": [
+     "reservoir"
+    ],
+    "focus": "vocab",
+    "evidence": "no animal reservoir",
+    "explain_kk": "reservoir – (ауру) табиғи ошағы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "scarred",
+    "ipa": "/skɑːd/",
+    "pos": "adjective",
+    "kk": "тыртықты",
+    "example": "A scarred face."
+   },
+   {
+    "word": "eliminated",
+    "ipa": "/ɪˈlɪmɪneɪtɪd/",
+    "pos": "verb",
+    "kk": "жойылды",
+    "example": "The team was eliminated."
+   },
+   {
+    "word": "sores",
+    "ipa": "/sɔːz/",
+    "pos": "noun",
+    "kk": "жаралар",
+    "example": "Painful sores."
+   },
+   {
+    "word": "deliberately",
+    "ipa": "/dɪˈlɪbərətli/",
+    "pos": "adverb",
+    "kk": "әдейі",
+    "example": "He did it deliberately."
+   },
+   {
+    "word": "ambassador",
+    "ipa": "/æmˈbæsədə/",
+    "pos": "noun",
+    "kk": "елші",
+    "example": "The British ambassador."
+   },
+   {
+    "word": "milkmaids",
+    "ipa": "/ˈmɪlkmeɪdz/",
+    "pos": "noun",
+    "kk": "сауыншылар",
+    "example": "Milkmaids on the farm."
+   },
+   {
+    "word": "exposed",
+    "ipa": "/ɪkˈspəʊzd/",
+    "pos": "verb",
+    "kk": "ұшыратты",
+    "example": "Exposed to danger."
+   },
+   {
+    "word": "intensified",
+    "ipa": "/ɪnˈtensɪfaɪd/",
+    "pos": "adjective",
+    "kk": "күшейтілген",
+    "example": "An intensified search."
+   },
+   {
+    "word": "eradication",
+    "ipa": "/ɪˌrædɪˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "түбегейлі жою",
+    "example": "Poverty eradication."
+   },
+   {
+    "word": "densely",
+    "ipa": "/ˈdensli/",
+    "pos": "adverb",
+    "kk": "тығыз",
+    "example": "Densely populated."
+   },
+   {
+    "word": "immunity",
+    "ipa": "/ɪˈmjuːnəti/",
+    "pos": "noun",
+    "kk": "иммунитет",
+    "example": "Natural immunity."
+   },
+   {
+    "word": "reservoir",
+    "ipa": "/ˈrezəvwɑː/",
+    "pos": "noun",
+    "kk": "табиғи ошақ, қойма",
+    "example": "An animal reservoir."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-195",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Ulugh Beg: the astronomer king of Samarkand",
+  "minutes": 13,
+  "text": [
+   "In the early fifteenth century, the city of Samarkand, in today's Uzbekistan, was ruled by a man who preferred the stars to the battlefield. Ulugh Beg, a grandson of the conqueror Timur, governed the city for almost forty years, but his lasting fame rests not on politics or war but on astronomy. The observatory he built there was among the finest in the world, and its measurements were not surpassed in accuracy for well over a century.",
+   "Ulugh Beg was born in 1394, during one of his grandfather's military campaigns, and spent much of his childhood travelling with Timur's court. He was exposed early to the scholars, architects and craftsmen whom Timur had gathered from across the conquered territories. When his father, Shahrukh, made him governor of Samarkand while still a teenager, he turned the city into a centre of learning, founding a madrasa in the Registan square where mathematics and astronomy were taught alongside religious subjects.",
+   "Around 1428, he built his observatory on a hill outside the city. Its centrepiece was an enormous instrument, a meridian arc with a radius of around forty metres, set into a trench cut into the rock so that it remained stable. Using it, astronomers could measure the height of the Sun and stars with remarkable precision as they crossed the meridian. The remains of this arc, discovered by the archaeologist Vasily Vyatkin in 1908, can still be seen today.",
+   "The observatory's main achievement was the Zij-i Sultani, a catalogue of the positions of 1,018 stars, published around 1437. It was the most comprehensive star catalogue compiled since that of Ptolemy more than twelve centuries earlier, and many of its positions were measured afresh rather than copied. Ulugh Beg and his colleagues, including the brilliant mathematician Jamshid al-Kashi, also calculated the length of the year with an error of under a minute, and produced trigonometric tables accurate to many decimal places.",
+   "Ulugh Beg's story ends tragically. After his father's death in 1447 he became ruler of the wider empire, but he was a poor politician and military leader. In 1449, his own son, Abd al-Latif, rebelled against him; Ulugh Beg was captured and murdered on the way to a pilgrimage. Religious conservatives, hostile to his scientific interests, are thought to have played a part. The observatory was soon abandoned and destroyed.",
+   "His work, however, survived. Copies of his catalogue reached Europe and were published at Oxford in 1665. Today a crater on the Moon bears his name, a fitting tribute to a ruler who was, perhaps, more successful at studying the heavens than at governing the Earth."
+  ],
+  "questions": [
+   {
+    "prompt": "What is Ulugh Beg mainly remembered for?",
+    "options": [
+     "His contributions to astronomy",
+     "His military victories",
+     "His architecture",
+     "His religious reforms"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "his lasting fame rests not on politics or war but on astronomy",
+    "explain_kk": "Астрономия."
+   },
+   {
+    "prompt": "Ulugh Beg was Timur's son.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Немересі.",
+    "evidence": "a grandson of the conqueror Timur"
+   },
+   {
+    "prompt": "How did Ulugh Beg's childhood influence him?",
+    "options": [
+     "He was educated in Europe",
+     "He lived in a monastery",
+     "He studied in Baghdad",
+     "He met scholars and craftsmen at Timur's court"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "He was exposed early to the scholars, architects and craftsmen",
+    "explain_kk": "Ғалымдармен ерте танысты."
+   },
+   {
+    "prompt": "Ulugh Beg's madrasa taught only religious subjects.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Математика мен астрономия да оқытылды.",
+    "evidence": "mathematics and astronomy were taught alongside religious subjects"
+   },
+   {
+    "prompt": "Why was the meridian arc built into a trench in the rock?",
+    "options": [
+     "To hide it from enemies",
+     "To protect it from rain",
+     "To keep it stable",
+     "To make it cheaper"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "so that it remained stable",
+    "explain_kk": "Тұрақты болу үшін."
+   },
+   {
+    "prompt": "The remains of the arc were found in the twentieth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1908 жылы.",
+    "evidence": "discovered by the archaeologist Vasily Vyatkin in 1908"
+   },
+   {
+    "prompt": "What was special about the Zij-i Sultani?",
+    "options": [
+     "It copied Ptolemy's positions",
+     "It was the most comprehensive catalogue since Ptolemy, with many new measurements",
+     "It listed only planets",
+     "It was written in Latin"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "many of its positions were measured afresh rather than copied",
+    "explain_kk": "Жаңадан өлшенген."
+   },
+   {
+    "prompt": "The word 'afresh' in paragraph 4 is closest in meaning to",
+    "options": [
+     "again, in a new way",
+     "quickly",
+     "carelessly",
+     "partly"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "measured afresh",
+    "explain_kk": "afresh – қайтадан, жаңаша."
+   },
+   {
+    "prompt": "Ulugh Beg's team calculated the length of the year to within a minute.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бір минуттан аз қателік.",
+    "evidence": "with an error of under a minute"
+   },
+   {
+    "prompt": "Who rebelled against Ulugh Beg?",
+    "options": [
+     "His father",
+     "Al-Kashi",
+     "A foreign army",
+     "His son"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "his own son, Abd al-Latif, rebelled against him",
+    "explain_kk": "Өз ұлы."
+   },
+   {
+    "prompt": "What is the writer's view in the final sentence?",
+    "options": [
+     "Ulugh Beg was a great ruler",
+     "The Moon crater is too small",
+     "He was better as a scientist than as a ruler",
+     "He should not have studied astronomy"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "more successful at studying the heavens than at governing the Earth",
+    "explain_kk": "Ғалым ретінде табыстырақ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ulugh Beg's star catalogue was published at ___ in 1665. (1 word)",
+    "accept": [
+     "Oxford"
+    ],
+    "focus": "vocab",
+    "evidence": "published at Oxford in 1665",
+    "explain_kk": "Oxford – Оксфорд."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A ___ on the Moon is named after Ulugh Beg. (1 word)",
+    "accept": [
+     "crater"
+    ],
+    "focus": "vocab",
+    "evidence": "a crater on the Moon bears his name",
+    "explain_kk": "crater – кратер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "conqueror",
+    "ipa": "/ˈkɒŋkərə/",
+    "pos": "noun",
+    "kk": "жаулап алушы",
+    "example": "A famous conqueror."
+   },
+   {
+    "word": "surpassed",
+    "ipa": "/səˈpɑːst/",
+    "pos": "verb",
+    "kk": "асып түсті",
+    "example": "Sales surpassed expectations."
+   },
+   {
+    "word": "campaigns",
+    "ipa": "/kæmˈpeɪnz/",
+    "pos": "noun",
+    "kk": "жорықтар",
+    "example": "Military campaigns."
+   },
+   {
+    "word": "craftsmen",
+    "ipa": "/ˈkrɑːftsmən/",
+    "pos": "noun",
+    "kk": "шеберлер",
+    "example": "Skilled craftsmen."
+   },
+   {
+    "word": "centrepiece",
+    "ipa": "/ˈsentəpiːs/",
+    "pos": "noun",
+    "kk": "басты бөлік",
+    "example": "The centrepiece of the show."
+   },
+   {
+    "word": "trench",
+    "ipa": "/trentʃ/",
+    "pos": "noun",
+    "kk": "ор, траншея",
+    "example": "Dig a trench."
+   },
+   {
+    "word": "precision",
+    "ipa": "/prɪˈsɪʒn/",
+    "pos": "noun",
+    "kk": "дәлдік",
+    "example": "With great precision."
+   },
+   {
+    "word": "comprehensive",
+    "ipa": "/ˌkɒmprɪˈhensɪv/",
+    "pos": "adjective",
+    "kk": "жан-жақты, толық",
+    "example": "A comprehensive guide."
+   },
+   {
+    "word": "compiled",
+    "ipa": "/kəmˈpaɪld/",
+    "pos": "verb",
+    "kk": "құрастырылды",
+    "example": "A list was compiled."
+   },
+   {
+    "word": "rebelled",
+    "ipa": "/rɪˈbeld/",
+    "pos": "verb",
+    "kk": "көтеріліс жасады",
+    "example": "They rebelled against the king."
+   },
+   {
+    "word": "pilgrimage",
+    "ipa": "/ˈpɪlɡrɪmɪdʒ/",
+    "pos": "noun",
+    "kk": "қажылық",
+    "example": "A pilgrimage to Mecca."
+   },
+   {
+    "word": "tribute",
+    "ipa": "/ˈtrɪbjuːt/",
+    "pos": "noun",
+    "kk": "құрмет",
+    "example": "A tribute to his work."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

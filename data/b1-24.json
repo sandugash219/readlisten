@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "b1-r-221",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Eiffel Tower: the building Paris almost hated",
+  "minutes": 8,
+  "text": [
+   "Today, the Eiffel Tower is the symbol of Paris and one of the most visited monuments in the world, with around six million visitors a year. It is hard to believe that when it was built, many Parisians thought it was ugly and wanted it destroyed.",
+   "The tower was built for the 1889 World's Fair, a huge international exhibition that celebrated one hundred years since the French Revolution. The organisers held a competition for a monument that would show France's skill in engineering. More than one hundred designs were submitted. The winner came from the company of Gustave Eiffel, an engineer who had already built bridges and had designed the metal structure inside the Statue of Liberty in New York.",
+   "Building the tower took just over two years, from January 1887 to March 1889. About three hundred workers joined together eighteen thousand iron pieces using two and a half million rivets. The work was dangerous, but thanks to strict safety measures, it is reported that only one worker died during construction. When it was finished, the tower was three hundred metres tall, making it the tallest structure in the world until 1930.",
+   "Not everyone was happy. Before construction even started, a group of famous artists and writers, including the novelist Guy de Maupassant, published a letter in a newspaper protesting against the 'useless and monstrous' tower. According to a popular story, Maupassant later ate lunch in the tower's restaurant every day, because it was the only place in Paris from which he could not see the tower.",
+   "The tower was originally meant to stand for only twenty years and then be taken down. Eiffel knew this, so he worked hard to show that it was useful. He supported scientific experiments on the tower, including studies of wind and weather. Most importantly, it became an excellent place for radio antennas. During the First World War, the radio station on the tower intercepted enemy messages, and the tower's value for communication saved it from being destroyed.",
+   "Today, the tower is repainted about every seven years to protect it from rust, using around sixty tonnes of paint. In hot weather, the iron expands, and the top of the tower can be up to fifteen centimetres taller than in winter."
+  ],
+  "questions": [
+   {
+    "prompt": "What is surprising about the Eiffel Tower's history?",
+    "options": [
+     "It was built very quickly",
+     "Many Parisians originally disliked it",
+     "It was designed in New York",
+     "It is made of wood"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "many Parisians thought it was ugly and wanted it destroyed",
+    "explain_kk": "Көп адам ұнатпаған."
+   },
+   {
+    "prompt": "Why was the tower built?",
+    "options": [
+     "For the 1889 World's Fair",
+     "As a radio station",
+     "As a home for Eiffel",
+     "As a church"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "built for the 1889 World's Fair",
+    "explain_kk": "1889 жылғы көрме үшін."
+   },
+   {
+    "prompt": "Gustave Eiffel's company had worked on the Statue of Liberty.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "designed the metal structure inside the Statue of Liberty"
+   },
+   {
+    "prompt": "Building the tower took more than five years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екі жылдан сәл астам.",
+    "evidence": "Building the tower took just over two years"
+   },
+   {
+    "prompt": "Many workers died during construction.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бір адам.",
+    "evidence": "only one worker died during construction"
+   },
+   {
+    "prompt": "What did the artists call the tower in their letter?",
+    "options": [
+     "Beautiful and modern",
+     "Expensive",
+     "Too small",
+     "Useless and monstrous"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "protesting against the 'useless and monstrous' tower",
+    "explain_kk": "Пайдасыз әрі сұмдық."
+   },
+   {
+    "prompt": "Why, according to the story, did Maupassant eat in the tower's restaurant?",
+    "options": [
+     "The food was excellent",
+     "His friends worked there",
+     "It was the only place where he could not see the tower",
+     "It was cheap"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the only place in Paris from which he could not see the tower",
+    "explain_kk": "Мұнараны көрмейтін жалғыз жер."
+   },
+   {
+    "prompt": "What mainly saved the tower from being taken down?",
+    "options": [
+     "Its beauty",
+     "Its value for radio communication",
+     "Tourists",
+     "A new law"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the tower's value for communication saved it",
+    "explain_kk": "Радиобайланыстағы маңызы."
+   },
+   {
+    "prompt": "The tower was originally planned to stand for twenty years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "originally meant to stand for only twenty years"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The tower is repainted about every seven years to protect it from ___. (1 word)",
+    "accept": [
+     "rust"
+    ],
+    "focus": "vocab",
+    "evidence": "to protect it from rust",
+    "explain_kk": "rust – тот."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In hot weather, the iron ___, so the tower grows taller. (1 word)",
+    "accept": [
+     "expands"
+    ],
+    "focus": "vocab",
+    "evidence": "the iron expands",
+    "explain_kk": "expand – ұлғаю."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "symbol",
+    "ipa": "/ˈsɪmbl/",
+    "pos": "noun",
+    "kk": "нышан",
+    "example": "A national symbol."
+   },
+   {
+    "word": "exhibition",
+    "ipa": "/ˌeksɪˈbɪʃn/",
+    "pos": "noun",
+    "kk": "көрме",
+    "example": "An art exhibition."
+   },
+   {
+    "word": "engineering",
+    "ipa": "/ˌendʒɪˈnɪərɪŋ/",
+    "pos": "noun",
+    "kk": "инженерия",
+    "example": "Civil engineering."
+   },
+   {
+    "word": "submitted",
+    "ipa": "/səbˈmɪtɪd/",
+    "pos": "verb",
+    "kk": "ұсынылды",
+    "example": "Designs were submitted."
+   },
+   {
+    "word": "rivets",
+    "ipa": "/ˈrɪvɪts/",
+    "pos": "noun",
+    "kk": "тойтармалар",
+    "example": "Metal rivets."
+   },
+   {
+    "word": "measures",
+    "ipa": "/ˈmeʒəz/",
+    "pos": "noun",
+    "kk": "шаралар",
+    "example": "Safety measures."
+   },
+   {
+    "word": "protesting",
+    "ipa": "/prəˈtestɪŋ/",
+    "pos": "verb",
+    "kk": "наразылық білдіру",
+    "example": "Protesting against war."
+   },
+   {
+    "word": "monstrous",
+    "ipa": "/ˈmɒnstrəs/",
+    "pos": "adjective",
+    "kk": "сұмдық, құбыжық",
+    "example": "A monstrous building."
+   },
+   {
+    "word": "antennas",
+    "ipa": "/ænˈtenəz/",
+    "pos": "noun",
+    "kk": "антенналар",
+    "example": "Radio antennas."
+   },
+   {
+    "word": "intercepted",
+    "ipa": "/ˌɪntəˈseptɪd/",
+    "pos": "verb",
+    "kk": "ұстап алды",
+    "example": "Messages were intercepted."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the Eiffel Tower"
+  }
+ },
+ {
+  "id": "b1-r-222",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Giant pandas: a conservation success story?",
+  "minutes": 8,
+  "text": [
+   "With their black-and-white fur and round faces, giant pandas are among the most loved animals in the world. For many years, they were also a symbol of endangered species. Today, their story gives some hope, but it also shows how difficult conservation can be.",
+   "Giant pandas live only in the mountain forests of central China, mainly in Sichuan, Shaanxi and Gansu provinces. Although they belong to the bear family and their bodies are designed to digest meat, about ninety-nine per cent of their diet is bamboo. Because bamboo contains little energy, a panda must eat for up to fourteen hours a day, consuming between twelve and thirty-eight kilograms. Pandas also have a special bone in their wrist that works like a thumb, helping them hold bamboo stems.",
+   "In the 1970s and 1980s, panda numbers fell dangerously low. Forests were cut down for farming and building, and the remaining panda populations were separated into small, isolated groups. In addition, pandas reproduce slowly: a female can only become pregnant for two or three days a year, and she usually raises only one cub every two years.",
+   "China responded with a major conservation programme. The government banned logging in many areas and created more than sixty panda reserves. Scientists built 'bamboo corridors' to connect separated forests so that pandas could meet partners from other groups. Breeding centres, such as the one in Chengdu, learned how to raise cubs successfully, and some captive-born pandas have been released into the wild.",
+   "The results have been encouraging. The number of wild pandas rose from about 1,100 in the 1970s to more than 1,800 in recent surveys. In 2016, the International Union for Conservation of Nature changed the panda's status from 'endangered' to 'vulnerable'. However, scientists warn that pandas still face threats. Climate change may destroy a large part of their bamboo forests this century, and roads and tourism still divide their habitat.",
+   "Some critics also argue that too much money is spent on pandas compared with less attractive animals. Others reply that protecting pandas means protecting their whole forest, which is home to many other species, including golden monkeys and red pandas. In this way, the panda acts as an 'umbrella species': by saving it, we save much more."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the writer suggest in the first paragraph?",
+    "options": [
+     "The panda's story gives hope but shows conservation is hard",
+     "Pandas are no longer loved",
+     "Pandas are extinct",
+     "Conservation is easy"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "their story gives some hope, but it also shows how difficult conservation can be",
+    "explain_kk": "Үміт бар, бірақ қиын."
+   },
+   {
+    "prompt": "Giant pandas live in many countries of Asia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек Қытайда.",
+    "evidence": "Giant pandas live only in the mountain forests of central China"
+   },
+   {
+    "prompt": "Why must pandas eat for so many hours?",
+    "options": [
+     "They are very large",
+     "They have small stomachs",
+     "They are always cold",
+     "Bamboo contains little energy"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Because bamboo contains little energy",
+    "explain_kk": "Бамбукта энергия аз."
+   },
+   {
+    "prompt": "What helps pandas hold bamboo stems?",
+    "options": [
+     "Long claws",
+     "Their teeth",
+     "A special wrist bone that works like a thumb",
+     "Their tail"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a special bone in their wrist that works like a thumb",
+    "explain_kk": "Білектегі ерекше сүйек."
+   },
+   {
+    "prompt": "Why do pandas reproduce slowly?",
+    "options": [
+     "They live alone",
+     "Females can become pregnant only a few days a year and raise one cub every two years",
+     "They do not like bamboo",
+     "They sleep in winter"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a female can only become pregnant for two or three days a year",
+    "explain_kk": "Жылына бірнеше күн ғана."
+   },
+   {
+    "prompt": "What is the purpose of 'bamboo corridors'?",
+    "options": [
+     "To connect separated forests",
+     "To feed tourists",
+     "To grow bamboo for sale",
+     "To build roads"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "to connect separated forests so that pandas could meet partners",
+    "explain_kk": "Бөлінген ормандарды жалғау."
+   },
+   {
+    "prompt": "The number of wild pandas has increased since the 1970s.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "rose from about 1,100 in the 1970s to more than 1,800"
+   },
+   {
+    "prompt": "Pandas are no longer considered at risk at all.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі осал.",
+    "evidence": "changed the panda's status from 'endangered' to 'vulnerable'"
+   },
+   {
+    "prompt": "What future threat to pandas is mentioned?",
+    "options": [
+     "Hunting",
+     "Disease",
+     "Lack of zoos",
+     "Climate change destroying bamboo forests"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Climate change may destroy a large part of their bamboo forests",
+    "explain_kk": "Климат өзгеруі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "By protecting pandas, we protect their whole forest, so the panda is an '___ species'. (1 word)",
+    "accept": [
+     "umbrella"
+    ],
+    "focus": "vocab",
+    "evidence": "an 'umbrella species'",
+    "explain_kk": "umbrella species – қолшатыр түр."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The government banned ___ in many areas. (1 word)",
+    "accept": [
+     "logging"
+    ],
+    "focus": "vocab",
+    "evidence": "banned logging in many areas",
+    "explain_kk": "logging – ағаш кесу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fur",
+    "ipa": "/fɜː/",
+    "pos": "noun",
+    "kk": "жүн",
+    "example": "Soft fur."
+   },
+   {
+    "word": "provinces",
+    "ipa": "/ˈprɒvɪnsɪz/",
+    "pos": "noun",
+    "kk": "провинциялар",
+    "example": "Chinese provinces."
+   },
+   {
+    "word": "consuming",
+    "ipa": "/kənˈsjuːmɪŋ/",
+    "pos": "verb",
+    "kk": "тұтыну, жеу",
+    "example": "Consuming energy."
+   },
+   {
+    "word": "wrist",
+    "ipa": "/rɪst/",
+    "pos": "noun",
+    "kk": "білек",
+    "example": "A broken wrist."
+   },
+   {
+    "word": "isolated",
+    "ipa": "/ˈaɪsəleɪtɪd/",
+    "pos": "adjective",
+    "kk": "оқшауланған",
+    "example": "An isolated village."
+   },
+   {
+    "word": "reproduce",
+    "ipa": "/ˌriːprəˈdjuːs/",
+    "pos": "verb",
+    "kk": "көбею",
+    "example": "Animals reproduce."
+   },
+   {
+    "word": "cub",
+    "ipa": "/kʌb/",
+    "pos": "noun",
+    "kk": "күшік, төл",
+    "example": "A bear cub."
+   },
+   {
+    "word": "corridors",
+    "ipa": "/ˈkɒrɪdɔːz/",
+    "pos": "noun",
+    "kk": "дәліздер",
+    "example": "Green corridors."
+   },
+   {
+    "word": "captive",
+    "ipa": "/ˈkæptɪv/",
+    "pos": "adjective",
+    "kk": "қолда ұсталған",
+    "example": "Captive animals."
+   },
+   {
+    "word": "habitat",
+    "ipa": "/ˈhæbɪtæt/",
+    "pos": "noun",
+    "kk": "мекендеу ортасы",
+    "example": "Natural habitat."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on IUCN and WWF information on giant pandas"
+  }
+ },
+ {
+  "id": "b1-r-223",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Monopoly: a game that was meant to teach a lesson",
+  "minutes": 8,
+  "text": [
+   "Monopoly is one of the best-selling board games in history. Players buy streets, build houses and hotels, and try to make the other players go bankrupt. Many people believe it was invented by an unemployed salesman in the 1930s. The true story is more surprising: the game was originally created to criticise the very thing it now seems to celebrate.",
+   "In 1903, an American woman named Elizabeth Magie designed a board game called 'The Landlord's Game'. Magie was a writer, actress and inventor, and she was a follower of the economist Henry George. George believed that landowners became rich unfairly, simply because the value of their land rose, while the people who worked on it stayed poor. He proposed a single tax on land to share this wealth more fairly.",
+   "Magie wanted to teach these ideas through play. Her game had two sets of rules. In one, players tried to create monopolies and ruin their opponents, just as in modern Monopoly. In the other, when one player became richer, everyone benefited. She hoped that players would see how unfair the first version was. She received a patent for the game in 1904.",
+   "Over the next thirty years, the game spread informally, especially among university students and Quakers, a religious group, in Atlantic City, New Jersey. People made their own boards by hand and changed the rules, and the street names on the board became those of Atlantic City.",
+   "In 1932, a man called Charles Darrow played a homemade version of the game. During the Great Depression, Darrow was unemployed, and he began producing copies and selling them, claiming the game was his own invention. In 1935, the company Parker Brothers bought the rights from him, and Darrow became a millionaire. To protect its position, Parker Brothers also bought Magie's patent, for just five hundred dollars and no royalties.",
+   "For decades, Darrow was celebrated as the inventor, and Magie was forgotten. Her role was only rediscovered in the 1970s, when an economics professor, Ralph Anspach, created a game called 'Anti-Monopoly' and was taken to court. While researching his case, he found evidence of Magie's original game. Today, her story is often told as an example of how women's inventions have been overlooked, and as an ironic twist: a game designed to criticise greed became a symbol of it."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the first paragraph?",
+    "options": [
+     "Monopoly is boring",
+     "Monopoly was invented in the 1930s",
+     "Monopoly was originally created to criticise what it seems to celebrate",
+     "Board games are popular"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the game was originally created to criticise the very thing it now seems to celebrate",
+    "explain_kk": "Сынау үшін жасалған."
+   },
+   {
+    "prompt": "Who was Henry George?",
+    "options": [
+     "The inventor of Monopoly",
+     "An economist who criticised landowners' wealth",
+     "A salesman",
+     "Magie's husband"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the economist Henry George",
+    "explain_kk": "Экономист."
+   },
+   {
+    "prompt": "What did Henry George propose?",
+    "options": [
+     "A single tax on land",
+     "Abolishing money",
+     "Free houses for everyone",
+     "Banning games"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "He proposed a single tax on land",
+    "explain_kk": "Жерге бірыңғай салық."
+   },
+   {
+    "prompt": "Why did Magie's game have two sets of rules?",
+    "options": [
+     "To make it longer",
+     "Because players could not agree",
+     "For children and adults",
+     "To show players how unfair monopolies were"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "She hoped that players would see how unfair the first version was",
+    "explain_kk": "Монополияның әділетсіздігін көрсету."
+   },
+   {
+    "prompt": "Magie received a patent for her game in 1904.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "She received a patent for the game in 1904"
+   },
+   {
+    "prompt": "The street names on the board come from New York.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Атлантик-Сити.",
+    "evidence": "the street names on the board became those of Atlantic City"
+   },
+   {
+    "prompt": "What did Charles Darrow do?",
+    "options": [
+     "He designed the original game",
+     "He worked for Magie",
+     "He sold copies, claiming it was his own invention",
+     "He invented Anti-Monopoly"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "claiming the game was his own invention",
+    "explain_kk": "Өзімдікі деп сатты."
+   },
+   {
+    "prompt": "Magie received large royalties from Parker Brothers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек 500 доллар.",
+    "evidence": "for just five hundred dollars and no royalties"
+   },
+   {
+    "prompt": "How was Magie's role rediscovered?",
+    "options": [
+     "Through a newspaper article",
+     "During research for a court case about 'Anti-Monopoly'",
+     "By Parker Brothers",
+     "By her family"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "While researching his case, he found evidence of Magie's original game",
+    "explain_kk": "Сот ісі кезінде."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Players try to make the other players go ___. (1 word)",
+    "accept": [
+     "bankrupt"
+    ],
+    "focus": "vocab",
+    "evidence": "make the other players go bankrupt",
+    "explain_kk": "bankrupt – банкрот."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Magie's original game was called 'The ___ Game'. (1 word)",
+    "accept": [
+     "Landlord's"
+    ],
+    "focus": "vocab",
+    "evidence": "'The Landlord's Game'",
+    "explain_kk": "landlord – жер иесі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bankrupt",
+    "ipa": "/ˈbæŋkrʌpt/",
+    "pos": "adjective",
+    "kk": "банкрот",
+    "example": "The company went bankrupt."
+   },
+   {
+    "word": "unemployed",
+    "ipa": "/ˌʌnɪmˈplɔɪd/",
+    "pos": "adjective",
+    "kk": "жұмыссыз",
+    "example": "Unemployed workers."
+   },
+   {
+    "word": "criticise",
+    "ipa": "/ˈkrɪtɪsaɪz/",
+    "pos": "verb",
+    "kk": "сынау",
+    "example": "Criticise the plan."
+   },
+   {
+    "word": "landowners",
+    "ipa": "/ˈlændəʊnəz/",
+    "pos": "noun",
+    "kk": "жер иелері",
+    "example": "Rich landowners."
+   },
+   {
+    "word": "monopolies",
+    "ipa": "/məˈnɒpəliz/",
+    "pos": "noun",
+    "kk": "монополиялар",
+    "example": "Big monopolies."
+   },
+   {
+    "word": "opponents",
+    "ipa": "/əˈpəʊnənts/",
+    "pos": "noun",
+    "kk": "қарсыластар",
+    "example": "Strong opponents."
+   },
+   {
+    "word": "informally",
+    "ipa": "/ɪnˈfɔːməli/",
+    "pos": "adverb",
+    "kk": "бейресми түрде",
+    "example": "They met informally."
+   },
+   {
+    "word": "homemade",
+    "ipa": "/ˌhəʊmˈmeɪd/",
+    "pos": "adjective",
+    "kk": "үйде жасалған",
+    "example": "Homemade bread."
+   },
+   {
+    "word": "overlooked",
+    "ipa": "/ˌəʊvəˈlʊkt/",
+    "pos": "verb",
+    "kk": "назардан тыс қалды",
+    "example": "His work was overlooked."
+   },
+   {
+    "word": "greed",
+    "ipa": "/ɡriːd/",
+    "pos": "noun",
+    "kk": "ашкөздік",
+    "example": "Driven by greed."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Monopoly and Elizabeth Magie"
+  }
+ },
+ {
+  "id": "b1-r-224",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Origami: from paper art to space science",
+  "minutes": 8,
+  "text": [
+   "Origami, the art of folding paper into shapes, is often linked with Japan, where the word comes from 'ori', meaning to fold, and 'kami', meaning paper. Paper folding probably began soon after paper itself spread from China to Japan in the seventh century. At first, paper was expensive, and folded paper was used mainly in religious ceremonies. Later, origami became a popular hobby, and one of the most famous models, the paper crane, became a symbol of peace and hope.",
+   "For a long time, origami was seen only as an art or a game for children. But in the second half of the twentieth century, mathematicians began to study it seriously. They discovered that folding follows precise mathematical rules. For example, in a flat origami model, the angles around every point where folds meet must add up in a particular way. Using these rules, computer programs can now design extremely complex models, such as insects with legs and wings, from a single uncut square of paper.",
+   "These discoveries have led to surprising uses in science and engineering. One of the most important problems in space travel is how to fit large objects, such as solar panels or telescope mirrors, into a small rocket. Origami offers a solution. In 1995, a Japanese satellite carried solar panels folded using the 'Miura fold', invented by the astrophysicist Koryo Miura. This fold allows a large flat sheet to be opened and closed in one simple movement. The same fold is sometimes used for maps.",
+   "NASA engineers have also worked with origami experts. One project developed a 'starshade', a giant flower-shaped screen that could be folded inside a rocket and opened in space to block the light of distant stars, so that telescopes can see planets around them.",
+   "Origami ideas are also used in medicine. Scientists have designed tiny folded devices that can travel through blood vessels, and a type of heart stent, a small tube that keeps blood vessels open, folds up to enter the body and then expands. Car makers have used folding patterns to design airbags that open correctly.",
+   "So the next time you fold a paper plane or a paper boat, remember that you are doing something that has helped scientists solve some very serious problems."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the word 'origami' mean?",
+    "options": [
+     "To fold paper",
+     "Paper art",
+     "Japanese game",
+     "Paper crane"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "'ori', meaning to fold, and 'kami', meaning paper",
+    "explain_kk": "Қағаз бүктеу."
+   },
+   {
+    "prompt": "At first, folded paper was used mainly in religious ceremonies.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "folded paper was used mainly in religious ceremonies"
+   },
+   {
+    "prompt": "What does the paper crane symbolise?",
+    "options": [
+     "Wealth",
+     "Science",
+     "Japan's army",
+     "Peace and hope"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a symbol of peace and hope",
+    "explain_kk": "Бейбітшілік пен үміт."
+   },
+   {
+    "prompt": "What did mathematicians discover about origami?",
+    "options": [
+     "It has no rules",
+     "It is too simple to study",
+     "Folding follows precise mathematical rules",
+     "It only works with square paper"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "folding follows precise mathematical rules",
+    "explain_kk": "Нақты математикалық ережелер."
+   },
+   {
+    "prompt": "What problem in space travel can origami help solve?",
+    "options": [
+     "Fuel costs",
+     "Fitting large objects into small rockets",
+     "Communication with Earth",
+     "Food for astronauts"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "how to fit large objects, such as solar panels or telescope mirrors, into a small rocket",
+    "explain_kk": "Үлкен затты кішкентай зымыранға сыйғызу."
+   },
+   {
+    "prompt": "What is special about the Miura fold?",
+    "options": [
+     "A large sheet opens and closes in one simple movement",
+     "It uses glue",
+     "It is very old",
+     "It only works with metal"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "allows a large flat sheet to be opened and closed in one simple movement",
+    "explain_kk": "Бір қимылмен ашылады."
+   },
+   {
+    "prompt": "The Miura fold is sometimes used for maps.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "The same fold is sometimes used for maps"
+   },
+   {
+    "prompt": "What is the purpose of the 'starshade'?",
+    "options": [
+     "To protect astronauts from the Sun",
+     "To produce electricity",
+     "To decorate the rocket",
+     "To block starlight so telescopes can see planets"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "to block the light of distant stars, so that telescopes can see planets around them",
+    "explain_kk": "Жұлдыз жарығын жабу."
+   },
+   {
+    "prompt": "Origami ideas have been used to design car airbags.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Car makers have used folding patterns to design airbags"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A heart ___ keeps blood vessels open. (1 word)",
+    "accept": [
+     "stent"
+    ],
+    "focus": "vocab",
+    "evidence": "a type of heart stent",
+    "explain_kk": "stent – стент."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "NASA's giant screen is shaped like a ___. (1 word)",
+    "accept": [
+     "flower"
+    ],
+    "focus": "vocab",
+    "evidence": "a giant flower-shaped screen",
+    "explain_kk": "flower – гүл."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "folding",
+    "ipa": "/ˈfəʊldɪŋ/",
+    "pos": "noun",
+    "kk": "бүктеу",
+    "example": "Paper folding."
+   },
+   {
+    "word": "crane",
+    "ipa": "/kreɪn/",
+    "pos": "noun",
+    "kk": "тырна",
+    "example": "A paper crane."
+   },
+   {
+    "word": "precise",
+    "ipa": "/prɪˈsaɪs/",
+    "pos": "adjective",
+    "kk": "нақты",
+    "example": "Precise measurements."
+   },
+   {
+    "word": "angles",
+    "ipa": "/ˈæŋɡlz/",
+    "pos": "noun",
+    "kk": "бұрыштар",
+    "example": "Right angles."
+   },
+   {
+    "word": "complex",
+    "ipa": "/ˈkɒmpleks/",
+    "pos": "adjective",
+    "kk": "күрделі",
+    "example": "A complex problem."
+   },
+   {
+    "word": "panels",
+    "ipa": "/ˈpænlz/",
+    "pos": "noun",
+    "kk": "панельдер",
+    "example": "Solar panels."
+   },
+   {
+    "word": "satellite",
+    "ipa": "/ˈsætəlaɪt/",
+    "pos": "noun",
+    "kk": "жер серігі",
+    "example": "A weather satellite."
+   },
+   {
+    "word": "astrophysicist",
+    "ipa": "/ˌæstrəʊˈfɪzɪsɪst/",
+    "pos": "noun",
+    "kk": "астрофизик",
+    "example": "A famous astrophysicist."
+   },
+   {
+    "word": "devices",
+    "ipa": "/dɪˈvaɪsɪz/",
+    "pos": "noun",
+    "kk": "құрылғылар",
+    "example": "Electronic devices."
+   },
+   {
+    "word": "vessels",
+    "ipa": "/ˈveslz/",
+    "pos": "noun",
+    "kk": "тамырлар",
+    "example": "Blood vessels."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on origami mathematics and engineering"
+  }
+ },
+ {
+  "id": "b1-r-225",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "growth",
+  "title": "Why making mistakes helps us learn",
+  "minutes": 8,
+  "text": [
+   "Most of us do not like making mistakes. At school, mistakes often mean lower marks, and many students feel embarrassed when they give a wrong answer in front of the class. But research in psychology and education suggests that mistakes, when we use them well, are one of the most powerful tools for learning.",
+   "One reason is attention. When we expect one answer and discover that we are wrong, our brain notices the surprise. Studies using brain scans have shown increased activity when people realise they have made an error. This surprise seems to make us pay more attention to the correct answer, so we remember it better. In one experiment, people who were confident in a wrong answer and then corrected were especially likely to remember the right answer later. Psychologists call this the 'hypercorrection effect'.",
+   "Another reason is that trying to answer a question before learning the answer, even if we fail, can improve learning. In studies by the psychologists Nate Kornell and Janet Metcalfe, students who guessed answers to questions before studying the material later remembered it better than students who simply read it. The effort of trying to find an answer seems to prepare the brain to store the information.",
+   "The psychologist Carol Dweck from Stanford University has studied how our beliefs about ability affect learning. She describes two 'mindsets'. People with a 'fixed mindset' believe that intelligence cannot change, so mistakes feel like proof that they are not clever. People with a 'growth mindset' believe that abilities can develop with effort, so they see mistakes as useful information. Dweck's research suggests that students with a growth mindset are more likely to keep trying after difficulties. However, later large studies have found that simple growth-mindset programmes in schools usually have only small effects, so it is not a magic solution.",
+   "How can we learn better from mistakes? Experts suggest a few simple steps. First, do not hide errors; look at them carefully and try to understand why you made them. Second, get feedback quickly, while the problem is still fresh in your mind. Third, try again: correcting a mistake yourself is more effective than just reading the correct answer.",
+   "Teachers can help, too, by creating classrooms where it is safe to be wrong. In some countries, such as Japan, maths teachers often present a difficult problem and then discuss students' different solutions, including the wrong ones, with the whole class. In this way, mistakes become part of the lesson rather than something to be ashamed of."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Mistakes should always be avoided",
+     "Only teachers make mistakes",
+     "Mistakes, used well, help us learn",
+     "Marks are not important"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "mistakes, when we use them well, are one of the most powerful tools for learning",
+    "explain_kk": "Қателік – оқу құралы."
+   },
+   {
+    "prompt": "What happens in the brain when we realise we have made an error?",
+    "options": [
+     "Activity decreases",
+     "Activity increases",
+     "Nothing changes",
+     "We forget the question"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "increased activity when people realise they have made an error",
+    "explain_kk": "Белсенділік артады."
+   },
+   {
+    "prompt": "What is the 'hypercorrection effect'?",
+    "options": [
+     "Remembering corrections especially well after being confident in a wrong answer",
+     "Correcting too many mistakes",
+     "Making more mistakes after correction",
+     "Correcting other people's mistakes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "people who were confident in a wrong answer and then corrected were especially likely to remember the right answer",
+    "explain_kk": "Сенімді қатеден кейін жақсы есте сақтау."
+   },
+   {
+    "prompt": "Students who guessed before studying remembered less than those who only read.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жақсырақ есте сақтады.",
+    "evidence": "later remembered it better than students who simply read it"
+   },
+   {
+    "prompt": "Why might guessing before studying help?",
+    "options": [
+     "It saves time",
+     "It is more fun",
+     "Teachers like it",
+     "The effort prepares the brain to store information"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "The effort of trying to find an answer seems to prepare the brain to store the information",
+    "explain_kk": "Күш салу миды дайындайды."
+   },
+   {
+    "prompt": "How do people with a fixed mindset see mistakes?",
+    "options": [
+     "As useful information",
+     "As funny",
+     "As proof that they are not clever",
+     "As unimportant"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "mistakes feel like proof that they are not clever",
+    "explain_kk": "Ақылсыздықтың дәлелі."
+   },
+   {
+    "prompt": "Large studies show growth-mindset programmes always have big effects.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әсері шағын.",
+    "evidence": "usually have only small effects"
+   },
+   {
+    "prompt": "Why should we get feedback quickly?",
+    "options": [
+     "Because teachers are busy",
+     "While the problem is still fresh in our mind",
+     "To get higher marks",
+     "To finish early"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "while the problem is still fresh in your mind",
+    "explain_kk": "Есте жаңа тұрғанда."
+   },
+   {
+    "prompt": "What do some Japanese maths teachers do?",
+    "options": [
+     "Discuss different solutions, including wrong ones, with the class",
+     "Hide wrong answers",
+     "Give no homework",
+     "Only use computers"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "discuss students' different solutions, including the wrong ones",
+    "explain_kk": "Қате шешімдерді де талқылайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Carol Dweck describes two types of '___'. (1 word)",
+    "accept": [
+     "mindsets"
+    ],
+    "focus": "vocab",
+    "evidence": "She describes two 'mindsets'",
+    "explain_kk": "mindset – ойлау бағыты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Correcting a mistake ___ is more effective than reading the answer. (1 word)",
+    "accept": [
+     "yourself"
+    ],
+    "focus": "vocab",
+    "evidence": "correcting a mistake yourself",
+    "explain_kk": "yourself – өзің."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "embarrassed",
+    "ipa": "/ɪmˈbærəst/",
+    "pos": "adjective",
+    "kk": "ыңғайсызданған",
+    "example": "Feel embarrassed."
+   },
+   {
+    "word": "realise",
+    "ipa": "/ˈriːəlaɪz/",
+    "pos": "verb",
+    "kk": "түсіну",
+    "example": "Realise a mistake."
+   },
+   {
+    "word": "confident",
+    "ipa": "/ˈkɒnfɪdənt/",
+    "pos": "adjective",
+    "kk": "сенімді",
+    "example": "A confident student."
+   },
+   {
+    "word": "material",
+    "ipa": "/məˈtɪəriəl/",
+    "pos": "noun",
+    "kk": "материал",
+    "example": "Study material."
+   },
+   {
+    "word": "effort",
+    "ipa": "/ˈefət/",
+    "pos": "noun",
+    "kk": "күш-жігер",
+    "example": "Make an effort."
+   },
+   {
+    "word": "ability",
+    "ipa": "/əˈbɪləti/",
+    "pos": "noun",
+    "kk": "қабілет",
+    "example": "Natural ability."
+   },
+   {
+    "word": "intelligence",
+    "ipa": "/ɪnˈtelɪdʒəns/",
+    "pos": "noun",
+    "kk": "интеллект",
+    "example": "High intelligence."
+   },
+   {
+    "word": "feedback",
+    "ipa": "/ˈfiːdbæk/",
+    "pos": "noun",
+    "kk": "кері байланыс",
+    "example": "Useful feedback."
+   },
+   {
+    "word": "solutions",
+    "ipa": "/səˈluːʃnz/",
+    "pos": "noun",
+    "kk": "шешімдер",
+    "example": "Different solutions."
+   },
+   {
+    "word": "ashamed",
+    "ipa": "/əˈʃeɪmd/",
+    "pos": "adjective",
+    "kk": "ұялған",
+    "example": "Feel ashamed."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research by C. Dweck, J. Metcalfe, N. Kornell and others"
+  }
+ }
+]

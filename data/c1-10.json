@@ -1,0 +1,1339 @@
+[
+ {
+  "id": "c1-r-146",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Why did Rome fall? An unfinished argument",
+  "minutes": 13,
+  "text": [
+   "In 476, a Germanic general named Odoacer deposed the teenage emperor Romulus Augustulus and sent the imperial regalia to Constantinople. The event is conventionally taken to mark the end of the Western Roman Empire, yet contemporaries barely noticed it. Since the eighteenth century, when Edward Gibbon published his monumental 'History of the Decline and Fall of the Roman Empire', explaining that end has become one of the great parlour games of historical scholarship. A German historian, Alexander Demandt, once compiled a list of 210 explanations that had been proposed, ranging from lead poisoning and moral decay to climate change and excessive taxation.",
+   "Gibbon himself blamed, among other things, the spread of Christianity, which he believed had weakened civic virtue and the military spirit. Few historians today accept this view in its original form, not least because the Eastern Roman Empire, which was at least as Christian as the West, survived for nearly another thousand years until the fall of Constantinople in 1453. Any satisfactory explanation must account for this divergence.",
+   "Many recent accounts emphasise external pressures interacting with internal weaknesses. From the late fourth century, the arrival of the Huns pushed Gothic and other peoples across the imperial frontiers. The Western Empire, with a weaker tax base and a longer, more exposed frontier than the East, struggled to raise the revenue needed to pay its armies. Civil wars between rival claimants to the throne repeatedly diverted troops from the borders. Once key provinces such as North Africa, the West's richest source of grain and taxes, were lost to the Vandals in 439, a vicious circle set in: lost territory meant lost revenue, which meant weaker armies and further losses.",
+   "In the later twentieth century, an influential school associated with the historian Peter Brown proposed a different perspective. Rather than 'decline and fall', they spoke of 'transformation'. Late antiquity, in this view, was a period of vibrant religious and cultural creativity, and the new Germanic kingdoms preserved much of Roman law, language and administration.",
+   "This optimistic interpretation has itself been challenged. In his 2005 book 'The Fall of Rome and the End of Civilization', the archaeologist Bryan Ward-Perkins pointed to material evidence of a dramatic collapse in living standards in the West: the disappearance of high-quality mass-produced pottery, a decline in building with stone and tile, and even a reduction in the size of cattle. Whatever happened to elite culture, he argued, ordinary people became much poorer.",
+   "The debate continues partly because it touches anxieties about the present. Every generation tends to find in Rome's fall a reflection of its own fears, whether about immigration, decadence, inequality or environmental change. That is perhaps the most important lesson: historical analogies are powerful but dangerous, and the past rarely offers the simple warning that we want it to."
+  ],
+  "questions": [
+   {
+    "prompt": "Contemporaries regarded the events of 476 as a dramatic turning point.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Байқамаған.",
+    "evidence": "contemporaries barely noticed it"
+   },
+   {
+    "prompt": "Why does the writer mention Demandt's list?",
+    "options": [
+     "To prove one theory",
+     "To show how many different explanations have been proposed",
+     "To criticise Gibbon",
+     "To list Roman emperors"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "compiled a list of 210 explanations",
+    "explain_kk": "Түсіндірмелер көп."
+   },
+   {
+    "prompt": "What did Gibbon partly blame for the fall?",
+    "options": [
+     "The spread of Christianity",
+     "Lead poisoning",
+     "Climate change",
+     "The Huns only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Gibbon himself blamed, among other things, the spread of Christianity",
+    "explain_kk": "Христиандықты."
+   },
+   {
+    "prompt": "Why is Gibbon's explanation hard to accept today?",
+    "options": [
+     "Christianity did not exist",
+     "Gibbon was not a historian",
+     "Rome was never Christian",
+     "The equally Christian East survived much longer"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the Eastern Roman Empire, which was at least as Christian as the West, survived",
+    "explain_kk": "Шығыс империясы сақталды."
+   },
+   {
+    "prompt": "The Eastern Roman Empire ended in 1453.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1453.",
+    "evidence": "until the fall of Constantinople in 1453"
+   },
+   {
+    "prompt": "What role did the Huns play?",
+    "options": [
+     "They attacked Constantinople directly",
+     "They supported Rome",
+     "They pushed other peoples across the frontiers",
+     "They introduced Christianity"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the arrival of the Huns pushed Gothic and other peoples across the imperial frontiers",
+    "explain_kk": "Басқа халықтарды итерді."
+   },
+   {
+    "prompt": "Why was the loss of North Africa so damaging?",
+    "options": [
+     "It was the emperor's home",
+     "It was the West's richest source of grain and taxes",
+     "It had the largest army",
+     "It controlled Constantinople"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the West's richest source of grain and taxes",
+    "explain_kk": "Ең бай астық пен салық көзі."
+   },
+   {
+    "prompt": "What does the 'vicious circle' describe?",
+    "options": [
+     "Territory loss leading to less revenue, weaker armies and more losses",
+     "Repeated plagues",
+     "Endless religious debates",
+     "Changing emperors"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "lost territory meant lost revenue, which meant weaker armies and further losses",
+    "explain_kk": "Тұйық шеңбер."
+   },
+   {
+    "prompt": "What did Peter Brown's school emphasise?",
+    "options": [
+     "Sudden collapse",
+     "Military defeat",
+     "Economic statistics",
+     "Transformation and cultural creativity"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Rather than 'decline and fall', they spoke of 'transformation'",
+    "explain_kk": "Трансформация."
+   },
+   {
+    "prompt": "Ward-Perkins argued that ordinary people's living standards rose after Rome's fall.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кедейленген.",
+    "evidence": "ordinary people became much poorer"
+   },
+   {
+    "prompt": "According to the final paragraph, why does the debate continue?",
+    "options": [
+     "New documents keep appearing",
+     "Historians are paid to argue",
+     "It reflects each generation's own fears",
+     "Rome still exists"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Every generation tends to find in Rome's fall a reflection of its own fears",
+    "explain_kk": "Әр ұрпақ өз қорқынышын көреді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ward-Perkins noted the disappearance of high-quality mass-produced ___. (1 word)",
+    "accept": [
+     "pottery"
+    ],
+    "focus": "vocab",
+    "evidence": "high-quality mass-produced pottery",
+    "explain_kk": "pottery – қыш ыдыс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Civil wars repeatedly ___ troops from the borders. (1 word)",
+    "accept": [
+     "diverted"
+    ],
+    "focus": "vocab",
+    "evidence": "repeatedly diverted troops from the borders",
+    "explain_kk": "divert – басқа жаққа бұру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "deposed",
+    "ipa": "/dɪˈpəʊzd/",
+    "pos": "verb",
+    "kk": "тақтан тайдырды",
+    "example": "The king was deposed."
+   },
+   {
+    "word": "regalia",
+    "ipa": "/rɪˈɡeɪliə/",
+    "pos": "noun",
+    "kk": "билік белгілері",
+    "example": "Royal regalia."
+   },
+   {
+    "word": "conventionally",
+    "ipa": "/kənˈvenʃənəli/",
+    "pos": "adverb",
+    "kk": "дәстүрлі түрде",
+    "example": "Conventionally dated to 476."
+   },
+   {
+    "word": "monumental",
+    "ipa": "/ˌmɒnjuˈmentl/",
+    "pos": "adjective",
+    "kk": "ауқымды",
+    "example": "A monumental work."
+   },
+   {
+    "word": "divergence",
+    "ipa": "/daɪˈvɜːdʒəns/",
+    "pos": "noun",
+    "kk": "алшақтық",
+    "example": "A divergence of opinion."
+   },
+   {
+    "word": "revenue",
+    "ipa": "/ˈrevənjuː/",
+    "pos": "noun",
+    "kk": "табыс, кіріс",
+    "example": "Tax revenue."
+   },
+   {
+    "word": "claimants",
+    "ipa": "/ˈkleɪmənts/",
+    "pos": "noun",
+    "kk": "үміткерлер",
+    "example": "Rival claimants to the throne."
+   },
+   {
+    "word": "vicious circle",
+    "ipa": "/ˌvɪʃəs ˈsɜːkl/",
+    "pos": "phrase",
+    "kk": "тұйық шеңбер",
+    "example": "Poverty is a vicious circle."
+   },
+   {
+    "word": "vibrant",
+    "ipa": "/ˈvaɪbrənt/",
+    "pos": "adjective",
+    "kk": "қызу, жанды",
+    "example": "A vibrant city."
+   },
+   {
+    "word": "elite",
+    "ipa": "/eɪˈliːt/",
+    "pos": "adjective",
+    "kk": "элиталық",
+    "example": "Elite culture."
+   },
+   {
+    "word": "decadence",
+    "ipa": "/ˈdekədəns/",
+    "pos": "noun",
+    "kk": "азғындау",
+    "example": "Moral decadence."
+   },
+   {
+    "word": "analogies",
+    "ipa": "/əˈnælədʒiz/",
+    "pos": "noun",
+    "kk": "ұқсастықтар",
+    "example": "Historical analogies."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-147",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Epigenetics: beyond the genetic code",
+  "minutes": 13,
+  "text": [
+   "Every cell in your body, with a few exceptions, contains the same DNA. A neuron in your brain and a cell in your liver carry identical genetic instructions, yet they look and behave completely differently. The reason is that each cell uses only a fraction of its genes, switching others off. The study of how genes are turned on and off without changes to the DNA sequence itself is known as epigenetics, and it has become one of the most exciting, and most overhyped, areas of modern biology.",
+   "Several molecular mechanisms are involved. One of the best understood is DNA methylation, in which small chemical tags called methyl groups attach to particular sites on the DNA, typically making nearby genes less active. Another involves histones, the proteins around which DNA is wound; chemical modifications to histones can loosen or tighten the packaging, making genes more or less accessible. These marks can be copied when cells divide, allowing a liver cell's descendants to remain liver cells.",
+   "What captured public attention was evidence that environmental factors can influence these marks. Diet, stress, smoking and exposure to pollutants have all been linked to epigenetic changes. One of the most cited examples comes from the Dutch Hunger Winter of 1944–45, when a German blockade caused severe famine in the western Netherlands. Decades later, researchers found that people who had been exposed to the famine in the womb showed differences in methylation of certain genes and had higher rates of some health problems, such as obesity and heart disease, than their siblings born before or after.",
+   "From such findings, a more dramatic claim emerged: that experiences could be inherited across generations through epigenetic marks, so that the trauma or diet of grandparents might shape the biology of grandchildren. In some organisms, such as plants and worms, transgenerational epigenetic inheritance is well documented. In mammals, and especially in humans, the evidence is far weaker. Most epigenetic marks are erased and reset during the formation of eggs and sperm and in early embryonic development, a process that appears designed to give each generation a clean start.",
+   "Popular culture has nonetheless embraced the idea enthusiastically, sometimes presenting epigenetics as proof that we can 'rewrite our genes' through positive thinking or special diets. Scientists warn that such claims go far beyond the data. Distinguishing cause from effect is difficult: an epigenetic difference may be a consequence of disease rather than its cause.",
+   "None of this diminishes the field's genuine importance. Epigenetic changes play a central role in cancer, where genes that normally restrain cell growth can be silenced, and several drugs that target epigenetic mechanisms are already used in treatment. The real story of epigenetics is not that genes are irrelevant, but that biology is a constant dialogue between inheritance and environment."
+  ],
+  "questions": [
+   {
+    "prompt": "Why do neurons and liver cells behave differently despite identical DNA?",
+    "options": [
+     "They have different genes",
+     "Each cell uses only some genes and switches others off",
+     "Liver cells have no DNA",
+     "Neurons are older"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "each cell uses only a fraction of its genes, switching others off",
+    "explain_kk": "Гендердің бір бөлігі ғана қосулы."
+   },
+   {
+    "prompt": "What is epigenetics?",
+    "options": [
+     "The study of how genes are turned on and off without changing the DNA sequence",
+     "The study of DNA sequence changes",
+     "The study of evolution",
+     "A type of medicine"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "The study of how genes are turned on and off without changes to the DNA sequence itself",
+    "explain_kk": "Анықтама."
+   },
+   {
+    "prompt": "DNA methylation usually makes nearby genes more active.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белсенділігін төмендетеді.",
+    "evidence": "typically making nearby genes less active"
+   },
+   {
+    "prompt": "What are histones?",
+    "options": [
+     "Chemical tags",
+     "Types of cells",
+     "Hormones",
+     "Proteins around which DNA is wound"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "histones, the proteins around which DNA is wound",
+    "explain_kk": "Ақуыздар."
+   },
+   {
+    "prompt": "Why is it important that epigenetic marks can be copied during cell division?",
+    "options": [
+     "It causes cancer",
+     "It changes DNA",
+     "It allows cells to keep their identity",
+     "It creates new species"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "allowing a liver cell's descendants to remain liver cells",
+    "explain_kk": "Жасуша өз түрін сақтайды."
+   },
+   {
+    "prompt": "The Dutch Hunger Winter was caused by a blockade.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Блокада.",
+    "evidence": "when a German blockade caused severe famine"
+   },
+   {
+    "prompt": "What did researchers find in people exposed to famine in the womb?",
+    "options": [
+     "No differences",
+     "Methylation differences and higher rates of some health problems",
+     "Better health",
+     "Longer lives"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "showed differences in methylation of certain genes and had higher rates of some health problems",
+    "explain_kk": "Метилдену айырмашылығы, ауру."
+   },
+   {
+    "prompt": "Transgenerational epigenetic inheritance is well documented in plants and worms.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Өсімдіктер мен құрттарда.",
+    "evidence": "In some organisms, such as plants and worms, transgenerational epigenetic inheritance is well documented"
+   },
+   {
+    "prompt": "Why is evidence for transgenerational inheritance in humans weak?",
+    "options": [
+     "Most marks are erased and reset during reproduction and early development",
+     "Humans have no epigenetic marks",
+     "Studies are banned",
+     "Humans live too long"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Most epigenetic marks are erased and reset",
+    "explain_kk": "Белгілер өшіріледі."
+   },
+   {
+    "prompt": "What is the scientists' warning about popular claims?",
+    "options": [
+     "They are fully proven",
+     "They are too cautious",
+     "They ignore diet",
+     "They go far beyond the data"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "such claims go far beyond the data",
+    "explain_kk": "Деректерден асып кетеді."
+   },
+   {
+    "prompt": "Some cancer drugs already target epigenetic mechanisms.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қолданылады.",
+    "evidence": "several drugs that target epigenetic mechanisms are already used in treatment"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "An epigenetic difference may be a ___ of disease rather than its cause. (1 word)",
+    "accept": [
+     "consequence"
+    ],
+    "focus": "vocab",
+    "evidence": "may be a consequence of disease rather than its cause",
+    "explain_kk": "consequence – салдар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Biology is a constant ___ between inheritance and environment. (1 word)",
+    "accept": [
+     "dialogue"
+    ],
+    "focus": "vocab",
+    "evidence": "a constant dialogue between inheritance and environment",
+    "explain_kk": "dialogue – диалог."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "overhyped",
+    "ipa": "/ˌəʊvəˈhaɪpt/",
+    "pos": "adjective",
+    "kk": "асыра мақталған",
+    "example": "An overhyped film."
+   },
+   {
+    "word": "mechanisms",
+    "ipa": "/ˈmekənɪzəmz/",
+    "pos": "noun",
+    "kk": "механизмдер",
+    "example": "Defence mechanisms."
+   },
+   {
+    "word": "methylation",
+    "ipa": "/ˌmeθɪˈleɪʃn/",
+    "pos": "noun",
+    "kk": "метилдену",
+    "example": "DNA methylation."
+   },
+   {
+    "word": "accessible",
+    "ipa": "/əkˈsesəbl/",
+    "pos": "adjective",
+    "kk": "қолжетімді",
+    "example": "Accessible information."
+   },
+   {
+    "word": "descendants",
+    "ipa": "/dɪˈsendənts/",
+    "pos": "noun",
+    "kk": "ұрпақтар",
+    "example": "His descendants live here."
+   },
+   {
+    "word": "pollutants",
+    "ipa": "/pəˈluːtənts/",
+    "pos": "noun",
+    "kk": "ластаушы заттар",
+    "example": "Air pollutants."
+   },
+   {
+    "word": "blockade",
+    "ipa": "/blɒˈkeɪd/",
+    "pos": "noun",
+    "kk": "қоршау",
+    "example": "A naval blockade."
+   },
+   {
+    "word": "womb",
+    "ipa": "/wuːm/",
+    "pos": "noun",
+    "kk": "жатыр",
+    "example": "The baby grows in the womb."
+   },
+   {
+    "word": "siblings",
+    "ipa": "/ˈsɪblɪŋz/",
+    "pos": "noun",
+    "kk": "бауырлар",
+    "example": "I have two siblings."
+   },
+   {
+    "word": "embryonic",
+    "ipa": "/ˌembriˈɒnɪk/",
+    "pos": "adjective",
+    "kk": "эмбрионалдық",
+    "example": "Embryonic development."
+   },
+   {
+    "word": "embraced",
+    "ipa": "/ɪmˈbreɪst/",
+    "pos": "verb",
+    "kk": "қабылдады",
+    "example": "They embraced the idea."
+   },
+   {
+    "word": "restrain",
+    "ipa": "/rɪˈstreɪn/",
+    "pos": "verb",
+    "kk": "тежеу",
+    "example": "Restrain growth."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-148",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "The paradox of the heap",
+  "minutes": 13,
+  "text": [
+   "Take a heap of sand and remove a single grain. You still have a heap; one grain cannot make the difference between a heap and a non-heap. Remove another grain, and the same reasoning applies. Continue, and every step seems justified, yet eventually you are left with a single grain, or none at all, which is plainly not a heap. Something has gone wrong, but it is surprisingly difficult to say what.",
+   "This is the sorites paradox, from the Greek word 'soros', meaning heap. It is usually attributed to Eubulides of Miletus, a philosopher of the fourth century BC who was also credited with the liar paradox. For many centuries it was regarded as a clever puzzle with little practical importance. Today it is taken seriously as a window into a pervasive feature of language: vagueness.",
+   "A predicate is vague if it has borderline cases, situations in which it is unclear whether the term applies. 'Tall', 'bald', 'rich', 'old' and 'red' are all vague. A person who is 1.75 metres tall is neither clearly tall nor clearly not tall. Vague terms are not defective; they are essential to communication, since we rarely need or want precise boundaries in everyday speech. But they create trouble for classical logic, which assumes that every statement is either true or false.",
+   "Philosophers have proposed several solutions. Epistemicists, notably Timothy Williamson, bite the bullet: they argue that there really is a precise number of grains at which a heap stops being a heap, but we cannot know what it is. The boundary is sharp; our knowledge is limited. Many find this hard to believe, since it is unclear what could make one number, rather than its neighbour, the correct cut-off.",
+   "A second approach, supervaluationism, holds that a vague statement is true if it would be true under every acceptable way of making the term precise, false if false under every such way, and neither true nor false otherwise. This preserves much of classical logic while allowing for truth-value gaps in borderline cases. A third approach abandons the idea of two truth values altogether and assigns degrees of truth: a statement might be 0.7 true. Related ideas underlie fuzzy logic, which has found applications in engineering, for example in washing machines and camera autofocus systems.",
+   "The paradox also has practical consequences. Laws must draw lines where nature provides none: at what age does a person become an adult, at what blood alcohol level is a driver impaired, at what point in development does an embryo acquire moral status? Arbitrary as such thresholds may seem, refusing to draw them can be worse. The sorites paradox teaches that a line can be justified as reasonable even when no single grain makes all the difference."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the problem the heap paradox reveals?",
+    "options": [
+     "Sand is hard to count",
+     "Heaps cannot exist",
+     "Each small step seems valid, yet the conclusion is absurd",
+     "Logic is always wrong"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "every step seems justified, yet eventually you are left with a single grain",
+    "explain_kk": "Әр қадам дұрыс, нәтиже абсурд."
+   },
+   {
+    "prompt": "The word 'sorites' comes from a Greek word meaning heap.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "«Үйінді».",
+    "evidence": "from the Greek word 'soros', meaning heap"
+   },
+   {
+    "prompt": "Eubulides is also credited with the liar paradox.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Өтірікші парадоксы.",
+    "evidence": "who was also credited with the liar paradox"
+   },
+   {
+    "prompt": "Why is the paradox taken seriously today?",
+    "options": [
+     "It helps count grains",
+     "It illuminates the vagueness of language",
+     "It is used in maths exams",
+     "It proves logic false"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a window into a pervasive feature of language: vagueness",
+    "explain_kk": "Тілдің бұлдырлығы."
+   },
+   {
+    "prompt": "What makes a predicate vague?",
+    "options": [
+     "It has borderline cases",
+     "It is very long",
+     "It is rarely used",
+     "It is foreign"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "A predicate is vague if it has borderline cases",
+    "explain_kk": "Шекаралық жағдайлар."
+   },
+   {
+    "prompt": "The writer considers vague terms to be defective.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ақаулы емес.",
+    "evidence": "Vague terms are not defective"
+   },
+   {
+    "prompt": "What do epistemicists claim?",
+    "options": [
+     "There is no boundary",
+     "Truth comes in degrees",
+     "Heaps do not exist",
+     "There is a precise boundary, but we cannot know it"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "there really is a precise number of grains at which a heap stops being a heap, but we cannot know what it is",
+    "explain_kk": "Шекара бар, бірақ белгісіз."
+   },
+   {
+    "prompt": "Why do many people find epistemicism hard to believe?",
+    "options": [
+     "It is too mathematical",
+     "Williamson is unknown",
+     "Nothing seems to make one number the correct cut-off",
+     "It ignores sand"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "it is unclear what could make one number, rather than its neighbour, the correct cut-off",
+    "explain_kk": "Нақты санды не анықтайды?"
+   },
+   {
+    "prompt": "According to supervaluationism, when is a vague statement neither true nor false?",
+    "options": [
+     "Always",
+     "When precisifications disagree",
+     "Never",
+     "When it is about sand"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "neither true nor false otherwise",
+    "explain_kk": "Әр нұсқа әртүрлі болса."
+   },
+   {
+    "prompt": "Where has fuzzy logic been applied?",
+    "options": [
+     "In washing machines and camera autofocus",
+     "In law courts",
+     "In poetry",
+     "In ancient Greece"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "for example in washing machines and camera autofocus systems",
+    "explain_kk": "Кір жуғыш машина, камера."
+   },
+   {
+    "prompt": "Williamson invented fuzzy logic.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Epistemicists 'bite the ___' by accepting a surprising conclusion. (1 word)",
+    "accept": [
+     "bullet"
+    ],
+    "focus": "vocab",
+    "evidence": "bite the bullet",
+    "explain_kk": "bite the bullet – қиын шешімді қабылдау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Laws must draw lines where ___ provides none. (1 word)",
+    "accept": [
+     "nature"
+    ],
+    "focus": "vocab",
+    "evidence": "draw lines where nature provides none",
+    "explain_kk": "nature – табиғат."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "plainly",
+    "ipa": "/ˈpleɪnli/",
+    "pos": "adverb",
+    "kk": "анық",
+    "example": "It is plainly wrong."
+   },
+   {
+    "word": "attributed",
+    "ipa": "/əˈtrɪbjuːtɪd/",
+    "pos": "verb",
+    "kk": "телінген",
+    "example": "The quote is attributed to Abai."
+   },
+   {
+    "word": "pervasive",
+    "ipa": "/pəˈveɪsɪv/",
+    "pos": "adjective",
+    "kk": "кең таралған",
+    "example": "A pervasive problem."
+   },
+   {
+    "word": "vagueness",
+    "ipa": "/ˈveɪɡnəs/",
+    "pos": "noun",
+    "kk": "бұлдырлық",
+    "example": "The vagueness of his answer."
+   },
+   {
+    "word": "predicate",
+    "ipa": "/ˈpredɪkət/",
+    "pos": "noun",
+    "kk": "предикат",
+    "example": "'Is tall' is a predicate."
+   },
+   {
+    "word": "borderline",
+    "ipa": "/ˈbɔːdəlaɪn/",
+    "pos": "adjective",
+    "kk": "шекаралық",
+    "example": "A borderline case."
+   },
+   {
+    "word": "defective",
+    "ipa": "/dɪˈfektɪv/",
+    "pos": "adjective",
+    "kk": "ақаулы",
+    "example": "A defective product."
+   },
+   {
+    "word": "cut-off",
+    "ipa": "/ˈkʌt ɒf/",
+    "pos": "noun",
+    "kk": "шекті нүкте",
+    "example": "The cut-off age is 18."
+   },
+   {
+    "word": "preserves",
+    "ipa": "/prɪˈzɜːvz/",
+    "pos": "verb",
+    "kk": "сақтайды",
+    "example": "Salt preserves food."
+   },
+   {
+    "word": "impaired",
+    "ipa": "/ɪmˈpeəd/",
+    "pos": "adjective",
+    "kk": "бұзылған, нашарлаған",
+    "example": "Impaired vision."
+   },
+   {
+    "word": "thresholds",
+    "ipa": "/ˈθreʃhəʊldz/",
+    "pos": "noun",
+    "kk": "шектер",
+    "example": "Pain thresholds."
+   },
+   {
+    "word": "arbitrary",
+    "ipa": "/ˈɑːbɪtrəri/",
+    "pos": "adjective",
+    "kk": "кездейсоқ, еркін",
+    "example": "An arbitrary rule."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-149",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "work",
+  "title": "The gig economy: freedom or insecurity?",
+  "minutes": 13,
+  "text": [
+   "A decade ago, the term 'gig' belonged mainly to musicians. Today it describes the working lives of millions of people who deliver food, drive passengers, clean homes or complete small online tasks, finding each job through a smartphone app. The so-called gig economy promised a new kind of work: flexible, independent and free from the constraints of the traditional employer. Its reality has proved considerably more contested.",
+   "For platform companies, the central principle is that workers are independent contractors rather than employees. This distinction has major financial consequences. Employees in most countries are entitled to a minimum wage, paid holidays, sick pay and protection against unfair dismissal, and employers must contribute to social insurance. Contractors receive none of these. By classifying workers as self-employed, platforms can keep costs low and expand rapidly, passing many of the risks of business, such as quiet periods or vehicle repairs, on to the workers themselves.",
+   "Many gig workers genuinely value the arrangement. Surveys consistently find that flexibility is the feature they appreciate most: the ability to choose when and how much to work, to combine jobs with study or caring responsibilities, and to earn extra income at short notice. For students, migrants or people with health conditions that make fixed hours difficult, such work can provide an important foothold.",
+   "Critics argue, however, that the independence is often illusory. Algorithms determine which jobs a worker is offered, set prices and monitor performance, and accounts are sometimes deactivated on the basis of customer ratings without meaningful explanation. Workers may be free in theory to reject jobs, but in practice doing so can reduce their future offers. In this sense, the app functions as a manager, but one that cannot be negotiated with. Earnings, once expenses are deducted, can fall below the minimum wage.",
+   "Courts and governments have begun to respond. In 2021, the UK Supreme Court ruled that Uber drivers were not self-employed but 'workers', a category entitling them to the minimum wage and holiday pay, citing the degree of control the company exercised. In 2024, the European Union adopted a directive that creates a presumption of employment for platform workers when certain indicators of control are present, and requires greater transparency about how algorithms make decisions.",
+   "The debate reaches beyond any single company. It raises the question of whether labour laws designed for factories and offices in the twentieth century can be adapted to a world of digital platforms, and whether flexibility and security must always be traded against each other, or whether new models can offer both."
+  ],
+  "questions": [
+   {
+    "prompt": "What did the gig economy originally promise?",
+    "options": [
+     "Higher salaries for all",
+     "Lifetime contracts",
+     "Free education",
+     "Flexible, independent work without a traditional employer"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "flexible, independent and free from the constraints of the traditional employer",
+    "explain_kk": "Икемді, тәуелсіз жұмыс."
+   },
+   {
+    "prompt": "Why does classifying workers as contractors matter financially?",
+    "options": [
+     "Contractors pay more tax",
+     "Contractors earn more",
+     "Contractors lack benefits such as minimum wage and sick pay",
+     "Employees cannot use apps"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Contractors receive none of these",
+    "explain_kk": "Жеңілдіктер жоқ."
+   },
+   {
+    "prompt": "Platforms pass some business risks on to workers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тәуекелді жұмысшыларға аударады.",
+    "evidence": "passing many of the risks of business, such as quiet periods or vehicle repairs, on to the workers themselves"
+   },
+   {
+    "prompt": "Which feature do gig workers value most, according to surveys?",
+    "options": [
+     "High pay",
+     "Flexibility",
+     "Free cars",
+     "Job security"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "flexibility is the feature they appreciate most",
+    "explain_kk": "Икемділік."
+   },
+   {
+    "prompt": "What does 'foothold' suggest in the context of students and migrants?",
+    "options": [
+     "A starting position from which to progress",
+     "A dangerous job",
+     "A permanent career",
+     "A legal problem"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "can provide an important foothold",
+    "explain_kk": "Бастапқы тірек."
+   },
+   {
+    "prompt": "Why do critics call the independence 'illusory'?",
+    "options": [
+     "Workers are paid in cash",
+     "Workers have contracts",
+     "Apps are free",
+     "Algorithms control offers, prices and performance"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Algorithms determine which jobs a worker is offered, set prices and monitor performance",
+    "explain_kk": "Алгоритм басқарады."
+   },
+   {
+    "prompt": "Rejecting jobs never affects future offers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әсер етуі мүмкін.",
+    "evidence": "doing so can reduce their future offers"
+   },
+   {
+    "prompt": "What does the writer mean by 'a manager... that cannot be negotiated with'?",
+    "options": [
+     "Managers are always strict",
+     "Workers have no manager",
+     "The app controls workers but cannot be reasoned with",
+     "Negotiation is illegal"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the app functions as a manager, but one that cannot be negotiated with",
+    "explain_kk": "Келіссөз жүргізуге болмайтын басшы."
+   },
+   {
+    "prompt": "The UK Supreme Court ruled that Uber drivers were self-employed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жұмысшы деп таныды.",
+    "evidence": "ruled that Uber drivers were not self-employed but 'workers'"
+   },
+   {
+    "prompt": "What does the 2024 EU directive create?",
+    "options": [
+     "A ban on platforms",
+     "A presumption of employment when control indicators are present",
+     "Higher taxes on apps",
+     "Free smartphones"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "creates a presumption of employment for platform workers",
+    "explain_kk": "Жұмыскер деп болжау."
+   },
+   {
+    "prompt": "Most gig workers in Europe have joined trade unions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The EU directive also requires greater ___ about algorithmic decisions. (1 word)",
+    "accept": [
+     "transparency"
+    ],
+    "focus": "vocab",
+    "evidence": "requires greater transparency",
+    "explain_kk": "transparency – ашықтық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some accounts are ___ on the basis of customer ratings. (1 word)",
+    "accept": [
+     "deactivated"
+    ],
+    "focus": "vocab",
+    "evidence": "accounts are sometimes deactivated on the basis of customer ratings",
+    "explain_kk": "deactivate – өшіру, бұғаттау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "constraints",
+    "ipa": "/kənˈstreɪnts/",
+    "pos": "noun",
+    "kk": "шектеулер",
+    "example": "Time constraints."
+   },
+   {
+    "word": "contractors",
+    "ipa": "/kənˈtræktəz/",
+    "pos": "noun",
+    "kk": "мердігерлер",
+    "example": "Independent contractors."
+   },
+   {
+    "word": "entitled",
+    "ipa": "/ɪnˈtaɪtld/",
+    "pos": "adjective",
+    "kk": "құқылы",
+    "example": "You are entitled to a refund."
+   },
+   {
+    "word": "dismissal",
+    "ipa": "/dɪsˈmɪsl/",
+    "pos": "noun",
+    "kk": "жұмыстан шығару",
+    "example": "Unfair dismissal."
+   },
+   {
+    "word": "classifying",
+    "ipa": "/ˈklæsɪfaɪɪŋ/",
+    "pos": "verb",
+    "kk": "жіктеу",
+    "example": "Classifying workers."
+   },
+   {
+    "word": "foothold",
+    "ipa": "/ˈfʊthəʊld/",
+    "pos": "noun",
+    "kk": "тірек, бастапқы орын",
+    "example": "Gain a foothold in the market."
+   },
+   {
+    "word": "illusory",
+    "ipa": "/ɪˈluːsəri/",
+    "pos": "adjective",
+    "kk": "жалған, елес",
+    "example": "An illusory freedom."
+   },
+   {
+    "word": "deducted",
+    "ipa": "/dɪˈdʌktɪd/",
+    "pos": "verb",
+    "kk": "шегерілді",
+    "example": "Tax is deducted from pay."
+   },
+   {
+    "word": "presumption",
+    "ipa": "/prɪˈzʌmpʃn/",
+    "pos": "noun",
+    "kk": "болжам, презумпция",
+    "example": "The presumption of innocence."
+   },
+   {
+    "word": "indicators",
+    "ipa": "/ˈɪndɪkeɪtəz/",
+    "pos": "noun",
+    "kk": "көрсеткіштер",
+    "example": "Economic indicators."
+   },
+   {
+    "word": "transparency",
+    "ipa": "/trænsˈpærənsi/",
+    "pos": "noun",
+    "kk": "ашықтық",
+    "example": "Transparency in government."
+   },
+   {
+    "word": "traded",
+    "ipa": "/ˈtreɪdɪd/",
+    "pos": "verb",
+    "kk": "айырбасталды",
+    "example": "Traded one thing for another."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-150",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Semipalatinsk: the legacy of the Polygon",
+  "minutes": 13,
+  "text": [
+   "On 29 August 1949, a flash brighter than the sun lit up the steppe about 140 kilometres west of the city of Semipalatinsk, now Semey, in north-eastern Kazakhstan. The Soviet Union had tested its first atomic bomb, ending the American nuclear monopoly. Over the next four decades, the Semipalatinsk Test Site, known locally as the Polygon, would host around 456 nuclear explosions, including more than a hundred in the atmosphere, making it one of the most intensively used nuclear testing grounds in the world.",
+   "The site had been chosen partly because the region was described in official documents as uninhabited. It was not. Villages and nomadic herders lived within range of the fallout, and many were never evacuated. In some cases, residents were reportedly moved out of their homes only for the duration of a test and then returned. Medical examinations were conducted, but the results were classified, and for decades local people were told little about the dangers they faced.",
+   "The consequences have been studied extensively since the Soviet Union's collapse. Estimates of the number of people exposed to significant radiation range widely, with some sources suggesting figures as high as 1.5 million across the wider region. Researchers have reported elevated rates of certain cancers, cardiovascular disease and birth defects in exposed communities, although disentangling the effects of radiation from those of poverty, poor diet and limited healthcare remains methodologically difficult.",
+   "Opposition emerged in the final years of Soviet rule. In February 1989, after reports of a radioactive leak from an underground test, the poet Olzhas Suleimenov used a live television appearance to call for a public meeting. Thousands responded, and the Nevada–Semipalatinsk movement was born, taking its name from the American test site in solidarity with anti-nuclear campaigners in the United States. It became one of the largest grassroots movements in the late Soviet Union, and its pressure contributed to a halt in testing.",
+   "On 29 August 1991, exactly forty-two years after the first explosion, President Nursultan Nazarbayev signed a decree closing the test site. Later that year, after independence, Kazakhstan found itself in possession of the world's fourth-largest nuclear arsenal, inherited from the Soviet Union. It chose to give up these weapons entirely, a decision completed by the mid-1990s, and later supported a Central Asian nuclear-weapon-free zone.",
+   "In 2009, the United Nations General Assembly, on Kazakhstan's initiative, declared 29 August the International Day against Nuclear Tests. For the people of the Semey region, however, the anniversary is not only a symbol of diplomatic achievement but also a reminder of suffering that was imposed without consent, and of a history that is still written in their bodies."
+  ],
+  "questions": [
+   {
+    "prompt": "The first Soviet atomic bomb was tested in 1949.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1949.",
+    "evidence": "On 29 August 1949"
+   },
+   {
+    "prompt": "What did the 1949 test end?",
+    "options": [
+     "The American nuclear monopoly",
+     "The Second World War",
+     "The Cold War",
+     "Soviet rule"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "ending the American nuclear monopoly",
+    "explain_kk": "АҚШ монополиясы."
+   },
+   {
+    "prompt": "All tests at Semipalatinsk were conducted underground.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Атмосферада да.",
+    "evidence": "including more than a hundred in the atmosphere"
+   },
+   {
+    "prompt": "What was misleading about official descriptions of the region?",
+    "options": [
+     "It was said to be a forest",
+     "It was called a city",
+     "It was described as dangerous",
+     "It was described as uninhabited, but people lived there"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "described in official documents as uninhabited. It was not",
+    "explain_kk": "Адам жоқ деген, бірақ болған."
+   },
+   {
+    "prompt": "The results of medical examinations were made public at the time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Құпия болған.",
+    "evidence": "the results were classified"
+   },
+   {
+    "prompt": "Why is it difficult to measure the health effects of radiation precisely?",
+    "options": [
+     "There are no records at all",
+     "Doctors refused to study it",
+     "Radiation effects are hard to separate from poverty, diet and healthcare",
+     "The population moved away"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "disentangling the effects of radiation from those of poverty, poor diet and limited healthcare remains methodologically difficult",
+    "explain_kk": "Басқа факторлардан ажырату қиын."
+   },
+   {
+    "prompt": "What triggered Suleimenov's call for a public meeting?",
+    "options": [
+     "A new law",
+     "Reports of a radioactive leak",
+     "A poem competition",
+     "An election"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "after reports of a radioactive leak from an underground test",
+    "explain_kk": "Радиоактивті ағып кету."
+   },
+   {
+    "prompt": "Why was the movement called Nevada–Semipalatinsk?",
+    "options": [
+     "In solidarity with American anti-nuclear campaigners",
+     "Both are deserts",
+     "Suleimenov lived in Nevada",
+     "It was funded by the USA"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "in solidarity with anti-nuclear campaigners in the United States",
+    "explain_kk": "Ынтымақтастық белгісі."
+   },
+   {
+    "prompt": "The test site was closed on the anniversary of the first explosion.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Дәл сол күні.",
+    "evidence": "exactly forty-two years after the first explosion"
+   },
+   {
+    "prompt": "What did Kazakhstan do with its inherited nuclear arsenal?",
+    "options": [
+     "Sold it",
+     "Kept it",
+     "Tested it",
+     "Gave it up entirely"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "It chose to give up these weapons entirely",
+    "explain_kk": "Толық бас тартты."
+   },
+   {
+    "prompt": "Suleimenov later became president of Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Many people living within range of the ___ were never evacuated. (1 word)",
+    "accept": [
+     "fallout"
+    ],
+    "focus": "vocab",
+    "evidence": "within range of the fallout",
+    "explain_kk": "fallout – радиоактивті шөгінді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The movement became one of the largest ___ movements in the late Soviet Union. (1 word)",
+    "accept": [
+     "grassroots"
+    ],
+    "focus": "vocab",
+    "evidence": "one of the largest grassroots movements",
+    "explain_kk": "grassroots – халықтық, төменнен шыққан."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "monopoly",
+    "ipa": "/məˈnɒpəli/",
+    "pos": "noun",
+    "kk": "монополия",
+    "example": "A state monopoly."
+   },
+   {
+    "word": "intensively",
+    "ipa": "/ɪnˈtensɪvli/",
+    "pos": "adverb",
+    "kk": "қарқынды",
+    "example": "Land used intensively."
+   },
+   {
+    "word": "uninhabited",
+    "ipa": "/ˌʌnɪnˈhæbɪtɪd/",
+    "pos": "adjective",
+    "kk": "адам тұрмайтын",
+    "example": "An uninhabited island."
+   },
+   {
+    "word": "fallout",
+    "ipa": "/ˈfɔːlaʊt/",
+    "pos": "noun",
+    "kk": "радиоактивті шөгінді",
+    "example": "Nuclear fallout."
+   },
+   {
+    "word": "evacuated",
+    "ipa": "/ɪˈvækjueɪtɪd/",
+    "pos": "verb",
+    "kk": "көшірілді",
+    "example": "Residents were evacuated."
+   },
+   {
+    "word": "classified",
+    "ipa": "/ˈklæsɪfaɪd/",
+    "pos": "adjective",
+    "kk": "құпия",
+    "example": "Classified documents."
+   },
+   {
+    "word": "elevated",
+    "ipa": "/ˈelɪveɪtɪd/",
+    "pos": "adjective",
+    "kk": "жоғарылаған",
+    "example": "Elevated blood pressure."
+   },
+   {
+    "word": "disentangling",
+    "ipa": "/ˌdɪsɪnˈtæŋɡlɪŋ/",
+    "pos": "noun",
+    "kk": "ажырату",
+    "example": "Disentangling the causes."
+   },
+   {
+    "word": "solidarity",
+    "ipa": "/ˌsɒlɪˈdærəti/",
+    "pos": "noun",
+    "kk": "ынтымақтастық",
+    "example": "In solidarity with workers."
+   },
+   {
+    "word": "grassroots",
+    "ipa": "/ˈɡrɑːsruːts/",
+    "pos": "adjective",
+    "kk": "халықтық",
+    "example": "A grassroots campaign."
+   },
+   {
+    "word": "arsenal",
+    "ipa": "/ˈɑːsənl/",
+    "pos": "noun",
+    "kk": "арсенал, қару қоры",
+    "example": "A nuclear arsenal."
+   },
+   {
+    "word": "consent",
+    "ipa": "/kənˈsent/",
+    "pos": "noun",
+    "kk": "келісім",
+    "example": "Without consent."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

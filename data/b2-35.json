@@ -1,0 +1,1315 @@
+[
+ {
+  "id": "b2-r-271",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The electric eel: a living battery",
+  "minutes": 11,
+  "text": [
+   "In 1800, the German explorer Alexander von Humboldt described a remarkable scene in South America. Local fishermen drove a group of horses into a muddy pool full of electric eels. The fish leapt out of the water and pressed themselves against the horses, delivering powerful electric shocks. For two centuries, many scientists regarded the story as an exaggeration. They were wrong.",
+   "Despite their name, electric eels are not true eels at all. They are a type of knifefish, more closely related to catfish and carp. They live in the slow, murky rivers and swamps of the Amazon and Orinoco basins and can grow to around two and a half metres long. In 2019, researchers announced that there are actually three species rather than one. One of them, named after the Italian scientist Alessandro Volta, produced a discharge of 860 volts, the strongest electric shock recorded from any animal.",
+   "How does a fish produce electricity? About four-fifths of an electric eel's body is made up of special organs containing thousands of cells called electrocytes. Each cell produces only a tiny voltage, but because they are stacked in rows, like batteries in a torch, their voltages add together. The eel can switch these organs on almost instantly.",
+   "Electric eels use their power in different ways. They release weak pulses all the time, which create an electric field around them. Since their eyesight is poor and the water is dark, they use changes in this field to sense their surroundings. When hunting, they switch to strong bursts. The American biologist Kenneth Catania discovered that a series of high-voltage pulses makes the muscles of hidden fish twitch, revealing their position. A further burst can then paralyse the prey before the eel swallows it.",
+   "Catania also tested Humboldt's old story. He found that when an eel feels threatened by a partly submerged animal, it may leap upwards and press its chin against the threat. This forces the electric current to pass through the attacker's body, greatly increasing the shock. The explorer, it turned out, had described the behaviour accurately.",
+   "Electric eels have one more surprise. They breathe air. Their gills are not efficient enough, so they must swim to the surface roughly every ten minutes to take a breath through their mouths, which are lined with tissue full of blood vessels.",
+   "Scientists have also been inspired by the electric eel's design. Some researchers are trying to develop soft, flexible power sources for medical devices, using a structure similar to the stacked cells inside these extraordinary fish."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The life of Alexander von Humboldt",
+     "How electric eels produce and use electricity",
+     "Fishing in South America",
+     "How batteries were invented"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "How does a fish produce electricity?",
+    "explain_kk": "Электр жыланбалығының ерекшелігі."
+   },
+   {
+    "prompt": "Many scientists doubted Humboldt's story for a long time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "many scientists regarded the story as an exaggeration"
+   },
+   {
+    "prompt": "What are electric eels, according to the text?",
+    "options": [
+     "A type of knifefish",
+     "True eels",
+     "A type of snake",
+     "Sea creatures"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "They are a type of knifefish",
+    "explain_kk": "Пышақ балық түрі."
+   },
+   {
+    "prompt": "What was announced in 2019?",
+    "options": [
+     "Electric eels are extinct",
+     "Electric eels live in Africa",
+     "Eels produce no electricity",
+     "There are three species of electric eel"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "there are actually three species rather than one",
+    "explain_kk": "Үш түрі бар."
+   },
+   {
+    "prompt": "Why do the electrocytes produce a strong shock together?",
+    "options": [
+     "They are very large",
+     "They use sunlight",
+     "They are stacked in rows so their voltages add up",
+     "They are made of metal"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "because they are stacked in rows, like batteries in a torch, their voltages add together",
+    "explain_kk": "Қатарланып, кернеулері қосылады."
+   },
+   {
+    "prompt": "What do weak electric pulses help the eel do?",
+    "options": [
+     "Attract partners",
+     "Sense its surroundings in dark water",
+     "Breathe",
+     "Swim faster"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they use changes in this field to sense their surroundings",
+    "explain_kk": "Айналаны сезу."
+   },
+   {
+    "prompt": "The word 'twitch' in paragraph 4 is closest in meaning to",
+    "options": [
+     "make a small sudden movement",
+     "grow",
+     "sleep",
+     "change colour"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "makes the muscles of hidden fish twitch",
+    "explain_kk": "twitch – тартылу, дірілдеу."
+   },
+   {
+    "prompt": "Catania's research showed that Humboldt's description was accurate.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "had described the behaviour accurately"
+   },
+   {
+    "prompt": "Why does a leaping eel press its chin against a threat?",
+    "options": [
+     "To bite it",
+     "To breathe",
+     "To hide",
+     "To force the current through the attacker's body"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "This forces the electric current to pass through the attacker's body",
+    "explain_kk": "Ток денеден өтуі үшін."
+   },
+   {
+    "prompt": "Electric eels get all their oxygen from water through their gills.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ауамен тыныс алады.",
+    "evidence": "They breathe air"
+   },
+   {
+    "prompt": "Electric eels are often kept in home aquariums.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Electric eels must reach the surface roughly every ___ minutes. (1 word)",
+    "accept": [
+     "ten"
+    ],
+    "focus": "vocab",
+    "evidence": "roughly every ten minutes",
+    "explain_kk": "ten – он."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Researchers want to develop soft, flexible power sources for medical ___. (1 word)",
+    "accept": [
+     "devices"
+    ],
+    "focus": "vocab",
+    "evidence": "power sources for medical devices",
+    "explain_kk": "devices – құрылғылар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "exaggeration",
+    "ipa": "/ɪɡˌzædʒəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "асыра айту",
+    "example": "That's an exaggeration."
+   },
+   {
+    "word": "murky",
+    "ipa": "/ˈmɜːki/",
+    "pos": "adjective",
+    "kk": "лай, бұлыңғыр",
+    "example": "Murky water."
+   },
+   {
+    "word": "swamps",
+    "ipa": "/swɒmps/",
+    "pos": "noun",
+    "kk": "батпақтар",
+    "example": "Mosquitoes live in swamps."
+   },
+   {
+    "word": "discharge",
+    "ipa": "/ˈdɪstʃɑːdʒ/",
+    "pos": "noun",
+    "kk": "разряд, шығару",
+    "example": "An electrical discharge."
+   },
+   {
+    "word": "stacked",
+    "ipa": "/stækt/",
+    "pos": "adjective",
+    "kk": "үйілген, қатарланған",
+    "example": "Stacked boxes."
+   },
+   {
+    "word": "pulses",
+    "ipa": "/ˈpʌlsɪz/",
+    "pos": "noun",
+    "kk": "импульстар",
+    "example": "Pulses of light."
+   },
+   {
+    "word": "bursts",
+    "ipa": "/bɜːsts/",
+    "pos": "noun",
+    "kk": "лап ету, серпіліс",
+    "example": "Short bursts of energy."
+   },
+   {
+    "word": "paralyse",
+    "ipa": "/ˈpærəlaɪz/",
+    "pos": "verb",
+    "kk": "сал қылу",
+    "example": "Poison can paralyse."
+   },
+   {
+    "word": "submerged",
+    "ipa": "/səbˈmɜːdʒd/",
+    "pos": "adjective",
+    "kk": "суға батқан",
+    "example": "A submerged rock."
+   },
+   {
+    "word": "gills",
+    "ipa": "/ɡɪlz/",
+    "pos": "noun",
+    "kk": "желбезектер",
+    "example": "Fish breathe through gills."
+   },
+   {
+    "word": "inspired",
+    "ipa": "/ɪnˈspaɪəd/",
+    "pos": "verb",
+    "kk": "шабыттандырды",
+    "example": "Inspired by nature."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on de Santana et al. (2019) and research by Kenneth Catania"
+  }
+ },
+ {
+  "id": "b2-r-272",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Amber: windows into a lost world",
+  "minutes": 11,
+  "text": [
+   "Imagine holding a small, golden stone in your hand and looking inside it to see an insect that died a hundred million years ago, still perfectly preserved, down to the tiny hairs on its legs. This is the magic of amber, one of the most valuable materials for scientists who study ancient life.",
+   "Amber is not really a stone. It is fossilised tree resin, the sticky substance that some trees produce to seal wounds and protect themselves from insects and disease. When resin flowed down a tree trunk, it sometimes trapped small creatures, seeds, leaves or even feathers. Over millions of years, buried under layers of sediment, the resin slowly hardened and changed chemically until it became amber.",
+   "Because amber surrounds its contents completely and quickly, it preserves details that ordinary fossils usually lose. Scientists have found ants, spiders, flowers, frogs and even a small lizard in amber. Some pieces capture moments of behaviour: a spider attacking a wasp in its web, or insects caught while mating. Such 'frozen moments' allow researchers to see how ancient animals actually lived.",
+   "One of the most famous discoveries came in 2016, when Chinese palaeontologist Lida Xing found a piece of amber from Myanmar containing part of the feathered tail of a small dinosaur, about 99 million years old. The feathers, along with bones and traces of soft tissue, gave scientists a rare chance to study dinosaur feathers in three dimensions.",
+   "Many people know amber from the film Jurassic Park, in which scientists bring dinosaurs back to life using DNA from blood inside a mosquito trapped in amber. Sadly, or perhaps fortunately, this is impossible. DNA gradually breaks down over time, and studies suggest that even under ideal conditions it could not survive for tens of millions of years.",
+   "Amber has also played a role in human history. People have valued it for jewellery for thousands of years. Baltic amber, which is around 40 million years old and is washed up on the shores of the Baltic Sea, was carried along trade routes known as the Amber Road all the way to the Roman Empire.",
+   "However, amber science has recently faced difficult ethical questions. Much of the most exciting fossil amber comes from mines in northern Myanmar, a region affected by armed conflict. Some scientific organisations have asked researchers to stop working with amber from this area, arguing that its trade may fund violence. This debate shows that even studying the distant past can raise important questions about the present."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To explain how to make jewellery",
+     "To review the film Jurassic Park",
+     "To describe what amber is and why it is valuable to science",
+     "To explain how trees grow"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "one of the most valuable materials for scientists who study ancient life",
+    "explain_kk": "Янтарь және оның ғылыми маңызы."
+   },
+   {
+    "prompt": "Amber is a type of stone.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тас емес.",
+    "evidence": "Amber is not really a stone"
+   },
+   {
+    "prompt": "Why do trees produce resin?",
+    "options": [
+     "To attract insects",
+     "To seal wounds and protect themselves",
+     "To store water",
+     "To make seeds"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "to seal wounds and protect themselves from insects and disease",
+    "explain_kk": "Жараны жабу, қорғану."
+   },
+   {
+    "prompt": "Why does amber preserve more detail than ordinary fossils?",
+    "options": [
+     "It surrounds its contents completely and quickly",
+     "It is very cold",
+     "It contains salt",
+     "It is very heavy"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "amber surrounds its contents completely and quickly",
+    "explain_kk": "Тез әрі толық қаптайды."
+   },
+   {
+    "prompt": "What do 'frozen moments' in amber show?",
+    "options": [
+     "How amber is mined",
+     "How old trees are",
+     "What colour dinosaurs were",
+     "How ancient animals actually behaved"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "allow researchers to see how ancient animals actually lived",
+    "explain_kk": "Ежелгі жануарлардың мінез-құлқы."
+   },
+   {
+    "prompt": "Lida Xing found part of a dinosaur's tail in amber.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "part of the feathered tail of a small dinosaur"
+   },
+   {
+    "prompt": "The word 'traces' in paragraph 4 is closest in meaning to",
+    "options": [
+     "large pieces",
+     "photographs",
+     "small signs or amounts",
+     "copies"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "traces of soft tissue",
+    "explain_kk": "traces – іздер, қалдықтар."
+   },
+   {
+    "prompt": "Why is the idea in Jurassic Park impossible?",
+    "options": [
+     "Mosquitoes did not exist",
+     "DNA breaks down over time",
+     "Amber destroys blood",
+     "Dinosaurs had no DNA"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "DNA gradually breaks down over time",
+    "explain_kk": "ДНҚ уақыт өте ыдырайды."
+   },
+   {
+    "prompt": "Baltic amber is about 99 million years old.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "40 миллион жыл.",
+    "evidence": "Baltic amber, which is around 40 million years old"
+   },
+   {
+    "prompt": "Why have some organisations asked researchers to avoid Myanmar amber?",
+    "options": [
+     "Its trade may fund violence",
+     "It is fake",
+     "It is too expensive",
+     "It contains no fossils"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "its trade may fund violence",
+    "explain_kk": "Зорлық-зомбылықты қаржыландыруы мүмкін."
+   },
+   {
+    "prompt": "Amber is found only in Myanmar.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Балтық жағалауында да бар.",
+    "evidence": "washed up on the shores of the Baltic Sea"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Over millions of years, resin was buried under layers of ___. (1 word)",
+    "accept": [
+     "sediment"
+    ],
+    "focus": "vocab",
+    "evidence": "buried under layers of sediment",
+    "explain_kk": "sediment – шөгінді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Amber was carried to the Roman Empire along the Amber ___. (1 word)",
+    "accept": [
+     "Road"
+    ],
+    "focus": "vocab",
+    "evidence": "known as the Amber Road",
+    "explain_kk": "Road – жол."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "preserved",
+    "ipa": "/prɪˈzɜːvd/",
+    "pos": "adjective",
+    "kk": "сақталған",
+    "example": "A well-preserved building."
+   },
+   {
+    "word": "fossilised",
+    "ipa": "/ˈfɒsəlaɪzd/",
+    "pos": "adjective",
+    "kk": "қазбаға айналған",
+    "example": "Fossilised bones."
+   },
+   {
+    "word": "resin",
+    "ipa": "/ˈrezɪn/",
+    "pos": "noun",
+    "kk": "шайыр",
+    "example": "Pine resin."
+   },
+   {
+    "word": "seal",
+    "ipa": "/siːl/",
+    "pos": "verb",
+    "kk": "бітеу, жабу",
+    "example": "Seal the envelope."
+   },
+   {
+    "word": "trapped",
+    "ipa": "/træpt/",
+    "pos": "verb",
+    "kk": "қақпанға түсірді",
+    "example": "They were trapped in the lift."
+   },
+   {
+    "word": "sediment",
+    "ipa": "/ˈsedɪmənt/",
+    "pos": "noun",
+    "kk": "шөгінді",
+    "example": "River sediment."
+   },
+   {
+    "word": "hardened",
+    "ipa": "/ˈhɑːdnd/",
+    "pos": "verb",
+    "kk": "қатайды",
+    "example": "The clay hardened."
+   },
+   {
+    "word": "palaeontologist",
+    "ipa": "/ˌpæliɒnˈtɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "палеонтолог",
+    "example": "A palaeontologist studies fossils."
+   },
+   {
+    "word": "traces",
+    "ipa": "/ˈtreɪsɪz/",
+    "pos": "noun",
+    "kk": "іздер",
+    "example": "Traces of poison."
+   },
+   {
+    "word": "ethical",
+    "ipa": "/ˈeθɪkl/",
+    "pos": "adjective",
+    "kk": "этикалық",
+    "example": "An ethical problem."
+   },
+   {
+    "word": "fund",
+    "ipa": "/fʌnd/",
+    "pos": "verb",
+    "kk": "қаржыландыру",
+    "example": "Fund a project."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on palaeontological sources, including Xing et al. (2016)"
+  }
+ },
+ {
+  "id": "b2-r-273",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Sweat: the secret of human success?",
+  "minutes": 11,
+  "text": [
+   "Few people think of sweat as something to be proud of. We buy deodorants to hide it and feel embarrassed when it appears on our shirts. Yet some scientists believe that our ability to sweat is one of the most important features that made humans so successful.",
+   "Humans have between two and four million sweat glands, more than almost any other mammal relative to body size. When our bodies get hot, these glands release a watery liquid onto the skin. As the water evaporates, it carries heat away, cooling us down. On a hot day, or during hard exercise, a person can lose more than a litre of sweat in an hour.",
+   "Most mammals cool down in other ways. Dogs pant, breathing rapidly to lose heat through their mouths and tongues. Many animals simply rest in the shade during the hottest part of the day. Pigs, in fact, have very few working sweat glands, which is why they roll in mud to keep cool. The expression 'sweating like a pig' is therefore rather unfair; it may originally have referred to hot iron cooling in a factory rather than to the animal.",
+   "Why did humans become such good sweaters? One popular theory links it to hunting. Early humans were not the fastest animals, but thanks to sweating and their lack of thick body hair, they could keep moving in the heat for hours. According to the 'persistence hunting' idea, our ancestors may have chased animals until the animals overheated and collapsed. Some hunters in the Kalahari Desert have used this method in recent times. Not all experts are convinced, however, that it was common in prehistory.",
+   "There are actually two main types of sweat glands. The most common type covers almost the whole body and produces mostly water and salt. The second type, found mainly in the armpits, becomes active during puberty and produces a thicker, oily sweat. Surprisingly, fresh sweat has almost no smell. Body odour appears when bacteria living on the skin break down substances in this oily sweat.",
+   "Genes also play a role. A variant of one particular gene, very common among people in East Asia, means that the armpit glands produce much less of the substances that bacteria feed on, so body odour is weaker. The same gene variant also gives people dry earwax instead of the sticky kind.",
+   "So the next time you feel embarrassed by a sweaty shirt, remember that you are using one of evolution's most effective cooling systems, one that may have helped our species to survive."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the writer's main argument?",
+    "options": [
+     "Sweating is a sign of illness",
+     "People should sweat less",
+     "Deodorants are dangerous",
+     "Sweating is an important and useful human ability"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "our ability to sweat is one of the most important features that made humans so successful",
+    "explain_kk": "Терлеу – маңызды қабілет."
+   },
+   {
+    "prompt": "Humans have more sweat glands than almost any other mammal relative to size.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "more than almost any other mammal relative to body size"
+   },
+   {
+    "prompt": "How does sweat cool the body?",
+    "options": [
+     "It blocks sunlight",
+     "It makes the heart slower",
+     "Heat is carried away as it evaporates",
+     "It reduces blood flow"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "As the water evaporates, it carries heat away",
+    "explain_kk": "Буланғанда жылуды әкетеді."
+   },
+   {
+    "prompt": "How do dogs cool down?",
+    "options": [
+     "By sweating",
+     "By panting",
+     "By rolling in mud",
+     "By swimming"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Dogs pant",
+    "explain_kk": "Ентігіп тыныстайды."
+   },
+   {
+    "prompt": "Why do pigs roll in mud?",
+    "options": [
+     "Because they have very few working sweat glands",
+     "To clean themselves",
+     "To hide from predators",
+     "To find food"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Pigs, in fact, have very few working sweat glands",
+    "explain_kk": "Тер бездері аз."
+   },
+   {
+    "prompt": "What does the writer suggest about the expression 'sweating like a pig'?",
+    "options": [
+     "It is completely accurate",
+     "It comes from the Kalahari",
+     "It describes dogs",
+     "It is rather unfair to pigs"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "The expression 'sweating like a pig' is therefore rather unfair",
+    "explain_kk": "Әділетсіз сөз тіркесі."
+   },
+   {
+    "prompt": "The word 'persistence' in paragraph 4 is closest in meaning to",
+    "options": [
+     "speed",
+     "strength",
+     "continuing for a long time without giving up",
+     "intelligence"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the 'persistence hunting' idea",
+    "explain_kk": "persistence – табандылық."
+   },
+   {
+    "prompt": "How does the writer present the persistence hunting theory?",
+    "options": [
+     "As proven fact",
+     "As popular but not accepted by all experts",
+     "As a joke",
+     "As completely wrong"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "Not all experts are convinced",
+    "explain_kk": "Барлық сарапшы келіспейді."
+   },
+   {
+    "prompt": "Fresh sweat has a strong smell.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Иісі жоқ.",
+    "evidence": "fresh sweat has almost no smell"
+   },
+   {
+    "prompt": "What causes body odour?",
+    "options": [
+     "Bacteria breaking down substances in oily sweat",
+     "Salt in sweat",
+     "Hot weather",
+     "Water in sweat"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "bacteria living on the skin break down substances in this oily sweat",
+    "explain_kk": "Бактериялар."
+   },
+   {
+    "prompt": "Athletes have more sweat glands than other people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The second type of sweat gland becomes active during ___. (1 word)",
+    "accept": [
+     "puberty"
+    ],
+    "focus": "vocab",
+    "evidence": "becomes active during puberty",
+    "explain_kk": "puberty – жыныстық жетілу кезеңі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The gene variant common in East Asia also causes dry ___. (1 word)",
+    "accept": [
+     "earwax"
+    ],
+    "focus": "vocab",
+    "evidence": "dry earwax",
+    "explain_kk": "earwax – құлақ кірі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "deodorants",
+    "ipa": "/diˈəʊdərənts/",
+    "pos": "noun",
+    "kk": "дезодоранттар",
+    "example": "Spray deodorants."
+   },
+   {
+    "word": "glands",
+    "ipa": "/ɡlændz/",
+    "pos": "noun",
+    "kk": "бездер",
+    "example": "Sweat glands."
+   },
+   {
+    "word": "evaporates",
+    "ipa": "/ɪˈvæpəreɪts/",
+    "pos": "verb",
+    "kk": "буланады",
+    "example": "Water evaporates in the sun."
+   },
+   {
+    "word": "pant",
+    "ipa": "/pænt/",
+    "pos": "verb",
+    "kk": "ентігу",
+    "example": "Dogs pant in the heat."
+   },
+   {
+    "word": "shade",
+    "ipa": "/ʃeɪd/",
+    "pos": "noun",
+    "kk": "көлеңке",
+    "example": "Sit in the shade."
+   },
+   {
+    "word": "overheated",
+    "ipa": "/ˌəʊvəˈhiːtɪd/",
+    "pos": "verb",
+    "kk": "қызып кетті",
+    "example": "The engine overheated."
+   },
+   {
+    "word": "collapsed",
+    "ipa": "/kəˈlæpst/",
+    "pos": "verb",
+    "kk": "құлап түсті",
+    "example": "He collapsed after the race."
+   },
+   {
+    "word": "convinced",
+    "ipa": "/kənˈvɪnst/",
+    "pos": "adjective",
+    "kk": "сенімді",
+    "example": "I'm not convinced."
+   },
+   {
+    "word": "armpits",
+    "ipa": "/ˈɑːmpɪts/",
+    "pos": "noun",
+    "kk": "қолтықтар",
+    "example": "Wash your armpits."
+   },
+   {
+    "word": "odour",
+    "ipa": "/ˈəʊdə/",
+    "pos": "noun",
+    "kk": "иіс",
+    "example": "A bad odour."
+   },
+   {
+    "word": "variant",
+    "ipa": "/ˈveəriənt/",
+    "pos": "noun",
+    "kk": "нұсқа, түр",
+    "example": "A new variant."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on human thermoregulation and the ABCC11 gene"
+  }
+ },
+ {
+  "id": "b2-r-274",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Cheese: how microbes turned milk into treasure",
+  "minutes": 11,
+  "text": [
+   "Cheese is one of humanity's oldest processed foods, and also one of the most varied: there are well over a thousand types, from soft French brie to the hard, salty kurt eaten across Central Asia. Yet almost all of them begin in the same way, with milk and the work of tiny living organisms.",
+   "No one knows exactly how cheese was first made. A popular legend tells of a traveller who carried milk in a bag made from an animal's stomach. After a long journey in the heat, he found that the milk had separated into solid lumps and a watery liquid. The story may not be true, but the science behind it is real. The stomachs of young cows, sheep and goats contain enzymes, known together as rennet, which make milk proteins clump together. The solid part is called curd and the liquid is whey.",
+   "Archaeologists have found impressive evidence of early cheesemaking. Pieces of pottery with tiny holes, discovered in Poland and dated to about 7,000 years ago, contained traces of milk fat, suggesting they were used as sieves to separate curds from whey. In 2014, scientists analysed a substance found with mummies buried in the desert of north-western China and identified it as a type of cheese around 3,600 years old.",
+   "After the curd is formed, microbes take over. Bacteria feed on the milk sugar, lactose, and produce acids that give cheese its sharp flavour and help to preserve it. As cheese ages, bacteria and moulds break down fats and proteins, creating hundreds of different flavours and smells. In blue cheeses such as French Roquefort, a mould called Penicillium roqueforti grows through the cheese, producing its famous blue lines.",
+   "Even the holes in Swiss cheese have a scientific explanation. They are created by bubbles of carbon dioxide gas released by bacteria. Interestingly, Swiss researchers noticed that cheeses had fewer holes than in the past. In 2015 they suggested a surprising reason: tiny particles of hay in the milk help bubbles to form, and modern, very clean milking methods had removed them.",
+   "Because much of the lactose is removed with the whey or eaten by bacteria, many hard, aged cheeses contain very little of it. This means that many people who have difficulty digesting milk can still enjoy them.",
+   "Today, most rennet is no longer taken from animals. Instead, the key enzyme is produced by microbes in large fermentation tanks. In this sense, cheese remains what it has always been: a partnership between humans and the invisible world of microorganisms."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Cheese is unhealthy",
+     "Swiss cheese is the best cheese",
+     "How to milk cows",
+     "Microbes and enzymes play a central role in making cheese"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "with milk and the work of tiny living organisms",
+    "explain_kk": "Ірімшік жасаудағы микробтар рөлі."
+   },
+   {
+    "prompt": "The legend of the traveller is definitely true.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Рас болмауы мүмкін.",
+    "evidence": "The story may not be true"
+   },
+   {
+    "prompt": "What does rennet do?",
+    "options": [
+     "Adds sugar to milk",
+     "Kills bacteria",
+     "Makes milk proteins clump together",
+     "Turns cheese blue"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "which make milk proteins clump together",
+    "explain_kk": "Ақуыздарды ұйытады."
+   },
+   {
+    "prompt": "What is whey?",
+    "options": [
+     "The solid part of milk",
+     "The liquid that separates from the curd",
+     "A type of mould",
+     "A kind of pottery"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the liquid is whey",
+    "explain_kk": "Сарысу."
+   },
+   {
+    "prompt": "What did the Polish pottery suggest?",
+    "options": [
+     "It was used as sieves for cheesemaking",
+     "People stored water in it",
+     "It was used for cooking meat",
+     "It was decorative"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "used as sieves to separate curds from whey",
+    "explain_kk": "Елеуіш ретінде қолданылған."
+   },
+   {
+    "prompt": "Cheese about 3,600 years old was found with mummies in China.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a type of cheese around 3,600 years old"
+   },
+   {
+    "prompt": "What do bacteria produce when they feed on lactose?",
+    "options": [
+     "Holes only",
+     "Salt",
+     "Rennet",
+     "Acids"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "produce acids",
+    "explain_kk": "Қышқылдар."
+   },
+   {
+    "prompt": "The word 'aged' in paragraph 6 is closest in meaning to",
+    "options": [
+     "very old and spoiled",
+     "frozen",
+     "left to mature over time",
+     "cooked"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "many hard, aged cheeses",
+    "explain_kk": "aged – ұзақ сақталып пісірілген."
+   },
+   {
+    "prompt": "Why did Swiss cheeses have fewer holes than before?",
+    "options": [
+     "Bacteria had died out",
+     "Clean milking had removed tiny hay particles",
+     "Cows ate less grass",
+     "The milk was too warm"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "very clean milking methods had removed them",
+    "explain_kk": "Шөп бөлшектері жойылған."
+   },
+   {
+    "prompt": "Why can many people with milk problems eat hard cheese?",
+    "options": [
+     "It contains very little lactose",
+     "It has no fat",
+     "It is cooked",
+     "It contains extra enzymes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "contain very little of it",
+    "explain_kk": "Лактоза өте аз."
+   },
+   {
+    "prompt": "Cheese is more popular in Asia than in Europe.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The mould in Roquefort produces its famous blue ___. (1 word)",
+    "accept": [
+     "lines"
+    ],
+    "focus": "vocab",
+    "evidence": "producing its famous blue lines",
+    "explain_kk": "lines – сызықтар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Today the key enzyme is produced by microbes in fermentation ___. (1 word)",
+    "accept": [
+     "tanks"
+    ],
+    "focus": "vocab",
+    "evidence": "large fermentation tanks",
+    "explain_kk": "tanks – резервуарлар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "processed",
+    "ipa": "/ˈprəʊsest/",
+    "pos": "adjective",
+    "kk": "өңделген",
+    "example": "Processed food."
+   },
+   {
+    "word": "legend",
+    "ipa": "/ˈledʒənd/",
+    "pos": "noun",
+    "kk": "аңыз",
+    "example": "An old legend."
+   },
+   {
+    "word": "lumps",
+    "ipa": "/lʌmps/",
+    "pos": "noun",
+    "kk": "кесектер",
+    "example": "Lumps of sugar."
+   },
+   {
+    "word": "enzymes",
+    "ipa": "/ˈenzaɪmz/",
+    "pos": "noun",
+    "kk": "ферменттер",
+    "example": "Digestive enzymes."
+   },
+   {
+    "word": "clump",
+    "ipa": "/klʌmp/",
+    "pos": "verb",
+    "kk": "бір-біріне жабысу",
+    "example": "Wet sand clumps together."
+   },
+   {
+    "word": "curd",
+    "ipa": "/kɜːd/",
+    "pos": "noun",
+    "kk": "ұйытқы, ірімшік массасы",
+    "example": "Lemon curd."
+   },
+   {
+    "word": "sieves",
+    "ipa": "/sɪvz/",
+    "pos": "noun",
+    "kk": "елеуіштер",
+    "example": "Flour sieves."
+   },
+   {
+    "word": "moulds",
+    "ipa": "/məʊldz/",
+    "pos": "noun",
+    "kk": "зеңдер",
+    "example": "Moulds grow on old bread."
+   },
+   {
+    "word": "particles",
+    "ipa": "/ˈpɑːtɪklz/",
+    "pos": "noun",
+    "kk": "бөлшектер",
+    "example": "Dust particles."
+   },
+   {
+    "word": "fermentation",
+    "ipa": "/ˌfɜːmenˈteɪʃn/",
+    "pos": "noun",
+    "kk": "ашыту",
+    "example": "Fermentation of grapes."
+   },
+   {
+    "word": "microorganisms",
+    "ipa": "/ˌmaɪkrəʊˈɔːɡənɪzəmz/",
+    "pos": "noun",
+    "kk": "микроорганизмдер",
+    "example": "Bacteria are microorganisms."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on archaeological and food science sources, including Salque et al. (2012) and Agroscope (2015)"
+  }
+ },
+ {
+  "id": "b2-r-275",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Talking parrots: more than copycats?",
+  "minutes": 11,
+  "text": [
+   "'Polly wants a cracker!' For centuries, parrots have amazed people with their ability to imitate human speech. A budgerigar named Puck once entered the record books for knowing more than 1,700 words. But are parrots simply copying sounds, or do they understand anything of what they say?",
+   "The ability to learn new sounds by listening and copying is called vocal learning, and it is surprisingly rare in the animal world. Humans have it, and so do parrots, songbirds and hummingbirds, as well as some whales, dolphins, bats and elephants. Most other animals, including our close relatives the chimpanzees, are born with a fixed set of calls and cannot learn new ones in the same way.",
+   "In the wild, parrots do not copy humans, of course. Instead, they use their vocal skills to communicate with their own flock. Many species have individual 'contact calls' that work rather like names, and flocks in different areas can develop their own local dialects. Young parrots learn the sounds of their group, which helps them to belong. Pet parrots, living without a flock, may treat their human family as their group and copy its sounds instead.",
+   "The most famous challenge to the idea that parrots are mere copycats came from an African grey parrot named Alex. For thirty years, from the late 1970s, the American scientist Irene Pepperberg trained and studied him. Alex learned more than a hundred words, but more importantly, he seemed to use them meaningfully. He could name colours, shapes and materials, count small numbers of objects, and answer questions such as 'What's same?' or 'What's different?' about two objects. Some critics argued that his answers were the result of training rather than true understanding, but many researchers were impressed.",
+   "Science has since helped to explain how parrots can be so clever with such small heads. A study published in 2016 found that bird brains, and especially parrot brains, pack neurons together far more densely than mammal brains do. As a result, some parrots have as many neurons in their forebrains as certain monkeys, even though their brains are much smaller.",
+   "This intelligence has a downside. Parrots are social, curious and long-lived; large species can live for more than fifty years. In captivity, a lonely or bored parrot may become stressed and even pull out its own feathers. Many wild populations are also threatened by habitat loss and illegal trapping for the pet trade. The African grey, Alex's own species, is now listed as endangered.",
+   "Perhaps the most famous words ever spoken by a parrot were Alex's last to Pepperberg, the evening before he died in 2007: 'You be good. See you tomorrow. I love you.' Whether or not he understood them, they remind us how much we still have to learn about other minds."
+  ],
+  "questions": [
+   {
+    "prompt": "What question does the text mainly explore?",
+    "options": [
+     "How to train a parrot to talk",
+     "Why parrots are colourful",
+     "Where parrots live",
+     "Whether parrots understand what they say and how intelligent they are"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "do they understand anything of what they say",
+    "explain_kk": "Тотықұстар түсіне ме?"
+   },
+   {
+    "prompt": "Chimpanzees are skilled vocal learners.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жаңа дыбыс үйрене алмайды.",
+    "evidence": "cannot learn new ones in the same way"
+   },
+   {
+    "prompt": "What is vocal learning?",
+    "options": [
+     "Learning to read",
+     "Being born with fixed calls",
+     "Learning new sounds by listening and copying",
+     "Understanding grammar"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The ability to learn new sounds by listening and copying",
+    "explain_kk": "Тыңдап, қайталап үйрену."
+   },
+   {
+    "prompt": "How do wild parrots use their vocal skills?",
+    "options": [
+     "To copy humans",
+     "To communicate with their flock",
+     "To find water",
+     "To scare snakes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they use their vocal skills to communicate with their own flock",
+    "explain_kk": "Үйірімен байланыс."
+   },
+   {
+    "prompt": "Why might pet parrots copy humans?",
+    "options": [
+     "They treat their human family as their group",
+     "They are forced to",
+     "They dislike other birds",
+     "They want food"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "may treat their human family as their group",
+    "explain_kk": "Отбасын үйірі деп санайды."
+   },
+   {
+    "prompt": "The word 'mere' in paragraph 4 is closest in meaning to",
+    "options": [
+     "clever",
+     "famous",
+     "wild",
+     "only; nothing more than"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "the idea that parrots are mere copycats",
+    "explain_kk": "mere – жай ғана."
+   },
+   {
+    "prompt": "Alex could answer questions about what was the same or different about objects.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "answer questions such as 'What's same?' or 'What's different?'"
+   },
+   {
+    "prompt": "What did some critics say about Alex?",
+    "options": [
+     "He was not a real parrot",
+     "He knew too few words",
+     "His answers came from training rather than understanding",
+     "He could not see colours"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "his answers were the result of training rather than true understanding",
+    "explain_kk": "Түсінік емес, жаттығу нәтижесі."
+   },
+   {
+    "prompt": "What did the 2016 study find?",
+    "options": [
+     "Parrot brains are larger than monkey brains",
+     "Parrot brains pack neurons very densely",
+     "Birds have no forebrain",
+     "Parrots sleep more than mammals"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "pack neurons together far more densely than mammal brains do",
+    "explain_kk": "Нейрондар тығыз орналасқан."
+   },
+   {
+    "prompt": "Bored parrots in captivity may pull out their own feathers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "may become stressed and even pull out its own feathers"
+   },
+   {
+    "prompt": "Alex could speak in several languages.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Flocks in different areas can develop their own local ___. (1 word)",
+    "accept": [
+     "dialects"
+    ],
+    "focus": "vocab",
+    "evidence": "their own local dialects",
+    "explain_kk": "dialects – диалектілер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The African grey parrot is now listed as ___. (1 word)",
+    "accept": [
+     "endangered"
+    ],
+    "focus": "vocab",
+    "evidence": "is now listed as endangered",
+    "explain_kk": "endangered – жойылу қаупінде."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "imitate",
+    "ipa": "/ˈɪmɪteɪt/",
+    "pos": "verb",
+    "kk": "еліктеу",
+    "example": "Children imitate adults."
+   },
+   {
+    "word": "vocal",
+    "ipa": "/ˈvəʊkl/",
+    "pos": "adjective",
+    "kk": "дауыстық",
+    "example": "Vocal skills."
+   },
+   {
+    "word": "flock",
+    "ipa": "/flɒk/",
+    "pos": "noun",
+    "kk": "үйір, топ",
+    "example": "A flock of birds."
+   },
+   {
+    "word": "dialects",
+    "ipa": "/ˈdaɪəlekts/",
+    "pos": "noun",
+    "kk": "диалектілер",
+    "example": "Local dialects."
+   },
+   {
+    "word": "mere",
+    "ipa": "/mɪə/",
+    "pos": "adjective",
+    "kk": "жай ғана",
+    "example": "A mere child."
+   },
+   {
+    "word": "meaningfully",
+    "ipa": "/ˈmiːnɪŋfəli/",
+    "pos": "adverb",
+    "kk": "мағыналы түрде",
+    "example": "Speak meaningfully."
+   },
+   {
+    "word": "critics",
+    "ipa": "/ˈkrɪtɪks/",
+    "pos": "noun",
+    "kk": "сыншылар",
+    "example": "Film critics."
+   },
+   {
+    "word": "densely",
+    "ipa": "/ˈdensli/",
+    "pos": "adverb",
+    "kk": "тығыз",
+    "example": "A densely populated city."
+   },
+   {
+    "word": "downside",
+    "ipa": "/ˈdaʊnsaɪd/",
+    "pos": "noun",
+    "kk": "кемшілік",
+    "example": "The downside of fame."
+   },
+   {
+    "word": "captivity",
+    "ipa": "/kæpˈtɪvəti/",
+    "pos": "noun",
+    "kk": "тұтқында, торда",
+    "example": "Animals in captivity."
+   },
+   {
+    "word": "endangered",
+    "ipa": "/ɪnˈdeɪndʒəd/",
+    "pos": "adjective",
+    "kk": "жойылу қаупіндегі",
+    "example": "Endangered species."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Irene Pepperberg's research and Olkowicz et al. (2016)"
+  }
+ }
+]

@@ -1,0 +1,1343 @@
+[
+ {
+  "id": "c1-r-156",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "The prisoner's dilemma and the evolution of cooperation",
+  "minutes": 13,
+  "text": [
+   "Two suspects are arrested and held in separate cells. The prosecutor offers each the same deal. If one testifies against the other while the other stays silent, the informer goes free and the silent partner receives ten years in prison. If both stay silent, each receives only one year on a minor charge. If both testify, each receives five years. Neither can communicate with the other. What should a rational prisoner do?",
+   "This scenario, known as the prisoner's dilemma, was formalised by mathematicians in the early 1950s and has become one of the most influential ideas in the social sciences. Its logic is troubling. Whatever the other prisoner does, each individual is better off testifying: if the partner stays silent, testifying means freedom rather than a year in prison; if the partner testifies, testifying means five years rather than ten. Yet if both follow this individually rational reasoning, both end up worse off than if they had trusted each other.",
+   "The dilemma captures a structure found throughout social and political life. Countries in an arms race, companies cutting prices, fishermen exploiting a shared stock and nations deciding whether to reduce carbon emissions all face situations in which individual incentives point towards defection, while collective interest requires cooperation. The puzzle is how cooperation, which is plainly widespread in human societies and in nature, ever arises.",
+   "An important part of the answer emerged from a famous experiment. In 1980, the political scientist Robert Axelrod invited experts to submit computer programs that would play the prisoner's dilemma against each other repeatedly. Crucially, in a repeated game, the shadow of the future changes everything: players who will meet again have reasons to build trust. The winning strategy, submitted by the psychologist Anatol Rapoport, was also the simplest. Called 'tit for tat', it cooperated on the first move and then copied whatever the opponent had done in the previous round.",
+   "Axelrod identified the features that made tit for tat successful. It was 'nice', never the first to defect; 'retaliatory', punishing defection immediately; 'forgiving', returning to cooperation as soon as the opponent did; and 'clear', easy for others to understand. Subsequent research found that in noisy environments, where mistakes occur, slightly more forgiving variants often do even better, since strict retaliation can trap two players in endless cycles of revenge.",
+   "These findings have influenced fields from evolutionary biology to international relations. They suggest that cooperation does not require altruism or central authority; it can emerge among self-interested actors when interactions are repeated, reputations matter and the future casts a long enough shadow. Conversely, when relationships are short-term and anonymous, cooperation becomes fragile, a lesson with obvious relevance to online life and global politics alike."
+  ],
+  "questions": [
+   {
+    "prompt": "What happens if both prisoners stay silent?",
+    "options": [
+     "Both go free",
+     "Each receives one year",
+     "Each receives five years",
+     "One receives ten years"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "If both stay silent, each receives only one year",
+    "explain_kk": "Әрқайсысы бір жыл."
+   },
+   {
+    "prompt": "Why is testifying individually rational?",
+    "options": [
+     "It is better whatever the other prisoner does",
+     "It always leads to freedom",
+     "The prosecutor demands it",
+     "It is morally right"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Whatever the other prisoner does, each individual is better off testifying",
+    "explain_kk": "Қалай болса да тиімді."
+   },
+   {
+    "prompt": "If both prisoners act in their individual interest, both end up better off.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екеуі де ұтылады.",
+    "evidence": "both end up worse off than if they had trusted each other"
+   },
+   {
+    "prompt": "Which of these is given as an example of the dilemma in real life?",
+    "options": [
+     "A football match",
+     "A school exam",
+     "A wedding",
+     "An arms race between countries"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Countries in an arms race",
+    "explain_kk": "Қарулану жарысы."
+   },
+   {
+    "prompt": "What was Axelrod's experiment?",
+    "options": [
+     "A survey of prisoners",
+     "A study of fish",
+     "A tournament of computer programs playing the repeated game",
+     "An economics lecture"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "invited experts to submit computer programs that would play the prisoner's dilemma against each other repeatedly",
+    "explain_kk": "Бағдарламалар турнирі."
+   },
+   {
+    "prompt": "What does 'the shadow of the future' mean here?",
+    "options": [
+     "Fear of death",
+     "The prospect of meeting again gives reasons to build trust",
+     "Bad weather",
+     "Uncertainty about prices"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "players who will meet again have reasons to build trust",
+    "explain_kk": "Қайта кездесу сенім тудырады."
+   },
+   {
+    "prompt": "Tit for tat was the most complicated strategy submitted.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең қарапайымы.",
+    "evidence": "was also the simplest"
+   },
+   {
+    "prompt": "How does tit for tat play?",
+    "options": [
+     "Cooperates first, then copies the opponent's previous move",
+     "Always defects",
+     "Plays randomly",
+     "Always cooperates"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it cooperated on the first move and then copied whatever the opponent had done in the previous round",
+    "explain_kk": "Алдымен ынтымақ, сосын қайталау."
+   },
+   {
+    "prompt": "Which feature means tit for tat is never first to defect?",
+    "options": [
+     "Retaliatory",
+     "Forgiving",
+     "Clear",
+     "Nice"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "'nice', never the first to defect",
+    "explain_kk": "Nice."
+   },
+   {
+    "prompt": "Why can more forgiving strategies do better in noisy environments?",
+    "options": [
+     "They win more points by cheating",
+     "Noise helps cooperation",
+     "Strict retaliation can trap players in cycles of revenge",
+     "They are faster"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "strict retaliation can trap two players in endless cycles of revenge",
+    "explain_kk": "Кек шеңбері."
+   },
+   {
+    "prompt": "Axelrod's findings suggest cooperation always requires a central authority.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қажет емес.",
+    "evidence": "cooperation does not require altruism or central authority"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When relationships are short-term and anonymous, cooperation becomes ___. (1 word)",
+    "accept": [
+     "fragile"
+    ],
+    "focus": "vocab",
+    "evidence": "cooperation becomes fragile",
+    "explain_kk": "fragile – нәзік, осал."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Individual incentives point towards ___, while collective interest requires cooperation. (1 word)",
+    "accept": [
+     "defection"
+    ],
+    "focus": "vocab",
+    "evidence": "individual incentives point towards defection",
+    "explain_kk": "defection – опасыздық, бас тарту."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "suspects",
+    "ipa": "/ˈsʌspekts/",
+    "pos": "noun",
+    "kk": "күдіктілер",
+    "example": "Police questioned the suspects."
+   },
+   {
+    "word": "prosecutor",
+    "ipa": "/ˈprɒsɪkjuːtə/",
+    "pos": "noun",
+    "kk": "прокурор",
+    "example": "The prosecutor made an offer."
+   },
+   {
+    "word": "testifies",
+    "ipa": "/ˈtestɪfaɪz/",
+    "pos": "verb",
+    "kk": "куәлік береді",
+    "example": "He testifies in court."
+   },
+   {
+    "word": "informer",
+    "ipa": "/ɪnˈfɔːmə/",
+    "pos": "noun",
+    "kk": "жеткізуші, сатқын",
+    "example": "A police informer."
+   },
+   {
+    "word": "formalised",
+    "ipa": "/ˈfɔːməlaɪzd/",
+    "pos": "verb",
+    "kk": "ресімделді",
+    "example": "The rules were formalised."
+   },
+   {
+    "word": "defection",
+    "ipa": "/dɪˈfekʃn/",
+    "pos": "noun",
+    "kk": "опасыздық, бас тарту",
+    "example": "Defection from the agreement."
+   },
+   {
+    "word": "retaliatory",
+    "ipa": "/rɪˈtæliətri/",
+    "pos": "adjective",
+    "kk": "жауап шара",
+    "example": "Retaliatory action."
+   },
+   {
+    "word": "variants",
+    "ipa": "/ˈveəriənts/",
+    "pos": "noun",
+    "kk": "нұсқалар",
+    "example": "New variants of the virus."
+   },
+   {
+    "word": "revenge",
+    "ipa": "/rɪˈvendʒ/",
+    "pos": "noun",
+    "kk": "кек",
+    "example": "He wanted revenge."
+   },
+   {
+    "word": "anonymous",
+    "ipa": "/əˈnɒnɪməs/",
+    "pos": "adjective",
+    "kk": "белгісіз, анонимді",
+    "example": "An anonymous letter."
+   },
+   {
+    "word": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "pos": "adjective",
+    "kk": "нәзік",
+    "example": "Fragile peace."
+   },
+   {
+    "word": "conversely",
+    "ipa": "/ˈkɒnvɜːsli/",
+    "pos": "adverb",
+    "kk": "керісінше",
+    "example": "Conversely, prices fell."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-157",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The Cambrian explosion",
+  "minutes": 13,
+  "text": [
+   "For roughly three billion years after life first appeared on Earth, almost all living things were microscopic. Then, beginning around 538 million years ago, the fossil record changes dramatically. Within a geologically brief interval of perhaps twenty million years, most of the major groups of animals that exist today, including the ancestors of arthropods, molluscs and vertebrates, appear in the rocks. This sudden burst of diversity is known as the Cambrian explosion, and explaining it remains one of the great challenges of evolutionary biology.",
+   "Charles Darwin was troubled by it. In 'On the Origin of Species', he acknowledged that the abrupt appearance of complex animals, with apparently no ancestors in older rocks, could be used as a valid argument against his theory of gradual evolution. He suggested that earlier fossils had simply not yet been found or had not been preserved.",
+   "Darwin was partly right. Since the mid-twentieth century, palaeontologists have discovered the Ediacaran biota, a collection of mysterious soft-bodied organisms that lived before the Cambrian, between about 575 and 539 million years ago. Some resemble fronds or quilted mattresses and are difficult to relate to any living group. Their existence shows that complex multicellular life did not appear from nothing, although the relationship between these organisms and later animals is still debated.",
+   "Much of what we know about Cambrian life comes from a handful of exceptional sites where soft tissues were preserved, not just shells and bones. The most famous is the Burgess Shale in the Canadian Rockies, discovered by Charles Walcott in 1909, and the Chengjiang site in southern China. Their fossils reveal a strange world: Opabinia, with five eyes and a long flexible nozzle; Hallucigenia, a spiny worm-like creature so bizarre that scientists initially reconstructed it upside down; and Anomalocaris, a predator up to a metre long with grasping appendages.",
+   "Several factors have been proposed to explain the explosion, and most researchers believe that a combination was involved. Rising oxygen levels in the oceans may have made larger, more active bodies possible. Changes in ocean chemistry may have supplied the minerals needed to build shells and skeletons. Genetic innovations, particularly in the genes that control body plans, may have allowed new forms to evolve. Ecological factors were probably important too: once predators appeared, an evolutionary arms race between hunters and prey may have driven the rapid development of eyes, armour and burrowing behaviour.",
+   "Molecular evidence adds a further twist. By comparing DNA sequences of living animals and estimating mutation rates, some researchers have calculated that the major animal lineages diverged long before the Cambrian, perhaps in the Ediacaran or earlier. If so, the 'explosion' may reflect not the sudden origin of animals but the moment when they became large enough, and hard enough, to leave abundant fossils."
+  ],
+  "questions": [
+   {
+    "prompt": "For how long were living things mostly microscopic?",
+    "options": [
+     "About 20 million years",
+     "Roughly three billion years",
+     "About 538 million years",
+     "One million years"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "For roughly three billion years",
+    "explain_kk": "Үш миллиард жыл."
+   },
+   {
+    "prompt": "The Cambrian explosion took place over a geologically brief interval.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қысқа уақыт.",
+    "evidence": "Within a geologically brief interval"
+   },
+   {
+    "prompt": "Why was Darwin troubled by the Cambrian explosion?",
+    "options": [
+     "Complex animals seemed to appear suddenly without ancestors",
+     "It proved his theory",
+     "He found no fossils at all",
+     "It happened too recently"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the abrupt appearance of complex animals, with apparently no ancestors in older rocks",
+    "explain_kk": "Кенеттен пайда болу."
+   },
+   {
+    "prompt": "What was Darwin's explanation?",
+    "options": [
+     "God created animals",
+     "The rocks were wrongly dated",
+     "Animals came from space",
+     "Earlier fossils had not yet been found or preserved"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "earlier fossils had simply not yet been found or had not been preserved",
+    "explain_kk": "Табылмаған не сақталмаған."
+   },
+   {
+    "prompt": "What does the Ediacaran biota show?",
+    "options": [
+     "All animals came from it directly",
+     "Darwin was completely wrong",
+     "Complex life did not appear from nothing",
+     "Life began in the Cambrian"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "complex multicellular life did not appear from nothing",
+    "explain_kk": "Бірден пайда болмаған."
+   },
+   {
+    "prompt": "The relationship between Ediacaran organisms and later animals is fully understood.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі дау.",
+    "evidence": "is still debated"
+   },
+   {
+    "prompt": "Why are the Burgess Shale and Chengjiang so important?",
+    "options": [
+     "They contain gold",
+     "They preserved soft tissues, not just hard parts",
+     "They are the oldest rocks",
+     "They were the first sites found"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "where soft tissues were preserved, not just shells and bones",
+    "explain_kk": "Жұмсақ ұлпалар сақталған."
+   },
+   {
+    "prompt": "Hallucigenia was initially reconstructed upside down.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Төңкеріп қалпына келтірген.",
+    "evidence": "initially reconstructed it upside down"
+   },
+   {
+    "prompt": "What was Anomalocaris?",
+    "options": [
+     "A predator with grasping appendages",
+     "A plant",
+     "A five-eyed worm",
+     "A shell"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a predator up to a metre long with grasping appendages",
+    "explain_kk": "Жыртқыш."
+   },
+   {
+    "prompt": "How might rising oxygen have contributed?",
+    "options": [
+     "By cooling the oceans",
+     "By destroying predators",
+     "By creating minerals",
+     "By making larger, more active bodies possible"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "may have made larger, more active bodies possible",
+    "explain_kk": "Ірі, белсенді дене."
+   },
+   {
+    "prompt": "What does the molecular evidence suggest?",
+    "options": [
+     "Animals originated after the Cambrian",
+     "DNA is unreliable",
+     "Lineages diverged before the Cambrian; the explosion may reflect fossilisation",
+     "The explosion never happened"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the major animal lineages diverged long before the Cambrian",
+    "explain_kk": "Бұрын тармақталған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Predators and prey may have been locked in an evolutionary ___ race. (1 word)",
+    "accept": [
+     "arms"
+    ],
+    "focus": "vocab",
+    "evidence": "an evolutionary arms race",
+    "explain_kk": "arms race – қарулану жарысы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Opabinia had five eyes and a long flexible ___. (1 word)",
+    "accept": [
+     "nozzle"
+    ],
+    "focus": "vocab",
+    "evidence": "a long flexible nozzle",
+    "explain_kk": "nozzle – тұмсық, саптама."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "arthropods",
+    "ipa": "/ˈɑːθrəpɒdz/",
+    "pos": "noun",
+    "kk": "буынаяқтылар",
+    "example": "Insects are arthropods."
+   },
+   {
+    "word": "molluscs",
+    "ipa": "/ˈmɒləsks/",
+    "pos": "noun",
+    "kk": "ұлулар, моллюскалар",
+    "example": "Snails are molluscs."
+   },
+   {
+    "word": "abrupt",
+    "ipa": "/əˈbrʌpt/",
+    "pos": "adjective",
+    "kk": "кенеттен",
+    "example": "An abrupt end."
+   },
+   {
+    "word": "palaeontologists",
+    "ipa": "/ˌpæliɒnˈtɒlədʒɪsts/",
+    "pos": "noun",
+    "kk": "палеонтологтар",
+    "example": "Palaeontologists study fossils."
+   },
+   {
+    "word": "biota",
+    "ipa": "/baɪˈəʊtə/",
+    "pos": "noun",
+    "kk": "биота",
+    "example": "The Ediacaran biota."
+   },
+   {
+    "word": "fronds",
+    "ipa": "/frɒndz/",
+    "pos": "noun",
+    "kk": "жапырақ тәрізді бөліктер",
+    "example": "Fern fronds."
+   },
+   {
+    "word": "multicellular",
+    "ipa": "/ˌmʌltiˈseljələ/",
+    "pos": "adjective",
+    "kk": "көпжасушалы",
+    "example": "Multicellular organisms."
+   },
+   {
+    "word": "appendages",
+    "ipa": "/əˈpendɪdʒɪz/",
+    "pos": "noun",
+    "kk": "өсінділер, қосалқы мүшелер",
+    "example": "Insects have six appendages."
+   },
+   {
+    "word": "burrowing",
+    "ipa": "/ˈbʌrəʊɪŋ/",
+    "pos": "adjective",
+    "kk": "жер қазатын",
+    "example": "Burrowing animals."
+   },
+   {
+    "word": "lineages",
+    "ipa": "/ˈlɪniɪdʒɪz/",
+    "pos": "noun",
+    "kk": "тегі, ұрпақ желілері",
+    "example": "Separate lineages."
+   },
+   {
+    "word": "diverged",
+    "ipa": "/daɪˈvɜːdʒd/",
+    "pos": "verb",
+    "kk": "тармақталды",
+    "example": "The paths diverged."
+   },
+   {
+    "word": "abundant",
+    "ipa": "/əˈbʌndənt/",
+    "pos": "adjective",
+    "kk": "мол",
+    "example": "Abundant resources."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-158",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Edward Said and 'Orientalism'",
+  "minutes": 13,
+  "text": [
+   "In 1978, the Palestinian-American literary scholar Edward Said published a book that would transform several academic disciplines. 'Orientalism' argued that for centuries, Western scholars, writers and artists had constructed an image of 'the Orient', a vast region stretching from North Africa through the Middle East to Asia, that told readers more about Western fantasies and interests than about the peoples it claimed to describe.",
+   "Said used the term 'Orientalism' in a new way. Traditionally, it simply referred to the academic study of Eastern languages and cultures. Said redefined it as a whole system of representation, a way of thinking that divided the world into a rational, progressive, masculine West and an irrational, timeless, sensual and often dangerous East. In paintings of harems and bazaars, in travel writing, novels and scholarly works, he found recurring stereotypes that presented Eastern societies as unchanging, exotic and in need of Western guidance.",
+   "Crucially, Said argued that this knowledge was not innocent. Drawing on the ideas of the French philosopher Michel Foucault, he insisted that knowledge and power are closely linked. The expansion of European empires in the nineteenth century, he claimed, was accompanied and justified by a body of expertise that defined colonised peoples as objects to be studied, managed and ruled. Scholars who described the 'Oriental mind' could provide administrators with apparently objective reasons for domination.",
+   "The book's influence was enormous. It helped to found the field of postcolonial studies and encouraged scholars in history, anthropology and literature to examine how representations of other cultures are shaped by relationships of power. Phrases such as 'the Other', used to describe how a dominant group defines an outside group as fundamentally different, became common in academic language.",
+   "'Orientalism' also attracted strong criticism. Some specialists accused Said of ignoring German Orientalists, who had no Middle Eastern empire, because their existence complicated his link between scholarship and imperialism. Others argued that he treated a diverse tradition as a single monolithic discourse, overlooking scholars who admired and respected the cultures they studied. Critics also noted the irony that, in describing 'the West' as a unified entity, Said risked creating a stereotype of his own, sometimes called 'Occidentalism'.",
+   "Nearly half a century later, the book's central question remains relevant: who has the authority to represent whom? In an age of global media, when images of distant societies circulate instantly, the habits Said described, simplification, exoticism and the projection of one's own anxieties onto others, have hardly disappeared. For readers in Central Asia, a region often described in Western sources as remote and mysterious, his argument offers a useful lens for examining how their own societies are portrayed."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the main argument of 'Orientalism'?",
+    "options": [
+     "The East is more advanced than the West",
+     "Western images of the Orient reflected Western fantasies and interests",
+     "Oriental languages are difficult",
+     "The Middle East should be independent"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "told readers more about Western fantasies and interests than about the peoples it claimed to describe",
+    "explain_kk": "Батыстың қиялы мен мүддесі."
+   },
+   {
+    "prompt": "How did Said redefine 'Orientalism'?",
+    "options": [
+     "As a system of representation dividing West and East",
+     "As a type of painting",
+     "As a religion",
+     "As a branch of linguistics"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Said redefined it as a whole system of representation",
+    "explain_kk": "Бейнелеу жүйесі."
+   },
+   {
+    "prompt": "Traditionally, Orientalism meant the academic study of Eastern cultures.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Дәстүрлі мағынасы.",
+    "evidence": "Traditionally, it simply referred to the academic study of Eastern languages and cultures"
+   },
+   {
+    "prompt": "Which stereotype of the East did Said identify?",
+    "options": [
+     "Rational and progressive",
+     "Modern and technological",
+     "Peaceful and democratic",
+     "Unchanging, exotic and in need of guidance"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "presented Eastern societies as unchanging, exotic and in need of Western guidance",
+    "explain_kk": "Өзгермейтін, экзотикалық."
+   },
+   {
+    "prompt": "What does 'this knowledge was not innocent' mean?",
+    "options": [
+     "It was false",
+     "It was written by children",
+     "It was connected to power and empire",
+     "It was secret"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "knowledge and power are closely linked",
+    "explain_kk": "Билікпен байланысты."
+   },
+   {
+    "prompt": "Said drew on the ideas of Michel Foucault.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Фуко.",
+    "evidence": "Drawing on the ideas of the French philosopher Michel Foucault"
+   },
+   {
+    "prompt": "Which academic field did the book help to found?",
+    "options": [
+     "Economics",
+     "Postcolonial studies",
+     "Physics",
+     "Archaeology"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "It helped to found the field of postcolonial studies",
+    "explain_kk": "Постколониалдық зерттеулер."
+   },
+   {
+    "prompt": "What does 'the Other' describe?",
+    "options": [
+     "How a dominant group defines an outside group as fundamentally different",
+     "A foreign language",
+     "A type of novel",
+     "A political party"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "how a dominant group defines an outside group as fundamentally different",
+    "explain_kk": "«Бөтен»."
+   },
+   {
+    "prompt": "Why did critics mention German Orientalists?",
+    "options": [
+     "They agreed with Said",
+     "They were the first",
+     "They studied China",
+     "They complicated the link between scholarship and empire"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "because their existence complicated his link between scholarship and imperialism",
+    "explain_kk": "Байланысқа қайшы."
+   },
+   {
+    "prompt": "Some critics said Said created a stereotype of the West.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "«Оксидентализм».",
+    "evidence": "Said risked creating a stereotype of his own"
+   },
+   {
+    "prompt": "Said visited Kazakhstan while writing the book.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Critics argued Said treated a diverse tradition as a single ___ discourse. (1 word)",
+    "accept": [
+     "monolithic"
+    ],
+    "focus": "vocab",
+    "evidence": "a single monolithic discourse",
+    "explain_kk": "monolithic – біртұтас, бірыңғай."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Said's argument offers readers in Central Asia a useful ___ for examining representation. (1 word)",
+    "accept": [
+     "lens"
+    ],
+    "focus": "vocab",
+    "evidence": "a useful lens",
+    "explain_kk": "lens – линза, көзқарас құралы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "constructed",
+    "ipa": "/kənˈstrʌktɪd/",
+    "pos": "verb",
+    "kk": "құрастырды",
+    "example": "They constructed an image."
+   },
+   {
+    "word": "representation",
+    "ipa": "/ˌreprɪzenˈteɪʃn/",
+    "pos": "noun",
+    "kk": "бейнелеу",
+    "example": "Media representation."
+   },
+   {
+    "word": "sensual",
+    "ipa": "/ˈsenʃuəl/",
+    "pos": "adjective",
+    "kk": "тәнқұмар, сезімдік",
+    "example": "Sensual images."
+   },
+   {
+    "word": "recurring",
+    "ipa": "/rɪˈkɜːrɪŋ/",
+    "pos": "adjective",
+    "kk": "қайталанатын",
+    "example": "A recurring theme."
+   },
+   {
+    "word": "exotic",
+    "ipa": "/ɪɡˈzɒtɪk/",
+    "pos": "adjective",
+    "kk": "экзотикалық",
+    "example": "Exotic fruits."
+   },
+   {
+    "word": "domination",
+    "ipa": "/ˌdɒmɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "үстемдік",
+    "example": "Political domination."
+   },
+   {
+    "word": "postcolonial",
+    "ipa": "/ˌpəʊstkəˈləʊniəl/",
+    "pos": "adjective",
+    "kk": "отаршылдықтан кейінгі",
+    "example": "Postcolonial literature."
+   },
+   {
+    "word": "monolithic",
+    "ipa": "/ˌmɒnəˈlɪθɪk/",
+    "pos": "adjective",
+    "kk": "біртұтас",
+    "example": "A monolithic system."
+   },
+   {
+    "word": "discourse",
+    "ipa": "/ˈdɪskɔːs/",
+    "pos": "noun",
+    "kk": "дискурс",
+    "example": "Political discourse."
+   },
+   {
+    "word": "entity",
+    "ipa": "/ˈentəti/",
+    "pos": "noun",
+    "kk": "бірлік, тұтастық",
+    "example": "A separate entity."
+   },
+   {
+    "word": "projection",
+    "ipa": "/prəˈdʒekʃn/",
+    "pos": "noun",
+    "kk": "проекция, телу",
+    "example": "Projection of fears."
+   },
+   {
+    "word": "portrayed",
+    "ipa": "/pɔːˈtreɪd/",
+    "pos": "verb",
+    "kk": "бейнеленді",
+    "example": "She was portrayed as a hero."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-159",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Baumol's cost disease: why some things keep getting more expensive",
+  "minutes": 13,
+  "text": [
+   "Over the past half-century, televisions, clothing and many electronic goods have become dramatically cheaper relative to incomes. At the same time, the costs of education, healthcare, live performances and childcare have risen much faster than general inflation. To many people, this looks like evidence of waste or greed. An influential economic theory, however, suggests that it may be a natural consequence of economic progress itself.",
+   "In the 1960s, the economists William Baumol and William Bowen were studying the finances of the performing arts. They noticed a striking fact. Performing a Beethoven string quartet required four musicians and roughly forty minutes in the nineteenth century, and it still requires exactly the same today. The 'productivity' of the musicians, measured as output per hour of work, has not increased at all. In manufacturing, by contrast, productivity has soared: a modern factory worker produces many times more goods per hour than a worker a century ago, thanks to machinery and automation.",
+   "Here is the problem. As productivity rises in manufacturing, wages there rise too. But musicians, teachers and nurses also expect higher wages, partly because otherwise they would leave for better-paid sectors. So their wages rise along with those in the rest of the economy, even though their productivity has stayed roughly the same. The result is that the relative cost of their services increases steadily. This phenomenon became known as Baumol's cost disease.",
+   "The theory helps to explain why labour-intensive services, in which human time is the main ingredient, tend to become more expensive over time. A haircut, a surgical operation or a university seminar cannot easily be made faster without changing its nature or reducing its quality. A class of twenty students taught by one teacher involves roughly the same amount of human time as it did a century ago.",
+   "Baumol himself emphasised a more optimistic implication. Because society as a whole becomes richer through productivity gains elsewhere, it can afford these rising costs. The 'disease', in other words, is not a sign of decline. The danger lies in misdiagnosing it: governments that interpret rising education or health costs simply as inefficiency may cut spending in ways that damage quality.",
+   "Critics note that the theory does not explain everything. Some cost increases in healthcare and higher education are driven by administrative expansion, expensive technology or market structures rather than unchanging productivity. And technology can sometimes transform services: recorded music, online courses and remote medical consultations have made some forms of these services cheaper. Nonetheless, Baumol's insight remains a powerful reminder that the price of an hour of human attention tends to rise as everything else becomes cheaper."
+  ],
+  "questions": [
+   {
+    "prompt": "What trend is described in the first paragraph?",
+    "options": [
+     "All prices have fallen",
+     "Wages have fallen",
+     "Goods became cheaper while some services became much more expensive",
+     "Healthcare became cheaper"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "televisions, clothing and many electronic goods have become dramatically cheaper",
+    "explain_kk": "Тауар арзандады, қызмет қымбаттады."
+   },
+   {
+    "prompt": "What were Baumol and Bowen originally studying?",
+    "options": [
+     "Car factories",
+     "The finances of the performing arts",
+     "Hospitals",
+     "Banks"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "studying the finances of the performing arts",
+    "explain_kk": "Өнер қаржысы."
+   },
+   {
+    "prompt": "What does the string quartet example show?",
+    "options": [
+     "Musicians' productivity has not increased",
+     "Music has become faster",
+     "Quartets need more players today",
+     "Concerts are cheaper"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The 'productivity' of the musicians",
+    "explain_kk": "Өнімділік өспеген."
+   },
+   {
+    "prompt": "Manufacturing productivity has increased greatly over the past century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қатты өскен.",
+    "evidence": "In manufacturing, by contrast, productivity has soared"
+   },
+   {
+    "prompt": "Why do wages rise for musicians and teachers?",
+    "options": [
+     "Their productivity has risen",
+     "Governments require it",
+     "They work longer hours",
+     "Otherwise they would leave for better-paid sectors"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "otherwise they would leave for better-paid sectors",
+    "explain_kk": "Басқа салаға кетпеу үшін."
+   },
+   {
+    "prompt": "What is 'Baumol's cost disease'?",
+    "options": [
+     "A medical condition",
+     "Falling prices of goods",
+     "Rising relative cost of services with stagnant productivity",
+     "A tax policy"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the relative cost of their services increases steadily",
+    "explain_kk": "Қызмет құнының өсуі."
+   },
+   {
+    "prompt": "A haircut can easily be made much faster without affecting quality.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Оңай емес.",
+    "evidence": "cannot easily be made faster without changing its nature or reducing its quality"
+   },
+   {
+    "prompt": "What optimistic implication did Baumol emphasise?",
+    "options": [
+     "Costs will fall soon",
+     "Society becomes richer and can afford rising costs",
+     "Services will disappear",
+     "Wages will stop rising"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "society as a whole becomes richer through productivity gains elsewhere, it can afford these rising costs",
+    "explain_kk": "Қоғам бай, көтере алады."
+   },
+   {
+    "prompt": "What is the danger of 'misdiagnosing' the disease?",
+    "options": [
+     "Governments may cut spending and damage quality",
+     "Doctors may make mistakes",
+     "Inflation may stop",
+     "Musicians may strike"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "governments that interpret rising education or health costs simply as inefficiency may cut spending in ways that damage quality",
+    "explain_kk": "Қате қысқарту."
+   },
+   {
+    "prompt": "Which is given as an example of technology making a service cheaper?",
+    "options": [
+     "Haircuts",
+     "Surgery",
+     "Childcare",
+     "Online courses"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "recorded music, online courses and remote medical consultations",
+    "explain_kk": "Онлайн курстар."
+   },
+   {
+    "prompt": "Critics say the theory explains all cost increases in healthcare.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бәрін түсіндірмейді.",
+    "evidence": "the theory does not explain everything"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Services in which human time is the main ingredient are labour-___. (1 word)",
+    "accept": [
+     "intensive"
+    ],
+    "focus": "vocab",
+    "evidence": "labour-intensive services",
+    "explain_kk": "labour-intensive – еңбекті көп қажет ететін."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The price of an hour of human ___ tends to rise. (1 word)",
+    "accept": [
+     "attention"
+    ],
+    "focus": "vocab",
+    "evidence": "an hour of human attention",
+    "explain_kk": "attention – назар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "relative",
+    "ipa": "/ˈrelətɪv/",
+    "pos": "adjective",
+    "kk": "салыстырмалы",
+    "example": "Relative to income."
+   },
+   {
+    "word": "inflation",
+    "ipa": "/ɪnˈfleɪʃn/",
+    "pos": "noun",
+    "kk": "инфляция",
+    "example": "High inflation."
+   },
+   {
+    "word": "consequence",
+    "ipa": "/ˈkɒnsɪkwəns/",
+    "pos": "noun",
+    "kk": "салдар",
+    "example": "A natural consequence."
+   },
+   {
+    "word": "quartet",
+    "ipa": "/kwɔːˈtet/",
+    "pos": "noun",
+    "kk": "квартет",
+    "example": "A string quartet."
+   },
+   {
+    "word": "soared",
+    "ipa": "/sɔːd/",
+    "pos": "verb",
+    "kk": "күрт өсті",
+    "example": "Prices soared."
+   },
+   {
+    "word": "automation",
+    "ipa": "/ˌɔːtəˈmeɪʃn/",
+    "pos": "noun",
+    "kk": "автоматтандыру",
+    "example": "Factory automation."
+   },
+   {
+    "word": "sectors",
+    "ipa": "/ˈsektəz/",
+    "pos": "noun",
+    "kk": "салалар",
+    "example": "Different sectors of the economy."
+   },
+   {
+    "word": "ingredient",
+    "ipa": "/ɪnˈɡriːdiənt/",
+    "pos": "noun",
+    "kk": "құрамдас бөлік",
+    "example": "The main ingredient."
+   },
+   {
+    "word": "implication",
+    "ipa": "/ˌɪmplɪˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "салдар, мән",
+    "example": "The implication is clear."
+   },
+   {
+    "word": "misdiagnosing",
+    "ipa": "/ˌmɪsˈdaɪəɡnəʊzɪŋ/",
+    "pos": "noun",
+    "kk": "қате диагноз қою",
+    "example": "Misdiagnosing the problem."
+   },
+   {
+    "word": "administrative",
+    "ipa": "/ədˈmɪnɪstrətɪv/",
+    "pos": "adjective",
+    "kk": "әкімшілік",
+    "example": "Administrative costs."
+   },
+   {
+    "word": "consultations",
+    "ipa": "/ˌkɒnslˈteɪʃnz/",
+    "pos": "noun",
+    "kk": "кеңестер",
+    "example": "Medical consultations."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-160",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Ibn Sina and the Canon of Medicine",
+  "minutes": 13,
+  "text": [
+   "For roughly six hundred years, medical students from Cairo to Paris studied the same textbook: a vast encyclopaedia of medicine written in the early eleventh century by a scholar from Central Asia. Abu Ali Ibn Sina, known in Europe as Avicenna, was born around 980 in the village of Afshana, near Bukhara, in present-day Uzbekistan. By the time of his death in 1037, he had written on nearly every branch of knowledge then studied, and his 'Canon of Medicine' had become one of the most influential books in the history of science.",
+   "Ibn Sina's early life was remarkable even by the standards of legend. According to his own autobiography, he had memorised the Quran by the age of ten, mastered logic and mathematics as a teenager, and began practising medicine at sixteen, finding it 'not difficult'. When he cured the Samanid ruler of Bukhara of an illness, he was granted access to the royal library, an extraordinary collection that, he said, contained books he had never seen before and never saw again.",
+   "The 'Canon', completed around 1025, is divided into five books covering general principles of medicine, simple drugs, diseases of particular organs, conditions affecting the whole body such as fevers, and compound remedies. Its achievement lay less in original discovery than in synthesis: Ibn Sina combined the medical knowledge of Greek authorities such as Galen and Hippocrates with Persian, Indian and Arabic traditions and his own clinical observations, organising it into a clear, systematic whole.",
+   "Several features of the work appear strikingly modern. Ibn Sina recognised that some diseases are contagious and can spread through water and soil. He discussed the importance of diet, exercise and sleep for health, described the effects of emotions on the body, and proposed rules for testing new drugs, including that a remedy should be tested on the disease in its pure form and that its effects should be observed consistently over repeated trials.",
+   "His influence extended far beyond medicine. In philosophy, he developed a sophisticated synthesis of Aristotelian thought and Islamic theology. His famous 'floating man' thought experiment asked readers to imagine a person created suspended in the air, unable to see or feel anything; such a person, Ibn Sina argued, would still be aware of his own existence, demonstrating that self-awareness does not depend on the body. Philosophers have compared this argument to Descartes' 'I think, therefore I am', written six centuries later.",
+   "Translated into Latin in the twelfth century, the 'Canon' was used in European universities until at least the seventeenth century, when new approaches to anatomy and experimentation gradually replaced it. Today Ibn Sina is honoured across Central Asia, Iran and the wider Islamic world. His life illustrates how centres of learning such as Bukhara once stood at the heart of global science, a reminder that is particularly meaningful for students in the region today."
+  ],
+  "questions": [
+   {
+    "prompt": "For how long was the 'Canon' studied, according to the text?",
+    "options": [
+     "About fifty years",
+     "Two centuries",
+     "Roughly six hundred years",
+     "One thousand years"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "For roughly six hundred years",
+    "explain_kk": "Алты ғасырдай."
+   },
+   {
+    "prompt": "Ibn Sina was born in Baghdad.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұхара маңында.",
+    "evidence": "born around 980 in the village of Afshana, near Bukhara"
+   },
+   {
+    "prompt": "At what age did Ibn Sina begin practising medicine?",
+    "options": [
+     "Ten",
+     "Sixteen",
+     "Twenty-five",
+     "Forty"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "began practising medicine at sixteen",
+    "explain_kk": "16 жаста."
+   },
+   {
+    "prompt": "What reward did he receive for curing the ruler?",
+    "options": [
+     "Access to the royal library",
+     "Gold",
+     "A palace",
+     "A government post"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "he was granted access to the royal library",
+    "explain_kk": "Патша кітапханасы."
+   },
+   {
+    "prompt": "What was the main achievement of the 'Canon'?",
+    "options": [
+     "Entirely new discoveries",
+     "Translation of Galen",
+     "Surgery techniques only",
+     "Synthesis of many traditions into a systematic whole"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Its achievement lay less in original discovery than in synthesis",
+    "explain_kk": "Синтез."
+   },
+   {
+    "prompt": "Ibn Sina recognised that some diseases are contagious.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жұқпалы аурулар.",
+    "evidence": "Ibn Sina recognised that some diseases are contagious"
+   },
+   {
+    "prompt": "Which rule for testing drugs did he propose?",
+    "options": [
+     "Test only on animals",
+     "Use many drugs at once",
+     "Observe effects consistently over repeated trials",
+     "Test on healthy people only"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "its effects should be observed consistently over repeated trials",
+    "explain_kk": "Қайталап тексеру."
+   },
+   {
+    "prompt": "What did the 'floating man' thought experiment aim to show?",
+    "options": [
+     "Humans can fly",
+     "Self-awareness does not depend on the body",
+     "The body is more important than the mind",
+     "Air is necessary for life"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "demonstrating that self-awareness does not depend on the body",
+    "explain_kk": "Өзін-өзі тану денеге тәуелсіз."
+   },
+   {
+    "prompt": "Why is the floating man compared to Descartes?",
+    "options": [
+     "Both argued about awareness of one's own existence",
+     "Both were doctors",
+     "Both lived in Bukhara",
+     "Both wrote in Latin"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Philosophers have compared this argument to Descartes' 'I think, therefore I am'",
+    "explain_kk": "Өз болмысын тану."
+   },
+   {
+    "prompt": "The 'Canon' was translated into Latin in the twelfth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "XII ғасыр.",
+    "evidence": "Translated into Latin in the twelfth century"
+   },
+   {
+    "prompt": "Ibn Sina personally taught at a university in Paris.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ibn Sina combined Greek, Persian, Indian and Arabic medicine with his own ___ observations. (1 word)",
+    "accept": [
+     "clinical"
+    ],
+    "focus": "vocab",
+    "evidence": "his own clinical observations",
+    "explain_kk": "clinical – клиникалық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The 'Canon' was eventually replaced by new approaches to anatomy and ___. (1 word)",
+    "accept": [
+     "experimentation"
+    ],
+    "focus": "vocab",
+    "evidence": "new approaches to anatomy and experimentation",
+    "explain_kk": "experimentation – тәжірибе жүргізу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "encyclopaedia",
+    "ipa": "/ɪnˌsaɪkləˈpiːdiə/",
+    "pos": "noun",
+    "kk": "энциклопедия",
+    "example": "A medical encyclopaedia."
+   },
+   {
+    "word": "autobiography",
+    "ipa": "/ˌɔːtəbaɪˈɒɡrəfi/",
+    "pos": "noun",
+    "kk": "өмірбаян (өзі жазған)",
+    "example": "He wrote an autobiography."
+   },
+   {
+    "word": "granted",
+    "ipa": "/ˈɡrɑːntɪd/",
+    "pos": "verb",
+    "kk": "берілді",
+    "example": "She was granted a visa."
+   },
+   {
+    "word": "remedies",
+    "ipa": "/ˈremədiz/",
+    "pos": "noun",
+    "kk": "дәрілер, ем",
+    "example": "Herbal remedies."
+   },
+   {
+    "word": "synthesis",
+    "ipa": "/ˈsɪnθəsɪs/",
+    "pos": "noun",
+    "kk": "синтез, біріктіру",
+    "example": "A synthesis of ideas."
+   },
+   {
+    "word": "systematic",
+    "ipa": "/ˌsɪstəˈmætɪk/",
+    "pos": "adjective",
+    "kk": "жүйелі",
+    "example": "A systematic approach."
+   },
+   {
+    "word": "contagious",
+    "ipa": "/kənˈteɪdʒəs/",
+    "pos": "adjective",
+    "kk": "жұқпалы",
+    "example": "A contagious disease."
+   },
+   {
+    "word": "sophisticated",
+    "ipa": "/səˈfɪstɪkeɪtɪd/",
+    "pos": "adjective",
+    "kk": "күрделі, жетілген",
+    "example": "A sophisticated theory."
+   },
+   {
+    "word": "theology",
+    "ipa": "/θiˈɒlədʒi/",
+    "pos": "noun",
+    "kk": "теология, дінтану",
+    "example": "Islamic theology."
+   },
+   {
+    "word": "suspended",
+    "ipa": "/səˈspendɪd/",
+    "pos": "adjective",
+    "kk": "ілініп тұрған",
+    "example": "Suspended in the air."
+   },
+   {
+    "word": "anatomy",
+    "ipa": "/əˈnætəmi/",
+    "pos": "noun",
+    "kk": "анатомия",
+    "example": "Human anatomy."
+   },
+   {
+    "word": "experimentation",
+    "ipa": "/ɪkˌsperɪmenˈteɪʃn/",
+    "pos": "noun",
+    "kk": "тәжірибе жүргізу",
+    "example": "Scientific experimentation."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

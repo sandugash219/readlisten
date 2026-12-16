@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "b1-r-196",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Crows: the cleverest birds in the city",
+  "minutes": 8,
+  "text": [
+   "Many people think of crows as noisy, ordinary birds. But scientists who study animal intelligence see them very differently. Crows, together with their relatives such as ravens and magpies, are among the most intelligent animals on Earth. Some researchers even compare their problem-solving skills to those of young children or great apes.",
+   "One famous example comes from the island of New Caledonia in the Pacific. Crows there make tools from sticks and leaves to pull insects out of holes in trees. In 2002, scientists at the University of Oxford noticed something amazing: a crow named Betty took a straight piece of wire and bent it into a hook to lift a small basket of food out of a tube. Nobody had taught her to do this.",
+   "Crows also remember human faces. In a study in the American city of Seattle, researchers wore a particular mask while they caught some crows and then let them go. Years later, when people wore the same mask on the university campus, crows shouted at them and even followed them. Interestingly, many of these crows had never been caught themselves. They had learned from other crows that the face meant danger.",
+   "In another experiment, based on an old story by Aesop, scientists put food floating on water at the bottom of a narrow tube. The water level was too low for the crows to reach it. Many crows solved the problem by dropping stones into the tube until the water and food rose high enough. They even chose heavy stones that sink rather than light objects that float.",
+   "Crows living in cities are especially good at using human habits. In Japan, some crows have been seen dropping hard nuts onto roads at traffic lights. Cars drive over the nuts and break them, and the birds wait for the lights to turn red before they walk out to collect the food.",
+   "So the next time you hear a crow outside your window, remember: it may be watching you more carefully than you think."
+  ],
+  "questions": [
+   {
+    "prompt": "How do scientists see crows?",
+    "options": [
+     "As ordinary birds",
+     "As among the most intelligent animals",
+     "As dangerous animals",
+     "As lazy birds"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "are among the most intelligent animals on Earth",
+    "explain_kk": "Ең ақылды жануарлардың бірі."
+   },
+   {
+    "prompt": "What do New Caledonian crows make tools for?",
+    "options": [
+     "To pull insects out of holes in trees",
+     "To build nests",
+     "To fight",
+     "To open shells"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "to pull insects out of holes in trees",
+    "explain_kk": "Жәндіктерді шығару."
+   },
+   {
+    "prompt": "Someone taught Betty how to bend the wire.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешкім үйретпеген.",
+    "evidence": "Nobody had taught her to do this"
+   },
+   {
+    "prompt": "What did the Seattle study show?",
+    "options": [
+     "Crows forget faces quickly",
+     "Crows like masks",
+     "Crows are afraid of cars",
+     "Crows remember human faces and share information"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Crows also remember human faces",
+    "explain_kk": "Бет-әлпетті есте сақтайды."
+   },
+   {
+    "prompt": "How did crows that were never caught know about the mask?",
+    "options": [
+     "They saw it on TV",
+     "They smelled it",
+     "They learned from other crows",
+     "They guessed"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "They had learned from other crows that the face meant danger",
+    "explain_kk": "Басқа қарғалардан үйренді."
+   },
+   {
+    "prompt": "In the Aesop experiment, how did crows reach the food?",
+    "options": [
+     "By breaking the tube",
+     "By dropping stones to raise the water",
+     "By asking humans",
+     "By flying into the tube"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "dropping stones into the tube until the water and food rose",
+    "explain_kk": "Тас тастап, суды көтерді."
+   },
+   {
+    "prompt": "The crows chose light objects that float.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ауыр тастарды таңдады.",
+    "evidence": "They even chose heavy stones that sink rather than light objects that float"
+   },
+   {
+    "prompt": "How do some Japanese crows break nuts?",
+    "options": [
+     "By dropping them on roads for cars to drive over",
+     "With their beaks",
+     "By using stones",
+     "By soaking them"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Cars drive over the nuts and break them",
+    "explain_kk": "Көліктер арқылы."
+   },
+   {
+    "prompt": "Why do these crows wait for red lights?",
+    "options": [
+     "To rest",
+     "To sleep",
+     "To see colours",
+     "To collect the food safely when cars stop"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "wait for the lights to turn red before they walk out to collect the food",
+    "explain_kk": "Қауіпсіз жинау үшін."
+   },
+   {
+    "prompt": "Crows in Seattle attacked every person on campus.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек маска кигендерге.",
+    "evidence": "when people wore the same mask"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Crows are relatives of ravens and ___. (1 word)",
+    "accept": [
+     "magpies"
+    ],
+    "focus": "vocab",
+    "evidence": "ravens and magpies",
+    "explain_kk": "magpie – сауысқан."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "intelligence",
+    "ipa": "/ɪnˈtelɪdʒəns/",
+    "pos": "noun",
+    "kk": "ақыл-ой",
+    "example": "Animal intelligence."
+   },
+   {
+    "word": "relatives",
+    "ipa": "/ˈrelətɪvz/",
+    "pos": "noun",
+    "kk": "туыстар",
+    "example": "Close relatives."
+   },
+   {
+    "word": "wire",
+    "ipa": "/ˈwaɪə/",
+    "pos": "noun",
+    "kk": "сым",
+    "example": "A piece of wire."
+   },
+   {
+    "word": "hook",
+    "ipa": "/hʊk/",
+    "pos": "noun",
+    "kk": "ілмек",
+    "example": "Bent into a hook."
+   },
+   {
+    "word": "mask",
+    "ipa": "/mɑːsk/",
+    "pos": "noun",
+    "kk": "бетперде",
+    "example": "Wear a mask."
+   },
+   {
+    "word": "floating",
+    "ipa": "/ˈfləʊtɪŋ/",
+    "pos": "adjective",
+    "kk": "қалқыған",
+    "example": "Floating food."
+   },
+   {
+    "word": "narrow",
+    "ipa": "/ˈnærəʊ/",
+    "pos": "adjective",
+    "kk": "тар",
+    "example": "A narrow tube."
+   },
+   {
+    "word": "sink",
+    "ipa": "/sɪŋk/",
+    "pos": "verb",
+    "kk": "бату",
+    "example": "Stones sink."
+   },
+   {
+    "word": "habits",
+    "ipa": "/ˈhæbɪts/",
+    "pos": "noun",
+    "kk": "әдеттер",
+    "example": "Human habits."
+   },
+   {
+    "word": "collect",
+    "ipa": "/kəˈlekt/",
+    "pos": "verb",
+    "kk": "жинау",
+    "example": "Collect the food."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research on corvid intelligence"
+  }
+ },
+ {
+  "id": "b1-r-197",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Velcro: an idea from a dog's fur",
+  "minutes": 8,
+  "text": [
+   "Some of the most useful inventions come from simply paying attention to nature. Velcro, the material that closes many shoes, bags and jackets with a ripping sound, is a perfect example.",
+   "In 1941, a Swiss engineer named George de Mestral went for a walk in the Alps with his dog. When they came home, both his trousers and the dog's fur were covered in burrs, the small seed heads of a plant that stick to anything that passes. Many people would simply have pulled them off and thrown them away. De Mestral, however, was curious. He looked at the burrs under a microscope and saw that they were covered in hundreds of tiny hooks. These hooks caught easily in the small loops of fabric and hair.",
+   "He realised that he could copy this idea to create a new way of fastening things: one side with tiny hooks and the other with soft loops. But turning the idea into a product was not easy. It took him many years of experiments to find the right material. Cotton wore out too quickly. Finally, he discovered that nylon, when sewn under infrared light, formed strong hooks that kept their shape.",
+   "De Mestral patented his invention in 1955. He called it 'Velcro', combining the French words 'velours', meaning velvet, and 'crochet', meaning hook. At first, fashion designers were not very interested, because they thought it looked cheap and ugly. The big change came when NASA used it in the 1960s to help astronauts keep objects from floating away in their spacecraft and to make their suits easier to put on and take off.",
+   "After that, Velcro became popular for sports equipment, children's shoes and medical products. Today it is also used in cars, aeroplanes and even the military.",
+   "Copying solutions from nature is now a whole field of science called biomimicry. Engineers have designed fast trains inspired by the beaks of kingfishers and swimsuits inspired by shark skin. And it all began, in part, with a dog walk in the mountains."
+  ],
+  "questions": [
+   {
+    "prompt": "What inspired the invention of Velcro?",
+    "options": [
+     "A bird's nest",
+     "A piece of cloth",
+     "Burrs stuck to trousers and a dog's fur",
+     "A spider's web"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "covered in burrs",
+    "explain_kk": "Тікенекті тұқымдар."
+   },
+   {
+    "prompt": "De Mestral threw the burrs away without looking at them.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қызығып зерттеді.",
+    "evidence": "De Mestral, however, was curious"
+   },
+   {
+    "prompt": "What did de Mestral see under the microscope?",
+    "options": [
+     "Tiny eyes",
+     "Tiny hooks",
+     "Small holes",
+     "Glue"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they were covered in hundreds of tiny hooks",
+    "explain_kk": "Кішкентай ілмектер."
+   },
+   {
+    "prompt": "Why was cotton not a good material?",
+    "options": [
+     "It wore out too quickly",
+     "It was too expensive",
+     "It was too heavy",
+     "It was not available"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Cotton wore out too quickly",
+    "explain_kk": "Тез тозды."
+   },
+   {
+    "prompt": "Which material finally worked?",
+    "options": [
+     "Wool",
+     "Silk",
+     "Leather",
+     "Nylon sewn under infrared light"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "nylon, when sewn under infrared light, formed strong hooks",
+    "explain_kk": "Нейлон."
+   },
+   {
+    "prompt": "What do 'velours' and 'crochet' mean?",
+    "options": [
+     "Fast and strong",
+     "Dog and walk",
+     "Velvet and hook",
+     "Swiss and French"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "'velours', meaning velvet, and 'crochet', meaning hook",
+    "explain_kk": "Барқыт пен ілмек."
+   },
+   {
+    "prompt": "Fashion designers loved Velcro from the start.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қызықпады.",
+    "evidence": "fashion designers were not very interested"
+   },
+   {
+    "prompt": "How did NASA use Velcro?",
+    "options": [
+     "To build rockets",
+     "To keep objects from floating away and to help with suits",
+     "To make food",
+     "To paint spacecraft"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "to help astronauts keep objects from floating away",
+    "explain_kk": "Заттарды ұстап тұру."
+   },
+   {
+    "prompt": "What is biomimicry?",
+    "options": [
+     "Copying solutions from nature",
+     "Studying dogs",
+     "Making clothes",
+     "A type of medicine"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Copying solutions from nature is now a whole field of science called biomimicry",
+    "explain_kk": "Табиғатқа еліктеу."
+   },
+   {
+    "prompt": "Some fast trains were inspired by kingfishers' beaks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "fast trains inspired by the beaks of kingfishers"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "De Mestral patented his invention in ___. (number)",
+    "accept": [
+     "1955"
+    ],
+    "focus": "vocab",
+    "evidence": "patented his invention in 1955",
+    "explain_kk": "1955."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ripping",
+    "ipa": "/ˈrɪpɪŋ/",
+    "pos": "adjective",
+    "kk": "жыртылған (дыбыс)",
+    "example": "A ripping sound."
+   },
+   {
+    "word": "burrs",
+    "ipa": "/bɜːz/",
+    "pos": "noun",
+    "kk": "тікенек тұқымдар",
+    "example": "Covered in burrs."
+   },
+   {
+    "word": "curious",
+    "ipa": "/ˈkjʊəriəs/",
+    "pos": "adjective",
+    "kk": "қызыққыш",
+    "example": "A curious engineer."
+   },
+   {
+    "word": "microscope",
+    "ipa": "/ˈmaɪkrəskəʊp/",
+    "pos": "noun",
+    "kk": "микроскоп",
+    "example": "Under a microscope."
+   },
+   {
+    "word": "loops",
+    "ipa": "/luːps/",
+    "pos": "noun",
+    "kk": "ілгектер, тұзақтар",
+    "example": "Soft loops."
+   },
+   {
+    "word": "fastening",
+    "ipa": "/ˈfɑːsnɪŋ/",
+    "pos": "noun",
+    "kk": "бекіту",
+    "example": "A new way of fastening."
+   },
+   {
+    "word": "wore out",
+    "ipa": "/wɔːr aʊt/",
+    "pos": "verb",
+    "kk": "тозды",
+    "example": "The shoes wore out."
+   },
+   {
+    "word": "sewn",
+    "ipa": "/səʊn/",
+    "pos": "verb",
+    "kk": "тігілген",
+    "example": "Sewn by hand."
+   },
+   {
+    "word": "velvet",
+    "ipa": "/ˈvelvɪt/",
+    "pos": "noun",
+    "kk": "барқыт",
+    "example": "Soft velvet."
+   },
+   {
+    "word": "equipment",
+    "ipa": "/ɪˈkwɪpmənt/",
+    "pos": "noun",
+    "kk": "жабдық",
+    "example": "Sports equipment."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Velcro"
+  }
+ },
+ {
+  "id": "b1-r-198",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "growth",
+  "title": "The Pomodoro technique: working with a tomato",
+  "minutes": 8,
+  "text": [
+   "Do you find it hard to concentrate on homework or study for a long time? Many people do. One simple method that millions of students and workers use is called the Pomodoro technique. And yes, it is named after a tomato.",
+   "The technique was developed in the late 1980s by an Italian university student named Francesco Cirillo. He was having trouble focusing on his studies, so he made a challenge for himself: could he study with full attention for just a few minutes? He used a kitchen timer shaped like a tomato to measure the time. 'Pomodoro' is the Italian word for tomato.",
+   "The basic method is very simple. First, choose one task. Then set a timer for 25 minutes and work only on that task until the timer rings. During this time, you should not check your phone, answer messages or do anything else. When the timer rings, take a short break of about five minutes: stand up, stretch or drink some water. Each 25-minute work period is called one 'pomodoro'. After four pomodoros, take a longer break of 15 to 30 minutes.",
+   "Why does it work? First, a short period of 25 minutes feels less frightening than a long, open-ended task, so it is easier to start. This helps people who tend to put things off. Second, the regular breaks help prevent tiredness, so you can keep a good level of concentration for longer. Third, counting pomodoros helps you see how much work you have actually done and plan your time better. For example, you might discover that writing an essay takes eight pomodoros, not two.",
+   "The technique is not perfect for everyone. Some people find that 25 minutes is too short when they are deeply involved in a creative or complex task, and the timer interrupts them. Others prefer longer periods, such as 50 minutes of work and 10 minutes of rest. Cirillo himself says the method can be adapted.",
+   "The most important idea is not the tomato, or even the exact number of minutes. It is the habit of giving one task your full attention for a limited time, and then allowing yourself to rest."
+  ],
+  "questions": [
+   {
+    "prompt": "Why is the technique called 'Pomodoro'?",
+    "options": [
+     "It was invented in a restaurant",
+     "Cirillo loved tomatoes",
+     "It is a type of pasta",
+     "It is the Italian word for tomato, the shape of the timer"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "'Pomodoro' is the Italian word for tomato",
+    "explain_kk": "Қызанақ пішінді таймер."
+   },
+   {
+    "prompt": "Why did Cirillo develop the technique?",
+    "options": [
+     "He was a teacher",
+     "His company asked him",
+     "He had trouble focusing on his studies",
+     "He wanted to sell timers"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "He was having trouble focusing on his studies",
+    "explain_kk": "Зейін қою қиын болды."
+   },
+   {
+    "prompt": "How long is one pomodoro?",
+    "options": [
+     "10 minutes",
+     "25 minutes",
+     "50 minutes",
+     "One hour"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "set a timer for 25 minutes",
+    "explain_kk": "25 минут."
+   },
+   {
+    "prompt": "You may check messages during a pomodoro.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Болмайды.",
+    "evidence": "you should not check your phone, answer messages"
+   },
+   {
+    "prompt": "What should you do after four pomodoros?",
+    "options": [
+     "Take a longer break of 15 to 30 minutes",
+     "Stop working for the day",
+     "Start a new task immediately",
+     "Reset the timer to 50 minutes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "After four pomodoros, take a longer break",
+    "explain_kk": "Ұзағырақ үзіліс."
+   },
+   {
+    "prompt": "Why is it easier to start a 25-minute task?",
+    "options": [
+     "It is more interesting",
+     "Teachers require it",
+     "It is shorter than a break",
+     "It is less frightening than an open-ended task"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "feels less frightening than a long, open-ended task",
+    "explain_kk": "Қорқынышы азырақ."
+   },
+   {
+    "prompt": "How do regular breaks help?",
+    "options": [
+     "They save money",
+     "They make tasks shorter",
+     "They prevent tiredness",
+     "They replace sleep"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the regular breaks help prevent tiredness",
+    "explain_kk": "Шаршауды азайтады."
+   },
+   {
+    "prompt": "What does the essay example show?",
+    "options": [
+     "Essays are easy",
+     "Counting pomodoros helps you plan your time realistically",
+     "Eight is a lucky number",
+     "Writing is boring"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "you might discover that writing an essay takes eight pomodoros, not two",
+    "explain_kk": "Уақытты нақты жоспарлау."
+   },
+   {
+    "prompt": "Cirillo says the method must never be changed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бейімдеуге болады.",
+    "evidence": "Cirillo himself says the method can be adapted"
+   },
+   {
+    "prompt": "According to the writer, what is the most important idea?",
+    "options": [
+     "Full attention on one task for a limited time, then rest",
+     "The exact number of minutes",
+     "Using a tomato timer",
+     "Working without breaks"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "giving one task your full attention for a limited time",
+    "explain_kk": "Бір іске толық зейін."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Cirillo used a kitchen ___ shaped like a tomato. (1 word)",
+    "accept": [
+     "timer"
+    ],
+    "focus": "vocab",
+    "evidence": "a kitchen timer shaped like a tomato",
+    "explain_kk": "timer – таймер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "concentrate",
+    "ipa": "/ˈkɒnsntreɪt/",
+    "pos": "verb",
+    "kk": "зейін қою",
+    "example": "Concentrate on work."
+   },
+   {
+    "word": "technique",
+    "ipa": "/tekˈniːk/",
+    "pos": "noun",
+    "kk": "әдіс",
+    "example": "A simple technique."
+   },
+   {
+    "word": "focusing",
+    "ipa": "/ˈfəʊkəsɪŋ/",
+    "pos": "verb",
+    "kk": "назар аудару",
+    "example": "Focusing on studies."
+   },
+   {
+    "word": "challenge",
+    "ipa": "/ˈtʃælɪndʒ/",
+    "pos": "noun",
+    "kk": "сынақ",
+    "example": "A personal challenge."
+   },
+   {
+    "word": "stretch",
+    "ipa": "/stretʃ/",
+    "pos": "verb",
+    "kk": "керілу",
+    "example": "Stand up and stretch."
+   },
+   {
+    "word": "frightening",
+    "ipa": "/ˈfraɪtnɪŋ/",
+    "pos": "adjective",
+    "kk": "қорқынышты",
+    "example": "A frightening task."
+   },
+   {
+    "word": "open-ended",
+    "ipa": "/ˌəʊpən ˈendɪd/",
+    "pos": "adjective",
+    "kk": "шексіз, шекарасыз",
+    "example": "An open-ended task."
+   },
+   {
+    "word": "tiredness",
+    "ipa": "/ˈtaɪədnəs/",
+    "pos": "noun",
+    "kk": "шаршау",
+    "example": "Prevent tiredness."
+   },
+   {
+    "word": "interrupts",
+    "ipa": "/ˌɪntəˈrʌpts/",
+    "pos": "verb",
+    "kk": "бөледі",
+    "example": "The timer interrupts."
+   },
+   {
+    "word": "adapted",
+    "ipa": "/əˈdæptɪd/",
+    "pos": "verb",
+    "kk": "бейімделді",
+    "example": "It can be adapted."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Francesco Cirillo's Pomodoro Technique"
+  }
+ },
+ {
+  "id": "b1-r-199",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Penny Black: the world's first stamp",
+  "minutes": 8,
+  "text": [
+   "Before 1840, sending a letter in Britain was complicated and expensive. There were no stamps. Instead, the person who received the letter usually had to pay, and the price depended on the distance and on the number of sheets of paper. A letter from London to Edinburgh could cost more than a worker earned in a day. Many people simply refused to accept letters, and others found clever tricks to avoid paying. Some, for example, put secret marks on the outside of the letter so that the receiver could read a short message, refuse the letter and pay nothing.",
+   "A teacher and reformer named Rowland Hill believed there was a better way. In 1837 he published a pamphlet arguing that the cost of carrying a letter was actually very small compared to the cost of the complicated system of collecting money. He proposed a single low price for any letter within the country, paid in advance by the sender. To show that a letter had been paid for, the sender would attach a small printed label with glue on the back.",
+   "Many officials thought the idea was crazy and would lose money. But the public liked it, and Parliament agreed. On 6 May 1840, the first adhesive postage stamp in the world became valid. It cost one penny and showed the profile of the young Queen Victoria on a black background. It became known as the Penny Black.",
+   "The new system was an enormous success. The number of letters sent in Britain more than doubled in the first year. Soon, other countries copied the idea: Switzerland and Brazil introduced stamps in 1843, and the United States in 1847.",
+   "The Penny Black itself was used for less than a year. The problem was that it was cancelled with red ink, which was hard to see on the black stamp and could be removed, so people could use the same stamp again. In 1841 it was replaced by the Penny Red, and black ink was used for cancelling instead.",
+   "Around 68 million Penny Blacks were printed, so they are not extremely rare today. However, they remain a symbol of a simple idea that changed the way people communicated around the world."
+  ],
+  "questions": [
+   {
+    "prompt": "Before 1840, who usually paid for a letter in Britain?",
+    "options": [
+     "The sender",
+     "The government",
+     "Nobody",
+     "The person who received it"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the person who received the letter usually had to pay",
+    "explain_kk": "Алушы."
+   },
+   {
+    "prompt": "What did the price of a letter depend on?",
+    "options": [
+     "The colour of the envelope",
+     "The weather",
+     "Distance and the number of sheets",
+     "The day of the week"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the price depended on the distance and on the number of sheets of paper",
+    "explain_kk": "Қашықтық пен парақ саны."
+   },
+   {
+    "prompt": "How did some people avoid paying?",
+    "options": [
+     "They used fake money",
+     "They put secret marks on the outside of the letter",
+     "They sent letters by bird",
+     "They wrote very small"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "put secret marks on the outside of the letter",
+    "explain_kk": "Құпия белгілер."
+   },
+   {
+    "prompt": "Rowland Hill was a teacher and reformer.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "A teacher and reformer named Rowland Hill"
+   },
+   {
+    "prompt": "What did Hill propose?",
+    "options": [
+     "A single low price paid in advance by the sender",
+     "Higher prices",
+     "Free letters",
+     "Letters only for businesses"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a single low price for any letter within the country, paid in advance by the sender",
+    "explain_kk": "Бір төмен баға, алдын ала төлеу."
+   },
+   {
+    "prompt": "Officials immediately supported Hill's idea.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ақылсыздық деп ойлады.",
+    "evidence": "Many officials thought the idea was crazy"
+   },
+   {
+    "prompt": "What did the Penny Black show?",
+    "options": [
+     "A map of Britain",
+     "A ship",
+     "A penny coin",
+     "The young Queen Victoria"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "showed the profile of the young Queen Victoria",
+    "explain_kk": "Королева Виктория."
+   },
+   {
+    "prompt": "The number of letters more than doubled in the first year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "more than doubled in the first year"
+   },
+   {
+    "prompt": "Why was the Penny Black replaced?",
+    "options": [
+     "It was too expensive",
+     "Queen Victoria disliked it",
+     "Red cancellation ink was hard to see and could be removed",
+     "It was too large"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "it was cancelled with red ink, which was hard to see on the black stamp and could be removed",
+    "explain_kk": "Қызыл сия көрінбеді, өшірілетін."
+   },
+   {
+    "prompt": "Penny Blacks are extremely rare today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Онша сирек емес.",
+    "evidence": "they are not extremely rare today"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 1837 Hill published a ___ explaining his idea. (1 word)",
+    "accept": [
+     "pamphlet"
+    ],
+    "focus": "vocab",
+    "evidence": "he published a pamphlet",
+    "explain_kk": "pamphlet – кітапша."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "complicated",
+    "ipa": "/ˈkɒmplɪkeɪtɪd/",
+    "pos": "adjective",
+    "kk": "күрделі",
+    "example": "A complicated system."
+   },
+   {
+    "word": "sheets",
+    "ipa": "/ʃiːts/",
+    "pos": "noun",
+    "kk": "парақтар",
+    "example": "Sheets of paper."
+   },
+   {
+    "word": "refused",
+    "ipa": "/rɪˈfjuːzd/",
+    "pos": "verb",
+    "kk": "бас тартты",
+    "example": "They refused to pay."
+   },
+   {
+    "word": "reformer",
+    "ipa": "/rɪˈfɔːmə/",
+    "pos": "noun",
+    "kk": "реформатор",
+    "example": "A social reformer."
+   },
+   {
+    "word": "pamphlet",
+    "ipa": "/ˈpæmflət/",
+    "pos": "noun",
+    "kk": "кітапша",
+    "example": "He wrote a pamphlet."
+   },
+   {
+    "word": "advance",
+    "ipa": "/ədˈvɑːns/",
+    "pos": "noun",
+    "kk": "алдын ала",
+    "example": "Paid in advance."
+   },
+   {
+    "word": "label",
+    "ipa": "/ˈleɪbl/",
+    "pos": "noun",
+    "kk": "жапсырма",
+    "example": "A printed label."
+   },
+   {
+    "word": "adhesive",
+    "ipa": "/ədˈhiːsɪv/",
+    "pos": "adjective",
+    "kk": "желімді",
+    "example": "An adhesive stamp."
+   },
+   {
+    "word": "profile",
+    "ipa": "/ˈprəʊfaɪl/",
+    "pos": "noun",
+    "kk": "бүйірінен көрінісі",
+    "example": "The queen's profile."
+   },
+   {
+    "word": "cancelled",
+    "ipa": "/ˈkænsld/",
+    "pos": "verb",
+    "kk": "жарамсыз етілді (мөр басылды)",
+    "example": "The stamp was cancelled."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the British postal reform"
+  }
+ },
+ {
+  "id": "b1-r-200",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Kumis: the white drink of the steppe",
+  "minutes": 8,
+  "text": [
+   "For centuries, the nomads of the Eurasian steppe have drunk a slightly sour, fizzy white drink made from mare's milk. Kazakhs call it qymyz, and in English it is usually written 'kumis'. For many families in Kazakhstan, the first kumis of the summer is still a special occasion.",
+   "Kumis has a very long history. The ancient Greek historian Herodotus described the Scythians, nomads of the steppe, preparing a drink from mare's milk. In the thirteenth century, the Flemish monk William of Rubruck travelled to the court of the Mongol khan and wrote a detailed description of how kumis was made and how much people enjoyed it.",
+   "Making kumis takes skill and patience. Mares give only a small amount of milk at a time, so they are milked many times a day, often every two hours. The fresh milk is poured into a container that already contains some kumis from the day before. Traditionally, this container was a large leather bag called a saba. The milk is then stirred and beaten many times with a wooden tool. This mixing helps natural bacteria and yeast to ferment the milk, turning some of its sugar into acid, gas and a small amount of alcohol, usually around one or two per cent.",
+   "Kumis is more than a drink. It is part of hospitality and celebrations. Guests are offered kumis in special bowls, and in spring and summer families organise gatherings when the mares begin to give milk.",
+   "In the nineteenth century, kumis also became popular in medicine. Special health resorts opened in the Russian Empire where patients, especially people with tuberculosis, drank large amounts of kumis. The writer Leo Tolstoy travelled to the steppes several times to drink kumis for his health. Modern doctors are more careful about its effects, but kumis is still valued for its vitamins and its probiotic bacteria, which may support digestion.",
+   "Today you can buy kumis in bottles in supermarkets, but many people say it is not the same as fresh kumis from the countryside. As with many traditional foods, the taste is connected with memories of family, summer and the open steppe."
+  ],
+  "questions": [
+   {
+    "prompt": "What is kumis made from?",
+    "options": [
+     "Cow's milk",
+     "Mare's milk",
+     "Camel's milk",
+     "Goat's milk"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "made from mare's milk",
+    "explain_kk": "Бие сүті."
+   },
+   {
+    "prompt": "Herodotus described a mare's milk drink of the Scythians.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "preparing a drink from mare's milk"
+   },
+   {
+    "prompt": "Who was William of Rubruck?",
+    "options": [
+     "A Flemish monk who travelled to the Mongol court",
+     "A Mongol khan",
+     "A Greek historian",
+     "A Kazakh poet"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the Flemish monk William of Rubruck",
+    "explain_kk": "Фламандық монах."
+   },
+   {
+    "prompt": "Why are mares milked many times a day?",
+    "options": [
+     "The milk spoils quickly",
+     "It is a tradition only",
+     "They are very big",
+     "They give only a small amount of milk at a time"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Mares give only a small amount of milk at a time",
+    "explain_kk": "Аз-аздан береді."
+   },
+   {
+    "prompt": "What is a saba?",
+    "options": [
+     "A wooden spoon",
+     "A type of horse",
+     "A large leather bag for kumis",
+     "A bowl for guests"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "a large leather bag called a saba",
+    "explain_kk": "Саба – былғары ыдыс."
+   },
+   {
+    "prompt": "What does the stirring and beating help?",
+    "options": [
+     "Cool the milk",
+     "Natural bacteria and yeast to ferment the milk",
+     "Remove fat",
+     "Make it sweeter"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "helps natural bacteria and yeast to ferment the milk",
+    "explain_kk": "Ашытуға көмектеседі."
+   },
+   {
+    "prompt": "Kumis usually contains a lot of alcohol.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аз ғана.",
+    "evidence": "a small amount of alcohol, usually around one or two per cent"
+   },
+   {
+    "prompt": "Why did health resorts offer kumis in the nineteenth century?",
+    "options": [
+     "To treat patients, especially with tuberculosis",
+     "To entertain tourists",
+     "To sell milk",
+     "To train horses"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "patients, especially people with tuberculosis, drank large amounts of kumis",
+    "explain_kk": "Туберкулезді емдеу."
+   },
+   {
+    "prompt": "Leo Tolstoy drank kumis for his health.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "travelled to the steppes several times to drink kumis for his health"
+   },
+   {
+    "prompt": "How do modern doctors view kumis?",
+    "options": [
+     "As a cure for all diseases",
+     "As dangerous",
+     "They have never studied it",
+     "More carefully, though it is valued for vitamins and probiotics"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Modern doctors are more careful about its effects",
+    "explain_kk": "Сақтықпен қарайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Fermentation produces a fizzy drink because it creates acid, alcohol and ___. (1 word)",
+    "accept": [
+     "gas"
+    ],
+    "focus": "vocab",
+    "evidence": "into acid, gas and a small amount of alcohol",
+    "explain_kk": "gas – газ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sour",
+    "ipa": "/ˈsaʊə/",
+    "pos": "adjective",
+    "kk": "қышқыл",
+    "example": "A sour taste."
+   },
+   {
+    "word": "fizzy",
+    "ipa": "/ˈfɪzi/",
+    "pos": "adjective",
+    "kk": "көпіршікті",
+    "example": "A fizzy drink."
+   },
+   {
+    "word": "mare",
+    "ipa": "/meə/",
+    "pos": "noun",
+    "kk": "бие",
+    "example": "Mare's milk."
+   },
+   {
+    "word": "occasion",
+    "ipa": "/əˈkeɪʒn/",
+    "pos": "noun",
+    "kk": "жағдай, мереке",
+    "example": "A special occasion."
+   },
+   {
+    "word": "patience",
+    "ipa": "/ˈpeɪʃns/",
+    "pos": "noun",
+    "kk": "шыдамдылық",
+    "example": "Skill and patience."
+   },
+   {
+    "word": "stirred",
+    "ipa": "/stɜːd/",
+    "pos": "verb",
+    "kk": "араластырылды",
+    "example": "Stirred well."
+   },
+   {
+    "word": "ferment",
+    "ipa": "/fəˈment/",
+    "pos": "verb",
+    "kk": "ашыту",
+    "example": "Ferment the milk."
+   },
+   {
+    "word": "hospitality",
+    "ipa": "/ˌhɒspɪˈtæləti/",
+    "pos": "noun",
+    "kk": "қонақжайлық",
+    "example": "Kazakh hospitality."
+   },
+   {
+    "word": "resorts",
+    "ipa": "/rɪˈzɔːts/",
+    "pos": "noun",
+    "kk": "курорттар",
+    "example": "Health resorts."
+   },
+   {
+    "word": "digestion",
+    "ipa": "/daɪˈdʒestʃən/",
+    "pos": "noun",
+    "kk": "ас қорыту",
+    "example": "Good digestion."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical sources on kumis"
+  }
+ }
+]

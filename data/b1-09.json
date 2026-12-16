@@ -1,0 +1,1069 @@
+[
+ {
+  "id": "b1-r-146",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Why do we blush?",
+  "minutes": 8,
+  "text": [
+   "You give a wrong answer in class, everyone turns to look at you, and suddenly your face feels hot. Your cheeks go pink, then red, and the more you try to stop it, the worse it gets. Blushing is one of the few reactions that we cannot hide or control, and it has puzzled scientists for a long time.",
+   "The physical process is fairly simple. When we feel embarrassed, the body releases adrenaline, the same hormone that prepares us for danger. Adrenaline makes the small blood vessels in the face widen, so more blood flows into them. The skin on the cheeks contains many of these tiny vessels, and they lie close to the surface, so the change is easy to see. Blushing can also spread to the ears, the neck and the upper chest.",
+   "The harder question is why humans blush at all. Charles Darwin called blushing 'the most peculiar and the most human of all expressions'. As far as we know, no other animal does it. Darwin also noticed that we blush because of what other people think of us, not because of what we feel alone. Nobody blushes when they make a mistake in an empty room.",
+   "Modern psychologists think blushing may work as a kind of social apology. In experiments in the Netherlands, people watched videos of someone who made a mistake, such as knocking over a table of things in a shop. When the person blushed, viewers judged them more kindly and trusted them more than when they did not. A blush seems to say: 'I know I broke a rule, and I care about it.'",
+   "For some people, however, blushing becomes a serious worry. They avoid speaking in public because they are afraid of turning red. Psychologists say that the fear often makes the blushing stronger, and that accepting it usually helps more than fighting it."
+  ],
+  "questions": [
+   {
+    "prompt": "Most people can stop themselves from blushing if they try.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бақылай алмаймыз.",
+    "evidence": "Blushing is one of the few reactions that we cannot hide or control"
+   },
+   {
+    "prompt": "What causes the face to turn red?",
+    "options": [
+     "The skin becomes thinner",
+     "Blood vessels widen and more blood flows into them",
+     "The heart stops for a moment",
+     "The face loses water"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Adrenaline makes the small blood vessels in the face widen, so more blood flows into them",
+    "explain_kk": "Тамырлар кеңейеді."
+   },
+   {
+    "prompt": "Why is blushing easy to see on the cheeks?",
+    "options": [
+     "The vessels there are many and close to the surface",
+     "The cheeks are always cold",
+     "The cheeks have no skin",
+     "People touch their cheeks"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they lie close to the surface, so the change is easy to see",
+    "explain_kk": "Тамырлар бетке жақын."
+   },
+   {
+    "prompt": "Blushing can appear on parts of the body other than the face.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Құлақ, мойын, кеуде.",
+    "evidence": "Blushing can also spread to the ears, the neck and the upper chest"
+   },
+   {
+    "prompt": "What did Darwin notice about blushing?",
+    "options": [
+     "It happens mostly when we are alone",
+     "It is common in animals",
+     "It is caused by hot weather",
+     "It depends on what others think of us"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "we blush because of what other people think of us",
+    "explain_kk": "Басқалардың пікіріне байланысты."
+   },
+   {
+    "prompt": "Darwin carried out experiments on blushing in the Netherlands.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған: Нидерланд тәжірибелерін кім жасағаны көрсетілмеген."
+   },
+   {
+    "prompt": "What did the Dutch experiments show?",
+    "options": [
+     "Blushing makes people look guilty",
+     "Blushing is dangerous",
+     "People who blush are judged more kindly",
+     "People blush more in shops"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "viewers judged them more kindly and trusted them more",
+    "explain_kk": "Жұмсақ бағалайды."
+   },
+   {
+    "prompt": "According to psychologists, fighting a blush usually works better than accepting it.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қабылдау тиімдірек.",
+    "evidence": "accepting it usually helps more than fighting it"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When we are embarrassed, the body releases a hormone called ___. (1 word)",
+    "accept": [
+     "adrenaline"
+    ],
+    "focus": "vocab",
+    "evidence": "the body releases adrenaline",
+    "explain_kk": "adrenaline – адреналин гормоны."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Blushing may work as a kind of social ___. (1 word)",
+    "accept": [
+     "apology"
+    ],
+    "focus": "vocab",
+    "evidence": "a kind of social apology",
+    "explain_kk": "apology – кешірім сұрау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "embarrassed",
+    "ipa": "/ɪmˈbærəst/",
+    "pos": "adjective",
+    "kk": "ыңғайсызданған",
+    "example": "I felt embarrassed by my mistake."
+   },
+   {
+    "word": "cheeks",
+    "ipa": "/tʃiːks/",
+    "pos": "noun",
+    "kk": "ұрт, бет",
+    "example": "Her cheeks were red from the cold."
+   },
+   {
+    "word": "puzzled",
+    "ipa": "/ˈpʌzld/",
+    "pos": "verb",
+    "kk": "таңғалдырды",
+    "example": "The question puzzled the teacher."
+   },
+   {
+    "word": "hormone",
+    "ipa": "/ˈhɔːməʊn/",
+    "pos": "noun",
+    "kk": "гормон",
+    "example": "Insulin is a hormone."
+   },
+   {
+    "word": "vessels",
+    "ipa": "/ˈveslz/",
+    "pos": "noun",
+    "kk": "тамырлар",
+    "example": "Blood vessels carry blood."
+   },
+   {
+    "word": "widen",
+    "ipa": "/ˈwaɪdn/",
+    "pos": "verb",
+    "kk": "кеңею",
+    "example": "The road will widen next year."
+   },
+   {
+    "word": "peculiar",
+    "ipa": "/pɪˈkjuːliə/",
+    "pos": "adjective",
+    "kk": "ерекше, оғаш",
+    "example": "There was a peculiar smell."
+   },
+   {
+    "word": "apology",
+    "ipa": "/əˈpɒlədʒi/",
+    "pos": "noun",
+    "kk": "кешірім сұрау",
+    "example": "He made an apology to his friend."
+   },
+   {
+    "word": "judged",
+    "ipa": "/dʒʌdʒd/",
+    "pos": "verb",
+    "kk": "бағалады",
+    "example": "Don't judge people by their clothes."
+   },
+   {
+    "word": "avoid",
+    "ipa": "/əˈvɔɪd/",
+    "pos": "verb",
+    "kk": "аулақ болу",
+    "example": "Try to avoid sugar."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-147",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Mukhtar Auezov and 'The Path of Abai'",
+  "minutes": 8,
+  "text": [
+   "If you ask Kazakh readers to name the most important novel in their language, many will give the same answer: 'The Path of Abai' by Mukhtar Auezov. This long epic tells the story of the poet Abai Kunanbayev, and through his life it shows the whole world of the Kazakh steppe in the nineteenth century.",
+   "Auezov was born in 1897 in the Semey region, in the same area where Abai had lived. His family had known Abai's family, and as a child he heard many stories and songs about the great poet. He learned Abai's poems by heart long before he became a writer himself. Later he studied in Semey and Tashkent and graduated from Leningrad University in 1928.",
+   "Auezov started writing early. His first play, 'Enlik-Kebek', based on an old tragic love story, was performed in a yurt in 1917, when he was only twenty. He went on to write dozens of plays, short stories and academic works, and he became one of the founders of Kazakh literary studies.",
+   "His greatest project, however, took him more than fifteen years. He worked on the novel through the 1940s and 1950s, and it finally appeared in four volumes, the last in 1956. The book follows Abai from a boy returning home from school to a mature poet who criticises injustice and dreams of education for his people. Readers also meet Abai's strict father Kunanbai, his wise grandmother and many ordinary people of the auyl.",
+   "The novel received the Lenin Prize in 1959 and was translated into dozens of languages. Some critics say Auezov had to soften parts of the story because of Soviet censorship. Even so, for many readers abroad it is still the first window into Kazakh history and culture."
+  ],
+  "questions": [
+   {
+    "prompt": "'The Path of Abai' is about the life of a Kazakh poet.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Абай өмірі туралы.",
+    "evidence": "This long epic tells the story of the poet Abai Kunanbayev"
+   },
+   {
+    "prompt": "Why did Auezov know so much about Abai as a child?",
+    "options": [
+     "He met Abai in person",
+     "His family had known Abai's family",
+     "He read about him at university",
+     "His teacher was Abai's son"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "His family had known Abai's family",
+    "explain_kk": "Отбасылары таныс болған."
+   },
+   {
+    "prompt": "Auezov memorised Abai's poems before he started writing.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жатқа білген.",
+    "evidence": "He learned Abai's poems by heart long before he became a writer himself"
+   },
+   {
+    "prompt": "Where was 'Enlik-Kebek' first performed?",
+    "options": [
+     "In a yurt",
+     "In a theatre in Leningrad",
+     "At a school in Tashkent",
+     "On the radio"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "was performed in a yurt in 1917",
+    "explain_kk": "Киіз үйде қойылған."
+   },
+   {
+    "prompt": "'Enlik-Kebek' was a great success in Moscow.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде Мәскеу туралы айтылмаған."
+   },
+   {
+    "prompt": "How long did Auezov work on the novel?",
+    "options": [
+     "About five years",
+     "Only one year",
+     "Thirty years",
+     "More than fifteen years"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "took him more than fifteen years",
+    "explain_kk": "15 жылдан астам."
+   },
+   {
+    "prompt": "How does the novel show Abai's development?",
+    "options": [
+     "From a soldier to a ruler",
+     "From a poor man to a rich merchant",
+     "From a schoolboy to a mature poet",
+     "From a teacher to a scientist"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "from a boy returning home from school to a mature poet",
+    "explain_kk": "Баладан ақынға дейін."
+   },
+   {
+    "prompt": "All critics agree that the novel shows history exactly as it was.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Цензураға байланысты жұмсартқан.",
+    "evidence": "Some critics say Auezov had to soften parts of the story because of Soviet censorship"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The novel was published in four ___. (1 word)",
+    "accept": [
+     "volumes"
+    ],
+    "focus": "vocab",
+    "evidence": "it finally appeared in four volumes",
+    "explain_kk": "volume – том."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "For readers abroad, the book is the first ___ into Kazakh culture. (1 word)",
+    "accept": [
+     "window"
+    ],
+    "focus": "vocab",
+    "evidence": "the first window into Kazakh history and culture",
+    "explain_kk": "window – терезе (бейнелі мағынада)."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "epic",
+    "ipa": "/ˈepɪk/",
+    "pos": "noun",
+    "kk": "эпопея",
+    "example": "The novel is a family epic."
+   },
+   {
+    "word": "by heart",
+    "ipa": "/baɪ hɑːt/",
+    "pos": "phrase",
+    "kk": "жатқа",
+    "example": "She knows the poem by heart."
+   },
+   {
+    "word": "graduated",
+    "ipa": "/ˈɡrædʒueɪtɪd/",
+    "pos": "verb",
+    "kk": "бітірді",
+    "example": "He graduated from university."
+   },
+   {
+    "word": "tragic",
+    "ipa": "/ˈtrædʒɪk/",
+    "pos": "adjective",
+    "kk": "қайғылы",
+    "example": "It was a tragic story."
+   },
+   {
+    "word": "performed",
+    "ipa": "/pəˈfɔːmd/",
+    "pos": "verb",
+    "kk": "қойылды, орындалды",
+    "example": "The play was performed in May."
+   },
+   {
+    "word": "founders",
+    "ipa": "/ˈfaʊndəz/",
+    "pos": "noun",
+    "kk": "негізін салушылар",
+    "example": "The founders opened the school in 1990."
+   },
+   {
+    "word": "volumes",
+    "ipa": "/ˈvɒljuːmz/",
+    "pos": "noun",
+    "kk": "томдар",
+    "example": "The dictionary has two volumes."
+   },
+   {
+    "word": "mature",
+    "ipa": "/məˈtʃʊə/",
+    "pos": "adjective",
+    "kk": "кемелденген",
+    "example": "She is very mature for her age."
+   },
+   {
+    "word": "injustice",
+    "ipa": "/ɪnˈdʒʌstɪs/",
+    "pos": "noun",
+    "kk": "әділетсіздік",
+    "example": "They fought against injustice."
+   },
+   {
+    "word": "censorship",
+    "ipa": "/ˈsensəʃɪp/",
+    "pos": "noun",
+    "kk": "цензура",
+    "example": "Censorship stopped the film."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on biographical facts about M. Auezov"
+  }
+ },
+ {
+  "id": "b1-r-148",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "How does a submarine dive and come back up?",
+  "minutes": 8,
+  "text": [
+   "A submarine is a huge metal ship that weighs thousands of tonnes, yet it can float on the surface like a boat, sink deep into the ocean and then rise again. It does all this without wings or balloons. The secret is a simple law of physics that was first described more than two thousand years ago.",
+   "The Greek scientist Archimedes discovered that an object in water is pushed upwards by a force. This force is equal to the weight of the water the object pushes aside. If the object is lighter than that water, it floats. If it is heavier, it sinks. So a submarine does not need to change its size to dive. It only needs to change its weight.",
+   "To do this, submarines have special spaces called ballast tanks between the inner and outer hulls. When the crew wants to dive, they open valves and let seawater flood into the tanks. The submarine becomes heavier and slowly goes down. To come back up, they use compressed air, stored in strong bottles, to blow the water out of the tanks. The submarine becomes lighter and rises.",
+   "Of course, the crew does not want to rise or sink all the time. By carefully controlling the amount of water in smaller tanks, they can make the submarine 'neutrally buoyant', so it neither rises nor sinks. Small wing-like fins called hydroplanes then help to steer it up or down as it moves forward.",
+   "The deeper a submarine goes, the greater the pressure of the water around it. Every ten metres of depth adds roughly the same pressure as the whole atmosphere above us. That is why the hull must be extremely strong, and why most military submarines rarely go deeper than a few hundred metres."
+  ],
+  "questions": [
+   {
+    "prompt": "The law that explains how submarines work is a recent discovery.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "2000 жылдан астам бұрын.",
+    "evidence": "first described more than two thousand years ago"
+   },
+   {
+    "prompt": "According to Archimedes, when does an object float?",
+    "options": [
+     "When it is made of metal",
+     "When it is lighter than the water it pushes aside",
+     "When it moves fast",
+     "When the water is warm"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "If the object is lighter than that water, it floats",
+    "explain_kk": "Ығыстырған судан жеңіл болса."
+   },
+   {
+    "prompt": "How does a submarine dive?",
+    "options": [
+     "It lets seawater into its ballast tanks",
+     "It makes itself smaller",
+     "It turns off its engine",
+     "It releases air bubbles into the sea"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "let seawater flood into the tanks. The submarine becomes heavier",
+    "explain_kk": "Цистерналарға су толтырады."
+   },
+   {
+    "prompt": "Compressed air is used to push water out of the tanks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сығылған ауа суды шығарады.",
+    "evidence": "use compressed air, stored in strong bottles, to blow the water out of the tanks"
+   },
+   {
+    "prompt": "Ballast tanks are located between two hulls.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ішкі және сыртқы корпус арасында.",
+    "evidence": "between the inner and outer hulls"
+   },
+   {
+    "prompt": "What does 'neutrally buoyant' mean in the text?",
+    "options": [
+     "It moves very fast",
+     "It is on the surface",
+     "It is out of control",
+     "It neither rises nor sinks"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "so it neither rises nor sinks",
+    "explain_kk": "Не көтерілмейді, не батпайды."
+   },
+   {
+    "prompt": "Hydroplanes are used to fill the tanks with water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Олар бағыт береді.",
+    "evidence": "help to steer it up or down"
+   },
+   {
+    "prompt": "Why do military submarines rarely go very deep?",
+    "options": [
+     "The water is too dark",
+     "Fish attack them",
+     "Water pressure grows with depth",
+     "They cannot use radio"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "The deeper a submarine goes, the greater the pressure",
+    "explain_kk": "Қысым тереңдікпен артады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "To steer up or down, submarines use small fins called ___. (1 word)",
+    "accept": [
+     "hydroplanes"
+    ],
+    "focus": "vocab",
+    "evidence": "Small wing-like fins called hydroplanes",
+    "explain_kk": "hydroplanes – горизонталь рульдер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Every ten metres of ___ adds about one atmosphere of pressure. (1 word)",
+    "accept": [
+     "depth"
+    ],
+    "focus": "vocab",
+    "evidence": "Every ten metres of depth",
+    "explain_kk": "depth – тереңдік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tonnes",
+    "ipa": "/tʌnz/",
+    "pos": "noun",
+    "kk": "тонна",
+    "example": "The truck weighs ten tonnes."
+   },
+   {
+    "word": "surface",
+    "ipa": "/ˈsɜːfɪs/",
+    "pos": "noun",
+    "kk": "бет, үсті",
+    "example": "Leaves float on the surface."
+   },
+   {
+    "word": "force",
+    "ipa": "/fɔːs/",
+    "pos": "noun",
+    "kk": "күш",
+    "example": "Gravity is a force."
+   },
+   {
+    "word": "ballast",
+    "ipa": "/ˈbæləst/",
+    "pos": "noun",
+    "kk": "балласт",
+    "example": "Ships carry ballast for balance."
+   },
+   {
+    "word": "hulls",
+    "ipa": "/hʌlz/",
+    "pos": "noun",
+    "kk": "корпустар",
+    "example": "The ship has two hulls."
+   },
+   {
+    "word": "valves",
+    "ipa": "/vælvz/",
+    "pos": "noun",
+    "kk": "клапандар",
+    "example": "Open the valves slowly."
+   },
+   {
+    "word": "compressed",
+    "ipa": "/kəmˈprest/",
+    "pos": "adjective",
+    "kk": "сығылған",
+    "example": "Divers use compressed air."
+   },
+   {
+    "word": "steer",
+    "ipa": "/stɪə/",
+    "pos": "verb",
+    "kk": "басқару",
+    "example": "He can steer the boat."
+   },
+   {
+    "word": "pressure",
+    "ipa": "/ˈpreʃə/",
+    "pos": "noun",
+    "kk": "қысым",
+    "example": "Air pressure falls in the mountains."
+   },
+   {
+    "word": "depth",
+    "ipa": "/depθ/",
+    "pos": "noun",
+    "kk": "тереңдік",
+    "example": "The depth of the lake is 50 m."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-149",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "The first Olympic Games",
+  "minutes": 8,
+  "text": [
+   "Every four years, athletes from more than two hundred countries meet at the Olympic Games. The modern Games, however, are a copy of a much older festival, held in ancient Greece for more than a thousand years.",
+   "According to tradition, the first Olympic Games took place in 776 BC at Olympia, a holy place in the south of Greece. They were held in honour of Zeus, the king of the gods, and they were as much a religious festival as a sports event. Animals were sacrificed at his great temple, and the athletes made promises in front of his statue.",
+   "At first, there was only one event: a running race called the stadion, about 192 metres long, the length of the stadium. Over time, more events were added, including longer races, wrestling, boxing, chariot racing and the pentathlon, which combined five sports. One of the most dangerous events was the pankration, a mix of boxing and wrestling with almost no rules.",
+   "Only free men who spoke Greek could compete, and they usually competed naked. Married women were not allowed even to watch, although women could enter horses in the chariot races, because the prize went to the owner, not the driver. Winners did not receive gold medals. Their prize was a simple crown of olive leaves, but back home they were treated as heroes and sometimes received free meals for life.",
+   "Before each Games, messengers announced a sacred truce, so that athletes and visitors could travel safely, even through areas at war. The ancient Games ended around AD 393, when the Christian emperor Theodosius banned pagan festivals. They were brought back to life in Athens in 1896, thanks to the French educator Pierre de Coubertin."
+  ],
+  "questions": [
+   {
+    "prompt": "The ancient Games were held for over a thousand years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Мың жылдан астам.",
+    "evidence": "held in ancient Greece for more than a thousand years"
+   },
+   {
+    "prompt": "Why were the Games held at Olympia?",
+    "options": [
+     "It had the biggest city",
+     "It was a holy place connected with Zeus",
+     "It was near the sea",
+     "It had a famous school"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "a holy place in the south of Greece. They were held in honour of Zeus",
+    "explain_kk": "Зевске арналған қасиетті жер."
+   },
+   {
+    "prompt": "The first Games included several different sports.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Алғашында бір ғана жарыс.",
+    "evidence": "At first, there was only one event"
+   },
+   {
+    "prompt": "What was the pankration?",
+    "options": [
+     "A fighting sport with almost no rules",
+     "A long race",
+     "A chariot race",
+     "A five-part competition"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a mix of boxing and wrestling with almost no rules",
+    "explain_kk": "Ережесі аз жекпе-жек."
+   },
+   {
+    "prompt": "How could women win a prize at Olympia?",
+    "options": [
+     "By running in a race",
+     "By wrestling",
+     "By singing at the temple",
+     "By owning horses in the chariot races"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "women could enter horses in the chariot races, because the prize went to the owner",
+    "explain_kk": "Ат иесі ретінде."
+   },
+   {
+    "prompt": "Winners were given a crown made of olive leaves.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Зәйтүн жапырағынан тәж.",
+    "evidence": "a simple crown of olive leaves"
+   },
+   {
+    "prompt": "Most Olympic winners became rich after the Games.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде байлық туралы айтылмаған; тек тегін тамақ туралы бар."
+   },
+   {
+    "prompt": "What was the purpose of the sacred truce?",
+    "options": [
+     "To choose the athletes",
+     "To stop people watching",
+     "To let people travel safely to the Games",
+     "To collect money"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "so that athletes and visitors could travel safely",
+    "explain_kk": "Қауіпсіз жол жүру үшін."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The first event was a running race called the ___. (1 word)",
+    "accept": [
+     "stadion"
+    ],
+    "focus": "vocab",
+    "evidence": "a running race called the stadion",
+    "explain_kk": "stadion – стадион жарысы (192 м)."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The ancient Games ended when Theodosius ___ pagan festivals. (1 word)",
+    "accept": [
+     "banned"
+    ],
+    "focus": "vocab",
+    "evidence": "Theodosius banned pagan festivals",
+    "explain_kk": "ban – тыйым салу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ancient",
+    "ipa": "/ˈeɪnʃənt/",
+    "pos": "adjective",
+    "kk": "ежелгі",
+    "example": "We visited an ancient city."
+   },
+   {
+    "word": "holy",
+    "ipa": "/ˈhəʊli/",
+    "pos": "adjective",
+    "kk": "қасиетті",
+    "example": "This is a holy place."
+   },
+   {
+    "word": "in honour of",
+    "ipa": "/ɪn ˈɒnə əv/",
+    "pos": "phrase",
+    "kk": "құрметіне",
+    "example": "A park was named in honour of the poet."
+   },
+   {
+    "word": "sacrificed",
+    "ipa": "/ˈsækrɪfaɪst/",
+    "pos": "verb",
+    "kk": "құрбандыққа шалынды",
+    "example": "A sheep was sacrificed."
+   },
+   {
+    "word": "wrestling",
+    "ipa": "/ˈreslɪŋ/",
+    "pos": "noun",
+    "kk": "күрес",
+    "example": "Kazakh wrestling is called kures."
+   },
+   {
+    "word": "chariot",
+    "ipa": "/ˈtʃæriət/",
+    "pos": "noun",
+    "kk": "соғыс арбасы",
+    "example": "The chariot was pulled by four horses."
+   },
+   {
+    "word": "compete",
+    "ipa": "/kəmˈpiːt/",
+    "pos": "verb",
+    "kk": "жарысу",
+    "example": "Twenty teams compete in the league."
+   },
+   {
+    "word": "crown",
+    "ipa": "/kraʊn/",
+    "pos": "noun",
+    "kk": "тәж",
+    "example": "The king wore a crown."
+   },
+   {
+    "word": "truce",
+    "ipa": "/truːs/",
+    "pos": "noun",
+    "kk": "бітім, уақытша келісім",
+    "example": "The two sides agreed a truce."
+   },
+   {
+    "word": "banned",
+    "ipa": "/bænd/",
+    "pos": "verb",
+    "kk": "тыйым салды",
+    "example": "Smoking is banned here."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-150",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Why does time go faster as we get older?",
+  "minutes": 8,
+  "text": [
+   "When you were seven, the summer holidays seemed to last forever. Ask your grandparents, and they will probably tell you that the years now fly past. Almost everyone feels that time speeds up with age. A clock, of course, runs at the same speed for everyone, so why do we feel this way?",
+   "One popular explanation is mathematical. For a five-year-old child, one year is a fifth of their whole life. For a fifty-year-old, it is only a fiftieth. Each new year is a smaller part of our total experience, so it may seem shorter. This idea is simple, but it does not explain everything, because people do not normally compare a year with their whole life.",
+   "A second explanation is about memory. When we are young, we are constantly doing things for the first time: our first day at school, our first trip to the sea, our first friend. New experiences create rich, detailed memories. As adults, many of our days follow the same routine, and the brain stores very little from them. When we look back, a period with few memories seems short.",
+   "The writer Claudia Hammond calls this the 'holiday paradox'. During a week of travel in a new place, time seems to pass quickly because we are busy. Later, however, the week feels long, because we remember so many new things. A boring week at home feels slow while it is happening but almost disappears from memory.",
+   "If this explanation is right, there may be a way to slow time down: fill life with new experiences. Learning a new skill, visiting new places or even taking a different route to work may help to make the years feel longer."
+  ],
+  "questions": [
+   {
+    "prompt": "Clocks run more slowly for older people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сағат бәріне бірдей жүреді.",
+    "evidence": "A clock, of course, runs at the same speed for everyone"
+   },
+   {
+    "prompt": "According to the mathematical idea, why does a year seem shorter to adults?",
+    "options": [
+     "Adults sleep more",
+     "It is a smaller part of their whole life",
+     "Adults work longer hours",
+     "Years are really shorter now"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Each new year is a smaller part of our total experience",
+    "explain_kk": "Өмірдің кішірек бөлігі."
+   },
+   {
+    "prompt": "What is the weakness of the mathematical explanation?",
+    "options": [
+     "People do not usually compare a year with their whole life",
+     "It uses the wrong numbers",
+     "It is only true for children",
+     "Scientists have proved it false"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "people do not normally compare a year with their whole life",
+    "explain_kk": "Бүкіл өмірмен салыстырмаймыз."
+   },
+   {
+    "prompt": "New experiences tend to produce detailed memories.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жаңа тәжірибе – бай естеліктер.",
+    "evidence": "New experiences create rich, detailed memories"
+   },
+   {
+    "prompt": "Routine days leave few memories in the brain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ми аз сақтайды.",
+    "evidence": "the brain stores very little from them"
+   },
+   {
+    "prompt": "What is the 'holiday paradox'?",
+    "options": [
+     "Holidays are always too short",
+     "People forget their holidays",
+     "Holidays make us older",
+     "A busy new week feels quick at the time but long when remembered"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "time seems to pass quickly because we are busy. Later, however, the week feels long",
+    "explain_kk": "Сол кезде тез, кейін ұзақ."
+   },
+   {
+    "prompt": "Claudia Hammond is a medical doctor.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде тек 'writer' деп айтылған."
+   },
+   {
+    "prompt": "What does the writer suggest to make the years feel longer?",
+    "options": [
+     "Sleep more",
+     "Stay at home",
+     "Fill life with new experiences",
+     "Count the days"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "fill life with new experiences",
+    "explain_kk": "Жаңа тәжірибемен толтыру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "As adults, many of our days follow the same ___. (1 word)",
+    "accept": [
+     "routine"
+    ],
+    "focus": "vocab",
+    "evidence": "many of our days follow the same routine",
+    "explain_kk": "routine – күнделікті тәртіп."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Even taking a different ___ to work may help. (1 word)",
+    "accept": [
+     "route"
+    ],
+    "focus": "vocab",
+    "evidence": "taking a different route to work",
+    "explain_kk": "route – бағыт, жол."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "forever",
+    "ipa": "/fərˈevə/",
+    "pos": "adverb",
+    "kk": "мәңгі",
+    "example": "I can't wait forever."
+   },
+   {
+    "word": "speeds up",
+    "ipa": "/spiːdz ʌp/",
+    "pos": "phrasal verb",
+    "kk": "жылдамдайды",
+    "example": "The car speeds up on the highway."
+   },
+   {
+    "word": "explanation",
+    "ipa": "/ˌekspləˈneɪʃn/",
+    "pos": "noun",
+    "kk": "түсіндірме",
+    "example": "Give a clear explanation."
+   },
+   {
+    "word": "total",
+    "ipa": "/ˈtəʊtl/",
+    "pos": "adjective",
+    "kk": "жалпы",
+    "example": "The total cost is 100 dollars."
+   },
+   {
+    "word": "constantly",
+    "ipa": "/ˈkɒnstəntli/",
+    "pos": "adverb",
+    "kk": "үнемі",
+    "example": "He is constantly on his phone."
+   },
+   {
+    "word": "detailed",
+    "ipa": "/ˈdiːteɪld/",
+    "pos": "adjective",
+    "kk": "егжей-тегжейлі",
+    "example": "She gave a detailed answer."
+   },
+   {
+    "word": "routine",
+    "ipa": "/ruːˈtiːn/",
+    "pos": "noun",
+    "kk": "күнделікті тәртіп",
+    "example": "Exercise is part of my routine."
+   },
+   {
+    "word": "paradox",
+    "ipa": "/ˈpærədɒks/",
+    "pos": "noun",
+    "kk": "парадокс",
+    "example": "It is a strange paradox."
+   },
+   {
+    "word": "disappears",
+    "ipa": "/ˌdɪsəˈpɪəz/",
+    "pos": "verb",
+    "kk": "жоғалады",
+    "example": "The snow disappears in spring."
+   },
+   {
+    "word": "route",
+    "ipa": "/ruːt/",
+    "pos": "noun",
+    "kk": "бағыт, жол",
+    "example": "This is the fastest route."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

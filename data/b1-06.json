@@ -1,0 +1,1071 @@
+[
+ {
+  "id": "b1-r-131",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why do we have fingerprints?",
+  "minutes": 8,
+  "text": [
+   "Look closely at the tips of your fingers and you will see tiny lines that form loops, circles and arches. These patterns are your fingerprints, and no one else in the world has exactly the same ones. Not even identical twins, who share the same DNA, have matching prints.",
+   "Fingerprints form before we are born, between about the tenth and seventeenth week of pregnancy. Genes decide the general type of pattern, but the small details depend on the conditions inside the womb: the baby's position, the pressure of the surrounding fluid and how fast each finger grows. Because these conditions are never exactly the same, every print is unique. Once formed, the pattern stays the same for life, although it gets bigger as we grow.",
+   "Why did humans develop these ridges? For a long time, scientists assumed they helped us grip objects, like the tread on a tyre. But experiments have shown that fingerprints actually reduce contact with smooth surfaces, which can make grip slightly weaker on materials like glass. A more popular theory today is that the ridges improve our sense of touch. When we move a finger across a surface, the ridges vibrate, and nerve endings under the skin pick up these vibrations. This may help us feel fine textures, such as the difference between silk and cotton.",
+   "The fact that fingerprints are unique made them extremely useful to the police. In the 1890s, the British scientist Francis Galton showed that prints could be classified and used to identify people. By the early twentieth century, police forces in many countries were collecting them. Today, the same idea is used to unlock smartphones.",
+   "Interestingly, humans are not alone. Koalas also have fingerprints, and they are so similar to ours that, in theory, they could confuse a crime investigation."
+  ],
+  "questions": [
+   {
+    "prompt": "Identical twins have the same fingerprints.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірдей егіздерде де әртүрлі.",
+    "evidence": "Not even identical twins, who share the same DNA, have matching prints."
+   },
+   {
+    "prompt": "What decides the small details of a fingerprint?",
+    "options": [
+     "Only genes",
+     "Conditions inside the womb",
+     "The baby's diet after birth",
+     "The parents' fingerprints"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the small details depend on the conditions inside the womb",
+    "explain_kk": "Жатырдағы жағдайлар."
+   },
+   {
+    "prompt": "Fingerprint patterns change as people get older.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өмір бойы өзгермейді (тек үлкейеді).",
+    "evidence": "Once formed, the pattern stays the same for life"
+   },
+   {
+    "prompt": "What did experiments show about grip?",
+    "options": [
+     "Fingerprints may make grip slightly weaker on smooth surfaces",
+     "Fingerprints greatly improve grip on glass",
+     "Fingerprints have no effect on touch",
+     "Tyres were designed like fingerprints"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "can make grip slightly weaker on materials like glass",
+    "explain_kk": "Тегіс бетте ұстау сәл әлсірейді."
+   },
+   {
+    "prompt": "According to the popular theory today, what do the ridges help with?",
+    "options": [
+     "Keeping fingers warm",
+     "Holding heavy objects",
+     "Protecting the skin",
+     "Feeling fine textures"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "This may help us feel fine textures",
+    "explain_kk": "Нәзік құрылымды сезу."
+   },
+   {
+    "prompt": "Nerve endings detect vibrations from the ridges.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жүйке ұштары дірілді сезеді.",
+    "evidence": "nerve endings under the skin pick up these vibrations"
+   },
+   {
+    "prompt": "What did Francis Galton show?",
+    "options": [
+     "That fingerprints change with age",
+     "That koalas have fingerprints",
+     "That prints could be classified and used to identify people",
+     "How to unlock phones"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "prints could be classified and used to identify people",
+    "explain_kk": "Жіктеп, адамды анықтауға болады."
+   },
+   {
+    "prompt": "Galton invented the first smartphone fingerprint sensor.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде бұл айтылмаған (ол 1890-жылдары өмір сүрген)."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Every fingerprint is ___, meaning there is only one like it. (1 word)",
+    "accept": [
+     "unique"
+    ],
+    "focus": "vocab",
+    "evidence": "every print is unique",
+    "explain_kk": "unique – бірегей."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Koala prints are so similar to ours that they could confuse a crime ___. (1 word)",
+    "accept": [
+     "investigation"
+    ],
+    "focus": "vocab",
+    "evidence": "confuse a crime investigation",
+    "explain_kk": "investigation – тергеу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "loops",
+    "ipa": "/luːps/",
+    "pos": "noun",
+    "kk": "ілмектер",
+    "example": "The road makes several loops."
+   },
+   {
+    "word": "identical",
+    "ipa": "/aɪˈdentɪkl/",
+    "pos": "adjective",
+    "kk": "бірдей",
+    "example": "The two cars are identical."
+   },
+   {
+    "word": "pregnancy",
+    "ipa": "/ˈpreɡnənsi/",
+    "pos": "noun",
+    "kk": "жүктілік",
+    "example": "She felt well during her pregnancy."
+   },
+   {
+    "word": "womb",
+    "ipa": "/wuːm/",
+    "pos": "noun",
+    "kk": "жатыр",
+    "example": "The baby grows in the womb."
+   },
+   {
+    "word": "unique",
+    "ipa": "/juˈniːk/",
+    "pos": "adjective",
+    "kk": "бірегей",
+    "example": "Each snowflake is unique."
+   },
+   {
+    "word": "grip",
+    "ipa": "/ɡrɪp/",
+    "pos": "verb",
+    "kk": "мықтап ұстау",
+    "example": "Grip the handle firmly."
+   },
+   {
+    "word": "vibrate",
+    "ipa": "/vaɪˈbreɪt/",
+    "pos": "verb",
+    "kk": "діріл",
+    "example": "My phone started to vibrate."
+   },
+   {
+    "word": "textures",
+    "ipa": "/ˈtekstʃəz/",
+    "pos": "noun",
+    "kk": "беттің құрылымы",
+    "example": "Silk and wool have different textures."
+   },
+   {
+    "word": "classified",
+    "ipa": "/ˈklæsɪfaɪd/",
+    "pos": "verb",
+    "kk": "жіктелген",
+    "example": "Animals are classified into groups."
+   },
+   {
+    "word": "investigation",
+    "ipa": "/ɪnˌvestɪˈɡeɪʃn/",
+    "pos": "noun",
+    "kk": "тергеу",
+    "example": "The police started an investigation."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-132",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Why the Titanic sank",
+  "minutes": 8,
+  "text": [
+   "When the Titanic left Southampton on 10 April 1912, it was the largest ship in the world. Newspapers described it as practically unsinkable. Five days later, it lay at the bottom of the North Atlantic, and around 1,500 people had died. More than a century later, the disaster still fascinates people, partly because it was caused not by one mistake but by a chain of them.",
+   "Late on the night of 14 April, the ship was travelling at high speed through an area where other ships had reported ice. Some of these warnings, sent by radio, never reached the captain. The sea was unusually calm, and there was no moon, which made icebergs harder to see because there were no waves breaking around their base. The lookouts in the crow's nest did not even have binoculars.",
+   "When the iceberg was finally spotted, it was too late. The ship turned, but the ice scraped along its right side, opening holes in several of its watertight compartments. The Titanic had been designed to stay afloat with up to four compartments flooded. Five were damaged, and the ship sank in less than three hours.",
+   "The greatest tragedy was the lack of lifeboats. The Titanic carried enough boats for only about half of the 2,200 people on board. This was not illegal: the safety rules of the time were based on a ship's size, not on how many passengers it carried, and they had not kept up with the new giant liners. To make things worse, many of the first lifeboats left half empty, because passengers did not believe the ship was really in danger.",
+   "The disaster led to real change. In 1914, an international agreement required ships to carry lifeboats for everyone on board and to keep a radio watch twenty-four hours a day. An ice patrol was also created to warn ships about icebergs in the North Atlantic, and it still operates today."
+  ],
+  "questions": [
+   {
+    "prompt": "The Titanic was described as almost impossible to sink.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "«Батпайтын» деп сипатталған.",
+    "evidence": "Newspapers described it as practically unsinkable."
+   },
+   {
+    "prompt": "According to the writer, why does the disaster still fascinate people?",
+    "options": [
+     "It was the first ship to sink",
+     "It resulted from a series of mistakes",
+     "Nobody survived",
+     "It was never found"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "caused not by one mistake but by a chain of them",
+    "explain_kk": "Бірнеше қателер тізбегі."
+   },
+   {
+    "prompt": "All the ice warnings reached the captain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі жетпеген.",
+    "evidence": "Some of these warnings, sent by radio, never reached the captain."
+   },
+   {
+    "prompt": "Why did the calm sea make the iceberg harder to see?",
+    "options": [
+     "There were no waves breaking around it",
+     "The water was too dark",
+     "There was fog",
+     "The iceberg was very small"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "there were no waves breaking around their base",
+    "explain_kk": "Толқын соғылмағандықтан."
+   },
+   {
+    "prompt": "The lookouts had binoculars.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дүрбі болмаған.",
+    "evidence": "did not even have binoculars"
+   },
+   {
+    "prompt": "Why did the ship sink?",
+    "options": [
+     "The engines exploded",
+     "It hit another ship",
+     "The captain left the ship",
+     "More compartments flooded than it was designed for"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "designed to stay afloat with up to four compartments flooded. Five were damaged",
+    "explain_kk": "Бес бөлік зақымдалды – төртке ғана есептелген."
+   },
+   {
+    "prompt": "Carrying too few lifeboats broke the law at the time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Заң бұзылмаған.",
+    "evidence": "This was not illegal"
+   },
+   {
+    "prompt": "Why did many lifeboats leave half empty?",
+    "options": [
+     "There were too few sailors",
+     "The boats were broken",
+     "Passengers did not think the ship was in danger",
+     "It was too cold"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "passengers did not believe the ship was really in danger",
+    "explain_kk": "Қауіпке сенбеген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "After 1914, ships had to keep a radio ___ twenty-four hours a day. (1 word)",
+    "accept": [
+     "watch"
+    ],
+    "focus": "vocab",
+    "evidence": "keep a radio watch twenty-four hours a day",
+    "explain_kk": "radio watch – радио кезекшілігі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "An ice ___ was created to warn ships about icebergs. (1 word)",
+    "accept": [
+     "patrol"
+    ],
+    "focus": "vocab",
+    "evidence": "An ice patrol was also created",
+    "explain_kk": "patrol – күзет, патруль."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "practically",
+    "ipa": "/ˈpræktɪkli/",
+    "pos": "adverb",
+    "kk": "іс жүзінде, дерлік",
+    "example": "The room was practically empty."
+   },
+   {
+    "word": "fascinates",
+    "ipa": "/ˈfæsɪneɪts/",
+    "pos": "verb",
+    "kk": "қызықтырады",
+    "example": "Space fascinates many children."
+   },
+   {
+    "word": "lookouts",
+    "ipa": "/ˈlʊkaʊts/",
+    "pos": "noun",
+    "kk": "бақылаушылар",
+    "example": "The lookouts watched the sea."
+   },
+   {
+    "word": "binoculars",
+    "ipa": "/bɪˈnɒkjələz/",
+    "pos": "noun",
+    "kk": "дүрбі",
+    "example": "Bring binoculars to watch birds."
+   },
+   {
+    "word": "scraped",
+    "ipa": "/skreɪpt/",
+    "pos": "verb",
+    "kk": "сыдырып өтті",
+    "example": "The car scraped the wall."
+   },
+   {
+    "word": "compartments",
+    "ipa": "/kəmˈpɑːtmənts/",
+    "pos": "noun",
+    "kk": "бөліктер, бөлмелер",
+    "example": "The bag has three compartments."
+   },
+   {
+    "word": "afloat",
+    "ipa": "/əˈfləʊt/",
+    "pos": "adjective",
+    "kk": "су бетінде қалқып",
+    "example": "The boat stayed afloat."
+   },
+   {
+    "word": "flooded",
+    "ipa": "/ˈflʌdɪd/",
+    "pos": "adjective",
+    "kk": "су басқан",
+    "example": "The street was flooded."
+   },
+   {
+    "word": "liners",
+    "ipa": "/ˈlaɪnəz/",
+    "pos": "noun",
+    "kk": "лайнерлер (үлкен кемелер)",
+    "example": "Ocean liners carried thousands of people."
+   },
+   {
+    "word": "agreement",
+    "ipa": "/əˈɡriːmənt/",
+    "pos": "noun",
+    "kk": "келісім",
+    "example": "The countries signed an agreement."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-133",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "growth",
+  "title": "Can writing 'thank you' make you happier?",
+  "minutes": 8,
+  "text": [
+   "It sounds almost too simple to work: once a week, write down a few things you are grateful for. Yet over the past twenty years, this small habit has become one of the most studied ideas in positive psychology.",
+   "One of the best-known experiments was published in 2003 by the psychologists Robert Emmons and Michael McCullough. They divided volunteers into three groups. The first group wrote each week about five things they were grateful for. The second wrote about five daily hassles, such as traffic or arguments. The third simply listed events that had affected them, without any positive or negative focus. After ten weeks, the gratitude group felt more optimistic about the coming week and more satisfied with their lives. Surprisingly, they also reported fewer physical complaints and spent more time exercising.",
+   "Why might gratitude have these effects? Our brains naturally pay more attention to problems than to pleasant things. This 'negativity bias' probably helped our ancestors survive dangers, but in modern life it can make us feel that things are worse than they really are. Writing about good things forces us to notice what is going well, which may gradually change our general mood.",
+   "However, researchers warn against expecting miracles. Later reviews have found that the effects of gratitude exercises are real but usually modest. They are not a replacement for treatment for people who suffer from depression. Some studies also suggest that writing every day can become a boring routine, and that once a week may work better than daily.",
+   "Experts give a few tips. Be specific: 'my friend helped me with my physics homework' is better than 'I have good friends'. Focus on people rather than objects. And occasionally, instead of only writing a note in your journal, tell the person directly. Their reaction might make both of you happier."
+  ],
+  "questions": [
+   {
+    "prompt": "Gratitude journals have been studied for about twenty years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жиырма жыл бойы зерттелген.",
+    "evidence": "over the past twenty years, this small habit has become one of the most studied ideas"
+   },
+   {
+    "prompt": "What did the second group write about?",
+    "options": [
+     "Things they were grateful for",
+     "Daily annoyances",
+     "Their dreams",
+     "Events without any focus"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The second wrote about five daily hassles",
+    "explain_kk": "Күнделікті ұсақ қиындықтар."
+   },
+   {
+    "prompt": "What surprising result did the gratitude group show?",
+    "options": [
+     "They exercised more",
+     "They slept less",
+     "They earned more money",
+     "They made more friends"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "spent more time exercising",
+    "explain_kk": "Көбірек жаттығу жасаған."
+   },
+   {
+    "prompt": "The experiment lasted ten weeks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Он апта.",
+    "evidence": "After ten weeks"
+   },
+   {
+    "prompt": "What is 'negativity bias'?",
+    "options": [
+     "A dislike of exercise",
+     "A type of depression",
+     "Writing negative notes",
+     "Paying more attention to problems than pleasant things"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Our brains naturally pay more attention to problems than to pleasant things",
+    "explain_kk": "Мәселеге көбірек назар аудару."
+   },
+   {
+    "prompt": "Researchers say gratitude exercises can replace treatment for depression.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Емнің орнын баспайды.",
+    "evidence": "They are not a replacement for treatment"
+   },
+   {
+    "prompt": "What do some studies suggest about writing every day?",
+    "options": [
+     "It works best",
+     "It doubles the effect",
+     "It can become boring",
+     "It is required"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "writing every day can become a boring routine",
+    "explain_kk": "Күнделікті жазу жалықтыруы мүмкін."
+   },
+   {
+    "prompt": "Emmons and McCullough later wrote a book for children.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Experts advise you to be ___: give exact details, not general ideas. (1 word)",
+    "accept": [
+     "specific"
+    ],
+    "focus": "vocab",
+    "evidence": "Be specific",
+    "explain_kk": "specific – нақты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The effects of gratitude exercises are real but usually ___. (1 word)",
+    "accept": [
+     "modest"
+    ],
+    "focus": "vocab",
+    "evidence": "are real but usually modest",
+    "explain_kk": "modest – қарапайым, шамалы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "grateful",
+    "ipa": "/ˈɡreɪtfl/",
+    "pos": "adjective",
+    "kk": "ризашылық білдіретін",
+    "example": "I am grateful for your help."
+   },
+   {
+    "word": "volunteers",
+    "ipa": "/ˌvɒlənˈtɪəz/",
+    "pos": "noun",
+    "kk": "еріктілер",
+    "example": "Volunteers cleaned the park."
+   },
+   {
+    "word": "hassles",
+    "ipa": "/ˈhæslz/",
+    "pos": "noun",
+    "kk": "ұсақ қиындықтар",
+    "example": "Traffic is one of the daily hassles."
+   },
+   {
+    "word": "optimistic",
+    "ipa": "/ˌɒptɪˈmɪstɪk/",
+    "pos": "adjective",
+    "kk": "оптимистік",
+    "example": "She is optimistic about the future."
+   },
+   {
+    "word": "complaints",
+    "ipa": "/kəmˈpleɪnts/",
+    "pos": "noun",
+    "kk": "шағымдар",
+    "example": "He had no health complaints."
+   },
+   {
+    "word": "ancestors",
+    "ipa": "/ˈænsestəz/",
+    "pos": "noun",
+    "kk": "ата-бабалар",
+    "example": "Our ancestors lived in tents."
+   },
+   {
+    "word": "gradually",
+    "ipa": "/ˈɡrædʒuəli/",
+    "pos": "adverb",
+    "kk": "бірте-бірте",
+    "example": "The weather gradually improved."
+   },
+   {
+    "word": "miracles",
+    "ipa": "/ˈmɪrəklz/",
+    "pos": "noun",
+    "kk": "ғажайыптар",
+    "example": "Don't expect miracles."
+   },
+   {
+    "word": "replacement",
+    "ipa": "/rɪˈpleɪsmənt/",
+    "pos": "noun",
+    "kk": "алмастыру",
+    "example": "We need a replacement for the old printer."
+   },
+   {
+    "word": "journal",
+    "ipa": "/ˈdʒɜːnl/",
+    "pos": "noun",
+    "kk": "күнделік",
+    "example": "She writes in her journal every night."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-134",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "city",
+  "title": "Why are Japanese trains always on time?",
+  "minutes": 8,
+  "text": [
+   "In many countries, a train that arrives five minutes late is considered on time. In Japan, a delay of one minute can be a reason to apologise. On the famous Shinkansen, or 'bullet train', the average delay per train is usually less than a minute, even though these trains carry hundreds of thousands of passengers every day at speeds of up to 300 kilometres per hour.",
+   "This punctuality became world news in 2017, when a train company near Tokyo issued a formal apology because one of its trains had left a station twenty seconds early. The company said it 'deeply apologised for the severe inconvenience'. Many people abroad found this funny, but in Japan it was seen as a sign of professional responsibility.",
+   "How is such precision possible? Part of the answer is planning. Timetables are calculated not just to the minute but sometimes to fifteen seconds. Trains and tracks are carefully maintained, and many lines are used only by one type of train, so fast and slow services do not get in each other's way.",
+   "Another part of the answer is people. Station staff and drivers are highly trained. Many use a method called 'pointing and calling': they point at signals, clocks and doors and say out loud what they see. It may look strange, but studies suggest that it reduces mistakes significantly, because it forces workers to pay attention.",
+   "Passengers play their role too. They queue in marked lines on the platform, let others get off before boarding and move quickly. At very busy stations, staff even help push passengers into crowded carriages during rush hour.",
+   "The system is not perfect. Earthquakes, heavy snow and accidents still cause serious delays. However, when a train is late, rail companies often give passengers a delay certificate that they can show to their teacher or employer."
+  ],
+  "questions": [
+   {
+    "prompt": "In Japan, a delay of one minute can lead to an apology.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бір минут кешігу – кешірім сұрауға себеп.",
+    "evidence": "a delay of one minute can be a reason to apologise"
+   },
+   {
+    "prompt": "Why did a train company apologise in 2017?",
+    "options": [
+     "A train was very late",
+     "A train left twenty seconds early",
+     "A train broke down",
+     "A train was too crowded"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "one of its trains had left a station twenty seconds early",
+    "explain_kk": "20 секунд ерте кеткен."
+   },
+   {
+    "prompt": "Everyone abroad thought the apology was a good idea.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шетелде көбі күлкілі деп тапқан.",
+    "evidence": "Many people abroad found this funny"
+   },
+   {
+    "prompt": "How do separate lines for one type of train help?",
+    "options": [
+     "Fast and slow trains do not block each other",
+     "They are cheaper",
+     "Passengers pay less",
+     "Drivers can rest"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "so fast and slow services do not get in each other's way",
+    "explain_kk": "Жылдам және баяу пойыздар бір-біріне кедергі болмайды."
+   },
+   {
+    "prompt": "What is 'pointing and calling'?",
+    "options": [
+     "Calling passengers by phone",
+     "A type of ticket",
+     "Shouting at late passengers",
+     "Pointing at things and saying out loud what you see"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "they point at signals, clocks and doors and say out loud what they see",
+    "explain_kk": "Нұсқап, дауыстап айту."
+   },
+   {
+    "prompt": "Pointing and calling reduces mistakes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қателікті азайтады.",
+    "evidence": "it reduces mistakes significantly"
+   },
+   {
+    "prompt": "How do passengers help the system work?",
+    "options": [
+     "By buying tickets online",
+     "By driving the trains",
+     "By queuing and boarding efficiently",
+     "By cleaning the stations"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "They queue in marked lines on the platform",
+    "explain_kk": "Кезекте тұрып, жылдам отырады."
+   },
+   {
+    "prompt": "Japanese trains are never delayed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейде кешігеді.",
+    "evidence": "Earthquakes, heavy snow and accidents still cause serious delays"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Japanese trains are famous for their ___, or being on time. (1 word)",
+    "accept": [
+     "punctuality"
+    ],
+    "focus": "vocab",
+    "evidence": "This punctuality became world news",
+    "explain_kk": "punctuality – уақытында келу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Late passengers can get a delay ___ to show their teacher or employer. (1 word)",
+    "accept": [
+     "certificate"
+    ],
+    "focus": "vocab",
+    "evidence": "a delay certificate",
+    "explain_kk": "certificate – анықтама."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "apologise",
+    "ipa": "/əˈpɒlədʒaɪz/",
+    "pos": "verb",
+    "kk": "кешірім сұрау",
+    "example": "You should apologise to her."
+   },
+   {
+    "word": "punctuality",
+    "ipa": "/ˌpʌŋktʃuˈæləti/",
+    "pos": "noun",
+    "kk": "уақытылық",
+    "example": "Punctuality is important at work."
+   },
+   {
+    "word": "inconvenience",
+    "ipa": "/ˌɪnkənˈviːniəns/",
+    "pos": "noun",
+    "kk": "қолайсыздық",
+    "example": "Sorry for the inconvenience."
+   },
+   {
+    "word": "precision",
+    "ipa": "/prɪˈsɪʒn/",
+    "pos": "noun",
+    "kk": "дәлдік",
+    "example": "The watch works with great precision."
+   },
+   {
+    "word": "maintained",
+    "ipa": "/meɪnˈteɪnd/",
+    "pos": "verb",
+    "kk": "күтілген, жөнделген",
+    "example": "The roads are well maintained."
+   },
+   {
+    "word": "signals",
+    "ipa": "/ˈsɪɡnəlz/",
+    "pos": "noun",
+    "kk": "сигналдар",
+    "example": "The driver checks the signals."
+   },
+   {
+    "word": "significantly",
+    "ipa": "/sɪɡˈnɪfɪkəntli/",
+    "pos": "adverb",
+    "kk": "едәуір",
+    "example": "Prices rose significantly."
+   },
+   {
+    "word": "queue",
+    "ipa": "/kjuː/",
+    "pos": "verb",
+    "kk": "кезекте тұру",
+    "example": "People queue for the bus."
+   },
+   {
+    "word": "carriages",
+    "ipa": "/ˈkærɪdʒɪz/",
+    "pos": "noun",
+    "kk": "вагондар",
+    "example": "The train has ten carriages."
+   },
+   {
+    "word": "certificate",
+    "ipa": "/səˈtɪfɪkət/",
+    "pos": "noun",
+    "kk": "куәлік, анықтама",
+    "example": "She received a certificate."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-135",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "art",
+  "title": "How the Mona Lisa became the world's most famous painting",
+  "minutes": 8,
+  "text": [
+   "Every day, thousands of visitors crowd into one room of the Louvre in Paris, holding up their phones to photograph a fairly small painting behind thick glass. The Mona Lisa, painted by Leonardo da Vinci in the early 1500s, is probably the most famous work of art in the world. But it has not always been so.",
+   "Art experts have long admired the painting's technical qualities. Leonardo used a method called sfumato, in which colours and shadows blend softly into each other without sharp lines. This creates the famous mysterious smile, which seems to change depending on where you look. The background landscape, with its winding roads and misty mountains, adds to the dreamlike effect.",
+   "Yet for centuries, the Mona Lisa was just one of many respected paintings in the Louvre, and it was not especially well known outside the art world. Everything changed on 21 August 1911, when it was stolen. The thief, an Italian handyman named Vincenzo Peruggia who had worked at the museum, simply hid inside, took the painting off the wall and walked out with it under his clothes.",
+   "The theft became a sensation. Newspapers around the world printed the painting's picture on their front pages, and crowds came to the Louvre just to stare at the empty space on the wall. For more than two years, nobody knew where it was. Peruggia was finally caught in 1913 in Florence when he tried to sell it, and the painting returned to Paris as a celebrity.",
+   "Since then, its fame has continued to grow, helped by countless copies, advertisements and jokes. Some art historians argue that the Mona Lisa is famous mainly because it is famous. Whether or not that is true, its story shows that the reputation of a work of art depends not only on its quality, but also on chance and the stories people tell about it."
+  ],
+  "questions": [
+   {
+    "prompt": "The Mona Lisa is a very large painting.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шағын сурет.",
+    "evidence": "a fairly small painting"
+   },
+   {
+    "prompt": "What is sfumato?",
+    "options": [
+     "A type of frame",
+     "A technique where colours blend softly without sharp lines",
+     "A kind of paint made in Italy",
+     "A style of landscape"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "colours and shadows blend softly into each other without sharp lines",
+    "explain_kk": "Түстер жұмсақ ауысады."
+   },
+   {
+    "prompt": "The Mona Lisa has always been the world's most famous painting.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әрдайым олай болмаған.",
+    "evidence": "it has not always been so"
+   },
+   {
+    "prompt": "Who stole the painting?",
+    "options": [
+     "A former worker at the museum",
+     "A famous artist",
+     "A French politician",
+     "A group of students"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "an Italian handyman named Vincenzo Peruggia who had worked at the museum",
+    "explain_kk": "Мұражайда істеген шебер."
+   },
+   {
+    "prompt": "How did the theft affect the painting's fame?",
+    "options": [
+     "People forgot about it",
+     "It made it less valuable",
+     "It was kept secret",
+     "It made the painting world-famous"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "The theft became a sensation.",
+    "explain_kk": "Ұрлық оны әйгілі етті."
+   },
+   {
+    "prompt": "People visited the Louvre to look at the empty wall.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бос қабырғаға қарауға келген.",
+    "evidence": "crowds came to the Louvre just to stare at the empty space on the wall"
+   },
+   {
+    "prompt": "Peruggia was caught while trying to sell the painting.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сатпақ болғанда ұсталған.",
+    "evidence": "was finally caught in 1913 in Florence when he tried to sell it"
+   },
+   {
+    "prompt": "Peruggia spent ten years in prison.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Жаза туралы ақпарат жоқ."
+   },
+   {
+    "prompt": "What lesson does the writer draw?",
+    "options": [
+     "Only quality matters in art",
+     "Museums should use thicker glass",
+     "A painting's fame depends partly on chance and stories",
+     "Copies are better than originals"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "depends not only on its quality, but also on chance and the stories people tell about it",
+    "explain_kk": "Атақ сапаға ғана емес, кездейсоқтыққа да байланысты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The painting returned to Paris as a ___. (1 word)",
+    "accept": [
+     "celebrity"
+    ],
+    "focus": "vocab",
+    "evidence": "returned to Paris as a celebrity",
+    "explain_kk": "celebrity – атақты тұлға."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "crowd",
+    "ipa": "/kraʊd/",
+    "pos": "verb",
+    "kk": "жиналу, қаптау",
+    "example": "Fans crowd around the singer."
+   },
+   {
+    "word": "technical",
+    "ipa": "/ˈteknɪkl/",
+    "pos": "adjective",
+    "kk": "техникалық",
+    "example": "She has great technical skill."
+   },
+   {
+    "word": "blend",
+    "ipa": "/blend/",
+    "pos": "verb",
+    "kk": "араласу",
+    "example": "Blend the colours together."
+   },
+   {
+    "word": "mysterious",
+    "ipa": "/mɪˈstɪəriəs/",
+    "pos": "adjective",
+    "kk": "жұмбақ",
+    "example": "She gave a mysterious smile."
+   },
+   {
+    "word": "misty",
+    "ipa": "/ˈmɪsti/",
+    "pos": "adjective",
+    "kk": "тұманды",
+    "example": "It was a misty morning."
+   },
+   {
+    "word": "handyman",
+    "ipa": "/ˈhændimæn/",
+    "pos": "noun",
+    "kk": "шебер (жөндеуші)",
+    "example": "The handyman fixed the door."
+   },
+   {
+    "word": "sensation",
+    "ipa": "/senˈseɪʃn/",
+    "pos": "noun",
+    "kk": "дүрбелең, сенсация",
+    "example": "The news caused a sensation."
+   },
+   {
+    "word": "stare",
+    "ipa": "/steə/",
+    "pos": "verb",
+    "kk": "тесіле қарау",
+    "example": "Don't stare at people."
+   },
+   {
+    "word": "celebrity",
+    "ipa": "/səˈlebrəti/",
+    "pos": "noun",
+    "kk": "атақты адам",
+    "example": "He became a celebrity overnight."
+   },
+   {
+    "word": "reputation",
+    "ipa": "/ˌrepjuˈteɪʃn/",
+    "pos": "noun",
+    "kk": "бедел, атақ",
+    "example": "The school has a good reputation."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

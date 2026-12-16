@@ -1,0 +1,1235 @@
+[
+ {
+  "id": "b2-r-146",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Dunbar's number: how many friends can we really have?",
+  "minutes": 11,
+  "text": [
+   "Social media platforms allow us to collect thousands of 'friends' and followers, yet most people would struggle to name more than a handful of people they could call in a crisis. According to the British anthropologist Robin Dunbar, this gap is not an accident. It reflects a limit built into the human brain.",
+   "In the early 1990s, Dunbar was studying monkeys and apes. He noticed that species with a larger neocortex, the part of the brain associated with complex thinking, tended to live in larger social groups. Keeping track of who is friends with whom, who owes a favour and who cannot be trusted requires considerable mental effort. Using the size of the human neocortex, Dunbar predicted that people could maintain stable relationships with roughly 150 others.",
+   "He then looked for evidence in human societies. The figure appeared, he argued, again and again: in the average size of hunter-gatherer communities, in Neolithic villages, in the basic units of Roman and modern armies, and even in the number of people to whom British families sent Christmas cards. The number became known as 'Dunbar's number', and it has influenced how some companies organise their offices and teams.",
+   "Dunbar later suggested that our relationships are arranged in layers, like the rings of an onion. At the centre are about five intimate friends and family members, followed by around fifteen close friends, fifty good friends and 150 meaningful contacts. Each layer requires less time and emotional investment than the one inside it. Moving someone into an inner layer is costly, because time spent with one person cannot be spent with another.",
+   "Not everyone is convinced. In 2021, researchers at Stockholm University reanalysed the data using more modern statistical methods and concluded that the upper limit could lie anywhere between a few people and more than 500. In their view, culture and individual personality matter far more than brain size, and a single 'correct' number does not exist.",
+   "Dunbar has defended his work, arguing that critics misunderstand it: the figure was always meant as an average with considerable variation. Whatever the exact number, his central idea remains useful. Friendship takes time, and no technology has yet found a way to give us more hours in the day."
+  ],
+  "questions": [
+   {
+    "prompt": "Dunbar first developed his idea while studying primates.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Маймылдарды зерттеген.",
+    "evidence": "Dunbar was studying monkeys and apes"
+   },
+   {
+    "prompt": "What link did Dunbar notice in primates?",
+    "options": [
+     "Larger brains meant shorter lives",
+     "A larger neocortex went with larger social groups",
+     "Smaller groups were more intelligent",
+     "Apes preferred to live alone"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "species with a larger neocortex, the part of the brain associated with complex thinking, tended to live in larger social groups",
+    "explain_kk": "Неокортекс пен топ мөлшері."
+   },
+   {
+    "prompt": "Why do social relationships require brain power, according to the text?",
+    "options": [
+     "We must track alliances, favours and trust",
+     "We must remember faces only",
+     "We must learn many languages",
+     "We must plan meals"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "who is friends with whom, who owes a favour and who cannot be trusted requires considerable mental effort",
+    "explain_kk": "Қарым-қатынасты қадағалау."
+   },
+   {
+    "prompt": "Dunbar found the number 150 only in modern societies.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ежелгі қоғамдарда да.",
+    "evidence": "in the average size of hunter-gatherer communities, in Neolithic villages"
+   },
+   {
+    "prompt": "Dunbar's number has influenced the way some businesses organise people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Компаниялар қолданған.",
+    "evidence": "it has influenced how some companies organise their offices and teams"
+   },
+   {
+    "prompt": "What is in the innermost layer of relationships?",
+    "options": [
+     "About 150 contacts",
+     "About fifty good friends",
+     "About fifteen colleagues",
+     "About five intimate friends and family"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "At the centre are about five intimate friends and family members",
+    "explain_kk": "Ортада ~5 адам."
+   },
+   {
+    "prompt": "Why is it costly to move someone into an inner layer?",
+    "options": [
+     "It needs money",
+     "It damages the brain",
+     "Time given to one person is taken from another",
+     "Other friends become jealous"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "time spent with one person cannot be spent with another",
+    "explain_kk": "Уақыт шектеулі."
+   },
+   {
+    "prompt": "The Stockholm researchers agreed that 150 is the correct limit.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Келіспеген.",
+    "evidence": "a single 'correct' number does not exist"
+   },
+   {
+    "prompt": "According to the Stockholm researchers, what matters most?",
+    "options": [
+     "Brain size",
+     "Culture and personality",
+     "Age",
+     "Social media use"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "culture and individual personality matter far more than brain size",
+    "explain_kk": "Мәдениет пен тұлға."
+   },
+   {
+    "prompt": "Dunbar now uses social media to count his own friends.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Dunbar says the figure was always an ___ with considerable variation. (1 word)",
+    "accept": [
+     "average"
+    ],
+    "focus": "vocab",
+    "evidence": "the figure was always meant as an average",
+    "explain_kk": "average – орташа шама."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Our relationships are arranged in ___, like the rings of an onion. (1 word)",
+    "accept": [
+     "layers"
+    ],
+    "focus": "vocab",
+    "evidence": "our relationships are arranged in layers",
+    "explain_kk": "layers – қабаттар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "handful",
+    "ipa": "/ˈhændfʊl/",
+    "pos": "noun",
+    "kk": "санаулы, бір уыс",
+    "example": "Only a handful of students came."
+   },
+   {
+    "word": "anthropologist",
+    "ipa": "/ˌænθrəˈpɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "антрополог",
+    "example": "The anthropologist lived with the tribe."
+   },
+   {
+    "word": "keeping track of",
+    "ipa": "/ˈkiːpɪŋ træk əv/",
+    "pos": "phrase",
+    "kk": "қадағалап отыру",
+    "example": "Keeping track of expenses is hard."
+   },
+   {
+    "word": "considerable",
+    "ipa": "/kənˈsɪdərəbl/",
+    "pos": "adjective",
+    "kk": "едәуір",
+    "example": "It took considerable time."
+   },
+   {
+    "word": "maintain",
+    "ipa": "/meɪnˈteɪn/",
+    "pos": "verb",
+    "kk": "сақтау, қолдау",
+    "example": "It is hard to maintain contact."
+   },
+   {
+    "word": "hunter-gatherer",
+    "ipa": "/ˌhʌntə ˈɡæðərə/",
+    "pos": "noun",
+    "kk": "аңшы-терімші",
+    "example": "Hunter-gatherer groups moved often."
+   },
+   {
+    "word": "intimate",
+    "ipa": "/ˈɪntɪmət/",
+    "pos": "adjective",
+    "kk": "өте жақын",
+    "example": "They are intimate friends."
+   },
+   {
+    "word": "investment",
+    "ipa": "/ɪnˈvestmənt/",
+    "pos": "noun",
+    "kk": "салым",
+    "example": "Learning is an investment."
+   },
+   {
+    "word": "convinced",
+    "ipa": "/kənˈvɪnst/",
+    "pos": "adjective",
+    "kk": "сенімді, иланған",
+    "example": "I am not convinced."
+   },
+   {
+    "word": "reanalysed",
+    "ipa": "/ˌriːˈænəlaɪzd/",
+    "pos": "verb",
+    "kk": "қайта талдады",
+    "example": "They reanalysed the results."
+   },
+   {
+    "word": "defended",
+    "ipa": "/dɪˈfendɪd/",
+    "pos": "verb",
+    "kk": "қорғады",
+    "example": "She defended her idea."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-147",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "news",
+  "title": "Why the Panama Canal depends on rain",
+  "minutes": 11,
+  "text": [
+   "Around five per cent of the world's sea trade passes through the Panama Canal, the 82-kilometre shortcut that saves ships from a long and dangerous voyage around the southern tip of South America. In 2023, however, a problem appeared that had nothing to do with engines, politics or pirates. The canal was running out of fresh water.",
+   "Unlike the Suez Canal, which is a level channel cut between two seas, the Panama Canal climbs over the land. Ships are raised about 26 metres by a series of locks, chambers that are filled with water to lift a vessel and then emptied to lower it on the other side. The water comes from Gatun Lake, an artificial reservoir in the middle of the country, and it is not recycled. Each time a large ship passes, roughly 200 million litres of fresh water flow out into the ocean.",
+   "During normal years, Panama's heavy rainfall refills the lake without difficulty. But 2023 was one of the driest years in the country's history, partly because of the El Niño weather pattern. As the water level dropped, the canal authority had to reduce the number of daily crossings from about 36 to as few as 22 and limit how deeply ships could sit in the water. Queues of more than a hundred vessels formed at both entrances, and some companies paid millions of dollars in auctions to jump the line.",
+   "The crisis also exposed a conflict over resources. Gatun Lake and the nearby Alajuela Lake also supply drinking water to around half of Panama's population. In a severe drought, the country must choose between its most important source of income and the needs of its citizens.",
+   "By 2024, rains had returned and traffic recovered, but officials regard the episode as a warning. Climate scientists expect dry periods to become more unpredictable. One proposed solution is to build a dam on the Indio River to create a new reservoir, a project that would cost more than a billion dollars and require the relocation of rural communities.",
+   "The story illustrates how global supply chains, which often seem abstract, rest on very physical foundations. A few months of missing rain in one small country can raise prices on supermarket shelves on the other side of the world."
+  ],
+  "questions": [
+   {
+    "prompt": "Around five per cent of world sea trade uses the Panama Canal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шамамен 5%.",
+    "evidence": "Around five per cent of the world's sea trade passes through the Panama Canal"
+   },
+   {
+    "prompt": "How is the Panama Canal different from the Suez Canal?",
+    "options": [
+     "It lifts ships over land with locks",
+     "It is longer",
+     "It has no fresh water",
+     "It is controlled by pirates"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the Panama Canal climbs over the land. Ships are raised about 26 metres by a series of locks",
+    "explain_kk": "Шлюздармен көтереді."
+   },
+   {
+    "prompt": "The water used in the locks is recycled back into Gatun Lake.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қайта пайдаланылмайды.",
+    "evidence": "it is not recycled"
+   },
+   {
+    "prompt": "What happens to the water each time a large ship passes?",
+    "options": [
+     "It returns to the lake",
+     "It is sold as drinking water",
+     "It evaporates in the locks",
+     "Around 200 million litres flow into the ocean"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "roughly 200 million litres of fresh water flow out into the ocean",
+    "explain_kk": "Мұхитқа ағып кетеді."
+   },
+   {
+    "prompt": "What partly caused the 2023 drought?",
+    "options": [
+     "Climate engineering",
+     "A broken dam",
+     "The El Niño weather pattern",
+     "Too many ships"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "partly because of the El Niño weather pattern",
+    "explain_kk": "Эль-Ниньо."
+   },
+   {
+    "prompt": "Some shipping companies paid large sums to pass through sooner.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Аукционда төлеген.",
+    "evidence": "some companies paid millions of dollars in auctions to jump the line"
+   },
+   {
+    "prompt": "What conflict did the crisis reveal?",
+    "options": [
+     "Between Panama and the USA",
+     "Between shipping income and citizens' drinking water",
+     "Between two canal companies",
+     "Between farmers and fishermen"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "the country must choose between its most important source of income and the needs of its citizens",
+    "explain_kk": "Табыс пен ауыз су."
+   },
+   {
+    "prompt": "The new dam on the Indio River has already been completed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек ұсыныс.",
+    "evidence": "One proposed solution is to build a dam"
+   },
+   {
+    "prompt": "What would the Indio River project require?",
+    "options": [
+     "Moving rural communities",
+     "Closing the canal",
+     "Building a new port",
+     "Importing water"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "require the relocation of rural communities",
+    "explain_kk": "Ауылдарды көшіру."
+   },
+   {
+    "prompt": "Panama plans to charge higher fees for drinking water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Chambers filled with water to lift ships are called ___. (1 word)",
+    "accept": [
+     "locks"
+    ],
+    "focus": "vocab",
+    "evidence": "a series of locks",
+    "explain_kk": "lock – шлюз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Officials regard the 2023 episode as a ___. (1 word)",
+    "accept": [
+     "warning"
+    ],
+    "focus": "vocab",
+    "evidence": "officials regard the episode as a warning",
+    "explain_kk": "warning – ескерту."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "shortcut",
+    "ipa": "/ˈʃɔːtkʌt/",
+    "pos": "noun",
+    "kk": "төте жол",
+    "example": "We took a shortcut through the park."
+   },
+   {
+    "word": "voyage",
+    "ipa": "/ˈvɔɪɪdʒ/",
+    "pos": "noun",
+    "kk": "теңіз сапары",
+    "example": "The voyage took three weeks."
+   },
+   {
+    "word": "chambers",
+    "ipa": "/ˈtʃeɪmbəz/",
+    "pos": "noun",
+    "kk": "камералар, бөліктер",
+    "example": "The heart has four chambers."
+   },
+   {
+    "word": "artificial",
+    "ipa": "/ˌɑːtɪˈfɪʃl/",
+    "pos": "adjective",
+    "kk": "жасанды",
+    "example": "It is an artificial lake."
+   },
+   {
+    "word": "reservoir",
+    "ipa": "/ˈrezəvwɑː/",
+    "pos": "noun",
+    "kk": "су қоймасы",
+    "example": "The reservoir supplies the city."
+   },
+   {
+    "word": "drought",
+    "ipa": "/draʊt/",
+    "pos": "noun",
+    "kk": "құрғақшылық",
+    "example": "The drought destroyed the crops."
+   },
+   {
+    "word": "queues",
+    "ipa": "/kjuːz/",
+    "pos": "noun",
+    "kk": "кезектер",
+    "example": "There were long queues at the shop."
+   },
+   {
+    "word": "auctions",
+    "ipa": "/ˈɔːkʃnz/",
+    "pos": "noun",
+    "kk": "аукциондар",
+    "example": "The painting was sold at auction."
+   },
+   {
+    "word": "unpredictable",
+    "ipa": "/ˌʌnprɪˈdɪktəbl/",
+    "pos": "adjective",
+    "kk": "болжап болмайтын",
+    "example": "The weather is unpredictable."
+   },
+   {
+    "word": "relocation",
+    "ipa": "/ˌriːləʊˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "көшіру",
+    "example": "The relocation of the office took a month."
+   },
+   {
+    "word": "abstract",
+    "ipa": "/ˈæbstrækt/",
+    "pos": "adjective",
+    "kk": "дерексіз",
+    "example": "Love is an abstract idea."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on news reports about the 2023–24 Panama Canal drought"
+  }
+ },
+ {
+  "id": "b2-r-148",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Ultra-processed food: what does the evidence say?",
+  "minutes": 11,
+  "text": [
+   "Few phrases in nutrition have spread as quickly as 'ultra-processed food'. Newspapers warn that it is shortening our lives, while food companies insist the term is unscientific. To understand the debate, it helps to know where the idea came from and what the research actually shows.",
+   "The concept was developed in Brazil by the nutrition researcher Carlos Monteiro and his colleagues, who created the NOVA classification in 2009. Instead of grouping foods by nutrients such as fat or sugar, NOVA sorts them by how much they have been processed. At one end are unprocessed or minimally processed foods, such as fresh vegetables, eggs and plain milk. At the other are ultra-processed products: industrial formulations made largely from extracted substances, such as starches, oils and protein isolates, often combined with flavourings, colourings and emulsifiers. Soft drinks, packaged snacks, instant noodles and many breakfast cereals belong in this group.",
+   "Large observational studies have repeatedly linked high consumption of such foods to obesity, type 2 diabetes, heart disease and early death. Critics point out, however, that observational studies cannot prove cause and effect. People who eat a lot of ultra-processed food may also sleep less, exercise less or earn less, and these factors could explain part of the association.",
+   "Stronger evidence came in 2019 from a small but carefully controlled experiment at the US National Institutes of Health. Twenty adults lived in a research centre for four weeks. For two weeks they ate an ultra-processed diet, and for two weeks an unprocessed one. The meals were matched for calories, sugar, fat and fibre, and participants could eat as much as they liked. On the ultra-processed diet, people ate about 500 more calories a day and gained weight. On the unprocessed diet, they lost it.",
+   "Why this happens is still unclear. One theory is that ultra-processed foods are soft and easy to eat quickly, giving the body less time to signal fullness. Another is that their combinations of salt, sugar and fat are designed to be hard to resist.",
+   "Many scientists recommend a balanced conclusion. Not every processed product is equally harmful, and some, such as wholemeal bread, can be part of a healthy diet. But a diet built mainly on fresh and minimally processed ingredients remains the safest choice."
+  ],
+  "questions": [
+   {
+    "prompt": "The NOVA system classifies food according to its fat and sugar content.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өңдеу деңгейі бойынша.",
+    "evidence": "Instead of grouping foods by nutrients such as fat or sugar, NOVA sorts them by how much they have been processed"
+   },
+   {
+    "prompt": "Who developed the concept of ultra-processed food?",
+    "options": [
+     "A US government agency",
+     "A food company",
+     "A British newspaper",
+     "A Brazilian research team led by Carlos Monteiro"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "developed in Brazil by the nutrition researcher Carlos Monteiro and his colleagues",
+    "explain_kk": "Бразилия ғалымдары."
+   },
+   {
+    "prompt": "Which of these is an example of minimally processed food?",
+    "options": [
+     "Instant noodles",
+     "Soft drinks",
+     "Plain milk",
+     "Packaged snacks"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "fresh vegetables, eggs and plain milk",
+    "explain_kk": "Қарапайым сүт."
+   },
+   {
+    "prompt": "Observational studies have linked ultra-processed food to several diseases.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бірнеше аурумен байланысты.",
+    "evidence": "linked high consumption of such foods to obesity, type 2 diabetes, heart disease and early death"
+   },
+   {
+    "prompt": "Why do critics doubt the observational studies?",
+    "options": [
+     "They are too small",
+     "They cannot prove cause and effect",
+     "They were paid by food companies",
+     "They only studied children"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "observational studies cannot prove cause and effect",
+    "explain_kk": "Себеп-салдарды дәлелдей алмайды."
+   },
+   {
+    "prompt": "The 2019 experiment involved twenty adults.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жиырма ересек.",
+    "evidence": "Twenty adults lived in a research centre for four weeks"
+   },
+   {
+    "prompt": "Why was the NIH experiment considered stronger evidence?",
+    "options": [
+     "The meals were carefully matched and controlled",
+     "It lasted ten years",
+     "It used thousands of people",
+     "It was done in many countries"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "The meals were matched for calories, sugar, fat and fibre",
+    "explain_kk": "Мұқият бақыланған."
+   },
+   {
+    "prompt": "Participants were told exactly how much food to eat.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қалағанынша жеген.",
+    "evidence": "participants could eat as much as they liked"
+   },
+   {
+    "prompt": "What is one explanation for overeating ultra-processed food?",
+    "options": [
+     "It is more expensive",
+     "It contains more water",
+     "It is eaten only at night",
+     "It is eaten quickly, so fullness signals arrive late"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "giving the body less time to signal fullness",
+    "explain_kk": "Тоқтық сигналы кешігеді."
+   },
+   {
+    "prompt": "The NIH study was paid for by a soft-drinks company.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "On the ultra-processed diet, people ate about ___ more calories a day. (number)",
+    "accept": [
+     "500",
+     "five hundred"
+    ],
+    "focus": "vocab",
+    "evidence": "people ate about 500 more calories a day",
+    "explain_kk": "500 калория."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some processed foods, such as ___ bread, can be part of a healthy diet. (1 word)",
+    "accept": [
+     "wholemeal"
+    ],
+    "focus": "vocab",
+    "evidence": "such as wholemeal bread",
+    "explain_kk": "wholemeal – тұтас дәнді ұн."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "insist",
+    "ipa": "/ɪnˈsɪst/",
+    "pos": "verb",
+    "kk": "табандап айту",
+    "example": "He insists that he is right."
+   },
+   {
+    "word": "classification",
+    "ipa": "/ˌklæsɪfɪˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "жіктеу",
+    "example": "The classification of animals."
+   },
+   {
+    "word": "nutrients",
+    "ipa": "/ˈnjuːtriənts/",
+    "pos": "noun",
+    "kk": "қоректік заттар",
+    "example": "Plants take nutrients from soil."
+   },
+   {
+    "word": "formulations",
+    "ipa": "/ˌfɔːmjuˈleɪʃnz/",
+    "pos": "noun",
+    "kk": "құрамдар",
+    "example": "New formulations of the medicine."
+   },
+   {
+    "word": "extracted",
+    "ipa": "/ɪkˈstræktɪd/",
+    "pos": "adjective",
+    "kk": "бөліп алынған",
+    "example": "Oil extracted from seeds."
+   },
+   {
+    "word": "emulsifiers",
+    "ipa": "/ɪˈmʌlsɪfaɪəz/",
+    "pos": "noun",
+    "kk": "эмульгаторлар",
+    "example": "Emulsifiers mix oil and water."
+   },
+   {
+    "word": "consumption",
+    "ipa": "/kənˈsʌmpʃn/",
+    "pos": "noun",
+    "kk": "тұтыну",
+    "example": "Sugar consumption is rising."
+   },
+   {
+    "word": "obesity",
+    "ipa": "/əʊˈbiːsəti/",
+    "pos": "noun",
+    "kk": "семіздік",
+    "example": "Obesity is a global problem."
+   },
+   {
+    "word": "association",
+    "ipa": "/əˌsəʊsiˈeɪʃn/",
+    "pos": "noun",
+    "kk": "байланыс",
+    "example": "There is an association between diet and health."
+   },
+   {
+    "word": "fullness",
+    "ipa": "/ˈfʊlnəs/",
+    "pos": "noun",
+    "kk": "тоқтық сезімі",
+    "example": "Fibre gives a feeling of fullness."
+   },
+   {
+    "word": "resist",
+    "ipa": "/rɪˈzɪst/",
+    "pos": "verb",
+    "kk": "қарсы тұру",
+    "example": "I can't resist chocolate."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-149",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Kul Tegin inscription: the oldest Turkic voice",
+  "minutes": 11,
+  "text": [
+   "In the Orkhon Valley of central Mongolia stands a tall stone slab covered in strange angular letters. For more than a thousand years, travellers passed it without being able to read a word. Today it is recognised as one of the most important documents in the history of the Turkic peoples, including the Kazakhs.",
+   "The stone was erected in 732 in memory of Kul Tegin, a prince and military commander of the Second Turkic Khaganate, who had died the year before. A similar monument was raised a few years later for his brother, Bilge Khagan, the ruler of the state. One side of the Kul Tegin stone carries a Chinese text, a sign of the close and often tense relations between the Turks and the Tang dynasty. The other sides are written in Old Turkic, using a script whose letters resemble the runes of northern Europe.",
+   "For centuries the meaning of this script was lost. In 1889 a Russian expedition led by Nikolai Yadrintsev documented the stones, and scholars across Europe raced to decipher them. The breakthrough came in 1893, when the Danish linguist Vilhelm Thomsen identified the words for 'god' and 'Turk', and from there worked out the whole alphabet. The Russian Turkologist Vasily Radlov soon published the first full translation.",
+   "What the texts say is remarkable. Written in the voice of Bilge Khagan, they recount the military campaigns of the Turks, but they also contain moral lessons. The khagan warns his people that they lost their independence in the past because their leaders quarrelled and because they were tempted by Chinese silk and gold. He urges them to stay united and to remain in their homeland.",
+   "For modern linguists, the inscriptions are the earliest substantial texts in any Turkic language. Many words in them are still recognisable to speakers of Kazakh, Kyrgyz or Turkish today. For historians, they offer a rare view of steppe politics written by the nomads themselves rather than by their settled neighbours.",
+   "In Kazakhstan, the inscriptions have become a symbol of cultural heritage. A copy of the Kul Tegin stone stands at the L. N. Gumilyov Eurasian National University in Astana, where students can see for themselves how their ancestors chose to speak to the future."
+  ],
+  "questions": [
+   {
+    "prompt": "The Kul Tegin stone is located in Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Моңғолияда.",
+    "evidence": "In the Orkhon Valley of central Mongolia"
+   },
+   {
+    "prompt": "Who was Kul Tegin?",
+    "options": [
+     "A Chinese emperor",
+     "A Danish scholar",
+     "A prince and military commander",
+     "A Russian explorer"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a prince and military commander of the Second Turkic Khaganate",
+    "explain_kk": "Ханзада және қолбасшы."
+   },
+   {
+    "prompt": "What does the Chinese text on the stone suggest?",
+    "options": [
+     "The Turks were part of China",
+     "There were close and often tense relations with the Tang",
+     "The stone was made in China",
+     "Chinese was the Turks' first language"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "a sign of the close and often tense relations between the Turks and the Tang dynasty",
+    "explain_kk": "Тығыз әрі шиеленісті қарым-қатынас."
+   },
+   {
+    "prompt": "The Old Turkic letters look similar to northern European runes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Руналарға ұқсайды.",
+    "evidence": "letters resemble the runes of northern Europe"
+   },
+   {
+    "prompt": "Who first deciphered the script?",
+    "options": [
+     "Vilhelm Thomsen",
+     "Nikolai Yadrintsev",
+     "Vasily Radlov",
+     "Bilge Khagan"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the Danish linguist Vilhelm Thomsen identified the words",
+    "explain_kk": "Вильгельм Томсен."
+   },
+   {
+    "prompt": "Thomsen began by identifying the words for 'god' and 'Turk'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тәңір және түрік сөздері.",
+    "evidence": "identified the words for 'god' and 'Turk'"
+   },
+   {
+    "prompt": "According to the khagan, why did the Turks lose their independence?",
+    "options": [
+     "Because of a terrible drought",
+     "Because they had no army",
+     "Because they moved to Europe",
+     "Because leaders quarrelled and were tempted by Chinese wealth"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "because their leaders quarrelled and because they were tempted by Chinese silk and gold",
+    "explain_kk": "Алауыздық және Қытай байлығы."
+   },
+   {
+    "prompt": "Why are the inscriptions valuable to historians?",
+    "options": [
+     "They describe European history",
+     "They contain maps",
+     "They were written by the nomads themselves",
+     "They are the oldest texts in the world"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "written by the nomads themselves rather than by their settled neighbours",
+    "explain_kk": "Көшпенділердің өз сөзі."
+   },
+   {
+    "prompt": "Modern Turkic speakers can recognise many words in the inscriptions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Көп сөз танылады.",
+    "evidence": "Many words in them are still recognisable"
+   },
+   {
+    "prompt": "The original Kul Tegin stone was moved to Astana in the 1990s.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде тек көшірмесі туралы айтылған; түпнұсқаны көшіру туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The khagan urges his people to stay ___. (1 word)",
+    "accept": [
+     "united"
+    ],
+    "focus": "vocab",
+    "evidence": "He urges them to stay united",
+    "explain_kk": "united – біртұтас."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 1893 scholars finally managed to ___ the script. (1 word)",
+    "accept": [
+     "decipher"
+    ],
+    "focus": "vocab",
+    "evidence": "raced to decipher them",
+    "explain_kk": "decipher – оқып шығу, шешу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "slab",
+    "ipa": "/slæb/",
+    "pos": "noun",
+    "kk": "тас тақта",
+    "example": "A stone slab covered the grave."
+   },
+   {
+    "word": "angular",
+    "ipa": "/ˈæŋɡjələ/",
+    "pos": "adjective",
+    "kk": "бұрышты",
+    "example": "The letters were angular."
+   },
+   {
+    "word": "erected",
+    "ipa": "/ɪˈrektɪd/",
+    "pos": "verb",
+    "kk": "тұрғызылды",
+    "example": "A statue was erected in the square."
+   },
+   {
+    "word": "tense",
+    "ipa": "/tens/",
+    "pos": "adjective",
+    "kk": "шиеленісті",
+    "example": "The meeting was tense."
+   },
+   {
+    "word": "resemble",
+    "ipa": "/rɪˈzembl/",
+    "pos": "verb",
+    "kk": "ұқсау",
+    "example": "You resemble your father."
+   },
+   {
+    "word": "decipher",
+    "ipa": "/dɪˈsaɪfə/",
+    "pos": "verb",
+    "kk": "шифрын шешу",
+    "example": "Can you decipher this note?"
+   },
+   {
+    "word": "breakthrough",
+    "ipa": "/ˈbreɪkθruː/",
+    "pos": "noun",
+    "kk": "серпіліс, жаңалық",
+    "example": "It was a scientific breakthrough."
+   },
+   {
+    "word": "recount",
+    "ipa": "/rɪˈkaʊnt/",
+    "pos": "verb",
+    "kk": "баяндау",
+    "example": "He recounted his travels."
+   },
+   {
+    "word": "quarrelled",
+    "ipa": "/ˈkwɒrəld/",
+    "pos": "verb",
+    "kk": "ұрысты, алауыздасты",
+    "example": "The brothers quarrelled about money."
+   },
+   {
+    "word": "substantial",
+    "ipa": "/səbˈstænʃl/",
+    "pos": "adjective",
+    "kk": "елеулі, көлемді",
+    "example": "A substantial amount of money."
+   },
+   {
+    "word": "heritage",
+    "ipa": "/ˈherɪtɪdʒ/",
+    "pos": "noun",
+    "kk": "мұра",
+    "example": "Our cultural heritage is rich."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical facts about the Orkhon inscriptions"
+  }
+ },
+ {
+  "id": "b2-r-150",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "Moneyball: how data changed sport",
+  "minutes": 11,
+  "text": [
+   "In 2002, the Oakland Athletics, a baseball team with one of the smallest budgets in the American league, did something that seemed impossible. Competing against teams that spent three times as much on players, they won 103 games, including a record-breaking run of twenty victories in a row. The secret was not a superstar but a spreadsheet.",
+   "The team's general manager, Billy Beane, faced a simple problem: he could not afford the players that traditional scouts considered the best. Those scouts judged players largely by eye, valuing speed, strength, a good-looking swing and even an athletic appearance. Beane suspected that these impressions were misleading. Following the ideas of the baseball writer Bill James, his staff looked instead at statistics that actually predicted winning.",
+   "One such statistic was on-base percentage, which measures how often a batter reaches base, including by being given a 'walk'. Traditional thinking undervalued players who were good at this, because walks seemed boring compared with home runs. Yet getting on base, however unspectacularly, was strongly linked to scoring runs. Because the market did not appreciate such players, Oakland could buy them cheaply.",
+   "The story became famous through Michael Lewis's 2003 book 'Moneyball' and a later film starring Brad Pitt. It also changed sport. Within a few years, wealthier teams hired their own statisticians, and the advantage Oakland had enjoyed largely disappeared. Ironically, the method succeeded so well that it removed the very inefficiency it had exploited.",
+   "Data analysis then spread far beyond baseball. Basketball teams discovered that three-point shots, though harder to make, produced more points on average than many shots near the basket, which transformed the style of the game. Football clubs began to use a measure called 'expected goals' to judge the quality of chances rather than the final score alone.",
+   "Critics argue that an obsession with numbers can make sport predictable and ignore qualities that are hard to measure, such as leadership or determination. Beane himself never won a championship. Still, his central insight applies far beyond sport: when everyone values the same things, the greatest opportunities may lie in what others overlook."
+  ],
+  "questions": [
+   {
+    "prompt": "The Oakland Athletics had one of the largest budgets in their league.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең аз бюджет.",
+    "evidence": "one of the smallest budgets in the American league"
+   },
+   {
+    "prompt": "In 2002 Oakland won twenty games in a row.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қатарынан 20 жеңіс.",
+    "evidence": "a record-breaking run of twenty victories in a row"
+   },
+   {
+    "prompt": "How did traditional scouts mainly judge players?",
+    "options": [
+     "By detailed statistics",
+     "By what they saw, such as speed and appearance",
+     "By their salaries",
+     "By their age only"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Those scouts judged players largely by eye",
+    "explain_kk": "Көзбен бағалаған."
+   },
+   {
+    "prompt": "Why could Oakland buy players with a high on-base percentage cheaply?",
+    "options": [
+     "The market undervalued them",
+     "They were injured",
+     "They were very old",
+     "They played another sport"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Because the market did not appreciate such players, Oakland could buy them cheaply",
+    "explain_kk": "Нарық бағаламаған."
+   },
+   {
+    "prompt": "Walks were seen as exciting by traditional thinkers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Іш пыстырарлық саналған.",
+    "evidence": "walks seemed boring compared with home runs"
+   },
+   {
+    "prompt": "What happened after other teams copied Oakland's methods?",
+    "options": [
+     "Oakland won every championship",
+     "Statistics were banned",
+     "Ticket prices fell",
+     "Oakland's advantage largely disappeared"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the advantage Oakland had enjoyed largely disappeared",
+    "explain_kk": "Артықшылық жойылды."
+   },
+   {
+    "prompt": "What does the writer mean by 'it removed the very inefficiency it had exploited'?",
+    "options": [
+     "The method failed completely",
+     "The method made players lazy",
+     "The method destroyed the opportunity it had used",
+     "The method was illegal"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the method succeeded so well that it removed the very inefficiency it had exploited",
+    "explain_kk": "Пайдаланған мүмкіндігін өзі жойды."
+   },
+   {
+    "prompt": "What did basketball teams discover?",
+    "options": [
+     "Tall players are always better",
+     "Three-point shots produce more points on average than many close shots",
+     "Defence matters more than attack",
+     "Fewer shots win more games"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "three-point shots, though harder to make, produced more points on average",
+    "explain_kk": "Үш ұпайлық лақтыру тиімді."
+   },
+   {
+    "prompt": "Brad Pitt was a professional baseball player before becoming an actor.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "Billy Beane won several championships with Oakland.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Чемпион болмаған.",
+    "evidence": "Beane himself never won a championship"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Football clubs use a measure called 'expected ___'. (1 word)",
+    "accept": [
+     "goals"
+    ],
+    "focus": "vocab",
+    "evidence": "a measure called 'expected goals'",
+    "explain_kk": "expected goals – күтілетін голдар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The greatest opportunities may lie in what others ___. (1 word)",
+    "accept": [
+     "overlook"
+    ],
+    "focus": "vocab",
+    "evidence": "may lie in what others overlook",
+    "explain_kk": "overlook – назардан тыс қалдыру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "budgets",
+    "ipa": "/ˈbʌdʒɪts/",
+    "pos": "noun",
+    "kk": "бюджеттер",
+    "example": "Schools have small budgets."
+   },
+   {
+    "word": "afford",
+    "ipa": "/əˈfɔːd/",
+    "pos": "verb",
+    "kk": "қалтасы көтеру",
+    "example": "I can't afford a new car."
+   },
+   {
+    "word": "scouts",
+    "ipa": "/skaʊts/",
+    "pos": "noun",
+    "kk": "скауттар, іздеушілер",
+    "example": "Scouts watched the young player."
+   },
+   {
+    "word": "misleading",
+    "ipa": "/ˌmɪsˈliːdɪŋ/",
+    "pos": "adjective",
+    "kk": "жаңылыстыратын",
+    "example": "The advert was misleading."
+   },
+   {
+    "word": "undervalued",
+    "ipa": "/ˌʌndəˈvæljuːd/",
+    "pos": "verb",
+    "kk": "жете бағаламады",
+    "example": "Teachers are often undervalued."
+   },
+   {
+    "word": "unspectacularly",
+    "ipa": "/ˌʌnspekˈtækjələli/",
+    "pos": "adverb",
+    "kk": "көзге түспей",
+    "example": "He played unspectacularly but well."
+   },
+   {
+    "word": "ironically",
+    "ipa": "/aɪˈrɒnɪkli/",
+    "pos": "adverb",
+    "kk": "бір қызығы, кекесінмен",
+    "example": "Ironically, the fire station burned down."
+   },
+   {
+    "word": "exploited",
+    "ipa": "/ɪkˈsplɔɪtɪd/",
+    "pos": "verb",
+    "kk": "пайдаланды",
+    "example": "They exploited a weakness."
+   },
+   {
+    "word": "obsession",
+    "ipa": "/əbˈseʃn/",
+    "pos": "noun",
+    "kk": "құмарлық, әуестік",
+    "example": "His obsession with football."
+   },
+   {
+    "word": "determination",
+    "ipa": "/dɪˌtɜːmɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "табандылық",
+    "example": "She won through determination."
+   },
+   {
+    "word": "overlook",
+    "ipa": "/ˌəʊvəˈlʊk/",
+    "pos": "verb",
+    "kk": "назардан тыс қалдыру",
+    "example": "Don't overlook small details."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,1255 @@
+[
+ {
+  "id": "b2-r-181",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The Stanford prison experiment: a famous study under question",
+  "minutes": 11,
+  "text": [
+   "In August 1971, the psychologist Philip Zimbardo turned a basement corridor at Stanford University into a mock prison. Twenty-four young men, mostly students, were selected from volunteers who answered a newspaper advertisement and were randomly assigned to be either guards or prisoners. The experiment was planned to last two weeks. It was stopped after just six days.",
+   "According to Zimbardo's account, the situation quickly got out of control. Guards began to humiliate prisoners, forcing them to do push-ups, clean toilets with their bare hands and sleep on concrete floors. Some prisoners rebelled; others became passive and depressed, and several were released early because of emotional distress. The study was ended after Christina Maslach, a young researcher who was also Zimbardo's girlfriend, visited the basement and protested strongly about what she saw.",
+   "Zimbardo drew a powerful conclusion. Ordinary, healthy people, he argued, could behave cruelly when placed in a situation that gave them power over others. The problem was not 'bad apples' but a 'bad barrel'. For decades, the experiment appeared in almost every introductory psychology textbook, and Zimbardo later used it to help explain the abuse of prisoners by American soldiers at Abu Ghraib in Iraq.",
+   "In recent years, however, the study has faced serious criticism. Using recordings and documents from the archives, the French researcher Thibault Le Texier showed that the guards had not simply been left to invent their own behaviour. They had received instructions and encouragement from the research team, which wanted the prison to feel harsh. Some participants later said that they had been acting the role they thought the researchers expected. One prisoner whose dramatic breakdown became famous said decades later that he had partly been pretending, hoping to be released.",
+   "Other researchers have tried to test similar ideas more carefully. In 2002, psychologists Alex Haslam and Stephen Reicher ran a prison study for BBC television. Their guards did not automatically become cruel; in fact, they were often unsure about using their authority, and the prisoners eventually challenged them as a group.",
+   "None of this proves that situations have no influence on behaviour; they clearly do. But the story of the Stanford prison experiment shows how a dramatic study can become a widely accepted 'fact' before it has been properly examined. It is also a reminder that, in science, even the most famous results must remain open to question."
+  ],
+  "questions": [
+   {
+    "prompt": "How were participants given their roles?",
+    "options": [
+     "They chose them",
+     "They were randomly assigned",
+     "By their test scores",
+     "By their age"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "randomly assigned to be either guards or prisoners",
+    "explain_kk": "Кездейсоқ бөлінді."
+   },
+   {
+    "prompt": "The experiment lasted the full two weeks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Алты күннен кейін тоқтатылды.",
+    "evidence": "It was stopped after just six days"
+   },
+   {
+    "prompt": "Why were several prisoners released early?",
+    "options": [
+     "Because of emotional distress",
+     "They broke rules",
+     "They finished their tasks",
+     "Their parents complained"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "released early because of emotional distress",
+    "explain_kk": "Эмоциялық күйзеліс."
+   },
+   {
+    "prompt": "What led to the study being ended?",
+    "options": [
+     "A court order",
+     "A fire",
+     "Lack of money",
+     "Christina Maslach's strong protest"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "protested strongly about what she saw",
+    "explain_kk": "Маслачтың наразылығы."
+   },
+   {
+    "prompt": "What does 'not bad apples but a bad barrel' mean?",
+    "options": [
+     "Fruit causes cruelty",
+     "Some people are born evil",
+     "The situation, not individuals' character, causes bad behaviour",
+     "Prisons should be cleaner"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "The problem was not 'bad apples' but a 'bad barrel'",
+    "explain_kk": "Жағдай кінәлі."
+   },
+   {
+    "prompt": "Zimbardo used the experiment to help explain abuse at Abu Ghraib.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "used it to help explain the abuse of prisoners by American soldiers at Abu Ghraib"
+   },
+   {
+    "prompt": "What did Le Texier's archive research show?",
+    "options": [
+     "The guards invented everything themselves",
+     "The guards had received instructions and encouragement from the researchers",
+     "The experiment never happened",
+     "The prisoners were actors"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "They had received instructions and encouragement from the research team",
+    "explain_kk": "Нұсқау берілген."
+   },
+   {
+    "prompt": "What did one famous prisoner later say about his breakdown?",
+    "options": [
+     "He had partly been pretending to be released",
+     "It was completely real",
+     "He did not remember it",
+     "He was paid to cry"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "he had partly been pretending, hoping to be released",
+    "explain_kk": "Жартылай алдаған."
+   },
+   {
+    "prompt": "In the BBC study, the guards automatically became cruel.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қатыгез болмады.",
+    "evidence": "Their guards did not automatically become cruel"
+   },
+   {
+    "prompt": "Haslam and Reicher's study lasted longer than Zimbardo's.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "What is the main lesson of the final paragraph?",
+    "options": [
+     "Situations have no effect",
+     "Psychology is useless",
+     "Prisons should be closed",
+     "Famous results should still be questioned"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "even the most famous results must remain open to question",
+    "explain_kk": "Атақты нәтиже де тексерілуі керек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Zimbardo turned a basement ___ into a mock prison. (1 word)",
+    "accept": [
+     "corridor"
+    ],
+    "focus": "vocab",
+    "evidence": "a basement corridor",
+    "explain_kk": "corridor – дәліз."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "mock",
+    "ipa": "/mɒk/",
+    "pos": "adjective",
+    "kk": "жалған, жасанды",
+    "example": "A mock prison."
+   },
+   {
+    "word": "assigned",
+    "ipa": "/əˈsaɪnd/",
+    "pos": "verb",
+    "kk": "тағайындалды",
+    "example": "Randomly assigned."
+   },
+   {
+    "word": "humiliate",
+    "ipa": "/hjuːˈmɪlieɪt/",
+    "pos": "verb",
+    "kk": "қорлау",
+    "example": "Humiliate someone."
+   },
+   {
+    "word": "rebelled",
+    "ipa": "/rɪˈbeld/",
+    "pos": "verb",
+    "kk": "бас көтерді",
+    "example": "They rebelled."
+   },
+   {
+    "word": "passive",
+    "ipa": "/ˈpæsɪv/",
+    "pos": "adjective",
+    "kk": "енжар",
+    "example": "Passive behaviour."
+   },
+   {
+    "word": "distress",
+    "ipa": "/dɪˈstres/",
+    "pos": "noun",
+    "kk": "күйзеліс",
+    "example": "Emotional distress."
+   },
+   {
+    "word": "abuse",
+    "ipa": "/əˈbjuːs/",
+    "pos": "noun",
+    "kk": "зорлық, қиянат",
+    "example": "Abuse of prisoners."
+   },
+   {
+    "word": "archives",
+    "ipa": "/ˈɑːkaɪvz/",
+    "pos": "noun",
+    "kk": "мұрағат",
+    "example": "From the archives."
+   },
+   {
+    "word": "harsh",
+    "ipa": "/hɑːʃ/",
+    "pos": "adjective",
+    "kk": "қатал",
+    "example": "Harsh conditions."
+   },
+   {
+    "word": "breakdown",
+    "ipa": "/ˈbreɪkdaʊn/",
+    "pos": "noun",
+    "kk": "жүйке күйреуі",
+    "example": "A nervous breakdown."
+   },
+   {
+    "word": "authority",
+    "ipa": "/ɔːˈθɒrəti/",
+    "pos": "noun",
+    "kk": "билік",
+    "example": "Using their authority."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published accounts and critiques of the Stanford prison experiment"
+  }
+ },
+ {
+  "id": "b2-r-182",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "language",
+  "title": "Esperanto: the language designed for everyone",
+  "minutes": 11,
+  "text": [
+   "In 1887, a young eye doctor in Warsaw published a small book introducing a new language. He signed it with a pen name, 'Doktoro Esperanto', meaning 'a doctor who hopes', and the language soon took the name. Its creator, Ludwik Lejzer Zamenhof, had grown up in Białystok, a town where Poles, Russians, Germans and Jews lived side by side but often in mistrust. He believed that many conflicts were made worse by the lack of a common language, and he dreamed of a neutral second language that everyone could learn easily.",
+   "Zamenhof designed Esperanto to be simple and regular. Its vocabulary comes mainly from European languages, especially Romance languages such as Latin, French and Italian, so many words look familiar to Europeans. The grammar has no irregular verbs. Every noun ends in '-o' and every adjective in '-a', and plurals are formed by adding '-j'. Words can be built from roots and a small set of endings: from 'lerni', to learn, come 'lernejo', a school, and 'lernanto', a student. Supporters claim that Esperanto can be learned several times faster than most national languages.",
+   "The language spread surprisingly fast. The first world congress of Esperanto took place in France in 1905, and clubs appeared across Europe, Asia and the Americas. Yet its ideals also made it dangerous in the eyes of dictators. In Nazi Germany, Hitler attacked it as part of a supposed Jewish conspiracy, and in the Soviet Union under Stalin many speakers were arrested as suspected spies.",
+   "How many people speak Esperanto today is hard to say. Estimates range from tens of thousands of active speakers to around two million people with some knowledge. Remarkably, there are also perhaps a thousand native speakers, children of parents who met through the language and used it at home.",
+   "Critics point out that Esperanto is not as neutral as it claims, since its vocabulary and structure are heavily European, making it harder for speakers of Chinese or Arabic. And English has effectively taken the role of a global second language that Zamenhof imagined for Esperanto.",
+   "Even so, Esperanto has not disappeared. Online courses have attracted millions of learners, and there is a large Wikipedia in the language. For its supporters, its value lies not in replacing other languages but in offering a meeting point where nobody has the advantage of speaking their mother tongue."
+  ],
+  "questions": [
+   {
+    "prompt": "What does 'Doktoro Esperanto' mean?",
+    "options": [
+     "A doctor who speaks",
+     "A language doctor",
+     "A doctor who hopes",
+     "A doctor from Warsaw"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "meaning 'a doctor who hopes'",
+    "explain_kk": "Үміттенетін дәрігер."
+   },
+   {
+    "prompt": "Why did Zamenhof want to create a common language?",
+    "options": [
+     "To become famous",
+     "He believed the lack of a common language worsened conflicts",
+     "He was paid by the government",
+     "To replace Polish"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "many conflicts were made worse by the lack of a common language",
+    "explain_kk": "Қақтығыстарды азайту."
+   },
+   {
+    "prompt": "Esperanto has many irregular verbs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұрыс етістік жоқ.",
+    "evidence": "The grammar has no irregular verbs"
+   },
+   {
+    "prompt": "How are plurals formed in Esperanto?",
+    "options": [
+     "By adding '-j'",
+     "By adding '-o'",
+     "By adding '-a'",
+     "By changing the vowel"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "plurals are formed by adding '-j'",
+    "explain_kk": "-j жалғауы."
+   },
+   {
+    "prompt": "What does the example 'lerni / lernejo / lernanto' show?",
+    "options": [
+     "Esperanto has no grammar",
+     "Esperanto copies Polish",
+     "Every word is long",
+     "Words can be built from roots and endings"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Words can be built from roots and a small set of endings",
+    "explain_kk": "Түбір + жұрнақ."
+   },
+   {
+    "prompt": "The first world congress of Esperanto took place in France.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Францияда.",
+    "evidence": "took place in France in 1905"
+   },
+   {
+    "prompt": "Why did Hitler and Stalin's regimes treat Esperanto with suspicion?",
+    "options": [
+     "It was too difficult",
+     "It was used in schools",
+     "Its ideals made it seem dangerous to dictators",
+     "It was expensive"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "its ideals also made it dangerous in the eyes of dictators",
+    "explain_kk": "Идеалдары қауіпті көрінді."
+   },
+   {
+    "prompt": "The exact number of Esperanto speakers is well known.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгісіз.",
+    "evidence": "How many people speak Esperanto today is hard to say"
+   },
+   {
+    "prompt": "Who are Esperanto's native speakers?",
+    "options": [
+     "People from one country",
+     "Children of parents who used Esperanto at home",
+     "Teachers",
+     "Zamenhof's family only"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "children of parents who met through the language and used it at home",
+    "explain_kk": "Үйде сөйлейтін отбасы балалары."
+   },
+   {
+    "prompt": "What is a criticism of Esperanto's neutrality?",
+    "options": [
+     "Its vocabulary and structure are heavily European",
+     "It is too Asian",
+     "It has too few words",
+     "It is only written"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "its vocabulary and structure are heavily European",
+    "explain_kk": "Еуропалық сипат."
+   },
+   {
+    "prompt": "Zamenhof received a Nobel Peace Prize nomination.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Esperanto's vocabulary comes mainly from ___ languages such as Latin, French and Italian. (1 word)",
+    "accept": [
+     "Romance"
+    ],
+    "focus": "vocab",
+    "evidence": "especially Romance languages",
+    "explain_kk": "Romance languages – роман тілдері."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pen name",
+    "ipa": "/pen neɪm/",
+    "pos": "noun",
+    "kk": "бүркеншік ат",
+    "example": "He wrote under a pen name."
+   },
+   {
+    "word": "mistrust",
+    "ipa": "/ˌmɪsˈtrʌst/",
+    "pos": "noun",
+    "kk": "сенімсіздік",
+    "example": "Mutual mistrust."
+   },
+   {
+    "word": "neutral",
+    "ipa": "/ˈnjuːtrəl/",
+    "pos": "adjective",
+    "kk": "бейтарап",
+    "example": "A neutral language."
+   },
+   {
+    "word": "regular",
+    "ipa": "/ˈreɡjələ/",
+    "pos": "adjective",
+    "kk": "ережелі, тұрақты",
+    "example": "Regular grammar."
+   },
+   {
+    "word": "vocabulary",
+    "ipa": "/vəˈkæbjələri/",
+    "pos": "noun",
+    "kk": "сөздік қор",
+    "example": "A rich vocabulary."
+   },
+   {
+    "word": "roots",
+    "ipa": "/ruːts/",
+    "pos": "noun",
+    "kk": "түбірлер",
+    "example": "Word roots."
+   },
+   {
+    "word": "congress",
+    "ipa": "/ˈkɒŋɡres/",
+    "pos": "noun",
+    "kk": "конгресс, съезд",
+    "example": "A world congress."
+   },
+   {
+    "word": "dictators",
+    "ipa": "/dɪkˈteɪtəz/",
+    "pos": "noun",
+    "kk": "диктаторлар",
+    "example": "Cruel dictators."
+   },
+   {
+    "word": "conspiracy",
+    "ipa": "/kənˈspɪrəsi/",
+    "pos": "noun",
+    "kk": "қастандық",
+    "example": "A supposed conspiracy."
+   },
+   {
+    "word": "estimates",
+    "ipa": "/ˈestɪməts/",
+    "pos": "noun",
+    "kk": "бағалаулар",
+    "example": "Different estimates."
+   },
+   {
+    "word": "effectively",
+    "ipa": "/ɪˈfektɪvli/",
+    "pos": "adverb",
+    "kk": "іс жүзінде",
+    "example": "It effectively replaced it."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Esperanto"
+  }
+ },
+ {
+  "id": "b2-r-183",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Can hot water freeze faster than cold?",
+  "minutes": 11,
+  "text": [
+   "In 1963, a schoolboy in Tanzania named Erasto Mpemba was making ice cream in a cookery class. Short of time, he put his hot milk and sugar mixture straight into the freezer instead of letting it cool first. To his surprise, it froze before the mixtures of other students that had been put in cold. When he asked his teacher about it, he was told he must be confused.",
+   "Mpemba did not give up. A few years later, when a visiting physicist, Denis Osborne, gave a talk at his secondary school, Mpemba asked him the same question. Osborne was curious enough to test it in his laboratory, and in 1969 the two published a paper describing the phenomenon. Since then, the idea that hot water can sometimes freeze faster than cold water has been known as the Mpemba effect.",
+   "Mpemba was not the first to notice it. The ancient Greek philosopher Aristotle wrote that people sometimes heated water to make it cool faster, and later thinkers such as Francis Bacon and René Descartes also mentioned similar observations. But it was Mpemba's question that made it a subject of modern research.",
+   "At first sight, the effect seems impossible. Hot water has to pass through all the temperatures of cold water on its way to freezing, so how could it overtake it? Scientists have proposed several possible explanations. Hot water evaporates faster, so less water may remain to be frozen. Hot water also contains fewer dissolved gases, and differences in convection, the movement of warmer and cooler water within the container, may change how quickly heat is lost. Another idea involves supercooling, in which water stays liquid below zero degrees before suddenly turning to ice.",
+   "The problem is that the effect is extremely difficult to reproduce reliably. Small changes in the container, the freezer or the way 'freezing' is defined can change the result. In 2016, a careful study by researchers in Britain found no evidence of the effect at all when the conditions were tightly controlled. Others continue to report it in certain situations, and related effects have been found in some other physical systems.",
+   "Whatever the final answer, Mpemba's story carries a lesson for students and teachers alike: a question that sounds foolish can be worth asking, and observations should not be dismissed simply because they contradict what we expect."
+  ],
+  "questions": [
+   {
+    "prompt": "Why did Mpemba put his hot mixture into the freezer?",
+    "options": [
+     "His teacher told him to",
+     "He wanted to test a theory",
+     "The fridge was broken",
+     "He was short of time"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Short of time",
+    "explain_kk": "Уақыт аз болды."
+   },
+   {
+    "prompt": "Mpemba's teacher immediately believed his observation.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сенбеді.",
+    "evidence": "he was told he must be confused"
+   },
+   {
+    "prompt": "How did Osborne respond to Mpemba's question?",
+    "options": [
+     "He laughed",
+     "He ignored it",
+     "He tested it in his laboratory",
+     "He wrote a book"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Osborne was curious enough to test it in his laboratory",
+    "explain_kk": "Зертханада тексерді."
+   },
+   {
+    "prompt": "Mpemba and Osborne published a paper in 1969.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1969 ж.",
+    "evidence": "in 1969 the two published a paper"
+   },
+   {
+    "prompt": "Mpemba was the first person in history to notice the effect.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аристотель де жазған.",
+    "evidence": "Mpemba was not the first to notice it"
+   },
+   {
+    "prompt": "Why does the effect seem impossible 'at first sight'?",
+    "options": [
+     "Hot water cannot freeze",
+     "Hot water must pass through the temperatures of cold water first",
+     "Freezers do not work with hot water",
+     "Ice cream is different"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Hot water has to pass through all the temperatures of cold water",
+    "explain_kk": "Суық судың температураларынан өтуі керек."
+   },
+   {
+    "prompt": "How might evaporation explain the effect?",
+    "options": [
+     "Less water may remain to be frozen",
+     "Hot water gains more water",
+     "It makes water heavier",
+     "It adds gases"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "less water may remain to be frozen",
+    "explain_kk": "Қатуға аз су қалады."
+   },
+   {
+    "prompt": "What is convection?",
+    "options": [
+     "Water turning to ice",
+     "A type of freezer",
+     "Gas in water",
+     "The movement of warmer and cooler water within a container"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "the movement of warmer and cooler water within the container",
+    "explain_kk": "Жылы-суық су қозғалысы."
+   },
+   {
+    "prompt": "What is the main problem for researchers?",
+    "options": [
+     "The effect is easy to see",
+     "Water is expensive",
+     "The effect is very hard to reproduce reliably",
+     "Freezers are too cold"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "extremely difficult to reproduce reliably",
+    "explain_kk": "Қайталау қиын."
+   },
+   {
+    "prompt": "The 2016 British study confirmed a strong Mpemba effect.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлел таппады.",
+    "evidence": "found no evidence of the effect at all"
+   },
+   {
+    "prompt": "What lesson does the writer draw?",
+    "options": [
+     "Students should not ask questions",
+     "Questions that sound foolish can be worth asking",
+     "Teachers are always right",
+     "Ice cream should be made cold"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "a question that sounds foolish can be worth asking",
+    "explain_kk": "Ақымақ сияқты сұрақ та маңызды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In ___, water stays liquid below zero degrees before suddenly turning to ice. (1 word)",
+    "accept": [
+     "supercooling"
+    ],
+    "focus": "vocab",
+    "evidence": "Another idea involves supercooling",
+    "explain_kk": "supercooling – асқын салқындау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "mixture",
+    "ipa": "/ˈmɪkstʃə/",
+    "pos": "noun",
+    "kk": "қоспа",
+    "example": "A milk mixture."
+   },
+   {
+    "word": "phenomenon",
+    "ipa": "/fəˈnɒmɪnən/",
+    "pos": "noun",
+    "kk": "құбылыс",
+    "example": "A strange phenomenon."
+   },
+   {
+    "word": "overtake",
+    "ipa": "/ˌəʊvəˈteɪk/",
+    "pos": "verb",
+    "kk": "басып озу",
+    "example": "Overtake a car."
+   },
+   {
+    "word": "evaporates",
+    "ipa": "/ɪˈvæpəreɪts/",
+    "pos": "verb",
+    "kk": "буланады",
+    "example": "Water evaporates."
+   },
+   {
+    "word": "dissolved",
+    "ipa": "/dɪˈzɒlvd/",
+    "pos": "adjective",
+    "kk": "еріген",
+    "example": "Dissolved gases."
+   },
+   {
+    "word": "convection",
+    "ipa": "/kənˈvekʃn/",
+    "pos": "noun",
+    "kk": "конвекция",
+    "example": "Heat moves by convection."
+   },
+   {
+    "word": "container",
+    "ipa": "/kənˈteɪnə/",
+    "pos": "noun",
+    "kk": "ыдыс",
+    "example": "A plastic container."
+   },
+   {
+    "word": "reproduce",
+    "ipa": "/ˌriːprəˈdjuːs/",
+    "pos": "verb",
+    "kk": "қайталау",
+    "example": "Reproduce a result."
+   },
+   {
+    "word": "reliably",
+    "ipa": "/rɪˈlaɪəbli/",
+    "pos": "adverb",
+    "kk": "сенімді түрде",
+    "example": "Work reliably."
+   },
+   {
+    "word": "dismissed",
+    "ipa": "/dɪsˈmɪst/",
+    "pos": "verb",
+    "kk": "елемеді, жоққа шығарды",
+    "example": "The idea was dismissed."
+   },
+   {
+    "word": "contradict",
+    "ipa": "/ˌkɒntrəˈdɪkt/",
+    "pos": "verb",
+    "kk": "қайшы келу",
+    "example": "Contradict the theory."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published physics research on the Mpemba effect"
+  }
+ },
+ {
+  "id": "b2-r-184",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Pompeii: a city frozen in time",
+  "minutes": 11,
+  "text": [
+   "In the year 79 AD, Mount Vesuvius, a volcano near the Bay of Naples, erupted with terrible force. Within about a day, the Roman town of Pompeii was buried under several metres of volcanic ash and stone. For more than sixteen centuries it lay hidden. When it was rediscovered, it offered an extraordinarily detailed picture of everyday life in the Roman world.",
+   "Much of what we know about the eruption comes from the letters of Pliny the Younger, a young man who watched it from across the bay. He described a huge cloud shaped like an umbrella pine tree rising from the mountain. His uncle, Pliny the Elder, a famous naturalist and commander of the Roman fleet, sailed towards the danger to rescue people and observe the event. He died on the shore, probably overcome by poisonous gases.",
+   "For a long time, the eruption was dated to 24 August, based on copies of Pliny's letters. However, in 2018 archaeologists found a charcoal inscription in a house that appears to date from mid-October, and other evidence, such as autumn fruit found at the site, also suggests that the eruption may actually have happened in the autumn.",
+   "Systematic excavations began in 1748. In the nineteenth century, the archaeologist Giuseppe Fiorelli developed a remarkable technique. He noticed that the bodies of victims had decayed inside the hardened ash, leaving empty spaces in their shape. By pouring plaster into these spaces, he created casts that preserved the final positions of people and animals, sometimes even the folds of their clothes and the expressions on their faces.",
+   "The town itself is equally revealing. Visitors can walk along streets with deep ruts made by cart wheels, and enter bakeries, bars and houses decorated with colourful wall paintings. The walls are covered with graffiti: election slogans, advertisements, jokes, insults and declarations of love. Carbonised loaves of bread have even been found in an oven.",
+   "Today Pompeii is one of the most visited archaeological sites in the world, attracting millions of people each year. That popularity creates its own problems. Exposure to weather, vegetation and crowds has damaged some buildings, and parts of the site have collapsed. Large conservation projects are trying to protect a city that survived a volcano but now faces the slower threat of time and tourism."
+  ],
+  "questions": [
+   {
+    "prompt": "Pompeii was buried under volcanic ash within about a day.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бір күнде көмілді.",
+    "evidence": "Within about a day, the Roman town of Pompeii was buried"
+   },
+   {
+    "prompt": "Who wrote letters describing the eruption?",
+    "options": [
+     "Pliny the Younger",
+     "Pliny the Elder",
+     "Giuseppe Fiorelli",
+     "The emperor"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the letters of Pliny the Younger",
+    "explain_kk": "Кіші Плиний."
+   },
+   {
+    "prompt": "What shape did the cloud have, according to Pliny?",
+    "options": [
+     "A mushroom",
+     "A horse",
+     "A circle",
+     "An umbrella pine tree"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a huge cloud shaped like an umbrella pine tree",
+    "explain_kk": "Қарағай пішіні."
+   },
+   {
+    "prompt": "Why did Pliny the Elder sail towards the volcano?",
+    "options": [
+     "To escape",
+     "To fight enemies",
+     "To rescue people and observe the event",
+     "To trade"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "sailed towards the danger to rescue people and observe the event",
+    "explain_kk": "Құтқару және бақылау."
+   },
+   {
+    "prompt": "Archaeologists are now certain that the eruption happened on 24 August.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күзде болуы мүмкін.",
+    "evidence": "suggests that the eruption may actually have happened in the autumn"
+   },
+   {
+    "prompt": "What evidence supports an autumn date?",
+    "options": [
+     "A newspaper",
+     "A charcoal inscription and autumn fruit",
+     "Pliny's original letters",
+     "Coins with dates"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a charcoal inscription in a house that appears to date from mid-October",
+    "explain_kk": "Жазу мен күзгі жемістер."
+   },
+   {
+    "prompt": "How did Fiorelli create his casts?",
+    "options": [
+     "By pouring plaster into empty spaces left by bodies",
+     "By carving stone",
+     "By painting the ash",
+     "By using wax figures"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "By pouring plaster into these spaces",
+    "explain_kk": "Гипс құю."
+   },
+   {
+    "prompt": "Systematic excavations began in 1748.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1748 ж.",
+    "evidence": "Systematic excavations began in 1748"
+   },
+   {
+    "prompt": "What does the graffiti on Pompeii's walls include?",
+    "options": [
+     "Only religious texts",
+     "Maps",
+     "Only names",
+     "Election slogans, advertisements, jokes and declarations of love"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "election slogans, advertisements, jokes, insults and declarations of love",
+    "explain_kk": "Сайлау ұрандары, жарнама, әзіл."
+   },
+   {
+    "prompt": "Pompeii has more visitors than any other site in Italy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "What 'slower threat' does Pompeii face today?",
+    "options": [
+     "Another eruption",
+     "War",
+     "Damage from weather, vegetation and crowds",
+     "Earthquakes only"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Exposure to weather, vegetation and crowds has damaged some buildings",
+    "explain_kk": "Ауа райы, өсімдік, туристер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Streets have deep ___ made by cart wheels. (1 word)",
+    "accept": [
+     "ruts"
+    ],
+    "focus": "vocab",
+    "evidence": "deep ruts made by cart wheels",
+    "explain_kk": "rut – доңғалақ ізі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "erupted",
+    "ipa": "/ɪˈrʌptɪd/",
+    "pos": "verb",
+    "kk": "атқылады",
+    "example": "The volcano erupted."
+   },
+   {
+    "word": "buried",
+    "ipa": "/ˈberid/",
+    "pos": "verb",
+    "kk": "көмілді",
+    "example": "Buried under ash."
+   },
+   {
+    "word": "fleet",
+    "ipa": "/fliːt/",
+    "pos": "noun",
+    "kk": "флот",
+    "example": "The Roman fleet."
+   },
+   {
+    "word": "overcome",
+    "ipa": "/ˌəʊvəˈkʌm/",
+    "pos": "verb",
+    "kk": "есеңгіреу, жеңілу",
+    "example": "Overcome by gases."
+   },
+   {
+    "word": "inscription",
+    "ipa": "/ɪnˈskrɪpʃn/",
+    "pos": "noun",
+    "kk": "жазу",
+    "example": "A charcoal inscription."
+   },
+   {
+    "word": "excavations",
+    "ipa": "/ˌekskəˈveɪʃnz/",
+    "pos": "noun",
+    "kk": "қазба жұмыстары",
+    "example": "Archaeological excavations."
+   },
+   {
+    "word": "decayed",
+    "ipa": "/dɪˈkeɪd/",
+    "pos": "verb",
+    "kk": "шірді",
+    "example": "The bodies decayed."
+   },
+   {
+    "word": "casts",
+    "ipa": "/kɑːsts/",
+    "pos": "noun",
+    "kk": "құйма мүсіндер",
+    "example": "Plaster casts."
+   },
+   {
+    "word": "revealing",
+    "ipa": "/rɪˈviːlɪŋ/",
+    "pos": "adjective",
+    "kk": "көп нәрсе ашатын",
+    "example": "A revealing detail."
+   },
+   {
+    "word": "slogans",
+    "ipa": "/ˈsləʊɡənz/",
+    "pos": "noun",
+    "kk": "ұрандар",
+    "example": "Election slogans."
+   },
+   {
+    "word": "conservation",
+    "ipa": "/ˌkɒnsəˈveɪʃn/",
+    "pos": "noun",
+    "kk": "сақтау, қорғау",
+    "example": "Conservation projects."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history and archaeology of Pompeii"
+  }
+ },
+ {
+  "id": "b2-r-185",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "city",
+  "title": "Urban heat islands: why cities are hotter",
+  "minutes": 11,
+  "text": [
+   "On a hot summer evening, the centre of a large city can be several degrees warmer than the surrounding countryside, and at night the difference can be even greater. This phenomenon is known as the urban heat island effect. As heatwaves become more frequent with climate change, and as more of the world's population moves to cities, it is becoming a serious public health issue.",
+   "Several factors work together to create urban heat islands. Dark surfaces such as asphalt roads and roofs absorb a large proportion of the sun's energy during the day and release it slowly at night, which is why cities often stay warm long after sunset. Concrete and brick store heat in a similar way. At the same time, cities have fewer trees and less vegetation than rural areas. Plants cool their surroundings by providing shade and by releasing water vapour through their leaves, a process called evapotranspiration.",
+   "Human activity adds even more heat. Cars, factories and air conditioners all release waste heat into the air. Ironically, air conditioning, which helps individuals stay cool indoors, pumps heat outside and can make the street even hotter. Tall buildings close together can also trap warm air and reduce wind.",
+   "The consequences can be deadly. Heat is one of the most dangerous types of extreme weather, particularly for elderly people, young children and those with health problems. During severe European heatwaves, tens of thousands of extra deaths have been recorded. Poorer neighbourhoods often suffer most, because they tend to have fewer parks and trees and residents may not be able to afford air conditioning.",
+   "Fortunately, cities can be redesigned to stay cooler. One simple approach is to paint roofs and pavements in light colours that reflect sunlight; these are often called 'cool roofs'. Green roofs, covered with plants, and more trees along streets provide shade and moisture. In Medellín, Colombia, the city created a network of 'green corridors' along roads and waterways, which officials say has lowered local temperatures by around two degrees. Paris has been transforming school playgrounds into shady 'oasis' spaces that can also serve as cool refuges for local people during heatwaves.",
+   "None of these solutions is enough on its own, and none can stop global warming. But they show that the way we build cities can make a real difference to how people experience the heat."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the urban heat island effect?",
+    "options": [
+     "Cities being colder than the countryside",
+     "Cities being warmer than surrounding rural areas",
+     "Islands near cities",
+     "A type of storm"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the centre of a large city can be several degrees warmer than the surrounding countryside",
+    "explain_kk": "Қала ауылдан жылы."
+   },
+   {
+    "prompt": "Why do cities stay warm after sunset?",
+    "options": [
+     "Dark surfaces release stored heat slowly at night",
+     "Lights produce heat",
+     "The sun sets later",
+     "People cook more"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "release it slowly at night",
+    "explain_kk": "Жиналған жылу баяу бөлінеді."
+   },
+   {
+    "prompt": "How do plants cool their surroundings?",
+    "options": [
+     "By absorbing heat",
+     "By blocking wind",
+     "By growing fast",
+     "By providing shade and releasing water vapour"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "by providing shade and by releasing water vapour through their leaves",
+    "explain_kk": "Көлеңке мен бу."
+   },
+   {
+    "prompt": "Why is air conditioning described as 'ironic'?",
+    "options": [
+     "It is very cheap",
+     "It only works at night",
+     "It cools individuals indoors but makes streets hotter",
+     "It causes floods"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "pumps heat outside and can make the street even hotter",
+    "explain_kk": "Ішті салқындатып, сыртты қыздырады."
+   },
+   {
+    "prompt": "Tall buildings close together can trap warm air.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "can also trap warm air and reduce wind"
+   },
+   {
+    "prompt": "Who is particularly at risk during heatwaves?",
+    "options": [
+     "Young athletes",
+     "Elderly people, young children and those with health problems",
+     "Office workers only",
+     "Tourists"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "particularly for elderly people, young children and those with health problems",
+    "explain_kk": "Қарттар, балалар, науқастар."
+   },
+   {
+    "prompt": "Why do poorer neighbourhoods often suffer most?",
+    "options": [
+     "They have fewer parks and trees, and less air conditioning",
+     "They are near the sea",
+     "They are colder",
+     "They have more cars"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they tend to have fewer parks and trees",
+    "explain_kk": "Саябақ аз, кондиционер жоқ."
+   },
+   {
+    "prompt": "What are 'cool roofs'?",
+    "options": [
+     "Roofs with ice",
+     "Roofs with fans",
+     "Glass roofs",
+     "Light-coloured roofs that reflect sunlight"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "light colours that reflect sunlight; these are often called 'cool roofs'",
+    "explain_kk": "Ашық түсті шатыр."
+   },
+   {
+    "prompt": "Medellín's green corridors reportedly lowered temperatures by around two degrees.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шамамен 2°C.",
+    "evidence": "lowered local temperatures by around two degrees"
+   },
+   {
+    "prompt": "Paris has turned all its parks into car parks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мектеп аулаларын көгалдандырды.",
+    "evidence": "transforming school playgrounds into shady 'oasis' spaces"
+   },
+   {
+    "prompt": "What is the writer's view in the final paragraph?",
+    "options": [
+     "These solutions can stop global warming",
+     "Nothing can be done",
+     "City design can make a real difference, though it is not enough alone",
+     "Only air conditioning helps"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the way we build cities can make a real difference",
+    "explain_kk": "Қала дизайны маңызды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Plants release water vapour through a process called ___. (1 word)",
+    "accept": [
+     "evapotranspiration"
+    ],
+    "focus": "vocab",
+    "evidence": "a process called evapotranspiration",
+    "explain_kk": "evapotranspiration – булану-транспирация."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "surrounding",
+    "ipa": "/səˈraʊndɪŋ/",
+    "pos": "adjective",
+    "kk": "айналадағы",
+    "example": "The surrounding area."
+   },
+   {
+    "word": "frequent",
+    "ipa": "/ˈfriːkwənt/",
+    "pos": "adjective",
+    "kk": "жиі",
+    "example": "Frequent heatwaves."
+   },
+   {
+    "word": "absorb",
+    "ipa": "/əbˈzɔːb/",
+    "pos": "verb",
+    "kk": "сіңіру",
+    "example": "Absorb energy."
+   },
+   {
+    "word": "vegetation",
+    "ipa": "/ˌvedʒəˈteɪʃn/",
+    "pos": "noun",
+    "kk": "өсімдік жамылғысы",
+    "example": "Dense vegetation."
+   },
+   {
+    "word": "vapour",
+    "ipa": "/ˈveɪpə/",
+    "pos": "noun",
+    "kk": "бу",
+    "example": "Water vapour."
+   },
+   {
+    "word": "trap",
+    "ipa": "/træp/",
+    "pos": "verb",
+    "kk": "ұстап қалу",
+    "example": "Trap warm air."
+   },
+   {
+    "word": "elderly",
+    "ipa": "/ˈeldəli/",
+    "pos": "adjective",
+    "kk": "егде",
+    "example": "Elderly people."
+   },
+   {
+    "word": "afford",
+    "ipa": "/əˈfɔːd/",
+    "pos": "verb",
+    "kk": "қалтасы көтеру",
+    "example": "Cannot afford it."
+   },
+   {
+    "word": "reflect",
+    "ipa": "/rɪˈflekt/",
+    "pos": "verb",
+    "kk": "шағылыстыру",
+    "example": "Reflect sunlight."
+   },
+   {
+    "word": "corridors",
+    "ipa": "/ˈkɒrɪdɔːz/",
+    "pos": "noun",
+    "kk": "дәліздер",
+    "example": "Green corridors."
+   },
+   {
+    "word": "refuges",
+    "ipa": "/ˈrefjuːdʒɪz/",
+    "pos": "noun",
+    "kk": "баспаналар",
+    "example": "Cool refuges."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on public information about urban climate"
+  }
+ }
+]

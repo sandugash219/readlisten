@@ -1,0 +1,1255 @@
+[
+ {
+  "id": "b2-r-206",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Insulin: the discovery that saved millions",
+  "minutes": 11,
+  "text": [
+   "Before 1922, a diagnosis of type 1 diabetes was effectively a death sentence. Children who developed the disease usually died within a year or two. The only treatment available was a starvation diet, which could extend life by a few months but left patients desperately weak. The discovery of insulin, made in Canada in 1921, transformed this situation almost overnight and remains one of the most dramatic stories in the history of medicine.",
+   "By the early twentieth century, scientists knew that diabetes was connected to the pancreas, an organ near the stomach. Dogs whose pancreas had been removed developed severe diabetes. Researchers suspected that small clusters of cells in the pancreas produced a substance that controlled blood sugar, but every attempt to extract it had failed, partly because the pancreas also produces digestive enzymes that destroyed the substance.",
+   "Frederick Banting, a young Canadian surgeon with little research experience, had an idea about how to avoid this problem. In 1921, he persuaded John Macleod, a professor at the University of Toronto, to give him laboratory space over the summer. Macleod also provided a student assistant, Charles Best. Working in difficult conditions, Banting and Best produced an extract from dogs' pancreases that lowered blood sugar in diabetic dogs.",
+   "The extract was still impure, and the biochemist James Collip joined the team to purify it. In January 1922, it was given to Leonard Thompson, a fourteen-year-old boy who was dying of diabetes in a Toronto hospital. The first injection caused an allergic reaction, but after Collip improved the extract, a second dose brought Thompson's blood sugar down dramatically. He lived for another thirteen years. Soon afterwards, children in a diabetes ward who were close to death were injected one after another; some, according to a famous story, woke from comas before the doctors had reached the last bed.",
+   "In 1923, Banting and Macleod received the Nobel Prize. Banting was furious that Best had not been included and shared his prize money with him; Macleod responded by sharing his with Collip. The team also made an unusual decision: they sold the patent for insulin to the University of Toronto for just one dollar each, so that the drug could be produced widely.",
+   "A century later, insulin remains essential for millions of people. Yet in some countries, including the United States, its price has risen so high that some patients ration their doses, sometimes with fatal results. For many critics, this contrasts painfully with the original idea that the discovery should belong to the world."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the situation for type 1 diabetes patients before 1922?",
+    "options": [
+     "They were treated with injections",
+     "Most died within a year or two",
+     "They recovered with diet",
+     "The disease was unknown"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Children who developed the disease usually died within a year or two",
+    "explain_kk": "Көбі бір-екі жылда қайтыс болды."
+   },
+   {
+    "prompt": "The starvation diet could cure diabetes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бірнеше айға ұзартты.",
+    "evidence": "could extend life by a few months"
+   },
+   {
+    "prompt": "Why had earlier attempts to extract the substance failed?",
+    "options": [
+     "Digestive enzymes destroyed it",
+     "The pancreas was too small",
+     "Dogs did not survive",
+     "Scientists lacked microscopes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "digestive enzymes that destroyed the substance",
+    "explain_kk": "Ас қорыту ферменттері бұзды."
+   },
+   {
+    "prompt": "Banting was an experienced researcher when he began.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тәжірибесі аз болды.",
+    "evidence": "with little research experience"
+   },
+   {
+    "prompt": "What was Macleod's role in 1921?",
+    "options": [
+     "He performed the experiments himself",
+     "He was Banting's patient",
+     "He purified the extract",
+     "He provided laboratory space and an assistant"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "give him laboratory space over the summer. Macleod also provided a student assistant",
+    "explain_kk": "Зертхана мен көмекші берді."
+   },
+   {
+    "prompt": "Why did James Collip join the team?",
+    "options": [
+     "To treat patients",
+     "To write the Nobel application",
+     "To purify the extract",
+     "To care for the dogs"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "joined the team to purify it",
+    "explain_kk": "Тазарту үшін."
+   },
+   {
+    "prompt": "Leonard Thompson's first injection worked perfectly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аллергия болды.",
+    "evidence": "The first injection caused an allergic reaction"
+   },
+   {
+    "prompt": "Leonard Thompson survived for more than a decade after treatment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "13 жыл өмір сүрді.",
+    "evidence": "He lived for another thirteen years"
+   },
+   {
+    "prompt": "How did Banting react to the Nobel Prize decision?",
+    "options": [
+     "He refused the prize",
+     "He shared his prize money with Best",
+     "He thanked Macleod publicly",
+     "He left Canada"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "shared his prize money with him",
+    "explain_kk": "Сыйақысын Беспен бөлісті."
+   },
+   {
+    "prompt": "Why did the team sell the patent for one dollar each?",
+    "options": [
+     "So that insulin could be produced widely",
+     "They needed money quickly",
+     "The university forced them",
+     "The patent was worthless"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "so that the drug could be produced widely",
+    "explain_kk": "Кең таралуы үшін."
+   },
+   {
+    "prompt": "What is the writer's attitude in the final paragraph?",
+    "options": [
+     "Approving of current insulin prices",
+     "Neutral about drug prices",
+     "Doubtful about insulin's value",
+     "Critical of the high price of insulin today"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "this contrasts painfully with the original idea",
+    "explain_kk": "Қазіргі бағаны сынайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some patients ___ their doses because insulin is too expensive. (1 word)",
+    "accept": [
+     "ration"
+    ],
+    "focus": "vocab",
+    "evidence": "some patients ration their doses",
+    "explain_kk": "ration – үнемдеп мөлшерлеу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "diagnosis",
+    "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+    "pos": "noun",
+    "kk": "диагноз",
+    "example": "An early diagnosis."
+   },
+   {
+    "word": "starvation",
+    "ipa": "/stɑːˈveɪʃn/",
+    "pos": "noun",
+    "kk": "аштық",
+    "example": "Death from starvation."
+   },
+   {
+    "word": "pancreas",
+    "ipa": "/ˈpæŋkriəs/",
+    "pos": "noun",
+    "kk": "ұйқы безі",
+    "example": "The pancreas makes insulin."
+   },
+   {
+    "word": "clusters",
+    "ipa": "/ˈklʌstəz/",
+    "pos": "noun",
+    "kk": "топтар, шоғырлар",
+    "example": "Clusters of stars."
+   },
+   {
+    "word": "extract",
+    "ipa": "/ˈekstrækt/",
+    "pos": "noun",
+    "kk": "сығынды",
+    "example": "Vanilla extract."
+   },
+   {
+    "word": "enzymes",
+    "ipa": "/ˈenzaɪmz/",
+    "pos": "noun",
+    "kk": "ферменттер",
+    "example": "Digestive enzymes."
+   },
+   {
+    "word": "impure",
+    "ipa": "/ɪmˈpjʊə/",
+    "pos": "adjective",
+    "kk": "таза емес",
+    "example": "Impure water."
+   },
+   {
+    "word": "purify",
+    "ipa": "/ˈpjʊərɪfaɪ/",
+    "pos": "verb",
+    "kk": "тазарту",
+    "example": "Purify the air."
+   },
+   {
+    "word": "allergic",
+    "ipa": "/əˈlɜːdʒɪk/",
+    "pos": "adjective",
+    "kk": "аллергиялық",
+    "example": "An allergic reaction."
+   },
+   {
+    "word": "comas",
+    "ipa": "/ˈkəʊməz/",
+    "pos": "noun",
+    "kk": "кома күйлері",
+    "example": "Woke from comas."
+   },
+   {
+    "word": "ration",
+    "ipa": "/ˈræʃn/",
+    "pos": "verb",
+    "kk": "мөлшерлеп беру",
+    "example": "Ration the water."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the discovery of insulin (University of Toronto, 1921–23)"
+  }
+ },
+ {
+  "id": "b2-r-207",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Flow: the psychology of being completely absorbed",
+  "minutes": 11,
+  "text": [
+   "Have you ever been so absorbed in an activity that you lost track of time? A chess player deep in a game, a musician performing, a programmer solving a difficult problem, or a teenager playing a video game may all feel that the world around them has disappeared. The Hungarian-American psychologist Mihaly Csikszentmihalyi called this state 'flow', and he spent decades studying it.",
+   "Csikszentmihalyi became interested in happiness as a child in Europe during the Second World War, when he saw how many adults lost their sense of purpose after losing their homes and jobs. Later, as a researcher in Chicago, he interviewed artists, athletes, surgeons and rock climbers. He noticed that they described their best moments in remarkably similar ways: a feeling of effortless concentration, a sense of control and a disappearance of self-consciousness. Several compared it to being carried along by a current of water, which gave the concept its name.",
+   "To study flow in everyday life, he developed a method called experience sampling. Participants carried electronic pagers, which beeped at random times during the day. Each time, they wrote down what they were doing and how they felt. The results were surprising. People often reported more flow at work than during their free time, even though they said they would prefer to be at leisure. Passive activities such as watching television rarely produced flow.",
+   "According to Csikszentmihalyi, flow occurs when there is a balance between the challenge of a task and a person's skills. If the challenge is too great, we feel anxious; if it is too small, we feel bored. Flow also requires clear goals and immediate feedback, which is why games and sports, where we know at once whether we have succeeded, are such reliable sources of it. As skills grow, the challenge must increase too, so flow encourages people to keep learning.",
+   "The concept has been widely applied in education, the workplace and game design. Teachers try to set tasks that are difficult but achievable, and designers adjust the difficulty of video games to keep players engaged. However, flow is not always positive. The same absorption that makes an activity rewarding can make it hard to stop, and some researchers link it to compulsive gaming or gambling.",
+   "Csikszentmihalyi, who died in 2021, believed that happiness is not something that simply happens to us. It is something we create, partly by finding activities that stretch our abilities and fully engage our attention."
+  ],
+  "questions": [
+   {
+    "prompt": "What is 'flow'?",
+    "options": [
+     "A type of music",
+     "A method of relaxation",
+     "A state of complete absorption in an activity",
+     "A kind of exercise"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "so absorbed in an activity that you lost track of time",
+    "explain_kk": "Іске толық берілу күйі."
+   },
+   {
+    "prompt": "What first made Csikszentmihalyi interested in happiness?",
+    "options": [
+     "Reading philosophy",
+     "Seeing adults lose their sense of purpose during the war",
+     "Playing chess",
+     "Meeting athletes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "he saw how many adults lost their sense of purpose",
+    "explain_kk": "Соғыс кезінде адамдардың мақсатын жоғалтуы."
+   },
+   {
+    "prompt": "The people he interviewed described their best moments in very different ways.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өте ұқсас.",
+    "evidence": "remarkably similar ways"
+   },
+   {
+    "prompt": "Where did the name 'flow' come from?",
+    "options": [
+     "People compared the feeling to being carried by a current of water",
+     "A Hungarian word",
+     "A type of software",
+     "A rock-climbing term"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "compared it to being carried along by a current of water",
+    "explain_kk": "Су ағысына теңеді."
+   },
+   {
+    "prompt": "How did the experience sampling method work?",
+    "options": [
+     "Participants kept a weekly diary",
+     "Researchers filmed participants",
+     "Participants took memory tests",
+     "Pagers beeped at random times and participants recorded their activity and feelings"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "beeped at random times during the day",
+    "explain_kk": "Кездейсоқ уақытта сигнал."
+   },
+   {
+    "prompt": "People reported more flow during free time than at work.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жұмыста көбірек.",
+    "evidence": "People often reported more flow at work than during their free time"
+   },
+   {
+    "prompt": "Watching television often produced flow.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек.",
+    "evidence": "Passive activities such as watching television rarely produced flow"
+   },
+   {
+    "prompt": "What happens if a task is too easy?",
+    "options": [
+     "We feel anxious",
+     "We enter flow",
+     "We feel bored",
+     "We learn faster"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "if it is too small, we feel bored",
+    "explain_kk": "Жалығамыз."
+   },
+   {
+    "prompt": "Why are games reliable sources of flow?",
+    "options": [
+     "They are free",
+     "They give clear goals and immediate feedback",
+     "They are easy",
+     "They are played with friends"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "clear goals and immediate feedback",
+    "explain_kk": "Нақты мақсат пен жедел кері байланыс."
+   },
+   {
+    "prompt": "The word 'compulsive' in paragraph 5 is closest in meaning to",
+    "options": [
+     "difficult to control",
+     "relaxing",
+     "rare",
+     "educational"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "compulsive gaming or gambling",
+    "explain_kk": "compulsive – тоқтата алмайтын, тәуелді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Teachers try to set tasks that are difficult but ___. (1 word)",
+    "accept": [
+     "achievable"
+    ],
+    "focus": "vocab",
+    "evidence": "difficult but achievable",
+    "explain_kk": "achievable – орындауға болатын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Csikszentmihalyi believed happiness is something we ___. (1 word)",
+    "accept": [
+     "create"
+    ],
+    "focus": "vocab",
+    "evidence": "It is something we create",
+    "explain_kk": "create – жасау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "absorbed",
+    "ipa": "/əbˈzɔːbd/",
+    "pos": "adjective",
+    "kk": "беріле кіріскен",
+    "example": "Absorbed in a book."
+   },
+   {
+    "word": "purpose",
+    "ipa": "/ˈpɜːpəs/",
+    "pos": "noun",
+    "kk": "мақсат",
+    "example": "A sense of purpose."
+   },
+   {
+    "word": "effortless",
+    "ipa": "/ˈefətləs/",
+    "pos": "adjective",
+    "kk": "күш салмайтын",
+    "example": "Effortless grace."
+   },
+   {
+    "word": "self-consciousness",
+    "ipa": "/ˌself ˈkɒnʃəsnəs/",
+    "pos": "noun",
+    "kk": "өзін-өзі аңдау, ыңғайсыздық",
+    "example": "Lose self-consciousness."
+   },
+   {
+    "word": "current",
+    "ipa": "/ˈkʌrənt/",
+    "pos": "noun",
+    "kk": "ағыс",
+    "example": "A strong current."
+   },
+   {
+    "word": "leisure",
+    "ipa": "/ˈleʒə/",
+    "pos": "noun",
+    "kk": "бос уақыт",
+    "example": "Leisure activities."
+   },
+   {
+    "word": "passive",
+    "ipa": "/ˈpæsɪv/",
+    "pos": "adjective",
+    "kk": "енжар",
+    "example": "A passive role."
+   },
+   {
+    "word": "anxious",
+    "ipa": "/ˈæŋkʃəs/",
+    "pos": "adjective",
+    "kk": "мазасыз",
+    "example": "Feel anxious."
+   },
+   {
+    "word": "achievable",
+    "ipa": "/əˈtʃiːvəbl/",
+    "pos": "adjective",
+    "kk": "қол жеткізуге болатын",
+    "example": "An achievable goal."
+   },
+   {
+    "word": "engaged",
+    "ipa": "/ɪnˈɡeɪdʒd/",
+    "pos": "adjective",
+    "kk": "қызығушылықпен қатысқан",
+    "example": "Engaged students."
+   },
+   {
+    "word": "compulsive",
+    "ipa": "/kəmˈpʌlsɪv/",
+    "pos": "adjective",
+    "kk": "тәуелді, бақылаусыз",
+    "example": "Compulsive eating."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Mihaly Csikszentmihalyi's research on flow"
+  }
+ },
+ {
+  "id": "b2-r-208",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "How migrating birds find their way",
+  "minutes": 11,
+  "text": [
+   "Every autumn, billions of birds leave their breeding grounds and fly to warmer regions for the winter, returning in spring. Some journeys are astonishing. The Arctic tern travels from the Arctic to the Antarctic and back each year, a round trip of up to seventy thousand kilometres. A bar-tailed godwit tracked by satellite in 2022 flew more than thirteen thousand kilometres from Alaska to Tasmania without landing once. How do birds navigate such distances, often at night and over open ocean?",
+   "Scientists now believe that birds use not one but several 'compasses'. The first is the Sun. Experiments in the 1950s showed that starlings in cages tried to fly in the correct migratory direction when they could see the Sun, but became confused when mirrors changed its apparent position. Because the Sun moves across the sky, birds must also use an internal clock to calculate direction from it.",
+   "Birds that migrate at night use the stars. In a famous series of experiments, the American researcher Stephen Emlen placed young indigo buntings in a planetarium. When the artificial sky rotated around the North Star, the birds oriented themselves correctly. When the sky was rotated around a different star, they changed direction accordingly. Emlen concluded that young birds learn the centre of the rotating night sky, rather than being born with a map of particular constellations.",
+   "Perhaps the most mysterious sense is the ability to detect the Earth's magnetic field. In the 1960s, German scientists showed that European robins kept in closed rooms still turned in the right direction, and that changing the magnetic field around them changed their orientation. How birds sense magnetism is still debated. One leading theory suggests that a protein in the eye called cryptochrome reacts to the magnetic field in a way that depends on light, so that birds may literally 'see' magnetic lines as patterns overlaid on their vision.",
+   "Smell, landmarks such as coastlines and mountain ranges, and even very low-frequency sounds may also help. Experienced adult birds appear to combine these cues into a kind of mental map, while young birds on their first journey rely more on an inherited direction and distance.",
+   "Migration is increasingly threatened. Bright city lights at night confuse birds and cause millions of deaths each year in collisions with buildings, and the loss of wetlands removes the places where birds rest and feed. Some cities, including New York, now encourage buildings to switch off unnecessary lights during migration seasons."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the purpose of the first paragraph?",
+    "options": [
+     "To describe the Arctic tern's diet",
+     "To explain how satellites work",
+     "To compare Alaska and Tasmania",
+     "To show how remarkable migration journeys are and raise a question"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "How do birds navigate such distances",
+    "explain_kk": "Ғажайып саяхаттар мен сұрақ."
+   },
+   {
+    "prompt": "The bar-tailed godwit stopped several times during its flight to Tasmania.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір рет те қонбаған.",
+    "evidence": "without landing once"
+   },
+   {
+    "prompt": "What did the starling experiments show?",
+    "options": [
+     "Birds ignore the Sun",
+     "Starlings do not migrate",
+     "Birds use the Sun's position to choose direction",
+     "Mirrors attract birds"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "became confused when mirrors changed its apparent position",
+    "explain_kk": "Күннің орнын пайдаланады."
+   },
+   {
+    "prompt": "Why do birds need an internal clock to use the Sun?",
+    "options": [
+     "Because they sleep at night",
+     "Because the Sun moves across the sky",
+     "Because clouds hide the Sun",
+     "Because days are longer in summer"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Because the Sun moves across the sky",
+    "explain_kk": "Күн қозғалып отырады."
+   },
+   {
+    "prompt": "Emlen's experiments took place in a planetarium.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "placed young indigo buntings in a planetarium"
+   },
+   {
+    "prompt": "What did Emlen conclude?",
+    "options": [
+     "Young birds learn the centre of the rotating sky",
+     "Birds are born knowing the constellations",
+     "Birds cannot see stars",
+     "Only adult birds use stars"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "young birds learn the centre of the rotating night sky",
+    "explain_kk": "Аспан айналу орталығын үйренеді."
+   },
+   {
+    "prompt": "Scientists fully understand how birds sense magnetism.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі талас.",
+    "evidence": "How birds sense magnetism is still debated"
+   },
+   {
+    "prompt": "According to one theory, what role does cryptochrome play?",
+    "options": [
+     "It helps birds smell",
+     "It controls the internal clock",
+     "It strengthens wings",
+     "It reacts to the magnetic field in a light-dependent way"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "reacts to the magnetic field in a way that depends on light",
+    "explain_kk": "Жарыққа байланысты магнит өрісіне әсер етеді."
+   },
+   {
+    "prompt": "How do young birds differ from experienced adults?",
+    "options": [
+     "They fly faster",
+     "They use only landmarks",
+     "They rely more on inherited direction and distance",
+     "They never migrate alone"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "young birds on their first journey rely more on an inherited direction and distance",
+    "explain_kk": "Тұқым қуалайтын бағытқа сүйенеді."
+   },
+   {
+    "prompt": "The word 'cues' in paragraph 5 is closest in meaning to",
+    "options": [
+     "dangers",
+     "signals",
+     "feathers",
+     "songs"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "combine these cues into a kind of mental map",
+    "explain_kk": "cues – белгілер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "City lights cause millions of bird deaths in ___ with buildings. (1 word)",
+    "accept": [
+     "collisions"
+    ],
+    "focus": "vocab",
+    "evidence": "in collisions with buildings",
+    "explain_kk": "collisions – соқтығысулар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The loss of ___ removes places where birds rest and feed. (1 word)",
+    "accept": [
+     "wetlands"
+    ],
+    "focus": "vocab",
+    "evidence": "the loss of wetlands",
+    "explain_kk": "wetlands – сулы-батпақты жерлер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "breeding",
+    "ipa": "/ˈbriːdɪŋ/",
+    "pos": "noun",
+    "kk": "көбею",
+    "example": "Breeding season."
+   },
+   {
+    "word": "astonishing",
+    "ipa": "/əˈstɒnɪʃɪŋ/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "An astonishing result."
+   },
+   {
+    "word": "navigate",
+    "ipa": "/ˈnævɪɡeɪt/",
+    "pos": "verb",
+    "kk": "бағдар табу",
+    "example": "Navigate by the stars."
+   },
+   {
+    "word": "apparent",
+    "ipa": "/əˈpærənt/",
+    "pos": "adjective",
+    "kk": "көрінетін",
+    "example": "The apparent size."
+   },
+   {
+    "word": "artificial",
+    "ipa": "/ˌɑːtɪˈfɪʃl/",
+    "pos": "adjective",
+    "kk": "жасанды",
+    "example": "Artificial light."
+   },
+   {
+    "word": "oriented",
+    "ipa": "/ˈɔːrientɪd/",
+    "pos": "verb",
+    "kk": "бағдарланды",
+    "example": "They oriented themselves."
+   },
+   {
+    "word": "constellations",
+    "ipa": "/ˌkɒnstəˈleɪʃnz/",
+    "pos": "noun",
+    "kk": "шоқжұлдыздар",
+    "example": "Famous constellations."
+   },
+   {
+    "word": "overlaid",
+    "ipa": "/ˌəʊvəˈleɪd/",
+    "pos": "adjective",
+    "kk": "үстіне қабатталған",
+    "example": "Text overlaid on a map."
+   },
+   {
+    "word": "inherited",
+    "ipa": "/ɪnˈherɪtɪd/",
+    "pos": "adjective",
+    "kk": "тұқым қуалаған",
+    "example": "An inherited disease."
+   },
+   {
+    "word": "collisions",
+    "ipa": "/kəˈlɪʒnz/",
+    "pos": "noun",
+    "kk": "соқтығысулар",
+    "example": "Car collisions."
+   },
+   {
+    "word": "wetlands",
+    "ipa": "/ˈwetləndz/",
+    "pos": "noun",
+    "kk": "сулы алқаптар",
+    "example": "Protect wetlands."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on ornithological research on bird navigation"
+  }
+ },
+ {
+  "id": "b2-r-209",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Wikipedia: the encyclopedia anyone can edit",
+  "minutes": 11,
+  "text": [
+   "In January 2001, a new website appeared with an unusual invitation: anyone could write or change its articles, without registering and without being an expert. Many people predicted that the result would be chaos. More than two decades later, Wikipedia contains over sixty million articles in more than three hundred languages, including Kazakh, and is one of the most visited websites in the world.",
+   "Wikipedia was created by Jimmy Wales and Larry Sanger as a side project. Their original plan, called Nupedia, was a free online encyclopedia written by experts and checked through a careful review process. It was so slow that in its first year it published only around twenty articles. Wikipedia, based on 'wiki' software that allowed easy editing, was meant to feed material into Nupedia. Instead, it grew so fast that it replaced it.",
+   "How can an encyclopedia that anyone can edit be reliable? Part of the answer lies in its rules. Articles must be written from a 'neutral point of view' and every claim should be supported by a published, reliable source. Original research is not allowed. Thousands of volunteer editors monitor changes, and automated programs, called bots, detect and reverse obvious vandalism, such as offensive words added to an article, often within seconds.",
+   "In 2005, the scientific journal Nature asked experts to compare science articles from Wikipedia and the Encyclopaedia Britannica. It reported that the number of serious errors was similar, though Wikipedia had somewhat more minor mistakes. Britannica strongly disputed the study's methods. Still, the comparison changed many people's view of what volunteer collaboration could achieve.",
+   "Wikipedia also has clear weaknesses. Articles on popular subjects are usually well checked, while those on less popular topics may contain errors for years. The community of editors is not representative of the world's population: surveys have suggested that most are men, and many are from wealthy countries, which affects which subjects receive attention. Controversial articles can become the scene of 'edit wars', in which editors repeatedly undo each other's changes.",
+   "Teachers often tell students not to cite Wikipedia in essays. Many librarians, however, suggest a more balanced approach: use it as a starting point to get an overview of a subject, then follow the references at the bottom of the article to the original sources. Used in this way, it can be a remarkably useful tool for learning."
+  ],
+  "questions": [
+   {
+    "prompt": "How did many people expect Wikipedia to turn out?",
+    "options": [
+     "Chaotic",
+     "Very successful",
+     "Expensive",
+     "Only for experts"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Many people predicted that the result would be chaos",
+    "explain_kk": "Бейберекет болады деп күткен."
+   },
+   {
+    "prompt": "Wikipedia is available in Kazakh.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "in more than three hundred languages, including Kazakh"
+   },
+   {
+    "prompt": "What was the problem with Nupedia?",
+    "options": [
+     "It had too many errors",
+     "It was too expensive",
+     "It was only in English",
+     "It was extremely slow to publish"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "It was so slow that in its first year it published only around twenty articles",
+    "explain_kk": "Өте баяу болды."
+   },
+   {
+    "prompt": "What was Wikipedia's original purpose?",
+    "options": [
+     "To replace newspapers",
+     "To sell books",
+     "To provide material for Nupedia",
+     "To teach programming"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "was meant to feed material into Nupedia",
+    "explain_kk": "Nupedia-ға материал беру."
+   },
+   {
+    "prompt": "Original research is allowed on Wikipedia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Рұқсат жоқ.",
+    "evidence": "Original research is not allowed"
+   },
+   {
+    "prompt": "What do bots do on Wikipedia?",
+    "options": [
+     "Write new articles",
+     "Detect and reverse obvious vandalism",
+     "Choose topics",
+     "Pay editors"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "detect and reverse obvious vandalism",
+    "explain_kk": "Бұзақылықты анықтап, қалпына келтіреді."
+   },
+   {
+    "prompt": "What did the 2005 Nature study find?",
+    "options": [
+     "The number of serious errors was similar",
+     "Wikipedia had far more serious errors",
+     "Britannica had no errors",
+     "Wikipedia had no minor mistakes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the number of serious errors was similar",
+    "explain_kk": "Ауыр қателер саны ұқсас."
+   },
+   {
+    "prompt": "Britannica agreed with the Nature study's methods.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Келіспеді.",
+    "evidence": "Britannica strongly disputed the study's methods"
+   },
+   {
+    "prompt": "Why might the community of editors affect Wikipedia's content?",
+    "options": [
+     "Editors are paid by companies",
+     "Editors only write about science",
+     "Editors are all experts",
+     "Editors are not representative of the world's population"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "The community of editors is not representative of the world's population",
+    "explain_kk": "Әлем халқын толық бейнелемейді."
+   },
+   {
+    "prompt": "What approach do many librarians recommend?",
+    "options": [
+     "Never use Wikipedia",
+     "Cite it in every essay",
+     "Use it as a starting point and check the original sources",
+     "Use only the Kazakh version"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "use it as a starting point to get an overview",
+    "explain_kk": "Бастапқы нүкте ретінде қолдану."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When editors repeatedly undo each other's changes, it is called an 'edit ___'. (1 word)",
+    "accept": [
+     "war",
+     "wars"
+    ],
+    "focus": "vocab",
+    "evidence": "'edit wars'",
+    "explain_kk": "edit war – түзету соғысы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Articles must be written from a neutral point of ___. (1 word)",
+    "accept": [
+     "view"
+    ],
+    "focus": "vocab",
+    "evidence": "a 'neutral point of view'",
+    "explain_kk": "point of view – көзқарас."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "invitation",
+    "ipa": "/ˌɪnvɪˈteɪʃn/",
+    "pos": "noun",
+    "kk": "шақыру",
+    "example": "A wedding invitation."
+   },
+   {
+    "word": "registering",
+    "ipa": "/ˈredʒɪstərɪŋ/",
+    "pos": "verb",
+    "kk": "тіркелу",
+    "example": "Registering online."
+   },
+   {
+    "word": "chaos",
+    "ipa": "/ˈkeɪɒs/",
+    "pos": "noun",
+    "kk": "бейберекеттік",
+    "example": "Total chaos."
+   },
+   {
+    "word": "encyclopedia",
+    "ipa": "/ɪnˌsaɪkləˈpiːdiə/",
+    "pos": "noun",
+    "kk": "энциклопедия",
+    "example": "An online encyclopedia."
+   },
+   {
+    "word": "neutral",
+    "ipa": "/ˈnjuːtrəl/",
+    "pos": "adjective",
+    "kk": "бейтарап",
+    "example": "A neutral position."
+   },
+   {
+    "word": "monitor",
+    "ipa": "/ˈmɒnɪtə/",
+    "pos": "verb",
+    "kk": "бақылау",
+    "example": "Monitor the results."
+   },
+   {
+    "word": "vandalism",
+    "ipa": "/ˈvændəlɪzəm/",
+    "pos": "noun",
+    "kk": "бұзақылық",
+    "example": "Acts of vandalism."
+   },
+   {
+    "word": "collaboration",
+    "ipa": "/kəˌlæbəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "бірлесіп жұмыс",
+    "example": "In collaboration with."
+   },
+   {
+    "word": "representative",
+    "ipa": "/ˌreprɪˈzentətɪv/",
+    "pos": "adjective",
+    "kk": "өкілетті, толық бейнелейтін",
+    "example": "A representative sample."
+   },
+   {
+    "word": "controversial",
+    "ipa": "/ˌkɒntrəˈvɜːʃl/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "A controversial decision."
+   },
+   {
+    "word": "overview",
+    "ipa": "/ˈəʊvəvjuː/",
+    "pos": "noun",
+    "kk": "жалпы шолу",
+    "example": "A brief overview."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Wikipedia and the 2005 Nature comparison study"
+  }
+ },
+ {
+  "id": "b2-r-210",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Great Fire of London, 1666",
+  "minutes": 11,
+  "text": [
+   "In the early hours of Sunday, 2 September 1666, a fire broke out in the bakery of Thomas Farriner on Pudding Lane, near London Bridge. Fires were common in seventeenth-century London, and at first nobody was very worried. The Lord Mayor, Sir Thomas Bludworth, was woken and came to look, but he is famously reported to have dismissed it, saying that a woman could put it out. Within four days, the fire had destroyed most of the medieval City of London.",
+   "Several factors turned a small fire into a disaster. The summer had been long and dry, so the timber houses and their roofs were extremely dry. The streets were narrow, and the upper floors of buildings often stuck out over the street, almost touching the houses opposite, so flames could jump easily from one side to the other. Warehouses near the river were full of flammable goods such as oil, tar and coal. Most importantly, a strong wind from the east spread the flames quickly across the city.",
+   "The usual way to stop a large fire was to pull down houses in its path, creating gaps that the flames could not cross. However, the Lord Mayor hesitated, partly because owners objected and he was worried about the cost of rebuilding. By the time demolition began, the fire was moving too fast. Eventually, the king, Charles II, and his brother James took control, and sailors used gunpowder to blow up houses and create firebreaks. When the wind finally dropped on 5 September, the fire was brought under control.",
+   "Much of what we know comes from the diary of Samuel Pepys, a government official. He described people throwing their possessions into boats on the river and pigeons falling as their wings burned. To save his own valuables, Pepys buried his wine and a large Parmesan cheese in his garden.",
+   "The damage was enormous: about 13,200 houses, 87 parish churches and the old St Paul's Cathedral were destroyed, and around seventy thousand people lost their homes. The official death toll was very low, just six recorded deaths, but historians believe the real number was higher, since the deaths of poor people were often not recorded.",
+   "The city was rebuilt with new rules: buildings had to be made of brick or stone, and some streets were made wider. The architect Christopher Wren designed fifty-one new churches and a new St Paul's Cathedral, which still dominates the London skyline. A tall column, known simply as the Monument, was built near Pudding Lane to remember the fire. Its height, sixty-one metres, equals its distance from the place where the fire began."
+  ],
+  "questions": [
+   {
+    "prompt": "How did the Lord Mayor first react to the fire?",
+    "options": [
+     "He called the army",
+     "He did not take it seriously",
+     "He ran away",
+     "He began pulling down houses"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "he is famously reported to have dismissed it",
+    "explain_kk": "Байыпқа алмады."
+   },
+   {
+    "prompt": "Fires were rare in seventeenth-century London.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жиі болған.",
+    "evidence": "Fires were common in seventeenth-century London"
+   },
+   {
+    "prompt": "Why could flames jump easily across streets?",
+    "options": [
+     "The upper floors of houses almost touched",
+     "The streets were very wide",
+     "The houses were made of stone",
+     "There were no rivers"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "almost touching the houses opposite",
+    "explain_kk": "Жоғарғы қабаттар жақын тұрды."
+   },
+   {
+    "prompt": "According to the writer, what was the most important factor?",
+    "options": [
+     "The dry summer",
+     "The narrow streets",
+     "The warehouses",
+     "A strong east wind"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Most importantly, a strong wind from the east spread the flames",
+    "explain_kk": "Күшті шығыс желі."
+   },
+   {
+    "prompt": "Why did the Lord Mayor hesitate to pull down houses?",
+    "options": [
+     "He had no workers",
+     "The king forbade it",
+     "Owners objected and he worried about rebuilding costs",
+     "He did not know the method"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "partly because owners objected and he was worried about the cost of rebuilding",
+    "explain_kk": "Иелер қарсы болды, шығын."
+   },
+   {
+    "prompt": "Gunpowder was used to create firebreaks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "sailors used gunpowder to blow up houses and create firebreaks"
+   },
+   {
+    "prompt": "What did Pepys bury in his garden?",
+    "options": [
+     "Gold coins",
+     "Wine and a cheese",
+     "His diary",
+     "Government papers"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "buried his wine and a large Parmesan cheese",
+    "explain_kk": "Шарап пен ірімшік."
+   },
+   {
+    "prompt": "Samuel Pepys was a baker.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мемлекеттік қызметкер.",
+    "evidence": "a government official"
+   },
+   {
+    "prompt": "Why do historians doubt the official death toll?",
+    "options": [
+     "Deaths of poor people were often not recorded",
+     "Pepys exaggerated",
+     "The fire lasted longer than reported",
+     "Records were burned"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "the deaths of poor people were often not recorded",
+    "explain_kk": "Кедейлердің өлімі тіркелмеген."
+   },
+   {
+    "prompt": "What does the writer suggest about the rebuilt St Paul's Cathedral?",
+    "options": [
+     "It was destroyed again",
+     "It was never finished",
+     "It is smaller than the old one",
+     "It is still a prominent part of London's skyline"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "which still dominates the London skyline",
+    "explain_kk": "Әлі де көзге түседі."
+   },
+   {
+    "prompt": "The Monument's height equals its distance from where the fire started.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Its height, sixty-one metres, equals its distance from the place where the fire began"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "After the fire, new buildings had to be made of brick or ___. (1 word)",
+    "accept": [
+     "stone"
+    ],
+    "focus": "vocab",
+    "evidence": "made of brick or stone",
+    "explain_kk": "stone – тас."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bakery",
+    "ipa": "/ˈbeɪkəri/",
+    "pos": "noun",
+    "kk": "наубайхана",
+    "example": "A local bakery."
+   },
+   {
+    "word": "medieval",
+    "ipa": "/ˌmediˈiːvl/",
+    "pos": "adjective",
+    "kk": "ортағасырлық",
+    "example": "A medieval castle."
+   },
+   {
+    "word": "timber",
+    "ipa": "/ˈtɪmbə/",
+    "pos": "noun",
+    "kk": "ағаш материал",
+    "example": "Timber houses."
+   },
+   {
+    "word": "warehouses",
+    "ipa": "/ˈweəhaʊsɪz/",
+    "pos": "noun",
+    "kk": "қоймалар",
+    "example": "Large warehouses."
+   },
+   {
+    "word": "flammable",
+    "ipa": "/ˈflæməbl/",
+    "pos": "adjective",
+    "kk": "тез тұтанатын",
+    "example": "Flammable liquids."
+   },
+   {
+    "word": "hesitated",
+    "ipa": "/ˈhezɪteɪtɪd/",
+    "pos": "verb",
+    "kk": "ікілденді",
+    "example": "She hesitated before answering."
+   },
+   {
+    "word": "demolition",
+    "ipa": "/ˌdeməˈlɪʃn/",
+    "pos": "noun",
+    "kk": "бұзу",
+    "example": "Demolition of old buildings."
+   },
+   {
+    "word": "firebreaks",
+    "ipa": "/ˈfaɪəbreɪks/",
+    "pos": "noun",
+    "kk": "өрт тосқауылдары",
+    "example": "Cut firebreaks in the forest."
+   },
+   {
+    "word": "valuables",
+    "ipa": "/ˈvæljuəblz/",
+    "pos": "noun",
+    "kk": "құнды заттар",
+    "example": "Keep your valuables safe."
+   },
+   {
+    "word": "toll",
+    "ipa": "/təʊl/",
+    "pos": "noun",
+    "kk": "шығын саны",
+    "example": "The death toll rose."
+   },
+   {
+    "word": "dominates",
+    "ipa": "/ˈdɒmɪneɪts/",
+    "pos": "verb",
+    "kk": "басым тұрады",
+    "example": "The tower dominates the city."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of the Great Fire of London, including Samuel Pepys's diary"
+  }
+ }
+]

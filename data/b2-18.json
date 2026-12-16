@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "b2-r-186",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The mirror test: which animals recognise themselves?",
+  "minutes": 11,
+  "text": [
+   "When you look in a mirror, you know immediately that the face you see is your own. This ability seems simple, but it is surprisingly rare in the animal kingdom. In 1970 the American psychologist Gordon Gallup Jr. designed a famous experiment to test it, now known as the mirror test or 'mark test'.",
+   "Gallup first allowed chimpanzees to get used to a mirror. At first they reacted as if they had met another animal, making threatening gestures. After a few days, however, they began to use the mirror to inspect parts of their bodies they could not normally see, such as the inside of their mouths. Gallup then put the chimpanzees under anaesthetic and painted a red mark on their foreheads with an odourless dye. When they woke up and looked in the mirror, they repeatedly touched the mark on their own heads. They clearly understood that the reflection was themselves.",
+   "Since then, scientists have tested many species. Great apes such as orangutans and bonobos usually pass, although not every individual does. Positive results have also been reported for some dolphins, which twisted their bodies to look at marks in a mirror, and for an Asian elephant in a New York zoo. In 2008, researchers in Germany found that magpies tried to remove coloured stickers from their throat feathers after seeing them in a mirror, making them the first non-mammals to pass. More controversially, in 2019 a small fish called the cleaner wrasse appeared to pass the test by scraping marks off its body against the sand.",
+   "The fish result raised an uncomfortable question: does the test really measure self-awareness? Some scientists argue that the wrasse may have reacted to something that looked like a parasite, rather than recognising itself. Others say that if a fish can pass, perhaps the test is not as demanding as we thought.",
+   "The test also has a clear bias towards animals that rely on vision. Dogs, for example, usually fail, but they depend mostly on smell. In a 2017 study, the researcher Alexandra Horowitz created an 'olfactory mirror test' and found that dogs spent more time investigating samples of their own urine when they had been changed with an added smell, suggesting some awareness of their own scent.",
+   "Self-awareness may therefore not be a simple yes-or-no ability, but something that exists in different forms and degrees. The mirror, it turns out, tells us as much about the assumptions of scientists as about the minds of animals."
+  ],
+  "questions": [
+   {
+    "prompt": "What ability does the mirror test try to measure?",
+    "options": [
+     "Intelligence",
+     "Recognising oneself",
+     "Memory",
+     "Speed"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the face you see is your own",
+    "explain_kk": "Өзін тану."
+   },
+   {
+    "prompt": "How did chimpanzees first react to the mirror?",
+    "options": [
+     "As if they had met another animal",
+     "They ignored it",
+     "They broke it",
+     "They slept"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they reacted as if they had met another animal",
+    "explain_kk": "Басқа жануар деп ойлады."
+   },
+   {
+    "prompt": "Why was the dye odourless?",
+    "options": [
+     "To make it cheaper",
+     "To protect their eyes",
+     "To make it brighter",
+     "So the animals could not detect the mark by smell"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "with an odourless dye",
+    "explain_kk": "Иіс арқылы білмеуі үшін."
+   },
+   {
+    "prompt": "Every individual great ape passes the test.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Барлығы емес.",
+    "evidence": "although not every individual does"
+   },
+   {
+    "prompt": "An Asian elephant in a New York zoo was reported to pass.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "an Asian elephant in a New York zoo"
+   },
+   {
+    "prompt": "Why were the magpies' results important?",
+    "options": [
+     "They failed completely",
+     "They were the first fish",
+     "They were the first non-mammals to pass",
+     "They attacked the mirror"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "making them the first non-mammals to pass",
+    "explain_kk": "Сүтқоректі емес алғашқы."
+   },
+   {
+    "prompt": "What did the cleaner wrasse do?",
+    "options": [
+     "It looked away",
+     "It scraped marks off its body against the sand",
+     "It swam away",
+     "It attacked its reflection"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "by scraping marks off its body against the sand",
+    "explain_kk": "Құмға үйкеді."
+   },
+   {
+    "prompt": "What question did the fish result raise?",
+    "options": [
+     "Whether the test really measures self-awareness",
+     "Whether fish can see",
+     "Whether mirrors are dangerous",
+     "Whether dolphins are fish"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "does the test really measure self-awareness?",
+    "explain_kk": "Тест не өлшейді?"
+   },
+   {
+    "prompt": "Why do dogs usually fail the mirror test?",
+    "options": [
+     "They are not intelligent",
+     "They fear mirrors",
+     "They cannot see colours",
+     "They depend mostly on smell"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they depend mostly on smell",
+    "explain_kk": "Иіске сүйенеді."
+   },
+   {
+    "prompt": "What does 'olfactory' mean?",
+    "options": [
+     "Related to hearing",
+     "Related to sight",
+     "Related to smell",
+     "Related to touch"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "an 'olfactory mirror test'",
+    "explain_kk": "Иіс сезуге қатысты."
+   },
+   {
+    "prompt": "What is the main idea of the final paragraph?",
+    "options": [
+     "Only humans are self-aware",
+     "Self-awareness may exist in different forms and degrees",
+     "Mirrors are useless",
+     "Scientists should stop testing animals"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "something that exists in different forms and degrees",
+    "explain_kk": "Әр түрлі деңгейде болады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The test is also known as the '___ test'. (1 word)",
+    "accept": [
+     "mark"
+    ],
+    "focus": "vocab",
+    "evidence": "the mirror test or 'mark test'",
+    "explain_kk": "mark – белгі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "kingdom",
+    "ipa": "/ˈkɪŋdəm/",
+    "pos": "noun",
+    "kk": "әлем, патшалық",
+    "example": "The animal kingdom."
+   },
+   {
+    "word": "threatening",
+    "ipa": "/ˈθretnɪŋ/",
+    "pos": "adjective",
+    "kk": "қорқытатын",
+    "example": "Threatening gestures."
+   },
+   {
+    "word": "inspect",
+    "ipa": "/ɪnˈspekt/",
+    "pos": "verb",
+    "kk": "мұқият қарау",
+    "example": "Inspect the body."
+   },
+   {
+    "word": "anaesthetic",
+    "ipa": "/ˌænəsˈθetɪk/",
+    "pos": "noun",
+    "kk": "наркоз",
+    "example": "Under anaesthetic."
+   },
+   {
+    "word": "odourless",
+    "ipa": "/ˈəʊdələs/",
+    "pos": "adjective",
+    "kk": "иіссіз",
+    "example": "An odourless dye."
+   },
+   {
+    "word": "reflection",
+    "ipa": "/rɪˈflekʃn/",
+    "pos": "noun",
+    "kk": "бейне, шағылыс",
+    "example": "Her reflection."
+   },
+   {
+    "word": "controversially",
+    "ipa": "/ˌkɒntrəˈvɜːʃəli/",
+    "pos": "adverb",
+    "kk": "даулы түрде",
+    "example": "More controversially."
+   },
+   {
+    "word": "scraping",
+    "ipa": "/ˈskreɪpɪŋ/",
+    "pos": "verb",
+    "kk": "қыру, үйкеу",
+    "example": "Scraping marks off."
+   },
+   {
+    "word": "parasite",
+    "ipa": "/ˈpærəsaɪt/",
+    "pos": "noun",
+    "kk": "паразит",
+    "example": "A small parasite."
+   },
+   {
+    "word": "bias",
+    "ipa": "/ˈbaɪəs/",
+    "pos": "noun",
+    "kk": "біржақтылық",
+    "example": "A clear bias."
+   },
+   {
+    "word": "assumptions",
+    "ipa": "/əˈsʌmpʃnz/",
+    "pos": "noun",
+    "kk": "болжамдар",
+    "example": "Hidden assumptions."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research on mirror self-recognition"
+  }
+ },
+ {
+  "id": "b2-r-187",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Penicillin: the accident that took years to matter",
+  "minutes": 11,
+  "text": [
+   "In September 1928, the Scottish bacteriologist Alexander Fleming returned to his laboratory at St Mary's Hospital in London after a holiday. On his bench were culture plates of Staphylococcus bacteria that he had left before going away. One of them had been contaminated by a mould, and around it the bacteria had died. Fleming realised that the mould was producing something that killed bacteria, and he named the substance penicillin.",
+   "This story is often told as a moment of sudden triumph, but the reality was slower. Fleming published his findings in 1929, yet he struggled to extract and purify penicillin, which was unstable and produced in tiny amounts. He also doubted that it would survive long enough in the human body to cure infections. For about a decade, the discovery attracted little attention.",
+   "The breakthrough came at the University of Oxford, where a team led by the Australian pathologist Howard Florey and the German-born chemist Ernst Chain took up the research in 1939. Working with limited resources during the Second World War, they used improvised equipment, including bathtubs and milk churns, to grow the mould. In 1940 they showed that penicillin protected infected mice from death.",
+   "Their first human patient, in 1941, was a police officer named Albert Alexander, who had a severe infection that had spread from a scratch. Within days of receiving penicillin, he began to recover dramatically. But supplies were so small that the team even recovered penicillin from his urine to reuse it. When the drug ran out, the infection returned, and he died. The tragedy showed both the power of the drug and the urgent need for mass production.",
+   "Production moved to the United States, where government and industry cooperated to develop better methods. Researchers found a particularly productive strain of mould on a rotting melon in a market in Peoria, Illinois. By the time of the D-Day landings in 1944, enough penicillin was being produced to treat large numbers of Allied soldiers.",
+   "In 1945, Fleming, Florey and Chain shared the Nobel Prize in Physiology or Medicine. In his Nobel lecture, Fleming made a prediction that now sounds like a warning: if people used too little penicillin or used it unnecessarily, bacteria could become resistant. Antibiotic resistance is today one of the most serious threats to global health, proving him right."
+  ],
+  "questions": [
+   {
+    "prompt": "What had happened to one of Fleming's culture plates?",
+    "options": [
+     "It had been contaminated by a mould that killed bacteria",
+     "It had broken",
+     "It had dried out",
+     "It had been stolen"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "contaminated by a mould, and around it the bacteria had died",
+    "explain_kk": "Зең бактерияларды өлтірген."
+   },
+   {
+    "prompt": "Fleming immediately turned penicillin into a useful medicine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қиындықтар болды.",
+    "evidence": "he struggled to extract and purify penicillin"
+   },
+   {
+    "prompt": "Why did Fleming have difficulties with penicillin?",
+    "options": [
+     "It was too expensive",
+     "It was poisonous",
+     "Nobody believed him",
+     "It was unstable and produced in tiny amounts"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "which was unstable and produced in tiny amounts",
+    "explain_kk": "Тұрақсыз, аз мөлшер."
+   },
+   {
+    "prompt": "Who took up the research at Oxford in 1939?",
+    "options": [
+     "Fleming alone",
+     "Albert Alexander",
+     "Howard Florey and Ernst Chain",
+     "American companies"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a team led by the Australian pathologist Howard Florey and the German-born chemist Ernst Chain",
+    "explain_kk": "Флори мен Чейн."
+   },
+   {
+    "prompt": "What does the use of bathtubs and milk churns show?",
+    "options": [
+     "The team was rich",
+     "They worked with limited resources and improvised",
+     "They liked farming",
+     "They were testing milk"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Working with limited resources",
+    "explain_kk": "Шектеулі ресурс."
+   },
+   {
+    "prompt": "In 1940, penicillin protected infected mice from death.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "penicillin protected infected mice from death"
+   },
+   {
+    "prompt": "Why did the team recover penicillin from Albert Alexander's urine?",
+    "options": [
+     "Supplies were extremely small",
+     "To test it",
+     "It was required by law",
+     "To make it stronger"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "supplies were so small",
+    "explain_kk": "Қор өте аз."
+   },
+   {
+    "prompt": "Albert Alexander survived his infection.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қайтыс болды.",
+    "evidence": "the infection returned, and he died"
+   },
+   {
+    "prompt": "Where was a productive strain of mould found?",
+    "options": [
+     "In Oxford",
+     "In Fleming's lab",
+     "In a hospital in Paris",
+     "On a rotting melon in Peoria"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "on a rotting melon in a market in Peoria",
+    "explain_kk": "Пеориядағы қауын."
+   },
+   {
+    "prompt": "Fleming, Florey and Chain shared the Nobel Prize in 1945.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "In 1945, Fleming, Florey and Chain shared the Nobel Prize"
+   },
+   {
+    "prompt": "What did Fleming warn about in his Nobel lecture?",
+    "options": [
+     "Penicillin was too expensive",
+     "Moulds were dangerous",
+     "Misuse could make bacteria resistant",
+     "War would end research"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "bacteria could become resistant",
+    "explain_kk": "Төзімділік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Fleming named the bacteria-killing substance ___. (1 word)",
+    "accept": [
+     "penicillin"
+    ],
+    "focus": "vocab",
+    "evidence": "he named the substance penicillin",
+    "explain_kk": "penicillin – пенициллин."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bacteriologist",
+    "ipa": "/bækˌtɪəriˈɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "бактериолог",
+    "example": "A famous bacteriologist."
+   },
+   {
+    "word": "contaminated",
+    "ipa": "/kənˈtæmɪneɪtɪd/",
+    "pos": "verb",
+    "kk": "ластанды",
+    "example": "The plate was contaminated."
+   },
+   {
+    "word": "mould",
+    "ipa": "/məʊld/",
+    "pos": "noun",
+    "kk": "зең",
+    "example": "Green mould."
+   },
+   {
+    "word": "triumph",
+    "ipa": "/ˈtraɪʌmf/",
+    "pos": "noun",
+    "kk": "салтанат, жеңіс",
+    "example": "A moment of triumph."
+   },
+   {
+    "word": "extract",
+    "ipa": "/ɪkˈstrækt/",
+    "pos": "verb",
+    "kk": "бөліп алу",
+    "example": "Extract a substance."
+   },
+   {
+    "word": "unstable",
+    "ipa": "/ʌnˈsteɪbl/",
+    "pos": "adjective",
+    "kk": "тұрақсыз",
+    "example": "An unstable chemical."
+   },
+   {
+    "word": "improvised",
+    "ipa": "/ˈɪmprəvaɪzd/",
+    "pos": "adjective",
+    "kk": "қолдан жасалған",
+    "example": "Improvised equipment."
+   },
+   {
+    "word": "severe",
+    "ipa": "/sɪˈvɪə/",
+    "pos": "adjective",
+    "kk": "ауыр",
+    "example": "A severe infection."
+   },
+   {
+    "word": "strain",
+    "ipa": "/streɪn/",
+    "pos": "noun",
+    "kk": "штамм",
+    "example": "A productive strain."
+   },
+   {
+    "word": "resistant",
+    "ipa": "/rɪˈzɪstənt/",
+    "pos": "adjective",
+    "kk": "төзімді",
+    "example": "Resistant bacteria."
+   },
+   {
+    "word": "unnecessarily",
+    "ipa": "/ʌnˈnesəsərəli/",
+    "pos": "adverb",
+    "kk": "қажетсіз",
+    "example": "Used unnecessarily."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of penicillin"
+  }
+ },
+ {
+  "id": "b2-r-188",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "space",
+  "title": "The James Webb Space Telescope: looking back in time",
+  "minutes": 11,
+  "text": [
+   "On 25 December 2021, an Ariane 5 rocket lifted off from French Guiana carrying the most powerful space telescope ever built. The James Webb Space Telescope, a joint project of NASA, the European Space Agency and the Canadian Space Agency, had taken more than two decades to develop and cost around ten billion dollars. Many engineers described the launch and the weeks that followed as among the most nerve-racking moments of their careers.",
+   "The challenge was size. Webb's main mirror is 6.5 metres wide, far too large to fit inside a rocket. It was therefore made of eighteen hexagonal segments of beryllium coated with a thin layer of gold, which reflects infrared light extremely well. The segments, together with a five-layer sunshield roughly the size of a tennis court, had to be folded for launch and then unfolded in space in a complex sequence with hundreds of possible points of failure. To the relief of the whole team, everything worked.",
+   "Webb does not orbit the Earth. It travels around a point in space called L2, about 1.5 million kilometres from Earth in the direction away from the Sun. There, the sunshield can block the heat and light of the Sun, Earth and Moon at the same time, keeping the instruments at temperatures below minus 220 degrees Celsius. Such cold is essential, because Webb observes mainly in infrared, and any warmth would create interference.",
+   "Why infrared? Light from the most distant galaxies has been travelling for more than 13 billion years, and as the universe has expanded, that light has been stretched to longer, infrared wavelengths. Infrared light also passes through clouds of dust that hide the birth of stars and planets from visible-light telescopes such as Hubble. Looking far into space is therefore also looking back in time.",
+   "Since its first images were released in July 2022, Webb has exceeded expectations. It has detected galaxies that formed only a few hundred million years after the Big Bang, some of them surprisingly bright and mature, challenging existing models of how early galaxies grew. It has also analysed the atmospheres of planets orbiting other stars, detecting carbon dioxide on a distant gas giant for the first time.",
+   "Webb is not designed to be repaired, since it is too far away for astronauts to reach. But thanks to a precise launch that saved fuel, scientists expect it to operate for well over a decade, continuing to change our picture of the universe."
+  ],
+  "questions": [
+   {
+    "prompt": "The telescope was launched on an Ariane 5 rocket.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "an Ariane 5 rocket lifted off"
+   },
+   {
+    "prompt": "Why was the launch 'nerve-racking' for engineers?",
+    "options": [
+     "It was very cheap",
+     "Many complex steps could fail",
+     "The weather was bad",
+     "It was secret"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "hundreds of possible points of failure",
+    "explain_kk": "Көп қадамда қате болуы мүмкін."
+   },
+   {
+    "prompt": "Why was the mirror made of segments?",
+    "options": [
+     "It was too large to fit inside a rocket",
+     "To save gold",
+     "Segments are cheaper",
+     "To make it lighter for astronauts"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "far too large to fit inside a rocket",
+    "explain_kk": "Зымыранға сыймайды."
+   },
+   {
+    "prompt": "Why is the mirror coated with gold?",
+    "options": [
+     "For decoration",
+     "To protect it from heat",
+     "To make it heavier",
+     "Gold reflects infrared light extremely well"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "which reflects infrared light extremely well",
+    "explain_kk": "Инфрақызылды жақсы шағылыстырады."
+   },
+   {
+    "prompt": "Webb orbits the Earth like Hubble.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жерді айналмайды.",
+    "evidence": "Webb does not orbit the Earth"
+   },
+   {
+    "prompt": "How far is L2 from Earth?",
+    "options": [
+     "About 400 kilometres",
+     "About 150 million kilometres",
+     "About 1.5 million kilometres",
+     "About 384,000 kilometres"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "about 1.5 million kilometres from Earth",
+    "explain_kk": "1,5 млн км."
+   },
+   {
+    "prompt": "Why must Webb's instruments be so cold?",
+    "options": [
+     "To save energy",
+     "Any warmth would create interference in infrared observations",
+     "To protect astronauts",
+     "To freeze water"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "any warmth would create interference",
+    "explain_kk": "Жылу кедергі келтіреді."
+   },
+   {
+    "prompt": "Why is light from distant galaxies observed in infrared?",
+    "options": [
+     "It has been stretched by the expansion of the universe",
+     "It was always infrared",
+     "Galaxies are cold",
+     "Hubble cannot see them"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "that light has been stretched to longer, infrared wavelengths",
+    "explain_kk": "Ғаламның кеңеюі."
+   },
+   {
+    "prompt": "What does 'looking back in time' mean here?",
+    "options": [
+     "Seeing old photographs",
+     "Travelling to the past",
+     "Studying history books",
+     "Seeing light that left distant objects long ago"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Looking far into space is therefore also looking back in time",
+    "explain_kk": "Ерте шыққан жарықты көру."
+   },
+   {
+    "prompt": "What did some early galaxies surprisingly show?",
+    "options": [
+     "They were very dim",
+     "They did not exist",
+     "They were surprisingly bright and mature",
+     "They were inside our galaxy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "some of them surprisingly bright and mature",
+    "explain_kk": "Жарық әрі жетілген."
+   },
+   {
+    "prompt": "Astronauts plan to repair Webb in 2030.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жөндеуге болмайды.",
+    "evidence": "it is too far away for astronauts to reach"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Webb detected carbon ___ on a distant gas giant. (1 word)",
+    "accept": [
+     "dioxide"
+    ],
+    "focus": "vocab",
+    "evidence": "detecting carbon dioxide",
+    "explain_kk": "carbon dioxide – көмірқышқыл газы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "nerve-racking",
+    "ipa": "/ˈnɜːv rækɪŋ/",
+    "pos": "adjective",
+    "kk": "жүйкені тоздыратын",
+    "example": "A nerve-racking wait."
+   },
+   {
+    "word": "hexagonal",
+    "ipa": "/hekˈsæɡənl/",
+    "pos": "adjective",
+    "kk": "алтыбұрышты",
+    "example": "Hexagonal segments."
+   },
+   {
+    "word": "segments",
+    "ipa": "/ˈseɡmənts/",
+    "pos": "noun",
+    "kk": "бөліктер",
+    "example": "Mirror segments."
+   },
+   {
+    "word": "coated",
+    "ipa": "/ˈkəʊtɪd/",
+    "pos": "verb",
+    "kk": "қапталған",
+    "example": "Coated with gold."
+   },
+   {
+    "word": "infrared",
+    "ipa": "/ˌɪnfrəˈred/",
+    "pos": "adjective",
+    "kk": "инфрақызыл",
+    "example": "Infrared light."
+   },
+   {
+    "word": "sequence",
+    "ipa": "/ˈsiːkwəns/",
+    "pos": "noun",
+    "kk": "реттілік",
+    "example": "A complex sequence."
+   },
+   {
+    "word": "interference",
+    "ipa": "/ˌɪntəˈfɪərəns/",
+    "pos": "noun",
+    "kk": "кедергі",
+    "example": "Signal interference."
+   },
+   {
+    "word": "wavelengths",
+    "ipa": "/ˈweɪvleŋθs/",
+    "pos": "noun",
+    "kk": "толқын ұзындықтары",
+    "example": "Longer wavelengths."
+   },
+   {
+    "word": "exceeded",
+    "ipa": "/ɪkˈsiːdɪd/",
+    "pos": "verb",
+    "kk": "асып түсті",
+    "example": "Exceeded expectations."
+   },
+   {
+    "word": "mature",
+    "ipa": "/məˈtʃʊə/",
+    "pos": "adjective",
+    "kk": "жетілген",
+    "example": "Mature galaxies."
+   },
+   {
+    "word": "atmospheres",
+    "ipa": "/ˈætməsfɪəz/",
+    "pos": "noun",
+    "kk": "атмосфералар",
+    "example": "Planetary atmospheres."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on public information from NASA and ESA"
+  }
+ },
+ {
+  "id": "b2-r-189",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "art",
+  "title": "How Impressionism shocked Paris",
+  "minutes": 11,
+  "text": [
+   "In April 1874, a group of young artists who had grown tired of rejection organised their own exhibition in Paris. It took place in the former studio of the photographer Nadar, and it included works by Claude Monet, Pierre-Auguste Renoir, Edgar Degas, Camille Pissarro and Berthe Morisot. At the time, they were considered rebels. Today their paintings hang in the world's greatest museums and sell for tens of millions of dollars.",
+   "To understand why their work was so controversial, we need to know how the art world of the time functioned. Success for a French painter depended on the Salon, an official annual exhibition controlled by the Academy of Fine Arts. The Salon favoured large, carefully finished paintings of historical, religious or mythological subjects, with smooth surfaces and invisible brushstrokes. Paintings that did not follow these rules were often rejected. In 1863 so many works were refused that the emperor Napoleon III allowed a separate 'Salon of the Rejected', where crowds came to laugh at them.",
+   "The new painters wanted something different. Rather than ancient heroes, they painted modern life: railway stations, cafés, boating parties and ordinary streets. Above all, they wanted to capture the changing effects of light and colour at a particular moment. To do so, they often worked outdoors, quickly, using visible, broken brushstrokes and bright colours placed side by side rather than mixed on the palette.",
+   "Technology helped them. The invention of paint in metal tubes in the 1840s made it much easier to carry paint outside, and new synthetic pigments offered brighter colours than ever before. Photography, meanwhile, was taking over the role of exact representation, encouraging painters to explore what the camera could not capture.",
+   "The movement got its name almost by accident. One of Monet's paintings in the 1874 exhibition showed the port of Le Havre in the morning mist, with an orange sun reflected in the water. He titled it 'Impression, Sunrise'. The critic Louis Leroy wrote a mocking review in which he called the whole group 'Impressionists', suggesting that their works were mere unfinished sketches. The artists eventually adopted the name themselves.",
+   "The 1874 exhibition was not a financial success, and several of the painters struggled with poverty for years. But they continued to exhibit together, and gradually collectors, particularly in the United States, began to buy their work. Impressionism opened the door to the even more radical experiments of the twentieth century, proving that art could be about the way we see, not just about what we see."
+  ],
+  "questions": [
+   {
+    "prompt": "Where did the 1874 exhibition take place?",
+    "options": [
+     "At the Salon",
+     "In the former studio of the photographer Nadar",
+     "In the Louvre",
+     "In a café"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "in the former studio of the photographer Nadar",
+    "explain_kk": "Надар студиясы."
+   },
+   {
+    "prompt": "Why did the artists organise their own exhibition?",
+    "options": [
+     "They had grown tired of rejection",
+     "They were rich",
+     "The emperor asked them",
+     "The Salon closed"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "who had grown tired of rejection",
+    "explain_kk": "Қабылданбаудан шаршады."
+   },
+   {
+    "prompt": "What kind of paintings did the Salon favour?",
+    "options": [
+     "Quick sketches of modern life",
+     "Abstract art",
+     "Photographs",
+     "Large, carefully finished historical or religious paintings"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "large, carefully finished paintings of historical, religious or mythological subjects",
+    "explain_kk": "Үлкен, мұқият аяқталған."
+   },
+   {
+    "prompt": "The 'Salon of the Rejected' was allowed by Napoleon III.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the emperor Napoleon III allowed a separate 'Salon of the Rejected'"
+   },
+   {
+    "prompt": "What subjects did the new painters prefer?",
+    "options": [
+     "Ancient heroes",
+     "Religious scenes",
+     "Modern life",
+     "Kings"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "they painted modern life",
+    "explain_kk": "Заманауи өмір."
+   },
+   {
+    "prompt": "How did they apply colours?",
+    "options": [
+     "Mixed carefully on the palette",
+     "Bright colours placed side by side",
+     "Only black and white",
+     "With invisible brushstrokes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "bright colours placed side by side rather than mixed on the palette",
+    "explain_kk": "Қатар қойылған ашық түстер."
+   },
+   {
+    "prompt": "How did paint tubes help the painters?",
+    "options": [
+     "They made it easier to paint outdoors",
+     "They were cheaper",
+     "They made colours darker",
+     "They replaced brushes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "made it much easier to carry paint outside",
+    "explain_kk": "Далада салу оңайлады."
+   },
+   {
+    "prompt": "How did photography influence painters?",
+    "options": [
+     "It replaced painting completely",
+     "They stopped painting landscapes",
+     "It made them copy photos",
+     "It encouraged them to explore what cameras could not capture"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "encouraging painters to explore what the camera could not capture",
+    "explain_kk": "Камера түсіре алмайтынды іздеу."
+   },
+   {
+    "prompt": "Louis Leroy praised the Impressionists' work.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мазақ етті.",
+    "evidence": "wrote a mocking review"
+   },
+   {
+    "prompt": "The 1874 exhibition was a great financial success.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Табысты болмады.",
+    "evidence": "was not a financial success"
+   },
+   {
+    "prompt": "What is the main point of the final sentence?",
+    "options": [
+     "Art should only show history",
+     "Impressionism failed",
+     "Art could be about how we see, not just what we see",
+     "Collectors dislike art"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "art could be about the way we see, not just about what we see",
+    "explain_kk": "Қалай көретініміз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Monet's painting was titled 'Impression, ___'. (1 word)",
+    "accept": [
+     "Sunrise"
+    ],
+    "focus": "vocab",
+    "evidence": "'Impression, Sunrise'",
+    "explain_kk": "sunrise – күннің шығуы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "rejection",
+    "ipa": "/rɪˈdʒekʃn/",
+    "pos": "noun",
+    "kk": "қабылданбау",
+    "example": "Fear of rejection."
+   },
+   {
+    "word": "rebels",
+    "ipa": "/ˈreblz/",
+    "pos": "noun",
+    "kk": "бүлікшілер",
+    "example": "Young rebels."
+   },
+   {
+    "word": "functioned",
+    "ipa": "/ˈfʌŋkʃnd/",
+    "pos": "verb",
+    "kk": "жұмыс істеді",
+    "example": "How it functioned."
+   },
+   {
+    "word": "mythological",
+    "ipa": "/ˌmɪθəˈlɒdʒɪkl/",
+    "pos": "adjective",
+    "kk": "мифологиялық",
+    "example": "Mythological subjects."
+   },
+   {
+    "word": "brushstrokes",
+    "ipa": "/ˈbrʌʃstrəʊks/",
+    "pos": "noun",
+    "kk": "қылқалам іздері",
+    "example": "Visible brushstrokes."
+   },
+   {
+    "word": "palette",
+    "ipa": "/ˈpælət/",
+    "pos": "noun",
+    "kk": "палитра",
+    "example": "Mix on the palette."
+   },
+   {
+    "word": "synthetic",
+    "ipa": "/sɪnˈθetɪk/",
+    "pos": "adjective",
+    "kk": "синтетикалық",
+    "example": "Synthetic pigments."
+   },
+   {
+    "word": "pigments",
+    "ipa": "/ˈpɪɡmənts/",
+    "pos": "noun",
+    "kk": "бояғыштар",
+    "example": "Bright pigments."
+   },
+   {
+    "word": "mocking",
+    "ipa": "/ˈmɒkɪŋ/",
+    "pos": "adjective",
+    "kk": "мазақ ететін",
+    "example": "A mocking review."
+   },
+   {
+    "word": "sketches",
+    "ipa": "/ˈsketʃɪz/",
+    "pos": "noun",
+    "kk": "эскиздер",
+    "example": "Unfinished sketches."
+   },
+   {
+    "word": "radical",
+    "ipa": "/ˈrædɪkl/",
+    "pos": "adjective",
+    "kk": "түбегейлі",
+    "example": "Radical experiments."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Impressionism"
+  }
+ },
+ {
+  "id": "b2-r-190",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Tomyris: the queen who defeated Cyrus",
+  "minutes": 11,
+  "text": [
+   "In the sixth century BC, Cyrus the Great built the largest empire the world had yet seen. The founder of the Persian Achaemenid Empire conquered Media, Lydia and Babylon, and his power stretched from the Mediterranean to Central Asia. Yet, according to the Greek historian Herodotus, his life ended on the steppes east of the Caspian Sea, at the hands of a woman: Tomyris, queen of the Massagetae.",
+   "The Massagetae were a nomadic people related to the Scythians and Saka, who lived on the plains of what is today Kazakhstan, Uzbekistan and Turkmenistan. Herodotus describes them as skilled horsemen and archers who fought with bows, spears and axes and used gold and bronze for their weapons and decorations.",
+   "According to his account, Cyrus first offered to marry Tomyris, but she understood that he wanted her kingdom rather than herself and refused. Cyrus then marched against the Massagetae. Following the advice of one of his counsellors, he set a trap: he left behind a camp full of wine and food, defended by his weakest troops. The Massagetae, led by Tomyris's son Spargapises, attacked the camp, ate and drank heavily, and were then surprised by the main Persian army. Many were killed, and Spargapises was captured. Ashamed, he took his own life.",
+   "Tomyris sent a message to Cyrus, accusing him of winning not by courage but by trickery, and promising to give him 'his fill of blood'. In the battle that followed, which Herodotus called the fiercest ever fought between non-Greeks, the Persian army was destroyed and Cyrus was killed. Herodotus reports that Tomyris then placed the king's head in a wineskin filled with human blood.",
+   "Historians treat this story with care. Herodotus wrote about a century later and admitted that he had heard several versions of Cyrus's death. The Greek writer Xenophon, for example, claimed that Cyrus died peacefully in his bed. Nevertheless, Herodotus's account shows that the peoples of the Central Asian steppe were seen as formidable opponents, and that women among them could hold real power.",
+   "Today Tomyris has become a symbol of independence and courage, especially in Kazakhstan. She has inspired paintings by European artists such as Rubens, as well as novels, songs and a Kazakh feature film released in 2019."
+  ],
+  "questions": [
+   {
+    "prompt": "Who founded the Achaemenid Empire?",
+    "options": [
+     "Tomyris",
+     "Cyrus the Great",
+     "Herodotus",
+     "Xenophon"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The founder of the Persian Achaemenid Empire",
+    "explain_kk": "Кир."
+   },
+   {
+    "prompt": "Where did the Massagetae live?",
+    "options": [
+     "On the plains of today's Kazakhstan, Uzbekistan and Turkmenistan",
+     "In Greece",
+     "In Egypt",
+     "In India"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "lived on the plains of what is today Kazakhstan, Uzbekistan and Turkmenistan",
+    "explain_kk": "Орталық Азия даласы."
+   },
+   {
+    "prompt": "Why did Tomyris refuse Cyrus's marriage offer?",
+    "options": [
+     "She was already married",
+     "She did not like Persians",
+     "Her son refused",
+     "She understood he wanted her kingdom"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "he wanted her kingdom rather than herself",
+    "explain_kk": "Елін алғысы келді."
+   },
+   {
+    "prompt": "What trap did Cyrus set?",
+    "options": [
+     "He poisoned the river",
+     "He built a wall",
+     "He left a camp full of wine and food defended by weak troops",
+     "He sent fake messengers"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "he left behind a camp full of wine and food",
+    "explain_kk": "Шарап пен тамақ қалдырды."
+   },
+   {
+    "prompt": "Spargapises escaped and returned to his mother.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тұтқынға түсті.",
+    "evidence": "Spargapises was captured. Ashamed, he took his own life"
+   },
+   {
+    "prompt": "What did Tomyris accuse Cyrus of?",
+    "options": [
+     "Cowardice in battle",
+     "Winning by trickery rather than courage",
+     "Stealing gold",
+     "Breaking a treaty"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "winning not by courage but by trickery",
+    "explain_kk": "Айламен жеңді."
+   },
+   {
+    "prompt": "According to Herodotus, Cyrus was killed in the battle.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Cyrus was killed"
+   },
+   {
+    "prompt": "Why do historians treat the story with care?",
+    "options": [
+     "Herodotus wrote much later and heard several versions",
+     "Tomyris never existed",
+     "The Persians wrote it",
+     "It is from a novel"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Herodotus wrote about a century later and admitted that he had heard several versions",
+    "explain_kk": "Кейін жазылған, бірнеше нұсқа."
+   },
+   {
+    "prompt": "What did Xenophon claim about Cyrus's death?",
+    "options": [
+     "He died in battle",
+     "He was poisoned",
+     "He disappeared",
+     "He died peacefully in his bed"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Cyrus died peacefully in his bed",
+    "explain_kk": "Төсегінде."
+   },
+   {
+    "prompt": "What does 'formidable' mean?",
+    "options": [
+     "Weak",
+     "Friendly",
+     "Powerful and frightening",
+     "Unknown"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "were seen as formidable opponents",
+    "explain_kk": "Қуатты, қорқынышты."
+   },
+   {
+    "prompt": "A Kazakh film about Tomyris was released in 2019.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a Kazakh feature film released in 2019"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Massagetae were related to the Scythians and ___. (1 word)",
+    "accept": [
+     "Saka"
+    ],
+    "focus": "vocab",
+    "evidence": "related to the Scythians and Saka",
+    "explain_kk": "Сақтар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "conquered",
+    "ipa": "/ˈkɒŋkəd/",
+    "pos": "verb",
+    "kk": "жаулап алды",
+    "example": "He conquered Babylon."
+   },
+   {
+    "word": "nomadic",
+    "ipa": "/nəʊˈmædɪk/",
+    "pos": "adjective",
+    "kk": "көшпелі",
+    "example": "A nomadic people."
+   },
+   {
+    "word": "archers",
+    "ipa": "/ˈɑːtʃəz/",
+    "pos": "noun",
+    "kk": "садақшылар",
+    "example": "Skilled archers."
+   },
+   {
+    "word": "counsellors",
+    "ipa": "/ˈkaʊnsələz/",
+    "pos": "noun",
+    "kk": "кеңесшілер",
+    "example": "Royal counsellors."
+   },
+   {
+    "word": "trap",
+    "ipa": "/træp/",
+    "pos": "noun",
+    "kk": "тұзақ",
+    "example": "He set a trap."
+   },
+   {
+    "word": "ashamed",
+    "ipa": "/əˈʃeɪmd/",
+    "pos": "adjective",
+    "kk": "ұялған",
+    "example": "He felt ashamed."
+   },
+   {
+    "word": "trickery",
+    "ipa": "/ˈtrɪkəri/",
+    "pos": "noun",
+    "kk": "айлакерлік",
+    "example": "Won by trickery."
+   },
+   {
+    "word": "fiercest",
+    "ipa": "/ˈfɪəsɪst/",
+    "pos": "adjective",
+    "kk": "ең қатал",
+    "example": "The fiercest battle."
+   },
+   {
+    "word": "wineskin",
+    "ipa": "/ˈwaɪnskɪn/",
+    "pos": "noun",
+    "kk": "шарап меспегі",
+    "example": "A leather wineskin."
+   },
+   {
+    "word": "formidable",
+    "ipa": "/fəˈmɪdəbl/",
+    "pos": "adjective",
+    "kk": "айбынды",
+    "example": "Formidable opponents."
+   },
+   {
+    "word": "independence",
+    "ipa": "/ˌɪndɪˈpendəns/",
+    "pos": "noun",
+    "kk": "тәуелсіздік",
+    "example": "A symbol of independence."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Herodotus, Histories, Book I"
+  }
+ }
+]

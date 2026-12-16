@@ -1,0 +1,1148 @@
+[
+ {
+  "id": "b1-r-211",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Sloths: the secret of being slow",
+  "minutes": 8,
+  "text": [
+   "Sloths are famous for being the slowest mammals on Earth. They live in the rainforests of Central and South America and spend almost their whole lives hanging upside down in trees. On the ground, a sloth moves at only about two or three metres per minute. For a long time, people thought sloths were simply lazy. Scientists now understand that being slow is actually a clever way to survive.",
+   "The main reason is their food. Sloths eat mostly leaves, which contain very little energy and are difficult to digest. A sloth's stomach has several parts, and it can take up to a month to digest one meal. Because their food gives them so little energy, sloths save it in every possible way. Their body temperature is lower than that of most mammals, and they have about half as much muscle as other animals of the same size.",
+   "Being slow also helps sloths to hide. Their main enemies are large birds such as the harpy eagle, and wild cats like the jaguar. These hunters notice movement, so an animal that hardly moves is difficult to see. Sloths also have a special kind of hair with small grooves in it, where tiny green algae grow. This gives their fur a greenish colour that helps them blend in with the leaves.",
+   "Their fur is like a small world of its own. Scientists have found moths, beetles and fungi living in it. Some of these fungi may even be useful for medicine. A sloth rarely cleans itself, so these creatures can live there safely.",
+   "One of the strangest facts about sloths is their toilet habits. About once a week, a sloth climbs all the way down to the ground to go to the toilet, even though this is the most dangerous moment of its life, because it is easy for predators to catch it on the ground. Scientists are still not completely sure why they do this.",
+   "Surprisingly, sloths are good swimmers. They can move three times faster in water than on land and can hold their breath for up to forty minutes by slowing down their heart. Their slow lifestyle may look boring to us, but it has helped them survive for millions of years."
+  ],
+  "questions": [
+   {
+    "prompt": "What did people use to think about sloths?",
+    "options": [
+     "They were dangerous",
+     "They were lazy",
+     "They were very intelligent",
+     "They were fast swimmers"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "people thought sloths were simply lazy",
+    "explain_kk": "Жалқау деп ойлаған."
+   },
+   {
+    "prompt": "What is the main idea of paragraph 2?",
+    "options": [
+     "Sloths' food gives them very little energy, so they save it",
+     "Sloths eat many different foods",
+     "Sloths have small stomachs",
+     "Sloths are always hungry"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Because their food gives them so little energy, sloths save it in every possible way",
+    "explain_kk": "Энергияны үнемдейді."
+   },
+   {
+    "prompt": "A sloth can take a month to digest one meal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it can take up to a month to digest one meal"
+   },
+   {
+    "prompt": "Sloths have more muscle than other animals of their size.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жартысындай ғана.",
+    "evidence": "they have about half as much muscle"
+   },
+   {
+    "prompt": "Why is moving slowly good protection for sloths?",
+    "options": [
+     "Sloths are poisonous",
+     "Their enemies are slow too",
+     "They live underground",
+     "Hunters notice movement"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "These hunters notice movement",
+    "explain_kk": "Аңшылар қозғалысты байқайды."
+   },
+   {
+    "prompt": "Why is a sloth's fur greenish?",
+    "options": [
+     "It eats green leaves",
+     "It is painted by birds",
+     "Algae grow in its hair",
+     "It is wet"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "tiny green algae grow",
+    "explain_kk": "Балдырлар өседі."
+   },
+   {
+    "prompt": "Some fungi in sloth fur may be useful for medicine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Some of these fungi may even be useful for medicine"
+   },
+   {
+    "prompt": "Sloths go to the toilet every day.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аптасына бір рет.",
+    "evidence": "About once a week"
+   },
+   {
+    "prompt": "Sloths can swim faster than they move on land.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "They can move three times faster in water than on land"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Going to the toilet on the ground is dangerous because ___ can catch sloths there. (1 word)",
+    "accept": [
+     "predators"
+    ],
+    "focus": "vocab",
+    "evidence": "it is easy for predators to catch it",
+    "explain_kk": "predators – жыртқыштар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The algae help the sloth to ___ in with the leaves. (1 word)",
+    "accept": [
+     "blend"
+    ],
+    "focus": "vocab",
+    "evidence": "helps them blend in with the leaves",
+    "explain_kk": "blend in – араласып көрінбеу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "mammals",
+    "ipa": "/ˈmæmlz/",
+    "pos": "noun",
+    "kk": "сүтқоректілер",
+    "example": "Whales are mammals."
+   },
+   {
+    "word": "upside down",
+    "ipa": "/ˌʌpsaɪd ˈdaʊn/",
+    "pos": "adverb",
+    "kk": "төңкеріліп",
+    "example": "Hanging upside down."
+   },
+   {
+    "word": "digest",
+    "ipa": "/daɪˈdʒest/",
+    "pos": "verb",
+    "kk": "қорыту",
+    "example": "Digest food."
+   },
+   {
+    "word": "temperature",
+    "ipa": "/ˈtemprətʃə/",
+    "pos": "noun",
+    "kk": "температура",
+    "example": "Body temperature."
+   },
+   {
+    "word": "grooves",
+    "ipa": "/ɡruːvz/",
+    "pos": "noun",
+    "kk": "ойықтар",
+    "example": "Small grooves."
+   },
+   {
+    "word": "fur",
+    "ipa": "/fɜː/",
+    "pos": "noun",
+    "kk": "жүн",
+    "example": "Soft fur."
+   },
+   {
+    "word": "moths",
+    "ipa": "/mɒθs/",
+    "pos": "noun",
+    "kk": "көбелектер (түнгі)",
+    "example": "Moths fly at night."
+   },
+   {
+    "word": "beetles",
+    "ipa": "/ˈbiːtlz/",
+    "pos": "noun",
+    "kk": "қоңыздар",
+    "example": "Black beetles."
+   },
+   {
+    "word": "predators",
+    "ipa": "/ˈpredətəz/",
+    "pos": "noun",
+    "kk": "жыртқыштар",
+    "example": "Dangerous predators."
+   },
+   {
+    "word": "breath",
+    "ipa": "/breθ/",
+    "pos": "noun",
+    "kk": "тыныс",
+    "example": "Hold your breath."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on zoological research on sloths"
+  }
+ },
+ {
+  "id": "b1-r-212",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The compass: the invention that showed the way",
+  "minutes": 8,
+  "text": [
+   "Today, most of us use maps on our phones to find our way. But for almost a thousand years, travellers depended on a much simpler tool: the magnetic compass. This small instrument changed sailing, trade and exploration around the world.",
+   "The story begins in China. Over two thousand years ago, the Chinese discovered that a natural magnetic stone, called lodestone, always turned to point in the same direction. At first, they did not use it for travel. Instead, they made spoons from lodestone and placed them on smooth plates for fortune-telling and to decide where to build houses and tombs.",
+   "By the eleventh century, Chinese scientists had learned to make iron needles magnetic by rubbing them on lodestone. A writer named Shen Kuo described such a needle in 1088 and noticed something important: the needle did not point exactly to the north, but slightly to one side. Today we know this is because the Earth's magnetic north pole is not in the same place as the geographic North Pole. Soon after, Chinese sailors began to use compasses at sea, especially when clouds hid the Sun and stars.",
+   "The compass appeared in Europe and the Islamic world around the end of the twelfth century. Historians are not sure whether the idea travelled from China or was discovered again independently. Early European sailors placed a magnetic needle on a piece of wood floating in a bowl of water. Later, the needle was put on a pin inside a box with a card marked with directions, known as a 'compass rose'.",
+   "The compass made long sea journeys much safer. Sailors no longer had to stay close to the coast or wait for clear skies. It played a key role in the great voyages of the fifteenth and sixteenth centuries, such as those of Christopher Columbus and Ferdinand Magellan.",
+   "How does a compass work? The Earth behaves like a giant magnet, and the magnetic needle lines up with the Earth's magnetic field. Interestingly, the Earth's magnetic poles slowly move. The magnetic north pole is now moving towards Siberia at about fifty kilometres a year, so maps must be updated regularly."
+  ],
+  "questions": [
+   {
+    "prompt": "What was lodestone first used for in China?",
+    "options": [
+     "Sailing",
+     "Fortune-telling and choosing places to build",
+     "Making money",
+     "Medicine"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "for fortune-telling and to decide where to build houses and tombs",
+    "explain_kk": "Бал ашу, құрылыс орнын таңдау."
+   },
+   {
+    "prompt": "The Chinese used lodestone for travel from the very beginning.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басында жолға қолданбаған.",
+    "evidence": "At first, they did not use it for travel"
+   },
+   {
+    "prompt": "How did Chinese scientists make needles magnetic?",
+    "options": [
+     "By rubbing them on lodestone",
+     "By heating them",
+     "By putting them in water",
+     "By leaving them in the sun"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "by rubbing them on lodestone",
+    "explain_kk": "Магнит тасқа үйкеу."
+   },
+   {
+    "prompt": "What did Shen Kuo notice?",
+    "options": [
+     "The needle pointed exactly north",
+     "The needle did not move",
+     "The needle pointed south at night",
+     "The needle pointed slightly to one side of north"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the needle did not point exactly to the north, but slightly to one side",
+    "explain_kk": "Солтүстіктен сәл ауытқиды."
+   },
+   {
+    "prompt": "Why did the compass help Chinese sailors?",
+    "options": [
+     "It was cheap",
+     "It showed the depth of the sea",
+     "They could navigate when clouds hid the Sun and stars",
+     "It measured speed"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "especially when clouds hid the Sun and stars",
+    "explain_kk": "Бұлтты күні де бағыт табуға."
+   },
+   {
+    "prompt": "Historians know for certain that the compass came to Europe from China.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сенімді емес.",
+    "evidence": "Historians are not sure"
+   },
+   {
+    "prompt": "Early European compasses used a needle floating on water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a magnetic needle on a piece of wood floating in a bowl of water"
+   },
+   {
+    "prompt": "What is the main idea of paragraph 5?",
+    "options": [
+     "Columbus invented the compass",
+     "The compass made long sea journeys safer",
+     "Sailors preferred the coast",
+     "Clear skies were common"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "The compass made long sea journeys much safer",
+    "explain_kk": "Ұзақ теңіз сапарын қауіпсіз етті."
+   },
+   {
+    "prompt": "The Earth's magnetic poles never change position.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Баяу жылжиды.",
+    "evidence": "the Earth's magnetic poles slowly move"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The card marked with directions is called a compass ___. (1 word)",
+    "accept": [
+     "rose"
+    ],
+    "focus": "vocab",
+    "evidence": "known as a 'compass rose'",
+    "explain_kk": "compass rose – бағыт жұлдызшасы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The magnetic north pole is moving towards ___. (1 word)",
+    "accept": [
+     "Siberia"
+    ],
+    "focus": "vocab",
+    "evidence": "moving towards Siberia",
+    "explain_kk": "Siberia – Сібір."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "instrument",
+    "ipa": "/ˈɪnstrəmənt/",
+    "pos": "noun",
+    "kk": "құрал",
+    "example": "A useful instrument."
+   },
+   {
+    "word": "exploration",
+    "ipa": "/ˌekspləˈreɪʃn/",
+    "pos": "noun",
+    "kk": "зерттеу, барлау",
+    "example": "Space exploration."
+   },
+   {
+    "word": "magnetic",
+    "ipa": "/mæɡˈnetɪk/",
+    "pos": "adjective",
+    "kk": "магниттік",
+    "example": "A magnetic field."
+   },
+   {
+    "word": "fortune-telling",
+    "ipa": "/ˈfɔːtʃuːn telɪŋ/",
+    "pos": "noun",
+    "kk": "бал ашу",
+    "example": "Fortune-telling with cards."
+   },
+   {
+    "word": "tombs",
+    "ipa": "/tuːmz/",
+    "pos": "noun",
+    "kk": "қабірлер",
+    "example": "Ancient tombs."
+   },
+   {
+    "word": "needles",
+    "ipa": "/ˈniːdlz/",
+    "pos": "noun",
+    "kk": "инелер",
+    "example": "Sewing needles."
+   },
+   {
+    "word": "rubbing",
+    "ipa": "/ˈrʌbɪŋ/",
+    "pos": "verb",
+    "kk": "үйкеу",
+    "example": "Rubbing your hands."
+   },
+   {
+    "word": "independently",
+    "ipa": "/ˌɪndɪˈpendəntli/",
+    "pos": "adverb",
+    "kk": "дербес, өз бетінше",
+    "example": "Work independently."
+   },
+   {
+    "word": "voyages",
+    "ipa": "/ˈvɔɪɪdʒɪz/",
+    "pos": "noun",
+    "kk": "теңіз сапарлары",
+    "example": "Long voyages."
+   },
+   {
+    "word": "updated",
+    "ipa": "/ʌpˈdeɪtɪd/",
+    "pos": "verb",
+    "kk": "жаңартылды",
+    "example": "The app was updated."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the magnetic compass"
+  }
+ },
+ {
+  "id": "b1-r-213",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "How elephants talk to each other",
+  "minutes": 8,
+  "text": [
+   "Elephants are the largest land animals on Earth, and they are also among the most social. They live in family groups led by an old female, called the matriarch, and they communicate in many surprising ways, some of which humans cannot even hear.",
+   "Elephants make a wide range of sounds. Everyone knows the loud trumpet call, which elephants use when they are excited, angry or frightened. But most elephant communication happens through deep rumbles. Many of these rumbles are so low that they are below the range of human hearing. These are called infrasound. Low sounds travel much further than high ones, and scientists believe elephants can hear some calls from several kilometres away, especially in the cool, still air of early morning and evening.",
+   "Elephants may also 'hear' through their feet. Rumbles travel not only through the air but also through the ground as vibrations. Research by the American scientist Caitlin O'Connell-Rodwell suggests that elephants can feel these vibrations with sensitive cells in their feet and trunks. When an elephant suddenly stops, leans forward and lifts one foot, it may be 'listening' to the ground.",
+   "Elephant calls carry a lot of information. In 2024, a study of wild African elephants in Kenya suggested that elephants use something like names. The researchers used a computer program to analyse hundreds of calls and found that calls were directed at specific individuals. When they played a recording of a call that had been made to a particular elephant, that elephant came towards the speaker or called back, while it reacted much less to calls made to other elephants.",
+   "Elephants also communicate by touch and smell. They greet each other by putting their trunks into each other's mouths, and mothers constantly touch their calves to comfort them. Their sense of smell is excellent, and they can tell different groups of people apart by smell. In one study, elephants in Kenya reacted with more fear to the smell of clothes worn by people from a group that sometimes hunted them than to clothes from a group that did not.",
+   "Understanding elephant communication is not just interesting; it can also help protect them. For example, some farmers now use recordings of bee sounds to keep elephants away from their crops, because elephants are afraid of bees."
+  ],
+  "questions": [
+   {
+    "prompt": "Who leads an elephant family group?",
+    "options": [
+     "An old female called the matriarch",
+     "The strongest male",
+     "The youngest elephant",
+     "A group of males"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "led by an old female, called the matriarch",
+    "explain_kk": "Кәрі аналық – матриарх."
+   },
+   {
+    "prompt": "Elephants use the trumpet call for most of their communication.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбі – терең гүрілдер.",
+    "evidence": "most elephant communication happens through deep rumbles"
+   },
+   {
+    "prompt": "What is infrasound?",
+    "options": [
+     "Very loud sound",
+     "Sound made by feet",
+     "Sound under water",
+     "Sound too low for humans to hear"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "below the range of human hearing",
+    "explain_kk": "Адам естімейтін төмен дыбыс."
+   },
+   {
+    "prompt": "When can elephant calls travel furthest?",
+    "options": [
+     "At midday",
+     "During storms",
+     "In the cool, still air of morning and evening",
+     "In the rainy season"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "especially in the cool, still air of early morning and evening",
+    "explain_kk": "Таңертең және кешке."
+   },
+   {
+    "prompt": "Why might an elephant lift one foot?",
+    "options": [
+     "It is tired",
+     "It may be feeling vibrations in the ground",
+     "It wants to attack",
+     "It is hurt"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "it may be 'listening' to the ground",
+    "explain_kk": "Жердің дірілін «тыңдауы» мүмкін."
+   },
+   {
+    "prompt": "The 2024 study took place in Kenya.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "wild African elephants in Kenya"
+   },
+   {
+    "prompt": "What did the 2024 study suggest?",
+    "options": [
+     "Elephants may use something like names",
+     "Elephants cannot recognise voices",
+     "Elephants copy human speech",
+     "Elephants only call their mothers"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "elephants use something like names",
+    "explain_kk": "Аттарға ұқсас нәрсе қолданады."
+   },
+   {
+    "prompt": "Elephants reacted equally to all recorded calls.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқаларына әлсіз.",
+    "evidence": "it reacted much less to calls made to other elephants"
+   },
+   {
+    "prompt": "Elephants can tell different groups of people apart by smell.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "they can tell different groups of people apart by smell"
+   },
+   {
+    "prompt": "Elephants live longer than any other land animal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some farmers use recordings of ___ sounds to keep elephants away. (1 word)",
+    "accept": [
+     "bee"
+    ],
+    "focus": "vocab",
+    "evidence": "recordings of bee sounds",
+    "explain_kk": "bee – ара."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "social",
+    "ipa": "/ˈsəʊʃl/",
+    "pos": "adjective",
+    "kk": "әлеуметтік, топпен тіршілік ететін",
+    "example": "Social animals."
+   },
+   {
+    "word": "matriarch",
+    "ipa": "/ˈmeɪtriɑːk/",
+    "pos": "noun",
+    "kk": "матриарх, отбасы басшысы (әйел)",
+    "example": "The family matriarch."
+   },
+   {
+    "word": "rumbles",
+    "ipa": "/ˈrʌmblz/",
+    "pos": "noun",
+    "kk": "гүрілдер",
+    "example": "Rumbles of thunder."
+   },
+   {
+    "word": "range",
+    "ipa": "/reɪndʒ/",
+    "pos": "noun",
+    "kk": "ауқым",
+    "example": "A wide range."
+   },
+   {
+    "word": "vibrations",
+    "ipa": "/vaɪˈbreɪʃnz/",
+    "pos": "noun",
+    "kk": "діріл",
+    "example": "Feel vibrations."
+   },
+   {
+    "word": "sensitive",
+    "ipa": "/ˈsensətɪv/",
+    "pos": "adjective",
+    "kk": "сезімтал",
+    "example": "Sensitive skin."
+   },
+   {
+    "word": "trunks",
+    "ipa": "/trʌŋks/",
+    "pos": "noun",
+    "kk": "тұмсықтар (піл)",
+    "example": "Elephants' trunks."
+   },
+   {
+    "word": "analyse",
+    "ipa": "/ˈænəlaɪz/",
+    "pos": "verb",
+    "kk": "талдау",
+    "example": "Analyse the data."
+   },
+   {
+    "word": "calves",
+    "ipa": "/kɑːvz/",
+    "pos": "noun",
+    "kk": "төлдер (піл, сиыр)",
+    "example": "Elephant calves."
+   },
+   {
+    "word": "crops",
+    "ipa": "/krɒps/",
+    "pos": "noun",
+    "kk": "егін",
+    "example": "Protect the crops."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on elephant communication (including Pardo et al. 2024)"
+  }
+ },
+ {
+  "id": "b1-r-214",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "What killed the dinosaurs?",
+  "minutes": 8,
+  "text": [
+   "For about 165 million years, dinosaurs were the dominant animals on land. Then, around 66 million years ago, they suddenly disappeared, together with about three quarters of all species on Earth. What happened?",
+   "For a long time, scientists had many theories. Some suggested that the climate slowly became too cold, or that new diseases spread among the dinosaurs. Others thought that small mammals ate their eggs. None of these ideas could explain why so many different animals, both on land and in the sea, died at the same time.",
+   "In 1980, the American physicist Luis Alvarez and his son Walter, a geologist, made an important discovery. In a thin layer of clay in rocks from Italy, dated to exactly the time of the extinction, they found very high levels of a rare metal called iridium. Iridium is uncommon in the Earth's crust but common in asteroids. The Alvarezes suggested that a huge asteroid, about ten kilometres wide, had hit the Earth. Many scientists did not believe them at first, partly because nobody had found a crater big enough.",
+   "The crater was finally identified in 1991, buried under the Yucatán Peninsula in Mexico. Called Chicxulub, it is about 180 kilometres wide. Scientists believe that the asteroid hit the Earth at a speed of around twenty kilometres per second. The impact caused enormous fires, giant waves and earthquakes. Even worse, it threw huge amounts of dust and gas into the atmosphere, which blocked sunlight for months or even years. Plants could not grow, so plant-eating animals died, and then the meat-eaters that fed on them.",
+   "Some scientists believe that another event also played a role. At about the same time, enormous volcanic eruptions in India, known as the Deccan Traps, released large amounts of gas over thousands of years, which may have already weakened life on Earth before the asteroid arrived. Today, most experts agree that the asteroid was the main cause, but the debate about the volcanoes continues.",
+   "Not all dinosaurs disappeared, however. Birds are the descendants of small feathered dinosaurs, which means that, in a scientific sense, dinosaurs are still with us. The next time you see a sparrow or a chicken, remember that you are looking at a living relative of Tyrannosaurus rex."
+  ],
+  "questions": [
+   {
+    "prompt": "What could earlier theories NOT explain?",
+    "options": [
+     "Why dinosaurs were large",
+     "Why mammals survived",
+     "Why dinosaurs laid eggs",
+     "Why so many different animals died at the same time"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "why so many different animals, both on land and in the sea, died at the same time",
+    "explain_kk": "Көп жануардың бір мезгілде өлуін."
+   },
+   {
+    "prompt": "About three quarters of all species disappeared with the dinosaurs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "about three quarters of all species on Earth"
+   },
+   {
+    "prompt": "Why was the iridium important?",
+    "options": [
+     "It is common on Earth",
+     "It is a type of clay",
+     "It is common in asteroids",
+     "It was used by dinosaurs"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Iridium is uncommon in the Earth's crust but common in asteroids",
+    "explain_kk": "Астероидтарда көп."
+   },
+   {
+    "prompt": "Luis and Walter Alvarez were father and son.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Luis Alvarez and his son Walter"
+   },
+   {
+    "prompt": "Why did many scientists doubt the Alvarez theory at first?",
+    "options": [
+     "Iridium was not found",
+     "No large enough crater had been found",
+     "The rocks were too young",
+     "The asteroid was too small"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "nobody had found a crater big enough",
+    "explain_kk": "Кратер табылмаған."
+   },
+   {
+    "prompt": "The Chicxulub crater was found in Italy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мексикада.",
+    "evidence": "buried under the Yucatán Peninsula in Mexico"
+   },
+   {
+    "prompt": "Why did plant-eating animals die after the impact?",
+    "options": [
+     "Dust blocked sunlight, so plants could not grow",
+     "The water became poisonous",
+     "They were killed by fires only",
+     "Meat-eaters ate them all"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "blocked sunlight for months or even years. Plants could not grow",
+    "explain_kk": "Күн сәулесі жабылды."
+   },
+   {
+    "prompt": "What were the Deccan Traps?",
+    "options": [
+     "A type of dinosaur",
+     "Craters in Mexico",
+     "Ancient forests",
+     "Huge volcanic eruptions in India"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "enormous volcanic eruptions in India, known as the Deccan Traps",
+    "explain_kk": "Үндістандағы жанартаулар."
+   },
+   {
+    "prompt": "All experts agree that volcanoes played no role.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Талас жалғасуда.",
+    "evidence": "the debate about the volcanoes continues"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Birds are the ___ of small feathered dinosaurs. (1 word)",
+    "accept": [
+     "descendants"
+    ],
+    "focus": "vocab",
+    "evidence": "Birds are the descendants of small feathered dinosaurs",
+    "explain_kk": "descendants – ұрпақтар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The asteroid threw dust and gas into the ___. (1 word)",
+    "accept": [
+     "atmosphere"
+    ],
+    "focus": "vocab",
+    "evidence": "into the atmosphere",
+    "explain_kk": "atmosphere – атмосфера."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "dominant",
+    "ipa": "/ˈdɒmɪnənt/",
+    "pos": "adjective",
+    "kk": "басым",
+    "example": "The dominant species."
+   },
+   {
+    "word": "species",
+    "ipa": "/ˈspiːʃiːz/",
+    "pos": "noun",
+    "kk": "түр",
+    "example": "Endangered species."
+   },
+   {
+    "word": "geologist",
+    "ipa": "/dʒiˈɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "геолог",
+    "example": "A young geologist."
+   },
+   {
+    "word": "layer",
+    "ipa": "/ˈleɪə/",
+    "pos": "noun",
+    "kk": "қабат",
+    "example": "A thin layer."
+   },
+   {
+    "word": "extinction",
+    "ipa": "/ɪkˈstɪŋkʃn/",
+    "pos": "noun",
+    "kk": "жойылу",
+    "example": "Mass extinction."
+   },
+   {
+    "word": "crust",
+    "ipa": "/krʌst/",
+    "pos": "noun",
+    "kk": "жер қыртысы",
+    "example": "The Earth's crust."
+   },
+   {
+    "word": "crater",
+    "ipa": "/ˈkreɪtə/",
+    "pos": "noun",
+    "kk": "кратер",
+    "example": "A huge crater."
+   },
+   {
+    "word": "impact",
+    "ipa": "/ˈɪmpækt/",
+    "pos": "noun",
+    "kk": "соққы",
+    "example": "The impact of the crash."
+   },
+   {
+    "word": "eruptions",
+    "ipa": "/ɪˈrʌpʃnz/",
+    "pos": "noun",
+    "kk": "атқылаулар",
+    "example": "Volcanic eruptions."
+   },
+   {
+    "word": "descendants",
+    "ipa": "/dɪˈsendənts/",
+    "pos": "noun",
+    "kk": "ұрпақтар",
+    "example": "His descendants."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on the Cretaceous–Paleogene extinction"
+  }
+ },
+ {
+  "id": "b1-r-215",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why do onions make us cry?",
+  "minutes": 8,
+  "text": [
+   "Almost everyone who cooks has had this experience: you start cutting an onion, and a few seconds later your eyes are burning and full of tears. Onions are not sad, of course, but they have a clever chemical defence system that explains this strange effect.",
+   "Onions grow underground, where many animals and insects might want to eat them. To protect themselves, they store certain chemicals in their cells. As long as the onion is whole, these chemicals are kept separate from each other. But when you cut an onion, you break open its cells, and the chemicals mix.",
+   "When this happens, an enzyme, a type of natural substance that speeds up chemical reactions, changes some of the onion's chemicals into new ones. In 2002, Japanese scientists discovered that a second enzyme then produces a gas with a long name: syn-propanethial-S-oxide. This gas floats up into the air and reaches your eyes.",
+   "Your eyes are very sensitive. When the gas touches them, it irritates nerves in the eye, and the brain responds by telling the eyes to produce tears to wash the irritating substance away. This is the same reaction your eyes have to smoke or dust. The tears are a kind of protection, not a sign of emotion.",
+   "Interestingly, the same Japanese team later used their discovery to help develop a 'tearless' onion. By reducing the activity of the enzyme that makes the gas, they created onions that do not make people cry, although some cooks say they have less flavour.",
+   "If you do not have tearless onions, there are some simple tricks you can try. Using a very sharp knife helps, because it breaks fewer cells than a blunt one. Putting the onion in the fridge for half an hour before cutting it slows down the chemical reactions, because enzymes work more slowly when they are cold. Cutting near a window or a fan also helps by blowing the gas away from your face. Some people wear swimming goggles, which may look funny but works very well.",
+   "Not all onions are equally strong. Sweet onions contain fewer of the chemicals that cause tears, while yellow onions are usually the strongest. So next time you cry while cooking, you will know that it is just chemistry."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of paragraph 2?",
+    "options": [
+     "Onions grow fast",
+     "Onions are eaten by insects",
+     "Onions keep defensive chemicals separate until they are cut",
+     "Onions have no cells"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "when you cut an onion, you break open its cells, and the chemicals mix",
+    "explain_kk": "Кескенде химиялық заттар араласады."
+   },
+   {
+    "prompt": "Onions produce the gas even when they are whole.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бүтін кезде бөлек сақталады.",
+    "evidence": "As long as the onion is whole, these chemicals are kept separate"
+   },
+   {
+    "prompt": "What does an enzyme do?",
+    "options": [
+     "It produces tears",
+     "It speeds up chemical reactions",
+     "It protects the eyes",
+     "It gives onions colour"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a type of natural substance that speeds up chemical reactions",
+    "explain_kk": "Реакцияны жылдамдатады."
+   },
+   {
+    "prompt": "The gas was discovered by Japanese scientists.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "In 2002, Japanese scientists discovered"
+   },
+   {
+    "prompt": "Why do our eyes produce tears when we cut onions?",
+    "options": [
+     "To wash away an irritating substance",
+     "Because we feel sad",
+     "Because onions are hot",
+     "Because of bright light"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "to produce tears to wash the irritating substance away",
+    "explain_kk": "Тітіркендіргішті жуып кету үшін."
+   },
+   {
+    "prompt": "What do some cooks say about tearless onions?",
+    "options": [
+     "They are too expensive",
+     "They are too small",
+     "They smell bad",
+     "They have less flavour"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "some cooks say they have less flavour",
+    "explain_kk": "Дәмі аздау."
+   },
+   {
+    "prompt": "Why does a sharp knife help?",
+    "options": [
+     "It cuts faster",
+     "It is cleaner",
+     "It breaks fewer cells",
+     "It stays cold"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "it breaks fewer cells than a blunt one",
+    "explain_kk": "Аз жасуша бұзады."
+   },
+   {
+    "prompt": "Why does putting an onion in the fridge help?",
+    "options": [
+     "Cold onions have no enzymes",
+     "Enzymes work more slowly when cold",
+     "Cold onions are harder",
+     "The fridge removes the gas"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "enzymes work more slowly when they are cold",
+    "explain_kk": "Ферменттер баяулайды."
+   },
+   {
+    "prompt": "Yellow onions are usually weaker than sweet onions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең күштісі – сары пияз.",
+    "evidence": "yellow onions are usually the strongest"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some people wear swimming ___ while cutting onions. (1 word)",
+    "accept": [
+     "goggles"
+    ],
+    "focus": "vocab",
+    "evidence": "Some people wear swimming goggles",
+    "explain_kk": "goggles – жүзу көзілдірігі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A ___ knife breaks more cells than a sharp one. (1 word)",
+    "accept": [
+     "blunt"
+    ],
+    "focus": "vocab",
+    "evidence": "than a blunt one",
+    "explain_kk": "blunt – мұқалған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "burning",
+    "ipa": "/ˈbɜːnɪŋ/",
+    "pos": "adjective",
+    "kk": "ашып тұрған, күйдіретін",
+    "example": "Burning eyes."
+   },
+   {
+    "word": "tears",
+    "ipa": "/tɪəz/",
+    "pos": "noun",
+    "kk": "көз жасы",
+    "example": "Tears of joy."
+   },
+   {
+    "word": "defence",
+    "ipa": "/dɪˈfens/",
+    "pos": "noun",
+    "kk": "қорғаныс",
+    "example": "A natural defence."
+   },
+   {
+    "word": "cells",
+    "ipa": "/selz/",
+    "pos": "noun",
+    "kk": "жасушалар",
+    "example": "Blood cells."
+   },
+   {
+    "word": "enzyme",
+    "ipa": "/ˈenzaɪm/",
+    "pos": "noun",
+    "kk": "фермент",
+    "example": "An important enzyme."
+   },
+   {
+    "word": "irritates",
+    "ipa": "/ˈɪrɪteɪts/",
+    "pos": "verb",
+    "kk": "тітіркендіреді",
+    "example": "Smoke irritates the eyes."
+   },
+   {
+    "word": "nerves",
+    "ipa": "/nɜːvz/",
+    "pos": "noun",
+    "kk": "жүйкелер",
+    "example": "Nerves send signals."
+   },
+   {
+    "word": "emotion",
+    "ipa": "/ɪˈməʊʃn/",
+    "pos": "noun",
+    "kk": "эмоция, сезім",
+    "example": "Show emotion."
+   },
+   {
+    "word": "blunt",
+    "ipa": "/blʌnt/",
+    "pos": "adjective",
+    "kk": "мұқалған",
+    "example": "A blunt knife."
+   },
+   {
+    "word": "goggles",
+    "ipa": "/ˈɡɒɡlz/",
+    "pos": "noun",
+    "kk": "қорғаныш көзілдірік",
+    "example": "Swimming goggles."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on onion chemistry (Imai et al. 2002)"
+  }
+ }
+]

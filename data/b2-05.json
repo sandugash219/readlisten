@@ -1,0 +1,1235 @@
+[
+ {
+  "id": "b2-r-121",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "CRISPR: rewriting the code of life",
+  "minutes": 11,
+  "text": [
+   "For most of history, the genetic code that shapes every living thing was something we could read only with difficulty and change hardly at all. That changed in 2012, when the biochemists Jennifer Doudna and Emmanuelle Charpentier showed that a system borrowed from bacteria could be used to cut DNA at almost any chosen point. Eight years later, they were awarded the Nobel Prize in Chemistry.",
+   "The tool, known as CRISPR-Cas9, originally evolved as a kind of immune system. When a virus attacks a bacterium, the bacterium stores a short piece of the virus's DNA in its own genome. If the same virus returns, the bacterium produces a guide molecule that matches the stored sequence and leads an enzyme, Cas9, to the invader. The enzyme then cuts the viral DNA like a pair of molecular scissors.",
+   "Doudna and Charpentier realised that the guide could be redesigned to match any sequence a scientist wanted. Once the DNA is cut, the cell tries to repair the damage, and researchers can take advantage of this moment to switch a gene off or insert a corrected version. Compared with earlier methods, CRISPR was cheaper, faster and far more precise, and within a few years it was being used in laboratories all over the world.",
+   "The first medical results have been striking. In 2023, regulators in the United Kingdom and the United States approved a CRISPR-based treatment for sickle cell disease, a painful inherited blood disorder. Doctors remove stem cells from a patient's bone marrow, edit them in the laboratory and return them to the body, where they begin to produce healthy blood cells. Researchers are also testing the technique on certain forms of blindness and cancer, and on crops that resist drought or disease.",
+   "Yet the same power raises serious ethical questions. Editing the cells of one patient affects only that person. Editing an embryo, however, creates changes that would be passed on to future generations. In 2018 the Chinese scientist He Jiankui announced that he had edited the genes of twin girls before birth. The reaction from the scientific community was overwhelmingly negative, and he was later sentenced to prison.",
+   "Critics also worry about cost and fairness. The first approved treatments cost well over a million dollars per patient, putting them out of reach for most of the world. The challenge for the coming decades is not only to make the technology safer, but to decide, together, where its limits should lie."
+  ],
+  "questions": [
+   {
+    "prompt": "Doudna and Charpentier received the Nobel Prize in the same year as their discovery.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сегіз жылдан кейін алған.",
+    "evidence": "Eight years later, they were awarded the Nobel Prize"
+   },
+   {
+    "prompt": "What was the original function of CRISPR in bacteria?",
+    "options": [
+     "To help bacteria reproduce",
+     "To defend bacteria against viruses",
+     "To produce energy",
+     "To repair sunlight damage"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "originally evolved as a kind of immune system",
+    "explain_kk": "Вирусқа қарсы иммундық жүйе."
+   },
+   {
+    "prompt": "What does the guide molecule do?",
+    "options": [
+     "It leads Cas9 to the matching DNA",
+     "It destroys the bacterium",
+     "It copies the virus",
+     "It repairs damaged cells"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "leads an enzyme, Cas9, to the invader",
+    "explain_kk": "Cas9-ды нысанаға бағыттайды."
+   },
+   {
+    "prompt": "Scientists can redesign the guide to target different DNA sequences.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Кез келген тізбекке бейімдеуге болады.",
+    "evidence": "the guide could be redesigned to match any sequence a scientist wanted"
+   },
+   {
+    "prompt": "Why did CRISPR spread quickly through laboratories?",
+    "options": [
+     "It was required by law",
+     "It needed no training",
+     "It was invented in many countries at once",
+     "It was cheaper, faster and more precise than older methods"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "CRISPR was cheaper, faster and far more precise",
+    "explain_kk": "Арзан, жылдам, дәл."
+   },
+   {
+    "prompt": "In the sickle cell treatment, genes are edited inside the patient's body.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Зертханада өңделіп, қайта енгізіледі.",
+    "evidence": "edit them in the laboratory and return them to the body"
+   },
+   {
+    "prompt": "CRISPR is being tested on plants as well as people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Дақылдарға да сыналуда.",
+    "evidence": "on crops that resist drought or disease"
+   },
+   {
+    "prompt": "Why is editing an embryo more controversial than editing a patient's cells?",
+    "options": [
+     "It is more expensive",
+     "It does not work",
+     "The changes would be inherited by future generations",
+     "It requires bone marrow"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "creates changes that would be passed on to future generations",
+    "explain_kk": "Келесі ұрпаққа беріледі."
+   },
+   {
+    "prompt": "Most scientists supported He Jiankui's experiment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басым көпшілігі қарсы болған.",
+    "evidence": "The reaction from the scientific community was overwhelmingly negative"
+   },
+   {
+    "prompt": "CRISPR treatments will become cheaper within five years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Болашақ баға туралы болжам жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Cas9 is an ___ that cuts DNA. (1 word)",
+    "accept": [
+     "enzyme"
+    ],
+    "focus": "vocab",
+    "evidence": "leads an enzyme, Cas9",
+    "explain_kk": "enzyme – фермент."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Sickle cell disease is an ___ blood disorder, passed from parents to children. (1 word)",
+    "accept": [
+     "inherited"
+    ],
+    "focus": "vocab",
+    "evidence": "a painful inherited blood disorder",
+    "explain_kk": "inherited – тұқым қуалайтын."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "genetic",
+    "ipa": "/dʒəˈnetɪk/",
+    "pos": "adjective",
+    "kk": "генетикалық",
+    "example": "Eye colour is a genetic trait."
+   },
+   {
+    "word": "evolved",
+    "ipa": "/ɪˈvɒlvd/",
+    "pos": "verb",
+    "kk": "эволюцияланды, дамыды",
+    "example": "Birds evolved from dinosaurs."
+   },
+   {
+    "word": "genome",
+    "ipa": "/ˈdʒiːnəʊm/",
+    "pos": "noun",
+    "kk": "геном",
+    "example": "Scientists mapped the human genome."
+   },
+   {
+    "word": "sequence",
+    "ipa": "/ˈsiːkwəns/",
+    "pos": "noun",
+    "kk": "тізбек, реттілік",
+    "example": "Learn the sequence of numbers."
+   },
+   {
+    "word": "enzyme",
+    "ipa": "/ˈenzaɪm/",
+    "pos": "noun",
+    "kk": "фермент",
+    "example": "Enzymes help us digest food."
+   },
+   {
+    "word": "precise",
+    "ipa": "/prɪˈsaɪs/",
+    "pos": "adjective",
+    "kk": "дәл",
+    "example": "We need precise measurements."
+   },
+   {
+    "word": "striking",
+    "ipa": "/ˈstraɪkɪŋ/",
+    "pos": "adjective",
+    "kk": "таңқаларлық, айқын",
+    "example": "There is a striking difference."
+   },
+   {
+    "word": "inherited",
+    "ipa": "/ɪnˈherɪtɪd/",
+    "pos": "adjective",
+    "kk": "тұқым қуалайтын",
+    "example": "It is an inherited illness."
+   },
+   {
+    "word": "embryo",
+    "ipa": "/ˈembriəʊ/",
+    "pos": "noun",
+    "kk": "эмбрион, ұрық",
+    "example": "The embryo develops for nine months."
+   },
+   {
+    "word": "overwhelmingly",
+    "ipa": "/ˌəʊvəˈwelmɪŋli/",
+    "pos": "adverb",
+    "kk": "басым түрде",
+    "example": "Voters were overwhelmingly in favour."
+   },
+   {
+    "word": "out of reach",
+    "ipa": "/aʊt əv riːtʃ/",
+    "pos": "phrase",
+    "kk": "қолжетімсіз",
+    "example": "A new car is out of reach for many students."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-122",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Years of Great Disaster",
+  "minutes": 11,
+  "text": [
+   "In Kazakh history, few periods are remembered with as much pain as the 1720s. In the spring of 1723, armies of the Dzungar Khanate, a powerful Oirat state to the east, launched a massive attack on Kazakh lands. The invasion came suddenly, at a time when many Kazakh communities were scattered and poorly prepared, and it led to a catastrophe that later generations named 'Aktaban shubyryndy, Alkakol sulama', which can be roughly translated as 'the years of barefoot flight and exhaustion by the lake'.",
+   "The name itself tells the story. Thousands of families were forced to abandon their pastures and flee west and south, often with little food and few animals. Many people died of hunger, cold and disease on the road. Important cities along the Syr Darya, including Turkestan and Tashkent, fell under Dzungar control, and the Kazakh population suffered losses that historians still find difficult to estimate.",
+   "The disaster had deep roots. For decades the Kazakh Khanate had been weakened by internal disagreements between its three zhuzes, or tribal unions, and by rivalries among leaders. The Dzungars, by contrast, had built a disciplined army and had access to firearms. Pressure on grazing land across the steppe made conflict between the two peoples increasingly likely.",
+   "Yet the tragedy also became a turning point. Faced with the threat of destruction, Kazakh leaders put aside many of their differences. Respected judges and speakers known as biys, including Tole bi, Kazybek bi and Aiteke bi, are remembered for encouraging unity, while warriors such as Kabanbay and Bogenbay became national heroes. Around 1729 or 1730, united Kazakh forces won a major victory over the Dzungars near Anyrakay, in what is now southern Kazakhstan. The name of the place is often linked with the 'groaning' or 'wailing' of the defeated enemy, although historians treat such popular explanations with some caution.",
+   "The victory did not end the conflict, which continued for several more decades, and the unity of the leaders proved fragile. Still, the memory of this period shaped Kazakh identity in lasting ways. The song 'Elim-ai', traditionally associated with these years, expresses the grief of people who had lost their homeland, and it is still sung today. For many Kazakhs, the story of the 1720s is not simply about defeat, but about how a divided society found the strength to act together in a moment of crisis."
+  ],
+  "questions": [
+   {
+    "prompt": "The Dzungar attack began in 1723.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1723 жылдың көктемі.",
+    "evidence": "In the spring of 1723"
+   },
+   {
+    "prompt": "The Kazakhs were well prepared for the invasion.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дайын болмаған.",
+    "evidence": "many Kazakh communities were scattered and poorly prepared"
+   },
+   {
+    "prompt": "What does the name 'Aktaban shubyryndy' describe?",
+    "options": [
+     "A famous battle",
+     "The suffering of people forced to flee",
+     "A peace treaty",
+     "A Dzungar leader"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the years of barefoot flight and exhaustion by the lake",
+    "explain_kk": "Жаяу қашу мен қалжырау."
+   },
+   {
+    "prompt": "Historians know exactly how many people died.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нақты санау қиын.",
+    "evidence": "losses that historians still find difficult to estimate"
+   },
+   {
+    "prompt": "According to the text, one cause of the disaster was…",
+    "options": [
+     "divisions among Kazakh leaders and zhuzes",
+     "a long drought",
+     "a war with Russia",
+     "the loss of trade routes"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "weakened by internal disagreements between its three zhuzes",
+    "explain_kk": "Ішкі алауыздық."
+   },
+   {
+    "prompt": "What advantage did the Dzungars have?",
+    "options": [
+     "A larger population",
+     "Better horses",
+     "Support from China",
+     "A disciplined army and firearms"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "had built a disciplined army and had access to firearms",
+    "explain_kk": "Тәртіпті әскер және атыс қаруы."
+   },
+   {
+    "prompt": "What role did the biys play?",
+    "options": [
+     "They led the army into battle",
+     "They negotiated with the Dzungars",
+     "They encouraged the Kazakhs to unite",
+     "They wrote the history of the war"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "are remembered for encouraging unity",
+    "explain_kk": "Бірлікке шақырған."
+   },
+   {
+    "prompt": "The battle of Anyrakay took place in what is now northern Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Оңтүстік Қазақстанда.",
+    "evidence": "in what is now southern Kazakhstan"
+   },
+   {
+    "prompt": "What is the writer's attitude to the popular explanation of the name Anyrakay?",
+    "options": [
+     "It is certainly correct",
+     "Historians are careful about accepting it",
+     "It was invented recently",
+     "It comes from the Dzungar language"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "historians treat such popular explanations with some caution",
+    "explain_kk": "Тарихшылар сақтықпен қарайды."
+   },
+   {
+    "prompt": "The victory at Anyrakay ended the war with the Dzungars.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Соғыс бірнеше онжылдық жалғасқан.",
+    "evidence": "The victory did not end the conflict"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The unity of the Kazakh leaders proved ___, meaning it was easily broken. (1 word)",
+    "accept": [
+     "fragile"
+    ],
+    "focus": "vocab",
+    "evidence": "the unity of the leaders proved fragile",
+    "explain_kk": "fragile – нәзік, берік емес."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The song 'Elim-ai' expresses the ___ of people who lost their homeland. (1 word)",
+    "accept": [
+     "grief"
+    ],
+    "focus": "vocab",
+    "evidence": "expresses the grief of people",
+    "explain_kk": "grief – қайғы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "launched",
+    "ipa": "/lɔːntʃt/",
+    "pos": "verb",
+    "kk": "бастады (шабуыл)",
+    "example": "The army launched an attack at dawn."
+   },
+   {
+    "word": "scattered",
+    "ipa": "/ˈskætəd/",
+    "pos": "adjective",
+    "kk": "шашыраңқы",
+    "example": "The villages were scattered across the valley."
+   },
+   {
+    "word": "catastrophe",
+    "ipa": "/kəˈtæstrəfi/",
+    "pos": "noun",
+    "kk": "апат",
+    "example": "The flood was a catastrophe."
+   },
+   {
+    "word": "abandon",
+    "ipa": "/əˈbændən/",
+    "pos": "verb",
+    "kk": "тастап кету",
+    "example": "They had to abandon their homes."
+   },
+   {
+    "word": "flee",
+    "ipa": "/fliː/",
+    "pos": "verb",
+    "kk": "қашу",
+    "example": "People flee from war."
+   },
+   {
+    "word": "rivalries",
+    "ipa": "/ˈraɪvəlriz/",
+    "pos": "noun",
+    "kk": "бәсекелестік, бақталастық",
+    "example": "Old rivalries divided the families."
+   },
+   {
+    "word": "grazing",
+    "ipa": "/ˈɡreɪzɪŋ/",
+    "pos": "noun",
+    "kk": "жайылым",
+    "example": "The land is used for grazing sheep."
+   },
+   {
+    "word": "turning point",
+    "ipa": "/ˈtɜːnɪŋ pɔɪnt/",
+    "pos": "noun",
+    "kk": "бетбұрыс сәті",
+    "example": "The war was a turning point in history."
+   },
+   {
+    "word": "caution",
+    "ipa": "/ˈkɔːʃn/",
+    "pos": "noun",
+    "kk": "сақтық",
+    "example": "Treat this news with caution."
+   },
+   {
+    "word": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "pos": "adjective",
+    "kk": "нәзік, осал",
+    "example": "Peace in the region is fragile."
+   },
+   {
+    "word": "identity",
+    "ipa": "/aɪˈdentəti/",
+    "pos": "noun",
+    "kk": "бірегейлік",
+    "example": "Language is part of national identity."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on standard historical accounts; dates and details are debated by historians."
+  }
+ },
+ {
+  "id": "b2-r-123",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Why cramming fails",
+  "minutes": 11,
+  "text": [
+   "Almost every student has done it: left revision until the night before an exam, then tried to force a whole term's material into their head in a few desperate hours. Cramming can sometimes get you through a test the next morning. The problem is what happens a week later, when most of that knowledge has quietly disappeared.",
+   "The first person to measure this systematically was the German psychologist Hermann Ebbinghaus. In the 1880s he spent years memorising lists of meaningless syllables, such as 'DAX' or 'BOK', and testing himself at different intervals. He found that forgetting follows a predictable pattern: we lose information fastest in the first hours and days after learning it, and then more slowly. This pattern became known as the forgetting curve.",
+   "Ebbinghaus also discovered how to flatten that curve. When he reviewed the material several times, with gaps between each session, he remembered it far longer than when he studied it the same number of times in one block. Over a century of later research has confirmed this 'spacing effect' across many subjects, from vocabulary to medicine. Spreading the same amount of study over several days consistently produces stronger long-term memory than concentrating it into one.",
+   "Why should gaps help? One explanation is that a little forgetting is actually useful. When you return to information that has started to fade, your brain must work harder to retrieve it, and this effort strengthens the memory. A closely related finding, known as the testing effect, shows that trying to recall information, for example by answering questions or using flashcards, is more effective than simply rereading notes or highlighting a textbook.",
+   "These ideas may sound obvious, yet many learners ignore them. Rereading feels productive because the material seems familiar, and that sense of familiarity is easily mistaken for real knowledge. Spaced practice, by contrast, often feels slow and frustrating, because you keep meeting things you have half forgotten. Psychologists sometimes call these 'desirable difficulties': they make learning feel harder in the moment but more durable in the end.",
+   "Modern language apps and flashcard programmes are built on exactly these principles. They track which words you know well and which ones you struggle with, and they schedule reviews just as you are about to forget. The lesson for any student is clear: little and often beats all at once."
+  ],
+  "questions": [
+   {
+    "prompt": "Cramming never helps students pass a test.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейде ертеңгі тестке көмектеседі.",
+    "evidence": "Cramming can sometimes get you through a test the next morning"
+   },
+   {
+    "prompt": "Why did Ebbinghaus use meaningless syllables?",
+    "options": [
+     "So that earlier knowledge would not affect the results",
+     "They were easy to pronounce",
+     "They were part of a language",
+     "His students suggested them"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "memorising lists of meaningless syllables",
+    "explain_kk": "Мағынасыз буын – алдыңғы білім әсер етпеуі үшін (тұжырым)."
+   },
+   {
+    "prompt": "According to the forgetting curve, when do we forget fastest?",
+    "options": [
+     "Many weeks after learning",
+     "Only during sleep",
+     "At a constant rate",
+     "Soon after learning"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "we lose information fastest in the first hours and days after learning it",
+    "explain_kk": "Алғашқы сағаттар мен күндерде."
+   },
+   {
+    "prompt": "Studying in one long block is as effective as spacing the same amount of study.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бөліп оқу тиімдірек.",
+    "evidence": "Spreading the same amount of study over several days consistently produces stronger long-term memory"
+   },
+   {
+    "prompt": "Why might a little forgetting be useful?",
+    "options": [
+     "It reduces stress",
+     "It makes exams easier",
+     "Retrieving fading information strengthens memory",
+     "It saves time"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "this effort strengthens the memory",
+    "explain_kk": "Есге түсіру күші жадыны нығайтады."
+   },
+   {
+    "prompt": "Which activity is the best example of the testing effect?",
+    "options": [
+     "Highlighting a textbook",
+     "Answering questions from memory",
+     "Rereading notes",
+     "Copying the text"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "trying to recall information, for example by answering questions or using flashcards",
+    "explain_kk": "Жадтан жауап беру."
+   },
+   {
+    "prompt": "Rereading feels effective because the material seems familiar.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Таныс көрінгендіктен тиімді сияқты.",
+    "evidence": "Rereading feels productive because the material seems familiar"
+   },
+   {
+    "prompt": "What are 'desirable difficulties'?",
+    "options": [
+     "Challenges that feel hard now but improve long-term memory",
+     "Problems that stop learning",
+     "Difficult exams",
+     "Topics students enjoy"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "they make learning feel harder in the moment but more durable in the end",
+    "explain_kk": "Қазір қиын, бірақ ұзақ есте қалады."
+   },
+   {
+    "prompt": "Ebbinghaus tested his methods on large groups of students.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Өзін-өзі сынаған; топтар туралы айтылмаған."
+   },
+   {
+    "prompt": "How do modern flashcard apps use this research?",
+    "options": [
+     "They show every word every day",
+     "They avoid testing",
+     "They only use pictures",
+     "They schedule reviews just before you forget"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they schedule reviews just as you are about to forget",
+    "explain_kk": "Ұмытар алдында қайталатады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The spacing effect means spreading study helps to ___ the forgetting curve, making it less steep. (1 word)",
+    "accept": [
+     "flatten"
+    ],
+    "focus": "vocab",
+    "evidence": "how to flatten that curve",
+    "explain_kk": "flatten – тегістеу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Learning with gaps makes knowledge more ___, meaning it lasts longer. (1 word)",
+    "accept": [
+     "durable"
+    ],
+    "focus": "vocab",
+    "evidence": "more durable in the end",
+    "explain_kk": "durable – берік, ұзаққа шыдайтын."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "cramming",
+    "ipa": "/ˈkræmɪŋ/",
+    "pos": "noun",
+    "kk": "соңғы сәтте жаттау",
+    "example": "Cramming before exams is a bad habit."
+   },
+   {
+    "word": "desperate",
+    "ipa": "/ˈdespərət/",
+    "pos": "adjective",
+    "kk": "шарасыз",
+    "example": "He made a desperate attempt to finish."
+   },
+   {
+    "word": "systematically",
+    "ipa": "/ˌsɪstəˈmætɪkli/",
+    "pos": "adverb",
+    "kk": "жүйелі түрде",
+    "example": "She checked every file systematically."
+   },
+   {
+    "word": "intervals",
+    "ipa": "/ˈɪntəvlz/",
+    "pos": "noun",
+    "kk": "аралықтар",
+    "example": "Take the medicine at regular intervals."
+   },
+   {
+    "word": "predictable",
+    "ipa": "/prɪˈdɪktəbl/",
+    "pos": "adjective",
+    "kk": "болжамды",
+    "example": "The ending of the film was predictable."
+   },
+   {
+    "word": "retrieve",
+    "ipa": "/rɪˈtriːv/",
+    "pos": "verb",
+    "kk": "қайта шығару, еске түсіру",
+    "example": "I couldn't retrieve the file."
+   },
+   {
+    "word": "fade",
+    "ipa": "/feɪd/",
+    "pos": "verb",
+    "kk": "солу, көмескілену",
+    "example": "Memories fade over time."
+   },
+   {
+    "word": "familiarity",
+    "ipa": "/fəˌmɪliˈærəti/",
+    "pos": "noun",
+    "kk": "таныстық",
+    "example": "Familiarity can make us lazy."
+   },
+   {
+    "word": "frustrating",
+    "ipa": "/frʌˈstreɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "жүйкені тоздыратын",
+    "example": "Slow internet is frustrating."
+   },
+   {
+    "word": "desirable",
+    "ipa": "/dɪˈzaɪərəbl/",
+    "pos": "adjective",
+    "kk": "қалаулы",
+    "example": "Experience is desirable for this job."
+   },
+   {
+    "word": "durable",
+    "ipa": "/ˈdjʊərəbl/",
+    "pos": "adjective",
+    "kk": "берік",
+    "example": "These shoes are very durable."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-124",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "news",
+  "title": "Deepfakes: can we still believe our eyes?",
+  "minutes": 11,
+  "text": [
+   "In early 2024, an employee at the Hong Kong office of a multinational company joined a video call with the firm's chief financial officer and several colleagues. During the meeting, he was instructed to make a series of transfers, and he sent the equivalent of around 25 million US dollars to various bank accounts. Only later did he discover that everyone else on the call had been fake: their faces and voices had been generated by artificial intelligence.",
+   "The case is an extreme example of a deepfake, a video, image or audio recording that has been convincingly manipulated or created by AI. The term first appeared in 2017, when users of an online forum began swapping the faces of celebrities into videos. At that time, producing a convincing fake required powerful computers and hours of work. Today, free apps can clone a voice from a few seconds of recording and produce realistic video in minutes.",
+   "Not all uses are harmful. Film studios use the technology to make actors look younger or to dub films so that lip movements match a new language. Museums have created interactive versions of historical figures, and some people who have lost the ability to speak use cloned versions of their own voices. The difficulty is that the same tools serve fraudsters just as well as artists.",
+   "Experts identify several dangers. The most obvious is financial fraud, as in the Hong Kong case, or scams in which criminals imitate a relative's voice to ask for money. Another is political: a fake video of a candidate released just before an election could spread widely before it is exposed. Perhaps the most subtle danger is what researchers call the 'liar's dividend'. Once people know that convincing fakes exist, anyone caught on camera doing something embarrassing can simply claim that the real footage is fake.",
+   "How can society respond? Technology companies are developing detection tools, but these are locked in an arms race with the generators, and each improvement on one side is soon matched by the other. Another approach is to label genuine content at the source: some camera makers and media organisations now attach secure digital information showing when and how a photo was taken and whether it has been edited. Several countries are also introducing laws that require AI-generated content to be clearly marked.",
+   "In the end, however, much depends on ordinary users. Security experts recommend a simple habit: if a message asks you to send money or share information urgently, confirm it through a different channel, such as calling the person back on a number you already know. In an age when seeing is no longer believing, a healthy dose of scepticism may be our best protection."
+  ],
+  "questions": [
+   {
+    "prompt": "The Hong Kong employee realised immediately that the call was fake.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейін ғана білген.",
+    "evidence": "Only later did he discover that everyone else on the call had been fake"
+   },
+   {
+    "prompt": "What is a deepfake?",
+    "options": [
+     "A computer virus",
+     "A type of bank fraud law",
+     "Media convincingly created or altered by AI",
+     "A secret video call"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "a video, image or audio recording that has been convincingly manipulated or created by AI",
+    "explain_kk": "AI жасаған не өзгерткен медиа."
+   },
+   {
+    "prompt": "Making deepfakes is much easier now than in 2017.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қазір тегін қосымшалар бар.",
+    "evidence": "Today, free apps can clone a voice from a few seconds of recording"
+   },
+   {
+    "prompt": "Which is mentioned as a positive use of the technology?",
+    "options": [
+     "Stealing passwords",
+     "Making actors look younger in films",
+     "Winning elections",
+     "Creating fake news"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "make actors look younger",
+    "explain_kk": "Фильмде актерді жасарту."
+   },
+   {
+    "prompt": "Why is a fake video before an election particularly dangerous?",
+    "options": [
+     "It could spread widely before being exposed",
+     "It is illegal everywhere",
+     "Voters cannot watch videos",
+     "Candidates make the videos themselves"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "could spread widely before it is exposed",
+    "explain_kk": "Әшкереленгенше тарап кетеді."
+   },
+   {
+    "prompt": "What is the 'liar's dividend'?",
+    "options": [
+     "Money earned from fake videos",
+     "A reward for detecting fakes",
+     "A tax on AI companies",
+     "The ability to claim that real evidence is fake"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "anyone caught on camera doing something embarrassing can simply claim that the real footage is fake",
+    "explain_kk": "Шын видеоны «жалған» деп жоққа шығару."
+   },
+   {
+    "prompt": "Detection tools have now solved the deepfake problem.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қару жарысы жалғасып жатыр.",
+    "evidence": "these are locked in an arms race with the generators"
+   },
+   {
+    "prompt": "What does 'labelling genuine content at the source' involve?",
+    "options": [
+     "Banning all edited photos",
+     "Asking users to vote",
+     "Attaching secure information about how a photo was made",
+     "Deleting old videos"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "attach secure digital information showing when and how a photo was taken",
+    "explain_kk": "Фото қалай түсірілгені туралы қауіпсіз ақпарат."
+   },
+   {
+    "prompt": "Every country has passed laws on AI-generated content.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бірнеше ел.",
+    "evidence": "Several countries are also introducing laws"
+   },
+   {
+    "prompt": "The writer believes ordinary people play an important role.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "explain_kk": "Қарапайым қолданушыларға көп байланысты.",
+    "evidence": "much depends on ordinary users"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "If someone urgently asks for money, ___ the request through a different channel. (1 word)",
+    "accept": [
+     "confirm"
+    ],
+    "focus": "vocab",
+    "evidence": "confirm it through a different channel",
+    "explain_kk": "confirm – растау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A healthy dose of ___, or doubt, may be our best protection. (1 word)",
+    "accept": [
+     "scepticism",
+     "skepticism"
+    ],
+    "focus": "vocab",
+    "evidence": "a healthy dose of scepticism",
+    "explain_kk": "scepticism – күмәншілдік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "multinational",
+    "ipa": "/ˌmʌltiˈnæʃnəl/",
+    "pos": "adjective",
+    "kk": "халықаралық (компания)",
+    "example": "She works for a multinational bank."
+   },
+   {
+    "word": "transfers",
+    "ipa": "/ˈtrænsfɜːz/",
+    "pos": "noun",
+    "kk": "аударымдар",
+    "example": "Bank transfers take one day."
+   },
+   {
+    "word": "convincingly",
+    "ipa": "/kənˈvɪnsɪŋli/",
+    "pos": "adverb",
+    "kk": "сенімді түрде",
+    "example": "He spoke convincingly."
+   },
+   {
+    "word": "manipulated",
+    "ipa": "/məˈnɪpjuleɪtɪd/",
+    "pos": "verb",
+    "kk": "өзгертілген, бұрмаланған",
+    "example": "The photo was manipulated."
+   },
+   {
+    "word": "clone",
+    "ipa": "/kləʊn/",
+    "pos": "verb",
+    "kk": "көшірме жасау",
+    "example": "Apps can clone your voice."
+   },
+   {
+    "word": "fraudsters",
+    "ipa": "/ˈfrɔːdstəz/",
+    "pos": "noun",
+    "kk": "алаяқтар",
+    "example": "Fraudsters sent fake emails."
+   },
+   {
+    "word": "subtle",
+    "ipa": "/ˈsʌtl/",
+    "pos": "adjective",
+    "kk": "байқалмайтын, нәзік",
+    "example": "There is a subtle difference."
+   },
+   {
+    "word": "footage",
+    "ipa": "/ˈfʊtɪdʒ/",
+    "pos": "noun",
+    "kk": "бейнежазба",
+    "example": "The police checked the footage."
+   },
+   {
+    "word": "arms race",
+    "ipa": "/ɑːmz reɪs/",
+    "pos": "noun",
+    "kk": "қару жарысы",
+    "example": "The two companies are in an arms race."
+   },
+   {
+    "word": "genuine",
+    "ipa": "/ˈdʒenjuɪn/",
+    "pos": "adjective",
+    "kk": "шынайы",
+    "example": "Is this a genuine painting?"
+   },
+   {
+    "word": "scepticism",
+    "ipa": "/ˈskeptɪsɪzəm/",
+    "pos": "noun",
+    "kk": "күмәншілдік",
+    "example": "Treat online news with scepticism."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-125",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Should museums give treasures back?",
+  "minutes": 11,
+  "text": [
+   "In 1897, British soldiers attacked Benin City, the capital of the Kingdom of Benin in what is now southern Nigeria. During the so-called punitive expedition, the royal palace was burned and thousands of objects were taken, including the famous Benin Bronzes: detailed metal plaques and sculptures that recorded the kingdom's history. Many were sold to pay for the expedition, and they ended up in museums and private collections across Europe and North America.",
+   "For more than a century, the bronzes were admired by visitors in London, Berlin and elsewhere, often with little explanation of how they had arrived there. Nigeria has asked for their return since its independence in 1960. For a long time, those requests were mostly politely refused. Recently, however, the situation has begun to change. In 2022, Germany formally transferred ownership of hundreds of bronzes to Nigeria, and the Smithsonian Institution in the United States returned most of the pieces in its collection.",
+   "Supporters of restitution, the return of cultural objects to their places of origin, make a moral argument. Objects taken by force, they say, are stolen property, and keeping them extends the injustice of colonial violence. They also argue that these objects have a meaning for their communities that cannot be replaced: a bronze representing an ancestor is not simply art but part of a living history.",
+   "Opponents raise several objections. Some argue that 'universal museums' such as the British Museum allow millions of people from every country to see the achievements of many civilisations side by side, something no single national museum can offer. Others question whether returned objects will be properly conserved and displayed, although museum professionals in many African countries strongly reject the suggestion that they are less capable. In Britain, the debate is further complicated by laws that prevent some national museums from permanently giving away items in their collections.",
+   "Between these positions, new forms of cooperation are appearing. Some museums now lend objects to their countries of origin, share research, or create joint exhibitions. Digital technology allows high-quality 3D scans to be shared, though few people believe a scan can replace the original.",
+   "The debate is not only about the past. It forces museums to ask what they are for, whose stories they tell, and who has the right to tell them. For many visitors, simply learning how an object arrived in a glass case changes the way they see it."
+  ],
+  "questions": [
+   {
+    "prompt": "The Benin Bronzes were made only of wood.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Металдан жасалған.",
+    "evidence": "detailed metal plaques and sculptures"
+   },
+   {
+    "prompt": "What happened to many of the bronzes after 1897?",
+    "options": [
+     "They were destroyed",
+     "They were sold and spread across Western museums",
+     "They were returned to the king",
+     "They were hidden in Nigeria"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Many were sold to pay for the expedition",
+    "explain_kk": "Сатылып, Батыс мұражайларына тарады."
+   },
+   {
+    "prompt": "Nigeria first asked for the bronzes in 2022.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1960 жылдан бері сұрап келеді.",
+    "evidence": "Nigeria has asked for their return since its independence in 1960"
+   },
+   {
+    "prompt": "Germany transferred ownership of bronzes to Nigeria in 2022.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2022 жылы Германия меншікті берді.",
+    "evidence": "In 2022, Germany formally transferred ownership of hundreds of bronzes to Nigeria"
+   },
+   {
+    "prompt": "What does 'restitution' mean in this text?",
+    "options": [
+     "Returning cultural objects to their place of origin",
+     "Repairing old objects",
+     "Selling art at auction",
+     "Building new museums"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "the return of cultural objects to their places of origin",
+    "explain_kk": "Мәдени мұраны қайтару."
+   },
+   {
+    "prompt": "Why do supporters say the objects are irreplaceable for their communities?",
+    "options": [
+     "They are very expensive",
+     "They are made of gold",
+     "They are very old",
+     "They are part of a living history"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "part of a living history",
+    "explain_kk": "Тірі тарихтың бөлігі."
+   },
+   {
+    "prompt": "What is the main argument for 'universal museums'?",
+    "options": [
+     "They are cheaper to visit",
+     "They protect objects from war",
+     "People can see many cultures' achievements in one place",
+     "They have the best scientists"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "see the achievements of many civilisations side by side",
+    "explain_kk": "Көп өркениетті бір жерде көру."
+   },
+   {
+    "prompt": "Museum professionals in Africa agree that they cannot care for the objects.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Олар бұл пікірді қатаң теріске шығарады.",
+    "evidence": "museum professionals in many African countries strongly reject the suggestion"
+   },
+   {
+    "prompt": "Some British laws make it harder to return objects permanently.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Заң кедергі.",
+    "evidence": "laws that prevent some national museums from permanently giving away items"
+   },
+   {
+    "prompt": "3D scans are widely seen as a full replacement for the originals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аз адам ғана солай ойлайды.",
+    "evidence": "few people believe a scan can replace the original"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Keeping stolen objects is said to extend the ___ of colonial violence. (1 word)",
+    "accept": [
+     "injustice"
+    ],
+    "focus": "vocab",
+    "evidence": "extends the injustice of colonial violence",
+    "explain_kk": "injustice – әділетсіздік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some critics ask whether returned objects will be properly ___ and displayed. (1 word)",
+    "accept": [
+     "conserved"
+    ],
+    "focus": "vocab",
+    "evidence": "will be properly conserved and displayed",
+    "explain_kk": "conserve – сақтау, қорғау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "punitive",
+    "ipa": "/ˈpjuːnɪtɪv/",
+    "pos": "adjective",
+    "kk": "жазалаушы",
+    "example": "They sent a punitive expedition."
+   },
+   {
+    "word": "plaques",
+    "ipa": "/plɑːks/",
+    "pos": "noun",
+    "kk": "тақтайшалар",
+    "example": "Bronze plaques decorated the walls."
+   },
+   {
+    "word": "admired",
+    "ipa": "/ədˈmaɪəd/",
+    "pos": "verb",
+    "kk": "тамсанды",
+    "example": "Everyone admired the painting."
+   },
+   {
+    "word": "independence",
+    "ipa": "/ˌɪndɪˈpendəns/",
+    "pos": "noun",
+    "kk": "тәуелсіздік",
+    "example": "Kazakhstan gained independence in 1991."
+   },
+   {
+    "word": "restitution",
+    "ipa": "/ˌrestɪˈtjuːʃn/",
+    "pos": "noun",
+    "kk": "қайтару (заңды иесіне)",
+    "example": "The family asked for restitution of their land."
+   },
+   {
+    "word": "injustice",
+    "ipa": "/ɪnˈdʒʌstɪs/",
+    "pos": "noun",
+    "kk": "әділетсіздік",
+    "example": "They fought against injustice."
+   },
+   {
+    "word": "ancestor",
+    "ipa": "/ˈænsestə/",
+    "pos": "noun",
+    "kk": "ата-баба",
+    "example": "Our ancestors were nomads."
+   },
+   {
+    "word": "objections",
+    "ipa": "/əbˈdʒekʃnz/",
+    "pos": "noun",
+    "kk": "қарсылықтар",
+    "example": "Are there any objections?"
+   },
+   {
+    "word": "conserved",
+    "ipa": "/kənˈsɜːvd/",
+    "pos": "verb",
+    "kk": "сақталған",
+    "example": "The old manuscripts are carefully conserved."
+   },
+   {
+    "word": "cooperation",
+    "ipa": "/kəʊˌɒpəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "ынтымақтастық",
+    "example": "Cooperation between countries is important."
+   },
+   {
+    "word": "exhibitions",
+    "ipa": "/ˌeksɪˈbɪʃnz/",
+    "pos": "noun",
+    "kk": "көрмелер",
+    "example": "The museum has two new exhibitions."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "b1-r-236",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Kangaroos: champions of the jump",
+  "minutes": 8,
+  "text": [
+   "Kangaroos are one of the most famous symbols of Australia. They appear on coins, on the national coat of arms and on the logo of the national airline. But behind the cute image is an animal with some truly surprising abilities.",
+   "Kangaroos are marsupials, which means that their babies develop in a pouch on the mother's body. A newborn kangaroo, called a joey, is tiny: after only about a month inside its mother, it is born at roughly two centimetres long, about the size of a jellybean. It is blind and has no fur, but it climbs through its mother's fur into the pouch by itself. There it drinks milk and grows for many months before it is brave enough to look out at the world.",
+   "Mother kangaroos have an amazing skill. If a mother has an older joey that still drinks milk and a tiny new baby in the pouch, she can produce two different kinds of milk at the same time, each one suited to the age of the baby.",
+   "The red kangaroo, the largest species, can be taller than an adult human when it stands up. When it hops, it can travel at more than fifty kilometres per hour and cover about eight metres in a single jump. Hopping looks tiring, but it is actually very efficient. The long tendons in a kangaroo's back legs work like springs: they store energy when the animal lands and release it in the next jump. As a result, a kangaroo uses little extra energy when it hops faster.",
+   "When kangaroos move slowly, for example while feeding, they do something unusual. They put their front legs and their strong tail on the ground and swing their back legs forward. A study in 2014 found that the tail pushes the animal forward as much as all four legs together, so it works almost like a fifth leg.",
+   "Kangaroos rarely move backwards, which is one reason why they were chosen for the coat of arms, together with the emu: they are said to represent a country that only moves forward. They are also good swimmers and can use their powerful legs to escape from danger in water.",
+   "Today there are tens of millions of kangaroos in Australia, and in some areas they are more common than people."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to keep a kangaroo",
+     "The surprising abilities of kangaroos",
+     "The history of Australia",
+     "Animals that live in water"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "an animal with some truly surprising abilities",
+    "explain_kk": "Кенгурудың таңғаларлық қабілеттері."
+   },
+   {
+    "prompt": "A newborn joey is about the size of a jellybean.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "about the size of a jellybean"
+   },
+   {
+    "prompt": "How does a newborn joey get into the pouch?",
+    "options": [
+     "It climbs there by itself",
+     "Its mother carries it in her mouth",
+     "It is born inside the pouch",
+     "Its father helps it"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it climbs through its mother's fur into the pouch by itself",
+    "explain_kk": "Өзі өрмелеп барады."
+   },
+   {
+    "prompt": "What is special about kangaroo mothers' milk?",
+    "options": [
+     "It is always the same",
+     "It is very sweet",
+     "They stop making milk after one month",
+     "They can make two kinds at once for babies of different ages"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "she can produce two different kinds of milk at the same time",
+    "explain_kk": "Екі түрлі сүт."
+   },
+   {
+    "prompt": "The red kangaroo is the smallest kangaroo species.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең үлкені.",
+    "evidence": "The red kangaroo, the largest species"
+   },
+   {
+    "prompt": "Why is hopping efficient?",
+    "options": [
+     "Kangaroos are very light",
+     "They only hop downhill",
+     "Tendons store and release energy like springs",
+     "They rest after every jump"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "work like springs: they store energy when the animal lands",
+    "explain_kk": "Сіңірлер серіппе сияқты."
+   },
+   {
+    "prompt": "The word 'release' in paragraph 4 is closest in meaning to",
+    "options": [
+     "keep",
+     "let out",
+     "lose forever",
+     "measure"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "release it in the next jump",
+    "explain_kk": "release – босату."
+   },
+   {
+    "prompt": "What did the 2014 study find about the tail?",
+    "options": [
+     "It pushes as much as all four legs together",
+     "It helps kangaroos swim only",
+     "It is too weak to help",
+     "It is used for fighting"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the tail pushes the animal forward as much as all four legs together",
+    "explain_kk": "Құйрық төрт аяқтай итереді."
+   },
+   {
+    "prompt": "Kangaroos cannot swim.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жақсы жүзеді.",
+    "evidence": "They are also good swimmers"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kangaroos and the ___ appear together on the coat of arms. (1 word)",
+    "accept": [
+     "emu"
+    ],
+    "focus": "vocab",
+    "evidence": "together with the emu",
+    "explain_kk": "emu – эму құсы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Animals whose babies develop in a pouch are called ___. (1 word)",
+    "accept": [
+     "marsupials"
+    ],
+    "focus": "vocab",
+    "evidence": "Kangaroos are marsupials",
+    "explain_kk": "marsupials – қалталылар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "coat of arms",
+    "ipa": "/ˌkəʊt əv ˈɑːmz/",
+    "pos": "noun",
+    "kk": "елтаңба",
+    "example": "The national coat of arms."
+   },
+   {
+    "word": "pouch",
+    "ipa": "/paʊtʃ/",
+    "pos": "noun",
+    "kk": "қалта (дене қалтасы)",
+    "example": "A kangaroo's pouch."
+   },
+   {
+    "word": "blind",
+    "ipa": "/blaɪnd/",
+    "pos": "adjective",
+    "kk": "соқыр",
+    "example": "Kittens are born blind."
+   },
+   {
+    "word": "suited",
+    "ipa": "/ˈsuːtɪd/",
+    "pos": "adjective",
+    "kk": "сәйкес, лайық",
+    "example": "Suited to the job."
+   },
+   {
+    "word": "hops",
+    "ipa": "/hɒps/",
+    "pos": "verb",
+    "kk": "секіреді",
+    "example": "A rabbit hops."
+   },
+   {
+    "word": "efficient",
+    "ipa": "/ɪˈfɪʃnt/",
+    "pos": "adjective",
+    "kk": "тиімді",
+    "example": "An efficient engine."
+   },
+   {
+    "word": "tendons",
+    "ipa": "/ˈtendənz/",
+    "pos": "noun",
+    "kk": "сіңірлер",
+    "example": "Tendons connect muscles to bones."
+   },
+   {
+    "word": "springs",
+    "ipa": "/sprɪŋz/",
+    "pos": "noun",
+    "kk": "серіппелер",
+    "example": "A bed with springs."
+   },
+   {
+    "word": "rarely",
+    "ipa": "/ˈreəli/",
+    "pos": "adverb",
+    "kk": "сирек",
+    "example": "He rarely smiles."
+   },
+   {
+    "word": "represent",
+    "ipa": "/ˌreprɪˈzent/",
+    "pos": "verb",
+    "kk": "бейнелеу, білдіру",
+    "example": "Colours represent ideas."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on zoological sources, including O'Connor et al. (2014) on kangaroo tails"
+  }
+ },
+ {
+  "id": "b1-r-237",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Woodpeckers: why don't they get headaches?",
+  "minutes": 8,
+  "text": [
+   "Tap, tap, tap, tap. If you walk through a forest, you may hear a fast drumming sound coming from the trees. It is probably a woodpecker, a bird that spends much of its life hitting wood with its beak. There are more than two hundred species of woodpecker, found in forests almost everywhere except Australia and a few islands.",
+   "Woodpeckers peck for several reasons. They make holes to find insects and their larvae hidden under the bark. They dig out holes in trees to make nests. And in spring, they drum loudly on trees, and sometimes on metal roofs or poles, to send messages: drumming tells other woodpeckers 'this is my territory' and helps to attract a partner.",
+   "A woodpecker can hit a tree around twenty times per second, and some birds peck thousands of times a day. For a long time, people wondered why this does not damage their brains. Many believed that the woodpecker's skull acted like a natural helmet, absorbing the shock of each hit.",
+   "In 2022, however, a team of scientists in Belgium filmed woodpeckers with high-speed cameras and measured the movement of their heads. Surprisingly, they found that the head does not absorb much of the shock at all. It works more like a stiff hammer. If the skull were soft and absorbed the shock, the researchers explained, the bird would have to work much harder to make holes. So how is the brain safe? The answer seems to be size. A woodpecker's brain is very small and light, and small brains can survive much stronger hits than large human brains.",
+   "Woodpeckers have other useful features too. Their tongues are extremely long, and in some species the tongue wraps around the back of the skull when it is not in use. It is often sticky or has tiny hooks at the end, perfect for pulling insects out of narrow holes. Feathers over their nostrils keep wood dust out, and stiff tail feathers help them to balance against the tree trunk while they work.",
+   "Woodpeckers also help other animals. Old woodpecker holes become homes for many birds, bats and squirrels that cannot dig their own. In this way, these noisy carpenters of the forest support a whole community of life."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Woodpeckers are dangerous to trees",
+     "Birds that live in Australia",
+     "How to build a nest",
+     "How woodpeckers live and why pecking does not harm them"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "For a long time, people wondered why this does not damage their brains",
+    "explain_kk": "Тоқылдақтың өмірі мен миы."
+   },
+   {
+    "prompt": "Woodpeckers live in forests in Australia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Австралияда жоқ.",
+    "evidence": "almost everywhere except Australia"
+   },
+   {
+    "prompt": "Why do woodpeckers drum loudly in spring?",
+    "options": [
+     "To find water",
+     "To scare away snakes",
+     "To mark territory and attract a partner",
+     "To sharpen their beaks"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "this is my territory",
+    "explain_kk": "Аумақ белгілеу және серік табу."
+   },
+   {
+    "prompt": "What did many people believe about the woodpecker's skull?",
+    "options": [
+     "It was very heavy",
+     "It worked like a helmet that absorbed shock",
+     "It was made of wood",
+     "It could change shape"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "acted like a natural helmet",
+    "explain_kk": "Дулыға сияқты деп ойлаған."
+   },
+   {
+    "prompt": "The 2022 study found that the head absorbs most of the shock.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Соққыны көп сіңірмейді.",
+    "evidence": "the head does not absorb much of the shock at all"
+   },
+   {
+    "prompt": "According to the study, why is the woodpecker's brain safe?",
+    "options": [
+     "It is very small and light",
+     "It is protected by feathers",
+     "The bird pecks slowly",
+     "It has extra blood"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "A woodpecker's brain is very small and light",
+    "explain_kk": "Миы кішкентай әрі жеңіл."
+   },
+   {
+    "prompt": "The word 'stiff' in paragraph 4 is closest in meaning to",
+    "options": [
+     "soft",
+     "broken",
+     "noisy",
+     "hard and not bending"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "It works more like a stiff hammer",
+    "explain_kk": "stiff – қатты, иілмейтін."
+   },
+   {
+    "prompt": "What helps woodpeckers pull insects out of holes?",
+    "options": [
+     "Their feet",
+     "Their tail feathers",
+     "Their long, sticky tongues",
+     "Their eyes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "It is often sticky or has tiny hooks at the end",
+    "explain_kk": "Ұзын жабысқақ тіл."
+   },
+   {
+    "prompt": "Other animals often use old woodpecker holes as homes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Old woodpecker holes become homes for many birds, bats and squirrels"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Feathers over a woodpecker's nostrils keep wood ___ out. (1 word)",
+    "accept": [
+     "dust"
+    ],
+    "focus": "vocab",
+    "evidence": "keep wood dust out",
+    "explain_kk": "dust – шаң."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The writer calls woodpeckers the noisy ___ of the forest. (1 word)",
+    "accept": [
+     "carpenters"
+    ],
+    "focus": "vocab",
+    "evidence": "these noisy carpenters of the forest",
+    "explain_kk": "carpenters – ағаш ұсталары."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "beak",
+    "ipa": "/biːk/",
+    "pos": "noun",
+    "kk": "тұмсық",
+    "example": "A bird's beak."
+   },
+   {
+    "word": "peck",
+    "ipa": "/pek/",
+    "pos": "verb",
+    "kk": "шоқу",
+    "example": "Chickens peck at the ground."
+   },
+   {
+    "word": "bark",
+    "ipa": "/bɑːk/",
+    "pos": "noun",
+    "kk": "ағаш қабығы",
+    "example": "The bark of a tree."
+   },
+   {
+    "word": "territory",
+    "ipa": "/ˈterətri/",
+    "pos": "noun",
+    "kk": "аумақ",
+    "example": "Wolves protect their territory."
+   },
+   {
+    "word": "skull",
+    "ipa": "/skʌl/",
+    "pos": "noun",
+    "kk": "бас сүйек",
+    "example": "The human skull."
+   },
+   {
+    "word": "helmet",
+    "ipa": "/ˈhelmɪt/",
+    "pos": "noun",
+    "kk": "дулыға",
+    "example": "Wear a helmet."
+   },
+   {
+    "word": "absorbing",
+    "ipa": "/əbˈzɔːbɪŋ/",
+    "pos": "verb",
+    "kk": "сіңіру",
+    "example": "A towel absorbing water."
+   },
+   {
+    "word": "hammer",
+    "ipa": "/ˈhæmə/",
+    "pos": "noun",
+    "kk": "балға",
+    "example": "Hit the nail with a hammer."
+   },
+   {
+    "word": "nostrils",
+    "ipa": "/ˈnɒstrəlz/",
+    "pos": "noun",
+    "kk": "танау",
+    "example": "Breathe through your nostrils."
+   },
+   {
+    "word": "balance",
+    "ipa": "/ˈbæləns/",
+    "pos": "verb",
+    "kk": "тепе-теңдік сақтау",
+    "example": "Balance on one leg."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on ornithological sources and Van Wassenbergh et al. (2022)"
+  }
+ },
+ {
+  "id": "b1-r-238",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why does your stomach rumble?",
+  "minutes": 8,
+  "text": [
+   "You are sitting in a quiet classroom during an exam, and suddenly your stomach makes a long, loud growl. Everyone turns to look at you. It is embarrassing, but it is also completely normal. In fact, your stomach and intestines are making noises almost all the time.",
+   "Doctors even have a special word for these sounds: borborygmi, from an old Greek word that probably copied the sound itself. They are produced by the muscles in the walls of your digestive system. These muscles squeeze in waves to push food, liquid and gas along, from the stomach through the long tube of the intestines. When gas and liquid are pushed through a narrow space, they make bubbling and rumbling sounds, a bit like water in old pipes.",
+   "So why do we notice the noises more when we are hungry? There are two main reasons. First, when the stomach is full, food helps to make the sounds quieter, like a pillow covering a radio. When it is empty, there is nothing to soften the noise.",
+   "Second, an empty stomach starts a special cleaning process. About two hours after your last meal, when most food has left the stomach, strong waves of muscle movement begin to sweep through the digestive system. They push along any leftover bits of food, bacteria and other material. Scientists sometimes call this the 'housekeeper' of the gut. These waves repeat roughly every one and a half to two hours until you eat again, and they can be quite loud.",
+   "Hunger itself is partly controlled by a hormone called ghrelin. When your stomach is empty, it releases more ghrelin, which travels to the brain and makes you feel hungry. Levels of this hormone usually rise before your normal mealtimes, so your body may 'expect' lunch at the same time every day.",
+   "Can you stop the rumbling? Eating regular meals helps, and so does eating slowly, because swallowing a lot of air while you eat adds more gas to your digestive system. Fizzy drinks can also make things noisier. A rumbling stomach is usually nothing to worry about. However, if strange stomach noises come together with pain or other problems, it is a good idea to see a doctor."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to pass exams",
+     "Why our stomachs make noises",
+     "Healthy recipes",
+     "How doctors use Greek words"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "your stomach and intestines are making noises almost all the time",
+    "explain_kk": "Асқазанның неге шұрылдайтыны."
+   },
+   {
+    "prompt": "Stomach noises happen only when we are hungry.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Үнемі болады.",
+    "evidence": "making noises almost all the time"
+   },
+   {
+    "prompt": "What produces the sounds?",
+    "options": [
+     "Muscles pushing food, liquid and gas along",
+     "Air in the lungs",
+     "The heart beating",
+     "Bones moving"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "These muscles squeeze in waves to push food, liquid and gas along",
+    "explain_kk": "Бұлшықеттер итереді."
+   },
+   {
+    "prompt": "Why are the noises quieter when the stomach is full?",
+    "options": [
+     "The muscles stop working",
+     "There is no gas",
+     "We cannot hear well after eating",
+     "Food helps to soften the sounds"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "food helps to make the sounds quieter",
+    "explain_kk": "Тамақ дыбысты бәсеңдетеді."
+   },
+   {
+    "prompt": "The word 'soften' in paragraph 3 is closest in meaning to",
+    "options": [
+     "make louder",
+     "cook",
+     "make quieter or less strong",
+     "break"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "there is nothing to soften the noise",
+    "explain_kk": "soften – бәсеңдету."
+   },
+   {
+    "prompt": "When does the 'housekeeper' process usually begin?",
+    "options": [
+     "During a meal",
+     "About two hours after the last meal",
+     "Only at night",
+     "Immediately after waking up"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "About two hours after your last meal",
+    "explain_kk": "Тамақтан 2 сағаттан кейін."
+   },
+   {
+    "prompt": "The cleaning waves repeat until you eat again.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "These waves repeat roughly every one and a half to two hours until you eat again"
+   },
+   {
+    "prompt": "What does ghrelin do?",
+    "options": [
+     "It makes you feel hungry",
+     "It helps digest meat",
+     "It makes the stomach quiet",
+     "It cleans bacteria"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "makes you feel hungry",
+    "explain_kk": "Аштық сезімін тудырады."
+   },
+   {
+    "prompt": "Children's stomachs rumble more than adults'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Swallowing a lot of ___ while eating adds gas to your digestive system. (1 word)",
+    "accept": [
+     "air"
+    ],
+    "focus": "vocab",
+    "evidence": "swallowing a lot of air",
+    "explain_kk": "air – ауа."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "If stomach noises come with ___, it is a good idea to see a doctor. (1 word)",
+    "accept": [
+     "pain"
+    ],
+    "focus": "vocab",
+    "evidence": "come together with pain",
+    "explain_kk": "pain – ауырсыну."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "growl",
+    "ipa": "/ɡraʊl/",
+    "pos": "noun",
+    "kk": "гүр, ырылдау",
+    "example": "The dog gave a growl."
+   },
+   {
+    "word": "embarrassing",
+    "ipa": "/ɪmˈbærəsɪŋ/",
+    "pos": "adjective",
+    "kk": "ұят, ыңғайсыз",
+    "example": "An embarrassing mistake."
+   },
+   {
+    "word": "intestines",
+    "ipa": "/ɪnˈtestɪnz/",
+    "pos": "noun",
+    "kk": "ішектер",
+    "example": "Food passes through the intestines."
+   },
+   {
+    "word": "digestive",
+    "ipa": "/daɪˈdʒestɪv/",
+    "pos": "adjective",
+    "kk": "ас қорыту",
+    "example": "The digestive system."
+   },
+   {
+    "word": "squeeze",
+    "ipa": "/skwiːz/",
+    "pos": "verb",
+    "kk": "қысу",
+    "example": "Squeeze an orange."
+   },
+   {
+    "word": "bubbling",
+    "ipa": "/ˈbʌblɪŋ/",
+    "pos": "adjective",
+    "kk": "бүлкілдеген",
+    "example": "Bubbling water."
+   },
+   {
+    "word": "sweep",
+    "ipa": "/swiːp/",
+    "pos": "verb",
+    "kk": "сыпыру, тазалау",
+    "example": "Sweep the floor."
+   },
+   {
+    "word": "leftover",
+    "ipa": "/ˈleftəʊvə/",
+    "pos": "adjective",
+    "kk": "қалған, артық",
+    "example": "Leftover food."
+   },
+   {
+    "word": "hormone",
+    "ipa": "/ˈhɔːməʊn/",
+    "pos": "noun",
+    "kk": "гормон",
+    "example": "A stress hormone."
+   },
+   {
+    "word": "fizzy",
+    "ipa": "/ˈfɪzi/",
+    "pos": "adjective",
+    "kk": "газдалған",
+    "example": "Fizzy drinks."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on medical and physiology sources on gut motility and ghrelin"
+  }
+ },
+ {
+  "id": "b1-r-239",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "The banana: a fruit in danger?",
+  "minutes": 8,
+  "text": [
+   "The banana is one of the most popular fruits in the world. It is cheap, sweet, easy to carry and comes in its own natural wrapper. But this everyday fruit has a strange and surprising story.",
+   "First of all, bananas do not grow on trees. The banana plant is actually a giant herb, one of the largest plants without a woody stem. What looks like a trunk is really made of leaves rolled tightly together. And according to botanists, the banana fruit is a kind of berry, while strawberries, strangely, are not true berries at all.",
+   "Wild bananas are very different from the ones we buy. They are full of large, hard seeds and have little soft flesh, so they are not very pleasant to eat. The bananas in shops have no real seeds; the tiny black dots in the middle are what is left of them. Because these bananas cannot grow from seeds, farmers plant cuttings taken from existing plants. This means that the bananas of one variety are clones: they are all genetically the same.",
+   "Being clones creates a serious risk. If a disease can attack one plant, it can attack all of them. This has happened before. Until the 1950s, the most popular banana for export was a variety called Gros Michel, or 'Big Mike', which many people said tasted better than today's bananas. Then a fungus called Panama disease spread through plantations in Latin America and destroyed huge numbers of plants. The banana industry had to change to a different variety, the Cavendish, which resisted the disease.",
+   "Today, almost all the bananas sold in international trade are Cavendish bananas. Unfortunately, a new form of Panama disease, which can attack the Cavendish, has spread to many countries in Asia, Africa and Latin America. The fungus can stay in the soil for decades, so infected fields are very difficult to save.",
+   "Scientists are now working hard to protect the banana. They are searching for wild varieties that resist the disease, breeding new types and testing genetic methods. Many experts also say that farms should grow more different varieties, instead of depending on just one. After all, in countries like India, the world's largest banana producer, people already enjoy dozens of different kinds."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the text?",
+    "options": [
+     "Bananas are unhealthy",
+     "How to grow bananas at home",
+     "Bananas are only grown in India",
+     "Bananas have a surprising biology and face a serious disease risk"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "this everyday fruit has a strange and surprising story",
+    "explain_kk": "Банан биологиясы мен қаупі."
+   },
+   {
+    "prompt": "Bananas grow on trees.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ағашта өспейді.",
+    "evidence": "bananas do not grow on trees"
+   },
+   {
+    "prompt": "What is the banana 'trunk' made of?",
+    "options": [
+     "Wood",
+     "Roots",
+     "Leaves rolled tightly together",
+     "Stones"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "made of leaves rolled tightly together",
+    "explain_kk": "Оралған жапырақтар."
+   },
+   {
+    "prompt": "What are the tiny black dots inside a shop banana?",
+    "options": [
+     "Insects",
+     "What is left of the seeds",
+     "Sugar",
+     "Disease"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "what is left of them",
+    "explain_kk": "Тұқым қалдығы."
+   },
+   {
+    "prompt": "Why are bananas of one variety clones?",
+    "options": [
+     "They are grown from cuttings of existing plants",
+     "They grow from seeds",
+     "They are made in factories",
+     "They are all picked on the same day"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "farmers plant cuttings taken from existing plants",
+    "explain_kk": "Қалемшеден өсіріледі."
+   },
+   {
+    "prompt": "Why is being clones dangerous?",
+    "options": [
+     "Clones are smaller",
+     "Clones taste bad",
+     "Clones need more water",
+     "A disease that attacks one plant can attack all of them"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "If a disease can attack one plant, it can attack all of them",
+    "explain_kk": "Бір ауру бәрін зақымдайды."
+   },
+   {
+    "prompt": "Some people say Gros Michel tasted better than today's bananas.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "many people said tasted better than today's bananas"
+   },
+   {
+    "prompt": "The word 'resisted' in paragraph 4 is closest in meaning to",
+    "options": [
+     "spread",
+     "created",
+     "was not harmed by",
+     "liked"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "which resisted the disease",
+    "explain_kk": "resist – төтеп беру."
+   },
+   {
+    "prompt": "The new form of Panama disease is found only in Latin America.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көп елге тараған.",
+    "evidence": "has spread to many countries in Asia, Africa and Latin America"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Panama disease is caused by a ___. (1 word)",
+    "accept": [
+     "fungus"
+    ],
+    "focus": "vocab",
+    "evidence": "a fungus called Panama disease",
+    "explain_kk": "fungus – саңырауқұлақ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The world's largest banana producer is ___. (1 word)",
+    "accept": [
+     "India"
+    ],
+    "focus": "vocab",
+    "evidence": "in countries like India, the world's largest banana producer",
+    "explain_kk": "India – Үндістан."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "wrapper",
+    "ipa": "/ˈræpə/",
+    "pos": "noun",
+    "kk": "орауыш",
+    "example": "A sweet wrapper."
+   },
+   {
+    "word": "herb",
+    "ipa": "/hɜːb/",
+    "pos": "noun",
+    "kk": "шөптесін өсімдік",
+    "example": "Mint is a herb."
+   },
+   {
+    "word": "stem",
+    "ipa": "/stem/",
+    "pos": "noun",
+    "kk": "сабақ",
+    "example": "A flower stem."
+   },
+   {
+    "word": "botanists",
+    "ipa": "/ˈbɒtənɪsts/",
+    "pos": "noun",
+    "kk": "ботаниктер",
+    "example": "Botanists study plants."
+   },
+   {
+    "word": "flesh",
+    "ipa": "/fleʃ/",
+    "pos": "noun",
+    "kk": "жұмсақ бөлігі (жеміс еті)",
+    "example": "The flesh of a mango."
+   },
+   {
+    "word": "cuttings",
+    "ipa": "/ˈkʌtɪŋz/",
+    "pos": "noun",
+    "kk": "қалемшелер",
+    "example": "Grow plants from cuttings."
+   },
+   {
+    "word": "variety",
+    "ipa": "/vəˈraɪəti/",
+    "pos": "noun",
+    "kk": "сұрып",
+    "example": "A new variety of apple."
+   },
+   {
+    "word": "plantations",
+    "ipa": "/plænˈteɪʃnz/",
+    "pos": "noun",
+    "kk": "плантациялар",
+    "example": "Tea plantations."
+   },
+   {
+    "word": "infected",
+    "ipa": "/ɪnˈfektɪd/",
+    "pos": "adjective",
+    "kk": "жұқтырылған",
+    "example": "An infected wound."
+   },
+   {
+    "word": "breeding",
+    "ipa": "/ˈbriːdɪŋ/",
+    "pos": "verb",
+    "kk": "сұрыптап өсіру",
+    "example": "Breeding new roses."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on agricultural and botanical sources on bananas and Panama disease"
+  }
+ },
+ {
+  "id": "b1-r-240",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Seahorses: where fathers give birth",
+  "minutes": 8,
+  "text": [
+   "With a head like a tiny horse, a body covered in bony plates and a curled tail like a monkey's, the seahorse hardly looks like a fish at all. But it is one, and it is among the strangest creatures in the sea.",
+   "The most famous fact about seahorses is that the males become pregnant. During mating, the female puts her eggs into a special pouch on the male's belly. The male fertilises the eggs and carries them, providing oxygen and protecting them, for a few weeks. Then he gives birth, pushing out the babies in a series of strong movements. Depending on the species, a male can release anywhere from a few dozen to more than a thousand tiny seahorses at once. Scientists are still discussing why this unusual system developed; one idea is that it allows the female to start producing the next batch of eggs sooner.",
+   "In some species, partners stay together for a whole breeding season and meet every morning for a short 'greeting dance', changing colour and swimming side by side, perhaps to keep their relationship strong.",
+   "Seahorses are terrible swimmers. They move by beating a small fin on their back very quickly, up to dozens of times a second, but they still travel very slowly. The dwarf seahorse is often described as one of the slowest fish in the world, moving only about one and a half metres in an hour. To avoid being carried away by currents, seahorses wrap their tails around seaweed or coral and hold on.",
+   "Although they are slow, seahorses are excellent hunters. Their eyes can move independently, so one eye can look forward while the other looks back. When a tiny shrimp swims close, the seahorse quickly sucks it into its long snout. Seahorses have no stomach, so food passes through their bodies quickly and they need to eat almost constantly. Some can eat thousands of tiny shrimps in a day.",
+   "Many seahorses are also masters of disguise. They can change colour to match their surroundings, and some grow skin threads that look like seaweed.",
+   "Sadly, seahorses face many dangers. Their coastal homes, like seagrass meadows and coral reefs, are being damaged, and millions are caught every year, especially for traditional medicine and as souvenirs. Because of this, the international trade in seahorses is now controlled by law."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to catch seahorses",
+     "The unusual life and behaviour of seahorses",
+     "Horses that live near the sea",
+     "Coral reefs"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "it is among the strangest creatures in the sea",
+    "explain_kk": "Теңіз атының ерекше өмірі."
+   },
+   {
+    "prompt": "Seahorses are a type of fish.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә, балық.",
+    "evidence": "But it is one"
+   },
+   {
+    "prompt": "What does the female seahorse do during mating?",
+    "options": [
+     "She puts her eggs into the male's pouch",
+     "She carries the babies",
+     "She builds a nest",
+     "She leaves the eggs on seaweed"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the female puts her eggs into a special pouch on the male's belly",
+    "explain_kk": "Жұмыртқаны аталықтың қалтасына салады."
+   },
+   {
+    "prompt": "What is one possible reason for male pregnancy?",
+    "options": [
+     "Males are bigger",
+     "Males swim faster",
+     "It protects females from predators",
+     "Females can produce the next eggs sooner"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "allows the female to start producing the next batch of eggs sooner",
+    "explain_kk": "Аналық келесі жұмыртқаны тезірек дайындайды."
+   },
+   {
+    "prompt": "Why might partners do a 'greeting dance'?",
+    "options": [
+     "To find food",
+     "To scare enemies",
+     "To keep their relationship strong",
+     "To clean their bodies"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "perhaps to keep their relationship strong",
+    "explain_kk": "Қарым-қатынасты нығайту."
+   },
+   {
+    "prompt": "Seahorses are fast swimmers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нашар жүзеді.",
+    "evidence": "Seahorses are terrible swimmers"
+   },
+   {
+    "prompt": "Why do seahorses hold on to seaweed with their tails?",
+    "options": [
+     "To sleep",
+     "To avoid being carried away by currents",
+     "To hide eggs",
+     "To catch food"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "To avoid being carried away by currents",
+    "explain_kk": "Ағысқа ілесіп кетпеу үшін."
+   },
+   {
+    "prompt": "The word 'independently' in paragraph 5 is closest in meaning to",
+    "options": [
+     "separately, one without the other",
+     "slowly",
+     "together",
+     "badly"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Their eyes can move independently",
+    "explain_kk": "independently – бір-біріне тәуелсіз."
+   },
+   {
+    "prompt": "Seahorses live for more than twenty years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Seahorses have no ___, so they need to eat almost constantly. (1 word)",
+    "accept": [
+     "stomach"
+    ],
+    "focus": "vocab",
+    "evidence": "Seahorses have no stomach",
+    "explain_kk": "stomach – асқазан."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some seahorses grow skin threads that look like ___. (1 word)",
+    "accept": [
+     "seaweed"
+    ],
+    "focus": "vocab",
+    "evidence": "skin threads that look like seaweed",
+    "explain_kk": "seaweed – теңіз балдыры."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "curled",
+    "ipa": "/kɜːld/",
+    "pos": "adjective",
+    "kk": "бұралған",
+    "example": "A curled tail."
+   },
+   {
+    "word": "pregnant",
+    "ipa": "/ˈpreɡnənt/",
+    "pos": "adjective",
+    "kk": "жүкті",
+    "example": "A pregnant woman."
+   },
+   {
+    "word": "belly",
+    "ipa": "/ˈbeli/",
+    "pos": "noun",
+    "kk": "іш, құрсақ",
+    "example": "The dog's belly."
+   },
+   {
+    "word": "batch",
+    "ipa": "/bætʃ/",
+    "pos": "noun",
+    "kk": "топ, легі",
+    "example": "A batch of cookies."
+   },
+   {
+    "word": "fin",
+    "ipa": "/fɪn/",
+    "pos": "noun",
+    "kk": "жүзбе қанат",
+    "example": "A shark's fin."
+   },
+   {
+    "word": "currents",
+    "ipa": "/ˈkʌrənts/",
+    "pos": "noun",
+    "kk": "ағыстар",
+    "example": "Strong ocean currents."
+   },
+   {
+    "word": "snout",
+    "ipa": "/snaʊt/",
+    "pos": "noun",
+    "kk": "тұмсық",
+    "example": "A pig's snout."
+   },
+   {
+    "word": "constantly",
+    "ipa": "/ˈkɒnstəntli/",
+    "pos": "adverb",
+    "kk": "үнемі",
+    "example": "He talks constantly."
+   },
+   {
+    "word": "disguise",
+    "ipa": "/dɪsˈɡaɪz/",
+    "pos": "noun",
+    "kk": "бетперде, жасырыну",
+    "example": "Masters of disguise."
+   },
+   {
+    "word": "souvenirs",
+    "ipa": "/ˌsuːvəˈnɪəz/",
+    "pos": "noun",
+    "kk": "кәдесыйлар",
+    "example": "We bought souvenirs."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on marine biology sources on seahorse reproduction and conservation"
+  }
+ }
+]

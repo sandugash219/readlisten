@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "c1-r-186",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Wegener's drifting continents: a theory ahead of its evidence",
+  "minutes": 13,
+  "text": [
+   "In 1912, a German meteorologist named Alfred Wegener proposed an idea that most geologists of his time found absurd. The continents, he argued, had once been joined in a single supercontinent, which he later called Pangaea, and had slowly drifted apart over millions of years. Today his basic insight is taught in every school. For most of his lifetime, however, it was dismissed, and the reasons for that rejection are as instructive as the theory itself.",
+   "Wegener's evidence was impressive in its range. He pointed out, as others had before him, that the coastlines of South America and Africa fit together like pieces of a puzzle. More persuasively, he showed that the rock formations on the two sides of the Atlantic matched, as did fossils of the same land-dwelling reptiles and plants, which could not have crossed an ocean. He also noted traces of ancient glaciers in regions that are now tropical, such as India and parts of Africa, suggesting that these lands had once lain much closer to the South Pole.",
+   "The geological establishment was unconvinced. Part of the hostility was professional: Wegener was an outsider, trained in astronomy and meteorology, trespassing on another discipline. But the most serious objection was scientific. Wegener could not explain what force was strong enough to push entire continents through the solid ocean floor. His suggestions, which involved the Earth's rotation and tidal forces, were quickly shown to be far too weak. Critics concluded that if there was no plausible mechanism, the movement itself could not be real.",
+   "Wegener died in 1930 on an expedition across the Greenland ice sheet, his theory still largely rejected. The decisive evidence came decades later, from the ocean floor he had never been able to study. In the 1950s and 1960s, surveys revealed a vast underwater mountain chain running through the middle of the Atlantic. Rocks on either side recorded reversals of the Earth's magnetic field in symmetrical stripes, showing that new crust was forming at the ridge and spreading outwards. Continents did not plough through the ocean floor; they rode on moving plates, driven by heat from the Earth's interior.",
+   "By the late 1960s, the theory of plate tectonics had transformed geology, explaining earthquakes, volcanoes and the formation of mountains within a single framework. Wegener was rehabilitated as a visionary.",
+   "Yet it would be too simple to conclude that his critics were merely blind. They were right that his proposed mechanism was wrong, and science rightly demands that bold claims explain how, not only what. The episode illustrates a recurring tension: a theory can be correct in its central claim while being unconvincing in its details, and the evidence needed to settle the question may simply not yet exist."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the writer's purpose in the first paragraph?",
+    "options": [
+     "To criticise modern schools",
+     "To introduce both the theory and the lessons of its rejection",
+     "To argue that Wegener was a poor scientist",
+     "To describe Pangaea in detail"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "the reasons for that rejection are as instructive as the theory itself",
+    "explain_kk": "Теория мен оның жоққа шығарылу себептері."
+   },
+   {
+    "prompt": "Wegener was the first person to notice that the coastlines of South America and Africa fit together.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Одан бұрын да байқағандар болған.",
+    "evidence": "as others had before him"
+   },
+   {
+    "prompt": "Why were the fossils of land reptiles important evidence?",
+    "options": [
+     "These animals could not have crossed an ocean",
+     "They were the oldest fossils ever found",
+     "They were found near glaciers",
+     "They lived only in the tropics"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "which could not have crossed an ocean",
+    "explain_kk": "Мұхитты кесіп өте алмайтын жануарлар."
+   },
+   {
+    "prompt": "Traces of ancient glaciers were found in regions that are now hot.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қазір тропиктік аймақтарда.",
+    "evidence": "traces of ancient glaciers in regions that are now tropical"
+   },
+   {
+    "prompt": "The word 'trespassing' in paragraph 3 suggests that Wegener",
+    "options": [
+     "was working illegally",
+     "had stolen ideas from geologists",
+     "had failed his exams",
+     "was entering a field that others considered theirs"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "an outsider, trained in astronomy and meteorology, trespassing on another discipline",
+    "explain_kk": "Басқаның саласына «басып кіру»."
+   },
+   {
+    "prompt": "What was the main scientific objection to Wegener's theory?",
+    "options": [
+     "His maps were inaccurate",
+     "His fossils were fake",
+     "He lacked a convincing mechanism",
+     "He ignored the Earth's rotation"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Wegener could not explain what force was strong enough to push entire continents",
+    "explain_kk": "Механизм болмады."
+   },
+   {
+    "prompt": "Wegener's suggested forces were later found to be too weak.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тым әлсіз.",
+    "evidence": "were quickly shown to be far too weak"
+   },
+   {
+    "prompt": "Wegener personally studied the ocean floor in the 1920s.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Зерттей алмаған.",
+    "evidence": "the ocean floor he had never been able to study"
+   },
+   {
+    "prompt": "What did the magnetic stripes on the ocean floor show?",
+    "options": [
+     "That the Earth's field never changes",
+     "That new crust forms at the ridge and spreads",
+     "That continents sink over time",
+     "That the Atlantic is shrinking"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "new crust was forming at the ridge and spreading outwards",
+    "explain_kk": "Жаңа қыртыс түзіліп, тарайды."
+   },
+   {
+    "prompt": "Wegener received a major scientific prize before his death.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Сыйлық туралы айтылмайды."
+   },
+   {
+    "prompt": "What is the writer's view of Wegener's critics in the final paragraph?",
+    "options": [
+     "They had a reasonable point about the mechanism",
+     "They were simply prejudiced",
+     "They later apologised publicly",
+     "They were all meteorologists"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "They were right that his proposed mechanism was wrong",
+    "explain_kk": "Олардың да жөні болған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Wegener named the ancient supercontinent ___. (1 word)",
+    "accept": [
+     "Pangaea"
+    ],
+    "focus": "vocab",
+    "evidence": "which he later called Pangaea",
+    "explain_kk": "Pangaea – Пангея."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Plate tectonics explains earthquakes, volcanoes and mountains within a single ___. (1 word)",
+    "accept": [
+     "framework"
+    ],
+    "focus": "vocab",
+    "evidence": "within a single framework",
+    "explain_kk": "framework – негіз, жүйе."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "meteorologist",
+    "ipa": "/ˌmiːtiəˈrɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "метеоролог",
+    "example": "A German meteorologist."
+   },
+   {
+    "word": "absurd",
+    "ipa": "/əbˈsɜːd/",
+    "pos": "adjective",
+    "kk": "ақылға сыймайтын",
+    "example": "An absurd idea."
+   },
+   {
+    "word": "instructive",
+    "ipa": "/ɪnˈstrʌktɪv/",
+    "pos": "adjective",
+    "kk": "тағылымды",
+    "example": "An instructive example."
+   },
+   {
+    "word": "persuasively",
+    "ipa": "/pəˈsweɪsɪvli/",
+    "pos": "adverb",
+    "kk": "сендірерліктей",
+    "example": "She argued persuasively."
+   },
+   {
+    "word": "establishment",
+    "ipa": "/ɪˈstæblɪʃmənt/",
+    "pos": "noun",
+    "kk": "қалыптасқан орта, билік",
+    "example": "The scientific establishment."
+   },
+   {
+    "word": "hostility",
+    "ipa": "/hɒˈstɪləti/",
+    "pos": "noun",
+    "kk": "дұшпандық",
+    "example": "Open hostility."
+   },
+   {
+    "word": "trespassing",
+    "ipa": "/ˈtrespəsɪŋ/",
+    "pos": "verb",
+    "kk": "бөтен аумаққа кіру",
+    "example": "No trespassing."
+   },
+   {
+    "word": "plausible",
+    "ipa": "/ˈplɔːzəbl/",
+    "pos": "adjective",
+    "kk": "ақылға қонымды",
+    "example": "A plausible explanation."
+   },
+   {
+    "word": "reversals",
+    "ipa": "/rɪˈvɜːslz/",
+    "pos": "noun",
+    "kk": "кері бағытқа ауысу",
+    "example": "Sudden reversals."
+   },
+   {
+    "word": "symmetrical",
+    "ipa": "/sɪˈmetrɪkl/",
+    "pos": "adjective",
+    "kk": "симметриялы",
+    "example": "A symmetrical pattern."
+   },
+   {
+    "word": "rehabilitated",
+    "ipa": "/ˌriːəˈbɪlɪteɪtɪd/",
+    "pos": "verb",
+    "kk": "ақталды",
+    "example": "He was rehabilitated."
+   },
+   {
+    "word": "visionary",
+    "ipa": "/ˈvɪʒənri/",
+    "pos": "noun",
+    "kk": "көреген адам",
+    "example": "A true visionary."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-187",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Zeno's paradoxes: can Achilles ever win?",
+  "minutes": 13,
+  "text": [
+   "Around 450 BC, the Greek philosopher Zeno of Elea devised a series of puzzles so stubborn that mathematicians and philosophers were still arguing about them more than two thousand years later. Zeno was a follower of Parmenides, who taught that change and motion are illusions and that reality is a single, unchanging whole. Rather than argue for this view directly, Zeno set out to show that the common-sense belief in motion leads to contradictions.",
+   "The most famous of his paradoxes involves Achilles, the fastest runner among the Greek heroes, racing a tortoise that has been given a head start. By the time Achilles reaches the point where the tortoise began, the tortoise has moved a little further. By the time he reaches that new point, it has moved further still. This process, Zeno argued, repeats endlessly: there will always be another gap to close, so Achilles can never overtake the tortoise. A related puzzle, the Dichotomy, claims that to cross a room you must first cross half of it, then half of the remainder, and so on without end, so that you can never even begin.",
+   "Everyone knows that runners do overtake tortoises. The challenge is not to deny the conclusion but to locate the error in the reasoning. Aristotle offered one answer: a distance may be divisible without limit in principle, but it is never actually divided into infinitely many parts, so no infinite task has to be completed. Many found this unsatisfying, because it seemed to avoid the question rather than answer it.",
+   "The standard modern response comes from mathematics. In the seventeenth and eighteenth centuries, the development of calculus, and later its rigorous foundation in the nineteenth century, made it possible to treat infinite series precisely. The sum one half plus one quarter plus one eighth, continuing for ever, does not grow without limit; it converges to exactly one. An infinite number of ever-shorter intervals can therefore add up to a finite distance, crossed in a finite time. Achilles passes the tortoise at a calculable moment.",
+   "Not all philosophers accept that this settles the matter. Some argue that the mathematics shows what the total is but not how a sequence of infinitely many acts can actually be completed, a question that has prompted discussions of so-called 'supertasks'. Others note that modern physics, which suggests that space and time may not be infinitely divisible at the smallest scales, raises the question in a new form.",
+   "Whatever one's verdict, Zeno's achievement is remarkable. With a few simple stories, he forced thinkers to clarify concepts, such as infinity, continuity and limit, that lie at the heart of modern science."
+  ],
+  "questions": [
+   {
+    "prompt": "What was Zeno's main aim in creating his paradoxes?",
+    "options": [
+     "To prove that Achilles was slow",
+     "To invent calculus",
+     "To criticise Parmenides",
+     "To show that belief in motion leads to contradictions"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Zeno set out to show that the common-sense belief in motion leads to contradictions",
+    "explain_kk": "Қозғалысқа сенім қайшылыққа апарады."
+   },
+   {
+    "prompt": "Parmenides believed that reality is constantly changing.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өзгермейтін біртұтас.",
+    "evidence": "reality is a single, unchanging whole"
+   },
+   {
+    "prompt": "In the paradox, the tortoise starts ahead of Achilles.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Алдын ала басымдық берілген.",
+    "evidence": "a tortoise that has been given a head start"
+   },
+   {
+    "prompt": "What does the Dichotomy paradox claim?",
+    "options": [
+     "Rooms cannot be measured",
+     "Half a room is impossible to cross",
+     "Motion cannot even begin",
+     "Runners must stop halfway"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "so that you can never even begin",
+    "explain_kk": "Қозғалыс тіпті басталмайды."
+   },
+   {
+    "prompt": "According to the writer, what is the real challenge posed by the paradoxes?",
+    "options": [
+     "To prove that tortoises are faster",
+     "To find the mistake in the argument",
+     "To deny that runners overtake",
+     "To measure the gaps"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "to locate the error in the reasoning",
+    "explain_kk": "Ойдағы қатені табу."
+   },
+   {
+    "prompt": "Why did many people find Aristotle's answer unsatisfying?",
+    "options": [
+     "It seemed to avoid the real question",
+     "It relied on calculus",
+     "It was written in Latin",
+     "It agreed with Zeno"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it seemed to avoid the question rather than answer it",
+    "explain_kk": "Сұрақтан жалтарғандай."
+   },
+   {
+    "prompt": "Calculus was given a rigorous foundation in the nineteenth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "XIX ғасырда.",
+    "evidence": "its rigorous foundation in the nineteenth century"
+   },
+   {
+    "prompt": "What does the example 'one half plus one quarter plus one eighth' show?",
+    "options": [
+     "Infinite series always grow without limit",
+     "Fractions cannot be added",
+     "Achilles runs at half speed",
+     "An infinite series can have a finite sum"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "it converges to exactly one",
+    "explain_kk": "Шексіз қатардың шекті қосындысы."
+   },
+   {
+    "prompt": "The word 'converges' in paragraph 4 is closest in meaning to",
+    "options": [
+     "divides",
+     "disappears",
+     "moves towards a single value",
+     "increases rapidly"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "it converges to exactly one",
+    "explain_kk": "converge – бір мәнге жинақталу."
+   },
+   {
+    "prompt": "All philosophers agree that mathematics has fully solved the paradoxes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Барлығы келіспейді.",
+    "evidence": "Not all philosophers accept that this settles the matter"
+   },
+   {
+    "prompt": "Zeno wrote more than forty paradoxes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Саны айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Tasks made up of infinitely many acts are sometimes called '___'. (1 word)",
+    "accept": [
+     "supertasks"
+    ],
+    "focus": "vocab",
+    "evidence": "so-called 'supertasks'",
+    "explain_kk": "supertask – шексіз көп әрекеттен тұратын тапсырма."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Zeno helped thinkers clarify concepts such as infinity, continuity and ___. (1 word)",
+    "accept": [
+     "limit"
+    ],
+    "focus": "vocab",
+    "evidence": "infinity, continuity and limit",
+    "explain_kk": "limit – шек."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "devised",
+    "ipa": "/dɪˈvaɪzd/",
+    "pos": "verb",
+    "kk": "ойлап тапты",
+    "example": "He devised a plan."
+   },
+   {
+    "word": "stubborn",
+    "ipa": "/ˈstʌbən/",
+    "pos": "adjective",
+    "kk": "қиын шешілетін, қыңыр",
+    "example": "A stubborn problem."
+   },
+   {
+    "word": "illusions",
+    "ipa": "/ɪˈluːʒnz/",
+    "pos": "noun",
+    "kk": "елестер, алдамшы түсінік",
+    "example": "Optical illusions."
+   },
+   {
+    "word": "contradictions",
+    "ipa": "/ˌkɒntrəˈdɪkʃnz/",
+    "pos": "noun",
+    "kk": "қайшылықтар",
+    "example": "Full of contradictions."
+   },
+   {
+    "word": "overtake",
+    "ipa": "/ˌəʊvəˈteɪk/",
+    "pos": "verb",
+    "kk": "басып озу",
+    "example": "Overtake a car."
+   },
+   {
+    "word": "remainder",
+    "ipa": "/rɪˈmeɪndə/",
+    "pos": "noun",
+    "kk": "қалған бөлік",
+    "example": "The remainder of the day."
+   },
+   {
+    "word": "divisible",
+    "ipa": "/dɪˈvɪzəbl/",
+    "pos": "adjective",
+    "kk": "бөлінетін",
+    "example": "Divisible by three."
+   },
+   {
+    "word": "rigorous",
+    "ipa": "/ˈrɪɡərəs/",
+    "pos": "adjective",
+    "kk": "қатаң, дәл",
+    "example": "Rigorous proof."
+   },
+   {
+    "word": "converges",
+    "ipa": "/kənˈvɜːdʒɪz/",
+    "pos": "verb",
+    "kk": "жинақталады",
+    "example": "The series converges."
+   },
+   {
+    "word": "finite",
+    "ipa": "/ˈfaɪnaɪt/",
+    "pos": "adjective",
+    "kk": "шекті",
+    "example": "A finite number."
+   },
+   {
+    "word": "verdict",
+    "ipa": "/ˈvɜːdɪkt/",
+    "pos": "noun",
+    "kk": "үкім, қорытынды",
+    "example": "The final verdict."
+   },
+   {
+    "word": "continuity",
+    "ipa": "/ˌkɒntɪˈnjuːəti/",
+    "pos": "noun",
+    "kk": "үздіксіздік",
+    "example": "Continuity of time."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-188",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Kant and the duty to tell the truth",
+  "minutes": 13,
+  "text": [
+   "Imagine that a friend is hiding in your house from a murderer. The murderer knocks at the door and asks whether your friend is inside. Should you lie? For most people the answer is obvious. For Immanuel Kant, the great eighteenth-century philosopher from Königsberg, it was not, and his reasons reveal both the power and the difficulties of his moral theory.",
+   "Kant believed that morality could not be based on feelings, on happiness or on the consequences of our actions, since all of these vary from person to person and situation to situation. Moral rules, he argued, must be grounded in reason alone and must apply to every rational being without exception. He called the supreme principle of morality the 'categorical imperative'. An imperative is a command; it is categorical because it binds us unconditionally, regardless of what we happen to want.",
+   "Kant gave several formulations of this principle. The first asks us to act only according to a rule, or 'maxim', that we could will to become a universal law. Suppose I consider making a false promise to borrow money. If everyone made false promises whenever it suited them, promising itself would collapse, because no one would believe a promise. The maxim defeats itself when universalised, so the action is forbidden. A second formulation demands that we treat humanity, whether in ourselves or others, always as an end and never merely as a means. Deceiving someone uses them as a tool for my purposes, bypassing their ability to decide for themselves.",
+   "This leads to Kant's notorious conclusion. In a short essay of 1797, he maintained that lying is wrong even to a murderer at the door. Truthfulness, he wrote, is a duty that cannot be set aside for convenience, and if we lie we become responsible for whatever consequences follow from the lie.",
+   "Many readers, including many admirers of Kant, find this position hard to accept. Critics argue that a moral theory which forbids saving an innocent life by telling a lie has gone wrong somewhere. Some defenders reply that the essay is not his most careful work, or that the maxim could be formulated more precisely, for instance as 'lie when necessary to prevent a murder', which might pass the test of universalisation.",
+   "Whatever one concludes, Kant's influence is enormous. The idea that every person possesses a dignity that may not be traded for other goods underlies modern thinking about human rights. His insistence that morality concerns duties owed to everyone equally, not just feelings or outcomes, remains one of the central positions in ethics."
+  ],
+  "questions": [
+   {
+    "prompt": "Why does the writer begin with the example of the murderer at the door?",
+    "options": [
+     "To describe a real event in Kant's life",
+     "To show where Kant's view differs from common intuition",
+     "To prove that lying is always wrong",
+     "To criticise Königsberg"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "For most people the answer is obvious. For Immanuel Kant",
+    "explain_kk": "Кант көзқарасы мен жалпы түйсік арасындағы айырма."
+   },
+   {
+    "prompt": "Kant thought morality should be based on the consequences of actions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Салдарға негізделмейді.",
+    "evidence": "morality could not be based on feelings, on happiness or on the consequences"
+   },
+   {
+    "prompt": "Why is the imperative called 'categorical'?",
+    "options": [
+     "It applies unconditionally",
+     "It belongs to a category of rules",
+     "It concerns only feelings",
+     "It was the first Kant wrote"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it binds us unconditionally",
+    "explain_kk": "Шартсыз міндеттейді."
+   },
+   {
+    "prompt": "In the first formulation, what is a 'maxim'?",
+    "options": [
+     "A legal punishment",
+     "A feeling of duty",
+     "A false promise",
+     "A rule of action"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "according to a rule, or 'maxim'",
+    "explain_kk": "maxim – әрекет ережесі."
+   },
+   {
+    "prompt": "Why is a false promise forbidden in Kant's view?",
+    "options": [
+     "It is illegal",
+     "It makes the lender unhappy",
+     "If universalised, promising would no longer work",
+     "It costs money"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "promising itself would collapse",
+    "explain_kk": "Барлығы істесе, уәде мағынасын жояды."
+   },
+   {
+    "prompt": "According to the second formulation, people must never be treated merely as tools.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тек құрал ретінде емес.",
+    "evidence": "always as an end and never merely as a means"
+   },
+   {
+    "prompt": "Kant's essay on lying was published in 1797.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1797 жылы.",
+    "evidence": "In a short essay of 1797"
+   },
+   {
+    "prompt": "The word 'notorious' in paragraph 4 suggests that the conclusion is",
+    "options": [
+     "widely admired",
+     "famous for being controversial",
+     "hardly known",
+     "recently discovered"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Kant's notorious conclusion",
+    "explain_kk": "notorious – даулы атақты."
+   },
+   {
+    "prompt": "Kant argued that a person who lies is responsible for the consequences of the lie.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "we become responsible for whatever consequences follow from the lie"
+   },
+   {
+    "prompt": "Kant changed his mind about lying before his death.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "prompt": "How do some defenders respond to criticism of Kant's essay?",
+    "options": [
+     "By saying the maxim could be stated more precisely",
+     "By denying that Kant wrote it",
+     "By agreeing that lying is always right",
+     "By rejecting universalisation"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the maxim could be formulated more precisely",
+    "explain_kk": "Максиманы дәлірек тұжырымдауға болады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kant's idea that every person has a ___ underlies modern thinking about human rights. (1 word)",
+    "accept": [
+     "dignity"
+    ],
+    "focus": "vocab",
+    "evidence": "every person possesses a dignity",
+    "explain_kk": "dignity – қадір-қасиет."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kant called the supreme principle of morality the categorical ___. (1 word)",
+    "accept": [
+     "imperative"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'categorical imperative'",
+    "explain_kk": "imperative – императив, бұйрық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "unconditionally",
+    "ipa": "/ˌʌnkənˈdɪʃənəli/",
+    "pos": "adverb",
+    "kk": "шартсыз",
+    "example": "Love unconditionally."
+   },
+   {
+    "word": "grounded",
+    "ipa": "/ˈɡraʊndɪd/",
+    "pos": "adjective",
+    "kk": "негізделген",
+    "example": "Grounded in facts."
+   },
+   {
+    "word": "supreme",
+    "ipa": "/suːˈpriːm/",
+    "pos": "adjective",
+    "kk": "жоғарғы",
+    "example": "The supreme court."
+   },
+   {
+    "word": "formulations",
+    "ipa": "/ˌfɔːmjuˈleɪʃnz/",
+    "pos": "noun",
+    "kk": "тұжырымдар",
+    "example": "Different formulations."
+   },
+   {
+    "word": "universalised",
+    "ipa": "/ˌjuːnɪˈvɜːsəlaɪzd/",
+    "pos": "verb",
+    "kk": "жалпыға ортақ етілген",
+    "example": "If universalised."
+   },
+   {
+    "word": "bypassing",
+    "ipa": "/ˈbaɪpɑːsɪŋ/",
+    "pos": "verb",
+    "kk": "айналып өту",
+    "example": "Bypassing the rules."
+   },
+   {
+    "word": "notorious",
+    "ipa": "/nəʊˈtɔːriəs/",
+    "pos": "adjective",
+    "kk": "атышулы",
+    "example": "A notorious case."
+   },
+   {
+    "word": "maintained",
+    "ipa": "/meɪnˈteɪnd/",
+    "pos": "verb",
+    "kk": "қуаттады",
+    "example": "He maintained his innocence."
+   },
+   {
+    "word": "truthfulness",
+    "ipa": "/ˈtruːθflnəs/",
+    "pos": "noun",
+    "kk": "шыншылдық",
+    "example": "Truthfulness matters."
+   },
+   {
+    "word": "admirers",
+    "ipa": "/ədˈmaɪərəz/",
+    "pos": "noun",
+    "kk": "тәнті болушылар",
+    "example": "Many admirers."
+   },
+   {
+    "word": "possesses",
+    "ipa": "/pəˈzesɪz/",
+    "pos": "verb",
+    "kk": "ие",
+    "example": "He possesses talent."
+   },
+   {
+    "word": "insistence",
+    "ipa": "/ɪnˈsɪstəns/",
+    "pos": "noun",
+    "kk": "талап ету",
+    "example": "At her insistence."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-189",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Loss aversion: why losing hurts more than winning pleases",
+  "minutes": 13,
+  "text": [
+   "Suppose you are offered a bet on the toss of a coin. If it lands heads, you win 150 dollars; if tails, you lose 100. On average the bet is profitable, yet most people refuse it. When researchers ask how much they would need to win to accept a possible loss of 100 dollars, the typical answer is about 200. This simple finding points to one of the most influential ideas in modern economics: losses loom larger than gains.",
+   "The idea was developed by the psychologists Daniel Kahneman and Amos Tversky in their 1979 paper on 'prospect theory'. Traditional economics assumed that people evaluate choices according to their final wealth, weighing outcomes rationally. Kahneman and Tversky showed that people instead judge outcomes as gains or losses relative to a reference point, usually their current situation, and that the pain of a loss is roughly twice as strong as the pleasure of an equivalent gain. In 2002 Kahneman received the Nobel Memorial Prize in Economic Sciences for this work; Tversky had died in 1996 and so could not share it.",
+   "Loss aversion appears to explain a wide range of behaviour. In a classic experiment, students were given a coffee mug and then asked how much they would sell it for; other students, without mugs, were asked how much they would pay. Sellers demanded roughly twice as much as buyers offered, although the mugs had been handed out at random minutes earlier. This 'endowment effect' suggests that simply owning something makes giving it up feel like a loss. Investors, similarly, tend to hold on to falling shares too long, reluctant to make a loss final, and sell rising ones too soon.",
+   "Marketers and policymakers have learned to use the effect. A discount framed as avoiding a surcharge, or a warning that a limited offer will be 'lost', can be more persuasive than the same information presented as a gain. Some schools in the United States experimented with giving teachers a bonus in advance and asking them to return it if their students did not improve; in one study, this produced larger gains than offering the same bonus afterwards.",
+   "In recent years, however, some researchers have challenged how general the principle is. Studies suggest that for small sums, losses and gains may be weighted almost equally, and that the effect depends heavily on context and on what people expect. A few critics argue that loss aversion has been applied too freely, used to explain almost any behaviour after the fact.",
+   "Even so, the core insight, that we do not experience gains and losses symmetrically, has changed how economists model human choice, moving the discipline closer to how people actually behave."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the coin-toss example in paragraph 1 illustrate?",
+    "options": [
+     "People like gambling",
+     "Coins are not fair",
+     "Most bets lose money",
+     "People weigh potential losses more heavily than gains"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "losses loom larger than gains",
+    "explain_kk": "Шығын пайдадан ауырырақ сезіледі."
+   },
+   {
+    "prompt": "The coin-toss bet described would, on average, lose money.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Орташа есеппен пайдалы.",
+    "evidence": "On average the bet is profitable"
+   },
+   {
+    "prompt": "How did prospect theory differ from traditional economics?",
+    "options": [
+     "It assumed people judge outcomes by final wealth",
+     "It ignored emotions",
+     "It said people judge gains and losses relative to a reference point",
+     "It focused only on businesses"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "relative to a reference point",
+    "explain_kk": "Анықтамалық нүктеге қатысты."
+   },
+   {
+    "prompt": "Kahneman and Tversky shared the Nobel Prize in 2002.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тверски марапатты бөліспеді.",
+    "evidence": "Tversky had died in 1996 and so could not share it"
+   },
+   {
+    "prompt": "In the mug experiment, what did sellers do?",
+    "options": [
+     "Asked about the same price as buyers",
+     "Asked for about twice what buyers offered",
+     "Refused to sell at all",
+     "Gave the mugs away"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Sellers demanded roughly twice as much as buyers offered",
+    "explain_kk": "Екі есе көп сұрады."
+   },
+   {
+    "prompt": "Why does the writer mention that the mugs had been handed out at random?",
+    "options": [
+     "To show that ownership alone changed their value",
+     "To show that the mugs were cheap",
+     "To criticise the researchers",
+     "To explain why some students left"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "simply owning something makes giving it up feel like a loss",
+    "explain_kk": "Иелік етудің өзі құнын өзгертеді."
+   },
+   {
+    "prompt": "Investors tend to sell rising shares too early.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тым ерте сатады.",
+    "evidence": "sell rising ones too soon"
+   },
+   {
+    "prompt": "The word 'reluctant' in paragraph 3 is closest in meaning to",
+    "options": [
+     "eager",
+     "able",
+     "forced",
+     "unwilling"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "reluctant to make a loss final",
+    "explain_kk": "reluctant – құлықсыз."
+   },
+   {
+    "prompt": "What did the teacher bonus study find?",
+    "options": [
+     "Bonuses paid afterwards worked best",
+     "Bonuses had no effect",
+     "Bonuses paid in advance produced larger gains",
+     "Teachers refused the bonus"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "this produced larger gains than offering the same bonus afterwards",
+    "explain_kk": "Алдын ала берілгені тиімдірек."
+   },
+   {
+    "prompt": "The teacher bonus experiment took place in Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "АҚШ-та.",
+    "evidence": "Some schools in the United States"
+   },
+   {
+    "prompt": "What criticism of loss aversion is mentioned?",
+    "options": [
+     "It was invented by marketers",
+     "It may not apply strongly to small sums",
+     "It has never been tested",
+     "It applies only to students"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "for small sums, losses and gains may be weighted almost equally",
+    "explain_kk": "Ұсақ сомаларда әсері әлсіз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kahneman and Tversky's 1979 theory is called ___ theory. (1 word)",
+    "accept": [
+     "prospect"
+    ],
+    "focus": "vocab",
+    "evidence": "their 1979 paper on 'prospect theory'",
+    "explain_kk": "prospect theory – перспективалар теориясы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The tendency to value things more once we own them is the ___ effect. (1 word)",
+    "accept": [
+     "endowment"
+    ],
+    "focus": "vocab",
+    "evidence": "This 'endowment effect'",
+    "explain_kk": "endowment effect – иелік ету әсері."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "profitable",
+    "ipa": "/ˈprɒfɪtəbl/",
+    "pos": "adjective",
+    "kk": "пайдалы",
+    "example": "A profitable business."
+   },
+   {
+    "word": "loom",
+    "ipa": "/luːm/",
+    "pos": "verb",
+    "kk": "үлкен болып көріну",
+    "example": "Problems loom ahead."
+   },
+   {
+    "word": "evaluate",
+    "ipa": "/ɪˈvæljueɪt/",
+    "pos": "verb",
+    "kk": "бағалау",
+    "example": "Evaluate the results."
+   },
+   {
+    "word": "equivalent",
+    "ipa": "/ɪˈkwɪvələnt/",
+    "pos": "adjective",
+    "kk": "баламалы",
+    "example": "An equivalent amount."
+   },
+   {
+    "word": "endowment",
+    "ipa": "/ɪnˈdaʊmənt/",
+    "pos": "noun",
+    "kk": "иелік, дарын",
+    "example": "The endowment effect."
+   },
+   {
+    "word": "reluctant",
+    "ipa": "/rɪˈlʌktənt/",
+    "pos": "adjective",
+    "kk": "құлықсыз",
+    "example": "Reluctant to leave."
+   },
+   {
+    "word": "framed",
+    "ipa": "/freɪmd/",
+    "pos": "verb",
+    "kk": "белгілі бір түрде ұсынылған",
+    "example": "The question was framed badly."
+   },
+   {
+    "word": "surcharge",
+    "ipa": "/ˈsɜːtʃɑːdʒ/",
+    "pos": "noun",
+    "kk": "қосымша төлем",
+    "example": "A fuel surcharge."
+   },
+   {
+    "word": "persuasive",
+    "ipa": "/pəˈsweɪsɪv/",
+    "pos": "adjective",
+    "kk": "сендіргіш",
+    "example": "A persuasive speech."
+   },
+   {
+    "word": "weighted",
+    "ipa": "/ˈweɪtɪd/",
+    "pos": "verb",
+    "kk": "салмақталған",
+    "example": "Weighted equally."
+   },
+   {
+    "word": "symmetrically",
+    "ipa": "/sɪˈmetrɪkli/",
+    "pos": "adverb",
+    "kk": "симметриялы түрде",
+    "example": "Arranged symmetrically."
+   },
+   {
+    "word": "discipline",
+    "ipa": "/ˈdɪsəplɪn/",
+    "pos": "noun",
+    "kk": "ғылым саласы",
+    "example": "An academic discipline."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-190",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Turing's question: can machines think?",
+  "minutes": 13,
+  "text": [
+   "In October 1950, the philosophy journal Mind published an article that opened with a deceptively simple sentence: 'I propose to consider the question, \"Can machines think?\"' Its author, the British mathematician Alan Turing, had already made history twice: in 1936 he had described an abstract 'universal machine' that laid the theoretical foundations of computing, and during the Second World War he had played a central role in breaking German codes at Bletchley Park. His 1950 paper would shape debates about artificial intelligence for the rest of the century and beyond.",
+   "Turing immediately set the original question aside as too vague. The words 'machine' and 'think', he observed, could be defined in many ways, and arguing about definitions would lead nowhere. He proposed replacing it with a practical test, which he called the 'imitation game'. A human judge communicates in writing with two hidden participants, one a person and one a machine, and tries to work out which is which. If the machine can fool the judge as often as a human could, Turing suggested, we would have little reason to deny that it thinks.",
+   "The most original part of the paper is its patient response to objections, several of which are still raised today. To the claim that machines can only do what they are programmed to do, Turing replied that machines frequently surprise their own creators. To the 'argument from consciousness', that a machine cannot truly feel or understand, he answered that we have no direct access to anyone else's mind either; we assume other people think because of how they behave, and the same courtesy might reasonably be extended to machines. He also considered, with evident amusement, a theological objection and even one based on extrasensory perception.",
+   "Turing was cautious but bold in his predictions. He estimated that by around the year 2000, computers would be able to play the imitation game well enough that an average judge would have no more than a seventy per cent chance of identifying the machine after five minutes of questioning. He also suggested that, rather than programming an adult mind directly, it might be easier to build a 'child machine' and educate it, an idea that anticipates modern machine learning.",
+   "The test has been criticised from many directions. Some argue that it measures only the ability to deceive, not genuine intelligence; others point out that humans are easily fooled by programs that use simple conversational tricks. Recent language models, which can produce fluent text on almost any subject, have made these debates newly urgent.",
+   "Turing did not live to see them. He was prosecuted in 1952 for homosexuality, then illegal in Britain, and died in 1954. In 2013 he received a posthumous royal pardon."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the first paragraph?",
+    "options": [
+     "To introduce Turing and the importance of his 1950 paper",
+     "To explain the imitation game",
+     "To describe Bletchley Park",
+     "To criticise the journal Mind"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "His 1950 paper would shape debates about artificial intelligence",
+    "explain_kk": "Тьюринг пен мақаланың маңызы."
+   },
+   {
+    "prompt": "Turing's 'universal machine' was described before the Second World War.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1936 жылы.",
+    "evidence": "in 1936 he had described an abstract 'universal machine'"
+   },
+   {
+    "prompt": "Why did Turing set aside the question 'Can machines think?'",
+    "options": [
+     "He thought the answer was obviously no",
+     "The journal rejected it",
+     "It was too technical",
+     "Its key words were too vague"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "too vague",
+    "explain_kk": "Сөздері тым бұлыңғыр."
+   },
+   {
+    "prompt": "In the imitation game, the judge can see both participants.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жасырын қатысушылар.",
+    "evidence": "two hidden participants"
+   },
+   {
+    "prompt": "How did Turing respond to the claim that machines only do what they are programmed to do?",
+    "options": [
+     "He agreed completely",
+     "He said programs cannot be written",
+     "He said machines often surprise their creators",
+     "He refused to answer"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "machines frequently surprise their own creators",
+    "explain_kk": "Жасаушыларын таңғалдырады."
+   },
+   {
+    "prompt": "What is Turing's point about the 'argument from consciousness'?",
+    "options": [
+     "Machines are conscious already",
+     "We judge other minds by behaviour anyway",
+     "Consciousness does not exist",
+     "Only scientists can think"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "we assume other people think because of how they behave",
+    "explain_kk": "Басқаның санасын мінез-құлқынан ғана білеміз."
+   },
+   {
+    "prompt": "The phrase 'with evident amusement' suggests that Turing",
+    "options": [
+     "did not take some objections very seriously",
+     "was angry with the objection",
+     "believed in extrasensory perception",
+     "refused to discuss religion"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "with evident amusement",
+    "explain_kk": "Кейбір қарсылықтарға күлкімен қараған."
+   },
+   {
+    "prompt": "Turing predicted that by 2000 judges would always identify the machine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек 70%-дан аспайтын мүмкіндік.",
+    "evidence": "no more than a seventy per cent chance of identifying the machine"
+   },
+   {
+    "prompt": "What modern idea does Turing's 'child machine' anticipate?",
+    "options": [
+     "Personal computers",
+     "The internet",
+     "Code breaking",
+     "Machine learning"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "an idea that anticipates modern machine learning",
+    "explain_kk": "Машиналық оқыту."
+   },
+   {
+    "prompt": "The word 'deceive' in paragraph 5 is closest in meaning to",
+    "options": [
+     "calculate",
+     "translate",
+     "mislead",
+     "remember"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the ability to deceive",
+    "explain_kk": "deceive – алдау."
+   },
+   {
+    "prompt": "Turing's original paper discussed modern language models.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде мұндай ақпарат жоқ; ол заманда олар болмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Turing called his practical test the '___ game'. (1 word)",
+    "accept": [
+     "imitation"
+    ],
+    "focus": "vocab",
+    "evidence": "which he called the 'imitation game'",
+    "explain_kk": "imitation – еліктеу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 2013 Turing received a posthumous royal ___. (1 word)",
+    "accept": [
+     "pardon"
+    ],
+    "focus": "vocab",
+    "evidence": "a posthumous royal pardon",
+    "explain_kk": "pardon – кешірім, рақымшылық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "deceptively",
+    "ipa": "/dɪˈseptɪvli/",
+    "pos": "adverb",
+    "kk": "алдамшы түрде",
+    "example": "Deceptively easy."
+   },
+   {
+    "word": "abstract",
+    "ipa": "/ˈæbstrækt/",
+    "pos": "adjective",
+    "kk": "дерексіз",
+    "example": "An abstract idea."
+   },
+   {
+    "word": "vague",
+    "ipa": "/veɪɡ/",
+    "pos": "adjective",
+    "kk": "бұлыңғыр",
+    "example": "A vague answer."
+   },
+   {
+    "word": "imitation",
+    "ipa": "/ˌɪmɪˈteɪʃn/",
+    "pos": "noun",
+    "kk": "еліктеу",
+    "example": "A cheap imitation."
+   },
+   {
+    "word": "objections",
+    "ipa": "/əbˈdʒekʃnz/",
+    "pos": "noun",
+    "kk": "қарсылықтар",
+    "example": "Raise objections."
+   },
+   {
+    "word": "courtesy",
+    "ipa": "/ˈkɜːtəsi/",
+    "pos": "noun",
+    "kk": "сыпайылық",
+    "example": "Out of courtesy."
+   },
+   {
+    "word": "theological",
+    "ipa": "/ˌθiːəˈlɒdʒɪkl/",
+    "pos": "adjective",
+    "kk": "діни-теологиялық",
+    "example": "A theological debate."
+   },
+   {
+    "word": "extrasensory",
+    "ipa": "/ˌekstrəˈsensəri/",
+    "pos": "adjective",
+    "kk": "сезімнен тыс",
+    "example": "Extrasensory perception."
+   },
+   {
+    "word": "anticipates",
+    "ipa": "/ænˈtɪsɪpeɪts/",
+    "pos": "verb",
+    "kk": "алдын ала болжайды",
+    "example": "It anticipates problems."
+   },
+   {
+    "word": "fluent",
+    "ipa": "/ˈfluːənt/",
+    "pos": "adjective",
+    "kk": "еркін, жатық",
+    "example": "Fluent English."
+   },
+   {
+    "word": "prosecuted",
+    "ipa": "/ˈprɒsɪkjuːtɪd/",
+    "pos": "verb",
+    "kk": "қудаланды, сотқа тартылды",
+    "example": "He was prosecuted."
+   },
+   {
+    "word": "posthumous",
+    "ipa": "/ˈpɒstjʊməs/",
+    "pos": "adjective",
+    "kk": "қайтыс болғаннан кейінгі",
+    "example": "A posthumous award."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

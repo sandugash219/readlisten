@@ -1,0 +1,1121 @@
+[
+ {
+  "id": "b1-r-151",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Why do cats purr?",
+  "minutes": 8,
+  "text": [
+   "Anyone who has held a happy cat on their lap knows the soft, steady rumble of purring. It is one of the most familiar animal sounds in the world, and yet scientists are still not completely sure how and why cats make it.",
+   "The 'how' is now fairly well understood. A cat's larynx, or voice box, contains muscles that open and close the space between the vocal cords very quickly, about 25 to 150 times per second. As air moves in and out of the lungs, these rapid movements make the vocal cords vibrate. Unlike most sounds we make, purring continues while the cat breathes both in and out, which is why it sounds almost continuous. In 2023, a study in Austria suggested that special pads in a cat's vocal cords may also help to produce such low sounds.",
+   "The 'why' is more complicated. Most people think that purring simply means a cat is happy, and very often it does. But cats also purr when they are hungry, frightened, injured or even dying. Kittens begin to purr when they are only a few days old, which helps their mother know they are safe and feeding. So purring may be a general signal that means something like 'stay with me' or 'I need you'.",
+   "Some cats have learned to use this signal cleverly. Researchers in the UK found that many pet cats produce a special 'soliciting purr' when they want food. It contains a high-pitched sound, similar to a baby's cry, hidden inside the normal purr. People in the study found these purrs more urgent and less pleasant, even when they did not know what the cat wanted.",
+   "There is also a surprising medical theory. The frequencies of purring are similar to those used in therapy to help bones and tissues heal. Some scientists believe purring may help cats recover from injuries, although this has not yet been proved."
+  ],
+  "questions": [
+   {
+    "prompt": "Scientists fully understand why cats purr.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Толық білмейді.",
+    "evidence": "scientists are still not completely sure how and why cats make it"
+   },
+   {
+    "prompt": "What makes the vocal cords vibrate during purring?",
+    "options": [
+     "The cat's heartbeat",
+     "Fast movements of muscles in the larynx",
+     "The cat's tail",
+     "Air from the stomach"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "muscles that open and close the space between the vocal cords very quickly",
+    "explain_kk": "Көмейдегі бұлшықеттер."
+   },
+   {
+    "prompt": "Why does purring sound almost continuous?",
+    "options": [
+     "It continues when the cat breathes in and out",
+     "Cats never breathe",
+     "Cats purr only when sleeping",
+     "It is very loud"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "purring continues while the cat breathes both in and out",
+    "explain_kk": "Дем алғанда да, шығарғанда да."
+   },
+   {
+    "prompt": "Cats only purr when they are happy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқа кезде де.",
+    "evidence": "cats also purr when they are hungry, frightened, injured or even dying"
+   },
+   {
+    "prompt": "Why do kittens purr?",
+    "options": [
+     "To call other cats",
+     "To scare enemies",
+     "To keep warm",
+     "To tell their mother they are safe and feeding"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "helps their mother know they are safe and feeding",
+    "explain_kk": "Анасына белгі."
+   },
+   {
+    "prompt": "What is special about the 'soliciting purr'?",
+    "options": [
+     "It is silent",
+     "It is only used at night",
+     "It contains a high sound similar to a baby's cry",
+     "It is very slow"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "It contains a high-pitched sound, similar to a baby's cry",
+    "explain_kk": "Бала жылағандай дыбыс."
+   },
+   {
+    "prompt": "People in the UK study found the soliciting purrs more urgent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шұғылырақ.",
+    "evidence": "People in the study found these purrs more urgent"
+   },
+   {
+    "prompt": "Lions can purr in the same way as pet cats.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде арыстан туралы айтылмаған."
+   },
+   {
+    "prompt": "What is true about the medical theory of purring?",
+    "options": [
+     "It has been proved",
+     "It has not yet been proved",
+     "Doctors use it in hospitals",
+     "It is only about kittens"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "although this has not yet been proved",
+    "explain_kk": "Әлі дәлелденбеген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A cat's voice box is also called the ___. (1 word)",
+    "accept": [
+     "larynx"
+    ],
+    "focus": "vocab",
+    "evidence": "A cat's larynx, or voice box",
+    "explain_kk": "larynx – көмей."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Purring frequencies are similar to those used to help bones ___. (1 word)",
+    "accept": [
+     "heal"
+    ],
+    "focus": "vocab",
+    "evidence": "help bones and tissues heal",
+    "explain_kk": "heal – жазылу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "rumble",
+    "ipa": "/ˈrʌmbl/",
+    "pos": "noun",
+    "kk": "гүрілдеу",
+    "example": "We heard the rumble of thunder."
+   },
+   {
+    "word": "larynx",
+    "ipa": "/ˈlærɪŋks/",
+    "pos": "noun",
+    "kk": "көмей",
+    "example": "The larynx is in the throat."
+   },
+   {
+    "word": "vocal cords",
+    "ipa": "/ˈvəʊkl kɔːdz/",
+    "pos": "noun",
+    "kk": "дауыс байламдары",
+    "example": "Singers protect their vocal cords."
+   },
+   {
+    "word": "vibrate",
+    "ipa": "/vaɪˈbreɪt/",
+    "pos": "verb",
+    "kk": "діріл",
+    "example": "My phone began to vibrate."
+   },
+   {
+    "word": "continuous",
+    "ipa": "/kənˈtɪnjuəs/",
+    "pos": "adjective",
+    "kk": "үздіксіз",
+    "example": "There was continuous rain."
+   },
+   {
+    "word": "injured",
+    "ipa": "/ˈɪndʒəd/",
+    "pos": "adjective",
+    "kk": "жараланған",
+    "example": "The injured player left the field."
+   },
+   {
+    "word": "signal",
+    "ipa": "/ˈsɪɡnəl/",
+    "pos": "noun",
+    "kk": "белгі",
+    "example": "A red light is a signal to stop."
+   },
+   {
+    "word": "urgent",
+    "ipa": "/ˈɜːdʒənt/",
+    "pos": "adjective",
+    "kk": "шұғыл",
+    "example": "This is an urgent message."
+   },
+   {
+    "word": "frequencies",
+    "ipa": "/ˈfriːkwənsiz/",
+    "pos": "noun",
+    "kk": "жиіліктер",
+    "example": "Radios use different frequencies."
+   },
+   {
+    "word": "tissues",
+    "ipa": "/ˈtɪʃuːz/",
+    "pos": "noun",
+    "kk": "ұлпалар",
+    "example": "Muscles are tissues."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-152",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "The story of the tenge",
+  "minutes": 8,
+  "text": [
+   "On 15 November 1993, people across Kazakhstan went to banks and exchange offices with bags of Soviet-style roubles. Within a few days, the old money was replaced by a new national currency, the tenge. Today 15 November is celebrated as the Day of National Currency, and the tenge is one of the clearest symbols of the country's independence.",
+   "The decision was not easy. After the Soviet Union collapsed in 1991, Kazakhstan, like several other former Soviet republics, continued to use the rouble for a time. However, Russia controlled the printing of roubles, and prices were rising very quickly. Leaving the 'rouble zone' meant that Kazakhstan could make its own decisions about money, but it also brought risks. The new banknotes were designed in secret and printed abroad, in the United Kingdom, before they were flown to Kazakhstan.",
+   "The name 'tenge' comes from an old Turkic word for a silver coin. Similar words exist in other languages: the Russian word 'dengi', meaning money, has the same origin. One tenge is divided into 100 tiyn, although tiyn coins are rarely used today.",
+   "The first years were difficult. Inflation was extremely high, and the value of the tenge fell sharply against the US dollar. Over time, however, the economy became more stable, partly thanks to income from oil and gas. Even so, the currency has lost value several times since then, especially when world oil prices dropped.",
+   "Kazakhstan's banknotes are famous among collectors for their design. They show symbols such as the Baiterek tower, golden eagles, the steppe and traditional ornaments, and some of them have won international awards for the most beautiful banknote of the year. Modern notes also include many security features, such as holograms and special threads, which make them very difficult to copy."
+  ],
+  "questions": [
+   {
+    "prompt": "The tenge was introduced in November 1993.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1993 жылғы 15 қараша.",
+    "evidence": "On 15 November 1993"
+   },
+   {
+    "prompt": "Why did Kazakhstan decide to leave the rouble zone?",
+    "options": [
+     "Russia controlled printing and prices were rising fast",
+     "Roubles were too heavy",
+     "The rouble had no coins",
+     "Banks closed"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Russia controlled the printing of roubles, and prices were rising very quickly",
+    "explain_kk": "Ресей басқарған, бағалар өскен."
+   },
+   {
+    "prompt": "The first tenge banknotes were printed in Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ұлыбританияда басылған.",
+    "evidence": "printed abroad, in the United Kingdom"
+   },
+   {
+    "prompt": "Where does the name 'tenge' come from?",
+    "options": [
+     "A Russian city",
+     "The name of a bank",
+     "A type of bird",
+     "An old Turkic word for a silver coin"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "comes from an old Turkic word for a silver coin",
+    "explain_kk": "Күміс тиын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "One tenge is divided into 100 ___. (1 word)",
+    "accept": [
+     "tiyn"
+    ],
+    "focus": "vocab",
+    "evidence": "One tenge is divided into 100 tiyn",
+    "explain_kk": "tiyn – тиын."
+   },
+   {
+    "prompt": "Tiyn coins are widely used in shops today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек қолданылады.",
+    "evidence": "tiyn coins are rarely used today"
+   },
+   {
+    "prompt": "What helped the economy become more stable?",
+    "options": [
+     "Tourism",
+     "Selling banknotes",
+     "Income from oil and gas",
+     "Farming only"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "partly thanks to income from oil and gas",
+    "explain_kk": "Мұнай-газ табысы."
+   },
+   {
+    "prompt": "When has the tenge lost value since then?",
+    "options": [
+     "When new banknotes appeared",
+     "When oil prices dropped",
+     "Every summer",
+     "When tourists came"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "especially when world oil prices dropped",
+    "explain_kk": "Мұнай бағасы түскенде."
+   },
+   {
+    "prompt": "Every banknote of Kazakhstan has won an international award.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде тек 'some of them' деп айтылған; барлығы туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "15 November is the Day of National ___. (1 word)",
+    "accept": [
+     "currency"
+    ],
+    "focus": "vocab",
+    "evidence": "the Day of National Currency",
+    "explain_kk": "currency – валюта."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "exchange",
+    "ipa": "/ɪksˈtʃeɪndʒ/",
+    "pos": "noun",
+    "kk": "айырбас",
+    "example": "The exchange office is open."
+   },
+   {
+    "word": "currency",
+    "ipa": "/ˈkʌrənsi/",
+    "pos": "noun",
+    "kk": "валюта",
+    "example": "The euro is a currency."
+   },
+   {
+    "word": "independence",
+    "ipa": "/ˌɪndɪˈpendəns/",
+    "pos": "noun",
+    "kk": "тәуелсіздік",
+    "example": "Kazakhstan gained independence in 1991."
+   },
+   {
+    "word": "collapsed",
+    "ipa": "/kəˈlæpst/",
+    "pos": "verb",
+    "kk": "күйреді",
+    "example": "The old bridge collapsed."
+   },
+   {
+    "word": "abroad",
+    "ipa": "/əˈbrɔːd/",
+    "pos": "adverb",
+    "kk": "шетелде",
+    "example": "She studied abroad."
+   },
+   {
+    "word": "origin",
+    "ipa": "/ˈɒrɪdʒɪn/",
+    "pos": "noun",
+    "kk": "шығу тегі",
+    "example": "The origin of the word is Latin."
+   },
+   {
+    "word": "inflation",
+    "ipa": "/ɪnˈfleɪʃn/",
+    "pos": "noun",
+    "kk": "инфляция",
+    "example": "Inflation makes prices rise."
+   },
+   {
+    "word": "sharply",
+    "ipa": "/ˈʃɑːpli/",
+    "pos": "adverb",
+    "kk": "күрт",
+    "example": "Prices rose sharply."
+   },
+   {
+    "word": "collectors",
+    "ipa": "/kəˈlektəz/",
+    "pos": "noun",
+    "kk": "коллекционерлер",
+    "example": "Collectors buy old coins."
+   },
+   {
+    "word": "ornaments",
+    "ipa": "/ˈɔːnəmənts/",
+    "pos": "noun",
+    "kk": "ою-өрнектер",
+    "example": "Kazakh ornaments are beautiful."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on facts about the national currency of Kazakhstan"
+  }
+ },
+ {
+  "id": "b1-r-153",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "How does a fridge keep food cold?",
+  "minutes": 8,
+  "text": [
+   "A fridge seems to make cold, but in physics there is no such thing as 'making cold'. Cold is simply the absence of heat. What a fridge really does is move heat from the inside of the box to the outside. If you put your hand near the back or the bottom of a fridge, you can often feel that the air there is warm. That warmth was once inside, in your milk and vegetables.",
+   "The key to this process is a special liquid called a refrigerant, which flows through a closed loop of pipes. The refrigerant has a very low boiling point. When a liquid evaporates and turns into a gas, it absorbs heat from its surroundings. You feel the same effect when you step out of a swimming pool: the water evaporating from your skin takes heat away and makes you shiver.",
+   "Inside the fridge, the refrigerant passes through thin pipes, usually hidden in the back wall, called the evaporator. Here it boils at a low temperature and absorbs heat from the food and air. The warm gas then travels to the compressor, a small pump that is the part you hear humming. The compressor squeezes the gas, which makes it hotter. Next, the hot gas moves through the condenser coils on the outside of the fridge, where it gives its heat away to the kitchen and turns back into a liquid. Finally, it passes through a narrow valve, its pressure drops, it cools, and the cycle begins again.",
+   "Before electric fridges, people kept food cool with ice cut from frozen lakes in winter and stored in special buildings. In many parts of Kazakhstan, families used cellars dug deep into the ground, where the temperature stays low all year.",
+   "Modern fridges use much less energy than older models, but they still run all day and night. Keeping the door closed and leaving space behind the fridge for warm air to escape can help them work more efficiently."
+  ],
+  "questions": [
+   {
+    "prompt": "According to the text, a fridge produces cold.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Суық жасамайды, жылуды тасымалдайды.",
+    "evidence": "there is no such thing as 'making cold'"
+   },
+   {
+    "prompt": "What does a fridge really do?",
+    "options": [
+     "It moves heat from inside to outside",
+     "It destroys heat",
+     "It adds cold air",
+     "It freezes water"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "move heat from the inside of the box to the outside",
+    "explain_kk": "Жылуды сыртқа шығарады."
+   },
+   {
+    "prompt": "The air near the back of a fridge is often warm.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жылы.",
+    "evidence": "you can often feel that the air there is warm"
+   },
+   {
+    "prompt": "What happens when a liquid evaporates?",
+    "options": [
+     "It releases heat",
+     "It becomes heavier",
+     "It changes colour",
+     "It absorbs heat from its surroundings"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "it absorbs heat from its surroundings",
+    "explain_kk": "Жылу сіңіреді."
+   },
+   {
+    "prompt": "Why does the swimming pool example appear in the text?",
+    "options": [
+     "To explain how pools are cleaned",
+     "To compare fridges and pools",
+     "To show evaporation takes heat away",
+     "To show water is cold"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the water evaporating from your skin takes heat away",
+    "explain_kk": "Булану жылуды алады."
+   },
+   {
+    "prompt": "Which part of the fridge makes the humming sound?",
+    "options": [
+     "The evaporator",
+     "The compressor",
+     "The condenser",
+     "The door"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the compressor, a small pump that is the part you hear humming",
+    "explain_kk": "Компрессор."
+   },
+   {
+    "prompt": "The compressor makes the gas colder.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ыстығырақ етеді.",
+    "evidence": "The compressor squeezes the gas, which makes it hotter"
+   },
+   {
+    "prompt": "What happens in the condenser coils?",
+    "options": [
+     "The refrigerant gives away heat and becomes liquid",
+     "Food is frozen",
+     "The refrigerant boils",
+     "Water is collected"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "gives its heat away to the kitchen and turns back into a liquid",
+    "explain_kk": "Жылу береді, сұйыққа айналады."
+   },
+   {
+    "prompt": "Cellars in Kazakhstan were heated in winter.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Before fridges, people stored ___ cut from frozen lakes. (1 word)",
+    "accept": [
+     "ice"
+    ],
+    "focus": "vocab",
+    "evidence": "with ice cut from frozen lakes",
+    "explain_kk": "ice – мұз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The special liquid in a fridge is called a ___. (1 word)",
+    "accept": [
+     "refrigerant"
+    ],
+    "focus": "vocab",
+    "evidence": "a special liquid called a refrigerant",
+    "explain_kk": "refrigerant – хладагент."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "absence",
+    "ipa": "/ˈæbsəns/",
+    "pos": "noun",
+    "kk": "болмауы",
+    "example": "Darkness is the absence of light."
+   },
+   {
+    "word": "refrigerant",
+    "ipa": "/rɪˈfrɪdʒərənt/",
+    "pos": "noun",
+    "kk": "салқындатқыш зат",
+    "example": "The refrigerant flows in pipes."
+   },
+   {
+    "word": "boiling point",
+    "ipa": "/ˈbɔɪlɪŋ pɔɪnt/",
+    "pos": "noun",
+    "kk": "қайнау температурасы",
+    "example": "Water's boiling point is 100°C."
+   },
+   {
+    "word": "evaporates",
+    "ipa": "/ɪˈvæpəreɪts/",
+    "pos": "verb",
+    "kk": "буланады",
+    "example": "Water evaporates in the sun."
+   },
+   {
+    "word": "absorbs",
+    "ipa": "/əbˈzɔːbz/",
+    "pos": "verb",
+    "kk": "сіңіреді",
+    "example": "A sponge absorbs water."
+   },
+   {
+    "word": "shiver",
+    "ipa": "/ˈʃɪvə/",
+    "pos": "verb",
+    "kk": "дірілдеу",
+    "example": "I shiver when it's cold."
+   },
+   {
+    "word": "squeezes",
+    "ipa": "/ˈskwiːzɪz/",
+    "pos": "verb",
+    "kk": "қысады",
+    "example": "She squeezes the lemon."
+   },
+   {
+    "word": "coils",
+    "ipa": "/kɔɪlz/",
+    "pos": "noun",
+    "kk": "орамдар, иректер",
+    "example": "Copper coils are at the back."
+   },
+   {
+    "word": "cellars",
+    "ipa": "/ˈseləz/",
+    "pos": "noun",
+    "kk": "жертөлелер",
+    "example": "They keep potatoes in cellars."
+   },
+   {
+    "word": "efficiently",
+    "ipa": "/ɪˈfɪʃntli/",
+    "pos": "adverb",
+    "kk": "тиімді",
+    "example": "Use energy efficiently."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-154",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why are some people left-handed?",
+  "minutes": 8,
+  "text": [
+   "Look around a classroom and you will probably find two or three left-handed students. Around ten per cent of people in the world prefer to use their left hand for writing, eating and throwing. This number has stayed surprisingly stable for thousands of years. Studies of ancient tools and cave paintings suggest that our ancestors had roughly the same mix of right- and left-handers as we do today.",
+   "So what decides which hand we prefer? For a long time people believed that a single 'left-handed gene' was responsible. Scientists now know the story is more complicated. Many different genes each have a very small effect, and environment also plays a role. Even identical twins, who share all their genes, are sometimes different: one is right-handed and the other left-handed. In fact, ultrasound scans show that babies already prefer one hand before they are born, often sucking the thumb of that hand.",
+   "Handedness is connected to the way the brain is organised. The left side of the brain controls the right side of the body, and the right side of the brain controls the left. In most right-handed people, language is processed mainly in the left half of the brain. In left-handers, the picture is more varied: many also use the left side for language, but some use the right side or both.",
+   "In the past, left-handers often had a hard time. In many countries, including the Soviet Union, teachers forced left-handed children to write with their right hand. Some children who were 'retrained' later reported problems such as stammering or poor handwriting. In several languages, the word for 'left' also had negative meanings, while 'right' meant correct or proper.",
+   "Today, attitudes have changed. Left-handed scissors, computer mice and guitars are easy to find. In some sports, such as tennis, boxing and fencing, left-handers may even have an advantage, because their opponents are less used to playing against them."
+  ],
+  "questions": [
+   {
+    "prompt": "About a tenth of people are left-handed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "10%.",
+    "evidence": "Around ten per cent of people"
+   },
+   {
+    "prompt": "The share of left-handers has grown quickly in recent centuries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тұрақты.",
+    "evidence": "This number has stayed surprisingly stable for thousands of years"
+   },
+   {
+    "prompt": "What do scientists now believe about handedness?",
+    "options": [
+     "One gene decides it",
+     "Only parents decide it",
+     "It depends on diet",
+     "Many genes and the environment affect it"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Many different genes each have a very small effect, and environment also plays a role",
+    "explain_kk": "Көп ген және орта."
+   },
+   {
+    "prompt": "Why are identical twins mentioned?",
+    "options": [
+     "They are always left-handed",
+     "They write very well",
+     "They show that genes alone do not decide handedness",
+     "They share a brain"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Even identical twins, who share all their genes, are sometimes different",
+    "explain_kk": "Гендер бәрін шешпейді."
+   },
+   {
+    "prompt": "Babies can show a hand preference before birth.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Туылмай тұрып.",
+    "evidence": "babies already prefer one hand before they are born"
+   },
+   {
+    "prompt": "Which side of the brain controls the left hand?",
+    "options": [
+     "The left side",
+     "The right side",
+     "Both sides equally",
+     "Neither side"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the right side of the brain controls the left",
+    "explain_kk": "Оң жақ ми."
+   },
+   {
+    "prompt": "What is true about language in left-handers' brains?",
+    "options": [
+     "The picture is more varied",
+     "It is always on the right",
+     "They have no language area",
+     "It is always on the left"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "In left-handers, the picture is more varied",
+    "explain_kk": "Әртүрлі."
+   },
+   {
+    "prompt": "Soviet teachers sometimes made left-handed children write with their right hand.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Мәжбүрлеген.",
+    "evidence": "teachers forced left-handed children to write with their right hand"
+   },
+   {
+    "prompt": "Left-handed people live longer than right-handed people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "Why may left-handers have an advantage in tennis or boxing?",
+    "options": [
+     "They are stronger",
+     "They train more",
+     "They are taller",
+     "Opponents are less used to them"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "their opponents are less used to playing against them",
+    "explain_kk": "Қарсыластар үйренбеген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some retrained children later had problems such as ___. (1 word)",
+    "accept": [
+     "stammering"
+    ],
+    "focus": "vocab",
+    "evidence": "problems such as stammering",
+    "explain_kk": "stammering – тұтығу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "prefer",
+    "ipa": "/prɪˈfɜː/",
+    "pos": "verb",
+    "kk": "артық көру",
+    "example": "I prefer tea to coffee."
+   },
+   {
+    "word": "stable",
+    "ipa": "/ˈsteɪbl/",
+    "pos": "adjective",
+    "kk": "тұрақты",
+    "example": "Prices are stable."
+   },
+   {
+    "word": "identical",
+    "ipa": "/aɪˈdentɪkl/",
+    "pos": "adjective",
+    "kk": "бірдей",
+    "example": "They are identical twins."
+   },
+   {
+    "word": "ultrasound",
+    "ipa": "/ˈʌltrəsaʊnd/",
+    "pos": "noun",
+    "kk": "ультрадыбыс (УЗИ)",
+    "example": "The doctor did an ultrasound."
+   },
+   {
+    "word": "sucking",
+    "ipa": "/ˈsʌkɪŋ/",
+    "pos": "verb",
+    "kk": "сору",
+    "example": "The baby is sucking its thumb."
+   },
+   {
+    "word": "organised",
+    "ipa": "/ˈɔːɡənaɪzd/",
+    "pos": "verb",
+    "kk": "ұйымдастырылған",
+    "example": "The files are well organised."
+   },
+   {
+    "word": "processed",
+    "ipa": "/ˈprəʊsest/",
+    "pos": "verb",
+    "kk": "өңделеді",
+    "example": "Information is processed in the brain."
+   },
+   {
+    "word": "forced",
+    "ipa": "/fɔːst/",
+    "pos": "verb",
+    "kk": "мәжбүрледі",
+    "example": "They forced him to leave."
+   },
+   {
+    "word": "attitudes",
+    "ipa": "/ˈætɪtjuːdz/",
+    "pos": "noun",
+    "kk": "көзқарастар",
+    "example": "Attitudes to women have changed."
+   },
+   {
+    "word": "opponents",
+    "ipa": "/əˈpəʊnənts/",
+    "pos": "noun",
+    "kk": "қарсыластар",
+    "example": "She beat all her opponents."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-155",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "How the Paralympic Games began",
+  "minutes": 8,
+  "text": [
+   "Every Olympic year, a few weeks after the Olympic Games end, thousands of athletes with disabilities arrive in the same city to compete in the Paralympic Games. Today they are one of the largest sports events in the world, watched by billions of people. But they began in a small hospital in England, thanks to one doctor.",
+   "Ludwig Guttmann was a German-Jewish neurologist who escaped from Nazi Germany in 1939 and moved to Britain. In 1944, he was asked to open a special unit for soldiers with spinal injuries at Stoke Mandeville Hospital. At that time, most people with such injuries were expected to stay in bed and die within a few years. Guttmann refused to accept this. He believed that patients needed activity, independence and hope, and he made sport an important part of their treatment.",
+   "On 29 July 1948, the same day the London Olympic Games opened, Guttmann organised an archery competition for sixteen patients in wheelchairs. He called it the Stoke Mandeville Games. The event grew every year, and in 1952 a team from the Netherlands joined, making it international.",
+   "In 1960, the games were held in Rome, a few days after the Olympics, with about 400 athletes from 23 countries. This event is now recognised as the first Paralympic Games. The name comes from the Greek word 'para', meaning 'beside', because the Games take place alongside the Olympics. Since 1988 in Seoul, the Paralympics have usually used the same venues as the Olympic Games.",
+   "Today Paralympians compete in more than twenty sports, from swimming and athletics to wheelchair basketball and blind football. Athletes are placed in classes according to their type of disability, so that competition is as fair as possible. Many Paralympians say that the Games have changed how society sees disability: not as something that stops people, but as one part of who they are."
+  ],
+  "questions": [
+   {
+    "prompt": "The Paralympic Games started in a hospital.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ауруханада басталған.",
+    "evidence": "they began in a small hospital in England"
+   },
+   {
+    "prompt": "Why did Guttmann move to Britain?",
+    "options": [
+     "To study sport",
+     "He was invited by the Olympics",
+     "He escaped from Nazi Germany",
+     "To open a school"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "escaped from Nazi Germany in 1939",
+    "explain_kk": "Нацистік Германиядан қашқан."
+   },
+   {
+    "prompt": "What did most people expect for patients with spinal injuries at that time?",
+    "options": [
+     "A fast recovery",
+     "That they would stay in bed and die within a few years",
+     "That they would play sports",
+     "That they would go home soon"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "expected to stay in bed and die within a few years",
+    "explain_kk": "Төсекте жатып, қайтыс болады деп күткен."
+   },
+   {
+    "prompt": "What did Guttmann believe patients needed?",
+    "options": [
+     "Activity, independence and hope",
+     "More rest",
+     "Stronger medicine",
+     "Quiet rooms"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "patients needed activity, independence and hope",
+    "explain_kk": "Белсенділік, тәуелсіздік, үміт."
+   },
+   {
+    "prompt": "The first Stoke Mandeville competition took place on the same day the London Olympics opened.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сол күні.",
+    "evidence": "On 29 July 1948, the same day the London Olympic Games opened"
+   },
+   {
+    "prompt": "When did the Stoke Mandeville Games become international?",
+    "options": [
+     "1948",
+     "1960",
+     "1988",
+     "1952"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "in 1952 a team from the Netherlands joined, making it international",
+    "explain_kk": "1952 жылы."
+   },
+   {
+    "prompt": "The first Paralympic Games were held in London.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Римде.",
+    "evidence": "In 1960, the games were held in Rome"
+   },
+   {
+    "prompt": "What does 'para' mean in the name 'Paralympics'?",
+    "options": [
+     "Strong",
+     "Brave",
+     "Beside",
+     "Second"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "'para', meaning 'beside'",
+    "explain_kk": "«Қатар, жанында»."
+   },
+   {
+    "prompt": "Guttmann won a medal at the 1960 Games.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The first competition in 1948 was in ___. (1 word)",
+    "accept": [
+     "archery"
+    ],
+    "focus": "vocab",
+    "evidence": "organised an archery competition",
+    "explain_kk": "archery – садақ ату."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Athletes are placed in ___ according to their type of disability. (1 word)",
+    "accept": [
+     "classes"
+    ],
+    "focus": "vocab",
+    "evidence": "Athletes are placed in classes",
+    "explain_kk": "classes – сыныптар, топтар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "disabilities",
+    "ipa": "/ˌdɪsəˈbɪlətiz/",
+    "pos": "noun",
+    "kk": "мүмкіндігі шектеулілік",
+    "example": "People with disabilities can do sport."
+   },
+   {
+    "word": "neurologist",
+    "ipa": "/njʊəˈrɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "невролог",
+    "example": "The neurologist studied the brain scan."
+   },
+   {
+    "word": "spinal",
+    "ipa": "/ˈspaɪnl/",
+    "pos": "adjective",
+    "kk": "омыртқаға қатысты",
+    "example": "He had a spinal injury."
+   },
+   {
+    "word": "unit",
+    "ipa": "/ˈjuːnɪt/",
+    "pos": "noun",
+    "kk": "бөлім",
+    "example": "The hospital has a new unit."
+   },
+   {
+    "word": "refused",
+    "ipa": "/rɪˈfjuːzd/",
+    "pos": "verb",
+    "kk": "бас тартты",
+    "example": "She refused to give up."
+   },
+   {
+    "word": "treatment",
+    "ipa": "/ˈtriːtmənt/",
+    "pos": "noun",
+    "kk": "емдеу",
+    "example": "The treatment worked."
+   },
+   {
+    "word": "archery",
+    "ipa": "/ˈɑːtʃəri/",
+    "pos": "noun",
+    "kk": "садақ ату",
+    "example": "Archery is an old sport."
+   },
+   {
+    "word": "wheelchairs",
+    "ipa": "/ˈwiːltʃeəz/",
+    "pos": "noun",
+    "kk": "мүгедектер арбасы",
+    "example": "The building has ramps for wheelchairs."
+   },
+   {
+    "word": "alongside",
+    "ipa": "/əˌlɒŋˈsaɪd/",
+    "pos": "preposition",
+    "kk": "қатар, жанында",
+    "example": "He worked alongside his father."
+   },
+   {
+    "word": "venues",
+    "ipa": "/ˈvenjuːz/",
+    "pos": "noun",
+    "kk": "өтетін орындар",
+    "example": "The venues are ready for the games."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

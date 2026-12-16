@@ -1,0 +1,1341 @@
+[
+ {
+  "id": "c1-r-151",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "work",
+  "title": "The Hawthorne effect: anatomy of a famous finding",
+  "minutes": 13,
+  "text": [
+   "Few findings in the social sciences are as widely cited as the Hawthorne effect, the idea that people change their behaviour simply because they know they are being observed. The term is invoked in medicine, education and management, often as a warning that any intervention may appear to work merely because participants feel watched. Yet the history of the original studies is far murkier than the textbook version suggests.",
+   "Between 1924 and 1932, researchers conducted a series of experiments at the Hawthorne Works, a large factory near Chicago that produced telephone equipment for the Western Electric Company. The first studies examined whether brighter lighting would increase productivity. According to the familiar account, output rose whether the lights were turned up or down, and even when they were dimmed almost to the level of moonlight. The researchers concluded that something other than lighting was at work: the workers were responding to the attention they received.",
+   "Later studies at the plant, led in part by the Harvard researcher Elton Mayo, examined the effects of rest breaks, shorter hours and payment schemes on a small group of women assembling telephone relays. Productivity generally increased over the course of the experiment. Mayo and his colleagues interpreted this as evidence that social factors, such as group cohesion and the interest shown by supervisors, mattered more to workers than purely physical conditions. Their conclusions helped to found the 'human relations' movement in management.",
+   "The term 'Hawthorne effect' itself was coined only in 1958, by the psychologist Henry Landsberger, and subsequent reanalyses have cast doubt on the original evidence. The lighting experiments were never formally published, and their data were long thought lost. When the economists Steven Levitt and John List located and analysed surviving data in 2011, they found that the patterns were much weaker than the legend claimed and could partly be explained by other factors, such as the fact that lighting changes were always made on Sundays, so that Monday output was compared with Saturday's. In the relay assembly studies, two workers were replaced partway through by more productive colleagues, and payment arrangements changed, complicating any simple interpretation.",
+   "None of this means that observation never affects behaviour. Numerous studies confirm that people may work harder, report more favourably or comply more fully with rules when they know they are being monitored. Clinical trials use control groups precisely to account for such influences. The problem is that 'the Hawthorne effect' is often used as a vague catch-all explanation rather than a precisely defined mechanism, which makes it difficult to test.",
+   "The story offers a cautionary lesson about how scientific folklore forms. A striking, simple narrative, repeated through decades of textbooks, can acquire an authority that the underlying evidence never possessed. Returning to original data, as Levitt and List did, is unglamorous work, but it is essential if social science is to distinguish what it knows from what it merely repeats."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the Hawthorne effect?",
+    "options": [
+     "Workers prefer bright light",
+     "People change behaviour because they know they are observed",
+     "Factories are more productive at night",
+     "Breaks reduce output"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "people change their behaviour simply because they know they are being observed",
+    "explain_kk": "Бақыланғанын білгендіктен өзгеру."
+   },
+   {
+    "prompt": "The writer suggests the textbook account is more reliable than the original history.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тарихы күмәндірек.",
+    "evidence": "the history of the original studies is far murkier than the textbook version suggests"
+   },
+   {
+    "prompt": "What did the Hawthorne Works produce?",
+    "options": [
+     "Telephone equipment",
+     "Cars",
+     "Light bulbs",
+     "Clothing"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "produced telephone equipment",
+    "explain_kk": "Телефон жабдықтары."
+   },
+   {
+    "prompt": "According to the familiar account, what happened in the lighting studies?",
+    "options": [
+     "Output fell when lights were dimmed",
+     "Lighting had a clear effect",
+     "Workers refused to participate",
+     "Output rose whether lights were brighter or dimmer"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "output rose whether the lights were turned up or down",
+    "explain_kk": "Жарыққа қарамастан өсті."
+   },
+   {
+    "prompt": "What did Mayo conclude?",
+    "options": [
+     "Physical conditions matter most",
+     "Pay was the only factor",
+     "Social factors mattered more than physical conditions",
+     "Women worked harder than men"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "social factors, such as group cohesion and the interest shown by supervisors, mattered more",
+    "explain_kk": "Әлеуметтік факторлар."
+   },
+   {
+    "prompt": "Mayo coined the term 'Hawthorne effect'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ландсбергер.",
+    "evidence": "was coined only in 1958, by the psychologist Henry Landsberger"
+   },
+   {
+    "prompt": "The lighting experiments were formally published in a major journal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жарияланбаған.",
+    "evidence": "The lighting experiments were never formally published"
+   },
+   {
+    "prompt": "What problem did Levitt and List identify with the timing of lighting changes?",
+    "options": [
+     "Changes were made at night",
+     "Changes were always made on Sundays, so Monday was compared with Saturday",
+     "Changes were random",
+     "Changes were never recorded"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "lighting changes were always made on Sundays, so that Monday output was compared with Saturday's",
+    "explain_kk": "Жексенбі өзгерісі."
+   },
+   {
+    "prompt": "What complicated the relay assembly studies?",
+    "options": [
+     "Two workers were replaced and payment changed",
+     "The factory closed",
+     "Lights failed",
+     "Mayo left"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "two workers were replaced partway through by more productive colleagues, and payment arrangements changed",
+    "explain_kk": "Жұмысшы ауысты, төлем өзгерді."
+   },
+   {
+    "prompt": "What is the writer's main criticism of how the term is used?",
+    "options": [
+     "It is too precise",
+     "It is never used",
+     "It is only used in medicine",
+     "It is used as a vague catch-all explanation"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "often used as a vague catch-all explanation rather than a precisely defined mechanism",
+    "explain_kk": "Бұлдыр жалпы түсіндірме."
+   },
+   {
+    "prompt": "Levitt and List were awarded a Nobel Prize for their reanalysis.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The story shows how scientific ___ forms. (1 word)",
+    "accept": [
+     "folklore"
+    ],
+    "focus": "vocab",
+    "evidence": "how scientific folklore forms",
+    "explain_kk": "folklore – фольклор, ауыз әңгіме."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mayo's conclusions helped to found the 'human ___' movement. (1 word)",
+    "accept": [
+     "relations"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'human relations' movement",
+    "explain_kk": "human relations – адами қатынастар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "invoked",
+    "ipa": "/ɪnˈvəʊkt/",
+    "pos": "verb",
+    "kk": "сілтеме жасалады",
+    "example": "The law was invoked."
+   },
+   {
+    "word": "intervention",
+    "ipa": "/ˌɪntəˈvenʃn/",
+    "pos": "noun",
+    "kk": "араласу, шара",
+    "example": "Early intervention helps."
+   },
+   {
+    "word": "murkier",
+    "ipa": "/ˈmɜːkiə/",
+    "pos": "adjective",
+    "kk": "бұлдырырақ",
+    "example": "The truth is murkier."
+   },
+   {
+    "word": "productivity",
+    "ipa": "/ˌprɒdʌkˈtɪvəti/",
+    "pos": "noun",
+    "kk": "өнімділік",
+    "example": "Productivity increased."
+   },
+   {
+    "word": "dimmed",
+    "ipa": "/dɪmd/",
+    "pos": "verb",
+    "kk": "күңгірттенді",
+    "example": "The lights were dimmed."
+   },
+   {
+    "word": "assembling",
+    "ipa": "/əˈsemblɪŋ/",
+    "pos": "verb",
+    "kk": "құрастыру",
+    "example": "Assembling furniture."
+   },
+   {
+    "word": "cohesion",
+    "ipa": "/kəʊˈhiːʒn/",
+    "pos": "noun",
+    "kk": "ұйымшылдық",
+    "example": "Social cohesion."
+   },
+   {
+    "word": "coined",
+    "ipa": "/kɔɪnd/",
+    "pos": "verb",
+    "kk": "ойлап тапты (термин)",
+    "example": "He coined the phrase."
+   },
+   {
+    "word": "comply",
+    "ipa": "/kəmˈplaɪ/",
+    "pos": "verb",
+    "kk": "бағыну",
+    "example": "Comply with the rules."
+   },
+   {
+    "word": "catch-all",
+    "ipa": "/ˈkætʃ ɔːl/",
+    "pos": "adjective",
+    "kk": "бәрін қамтитын",
+    "example": "A catch-all term."
+   },
+   {
+    "word": "folklore",
+    "ipa": "/ˈfəʊklɔː/",
+    "pos": "noun",
+    "kk": "фольклор",
+    "example": "Scientific folklore."
+   },
+   {
+    "word": "unglamorous",
+    "ipa": "/ʌnˈɡlæmərəs/",
+    "pos": "adjective",
+    "kk": "көзге түспейтін",
+    "example": "Unglamorous work."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-152",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Kafka's betrayed wish",
+  "minutes": 13,
+  "text": [
+   "When Franz Kafka died of tuberculosis in 1924, at the age of forty, he was known only to a small circle of readers. He had published a handful of stories, including 'The Metamorphosis', in which a travelling salesman wakes to find himself transformed into a giant insect. Most of his work remained in manuscript: notebooks, letters, diaries and three unfinished novels. He left clear instructions to his closest friend, the writer Max Brod, that all of it should be burned, unread.",
+   "Brod refused. Within a few years he had edited and published 'The Trial', 'The Castle' and 'Amerika', and he spent much of his life promoting Kafka's reputation. In 1939, as Nazi troops entered Prague, Brod escaped on the last train before the border closed, carrying a suitcase full of Kafka's papers to Palestine. Had he obeyed his friend, some of the most influential works of twentieth-century literature would not exist.",
+   "Brod defended his decision by arguing that Kafka had known he would not comply; Kafka had, after all, chosen as his executor the one person who had repeatedly told him he would never destroy his writing. Others have suggested that Kafka's request reflected his perfectionism and self-doubt rather than a settled wish. Whether Brod's choice was a betrayal or an act of deeper loyalty remains a classic question in literary ethics.",
+   "What readers found in those papers has shaped how we describe modern life. In 'The Trial', Josef K. is arrested one morning without being told his crime, and spends the novel navigating an impenetrable legal system that never explains itself. The adjective 'Kafkaesque', now used in many languages, describes situations of nightmarish bureaucratic absurdity, in which individuals confront powerful, faceless systems whose logic they cannot grasp.",
+   "Yet many scholars warn against reading Kafka only as a prophet of totalitarianism or bureaucracy. His work is also strikingly funny; Kafka reportedly laughed so much while reading his stories aloud to friends that he could barely continue. His fiction explores guilt, family, the body and the longing for belonging, themes rooted in his difficult relationship with his domineering father and his position as a German-speaking Jew in Prague.",
+   "The fate of the papers became a story in itself. After Brod's death in 1968, the manuscripts passed to his secretary, Esther Hoffe, and then to her daughters, who sought to sell them. A long legal battle followed, involving the National Library of Israel and the German Literature Archive in Marbach. In 2016, Israel's Supreme Court ruled that the papers belonged to the National Library. A writer who wanted his work destroyed had become the subject of an international dispute over who owned it."
+  ],
+  "questions": [
+   {
+    "prompt": "How was Kafka known at his death?",
+    "options": [
+     "As a world-famous author",
+     "As a lawyer",
+     "Only to a small circle of readers",
+     "As a politician"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "he was known only to a small circle of readers",
+    "explain_kk": "Аз оқырманға ғана."
+   },
+   {
+    "prompt": "What happens in 'The Metamorphosis'?",
+    "options": [
+     "A man is arrested",
+     "A salesman wakes up transformed into an insect",
+     "A castle is built",
+     "A family emigrates"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "wakes to find himself transformed into a giant insect",
+    "explain_kk": "Жәндікке айналады."
+   },
+   {
+    "prompt": "Kafka asked Brod to publish his manuscripts after his death.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өртеуді сұраған.",
+    "evidence": "all of it should be burned, unread"
+   },
+   {
+    "prompt": "How did Brod save the papers in 1939?",
+    "options": [
+     "He escaped on the last train with them to Palestine",
+     "He hid them in Prague",
+     "He sent them to Germany",
+     "He buried them"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Brod escaped on the last train before the border closed, carrying a suitcase full of Kafka's papers to Palestine",
+    "explain_kk": "Соңғы пойызбен."
+   },
+   {
+    "prompt": "What was Brod's main argument for disobeying Kafka?",
+    "options": [
+     "Kafka was not serious",
+     "Money was needed",
+     "The law required publication",
+     "Kafka chose an executor who had said he would never destroy the work"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Kafka had, after all, chosen as his executor the one person who had repeatedly told him he would never destroy his writing",
+    "explain_kk": "Өртемейтін адамды таңдаған."
+   },
+   {
+    "prompt": "What does 'Kafkaesque' describe?",
+    "options": [
+     "Funny situations",
+     "Romantic love",
+     "Nightmarish bureaucratic absurdity",
+     "Travel adventures"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "situations of nightmarish bureaucratic absurdity",
+    "explain_kk": "Бюрократиялық абсурд."
+   },
+   {
+    "prompt": "Josef K. is told his crime at the beginning of 'The Trial'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Айтылмайды.",
+    "evidence": "without being told his crime"
+   },
+   {
+    "prompt": "Why do scholars warn against reading Kafka only as a prophet of bureaucracy?",
+    "options": [
+     "He never wrote about law",
+     "His work is also funny and deals with personal themes",
+     "He was a bureaucrat",
+     "His books are short"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "His work is also strikingly funny",
+    "explain_kk": "Әзіл мен жеке тақырыптар."
+   },
+   {
+    "prompt": "Kafka reportedly laughed while reading his stories to friends.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Күлген.",
+    "evidence": "Kafka reportedly laughed so much while reading his stories aloud"
+   },
+   {
+    "prompt": "Which themes are mentioned in Kafka's fiction?",
+    "options": [
+     "Guilt, family, the body and belonging",
+     "Space travel and science",
+     "Sport and health",
+     "War and victory"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "explores guilt, family, the body and the longing for belonging",
+    "explain_kk": "Кінә, отбасы, тән, тиесілілік."
+   },
+   {
+    "prompt": "What did Israel's Supreme Court decide in 2016?",
+    "options": [
+     "The papers belonged to Hoffe's daughters",
+     "The papers should go to Germany",
+     "The papers should be burned",
+     "The papers belonged to the National Library of Israel"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "ruled that the papers belonged to the National Library",
+    "explain_kk": "Ұлттық кітапхана."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kafka's request may have reflected his perfectionism and ___. (2 words, hyphenated)",
+    "accept": [
+     "self-doubt"
+    ],
+    "focus": "vocab",
+    "evidence": "his perfectionism and self-doubt",
+    "explain_kk": "self-doubt – өзіне сенбеу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kafka had a difficult relationship with his ___ father. (1 word)",
+    "accept": [
+     "domineering"
+    ],
+    "focus": "vocab",
+    "evidence": "his domineering father",
+    "explain_kk": "domineering – үстемдік етуші."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tuberculosis",
+    "ipa": "/tjuːˌbɜːkjuˈləʊsɪs/",
+    "pos": "noun",
+    "kk": "туберкулез",
+    "example": "He died of tuberculosis."
+   },
+   {
+    "word": "manuscript",
+    "ipa": "/ˈmænjuskrɪpt/",
+    "pos": "noun",
+    "kk": "қолжазба",
+    "example": "The original manuscript."
+   },
+   {
+    "word": "executor",
+    "ipa": "/ɪɡˈzekjətə/",
+    "pos": "noun",
+    "kk": "өсиет орындаушы",
+    "example": "He was named executor."
+   },
+   {
+    "word": "perfectionism",
+    "ipa": "/pəˈfekʃənɪzəm/",
+    "pos": "noun",
+    "kk": "кемелдікке ұмтылу",
+    "example": "Perfectionism can be harmful."
+   },
+   {
+    "word": "betrayal",
+    "ipa": "/bɪˈtreɪəl/",
+    "pos": "noun",
+    "kk": "опасыздық",
+    "example": "An act of betrayal."
+   },
+   {
+    "word": "impenetrable",
+    "ipa": "/ɪmˈpenɪtrəbl/",
+    "pos": "adjective",
+    "kk": "өтуге болмайтын, түсініксіз",
+    "example": "An impenetrable forest."
+   },
+   {
+    "word": "bureaucratic",
+    "ipa": "/ˌbjʊərəˈkrætɪk/",
+    "pos": "adjective",
+    "kk": "бюрократиялық",
+    "example": "Bureaucratic procedures."
+   },
+   {
+    "word": "absurdity",
+    "ipa": "/əbˈsɜːdəti/",
+    "pos": "noun",
+    "kk": "абсурд",
+    "example": "The absurdity of the situation."
+   },
+   {
+    "word": "totalitarianism",
+    "ipa": "/təʊˌtælɪˈteəriənɪzəm/",
+    "pos": "noun",
+    "kk": "тоталитаризм",
+    "example": "The rise of totalitarianism."
+   },
+   {
+    "word": "longing",
+    "ipa": "/ˈlɒŋɪŋ/",
+    "pos": "noun",
+    "kk": "сағыныш, аңсау",
+    "example": "A longing for home."
+   },
+   {
+    "word": "domineering",
+    "ipa": "/ˌdɒmɪˈnɪərɪŋ/",
+    "pos": "adjective",
+    "kk": "билеуші, үстемдік етуші",
+    "example": "A domineering boss."
+   },
+   {
+    "word": "dispute",
+    "ipa": "/dɪˈspjuːt/",
+    "pos": "noun",
+    "kk": "дау",
+    "example": "A legal dispute."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-153",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "space",
+  "title": "Neutrinos: the ghosts of the universe",
+  "minutes": 13,
+  "text": [
+   "As you read this sentence, trillions of particles are passing through your body every second. They stream from the Sun, travel through the entire Earth and out the other side, and almost never interact with anything. These are neutrinos, perhaps the most elusive particles known to physics, and studying them has required some of the most extraordinary experiments ever devised.",
+   "Their existence was first proposed in 1930 by the Austrian physicist Wolfgang Pauli, who was trying to rescue the law of conservation of energy. In a type of radioactive decay, energy appeared to be missing. Pauli suggested that an invisible, neutral particle was carrying it away. He was so uneasy about the idea that he reportedly remarked he had done a terrible thing by postulating a particle that could not be detected. It took until 1956 for Clyde Cowan and Frederick Reines to confirm its existence, using the intense flood of neutrinos from a nuclear reactor.",
+   "Detecting neutrinos is so difficult because they carry no electric charge and are affected only by gravity and the weak nuclear force. A neutrino could pass through a block of lead a light-year thick with a good chance of emerging untouched. To catch even a few, physicists build enormous detectors, usually deep underground to shield them from other cosmic radiation. Japan's Super-Kamiokande, for example, is a tank holding 50,000 tonnes of ultra-pure water, lined with thousands of light sensors that record the faint flashes produced when a neutrino occasionally collides with a particle.",
+   "Such experiments solved a long-standing puzzle. For decades, detectors had recorded only about a third to a half of the solar neutrinos predicted by models of the Sun. The resolution, confirmed around the turn of the millennium, was that neutrinos come in three types, or 'flavours', and can change from one to another as they travel, a phenomenon called oscillation. Oscillation is only possible if neutrinos have mass, contradicting the Standard Model of particle physics, which had assumed they were massless. The discovery earned Takaaki Kajita and Arthur McDonald the 2015 Nobel Prize in Physics.",
+   "Neutrinos have also opened a new window on the cosmos. In 1987, detectors in Japan and the United States registered a burst of about two dozen neutrinos from a supernova in a nearby galaxy, arriving hours before the light. At the South Pole, the IceCube Observatory uses a cubic kilometre of Antarctic ice as a detector, tracing high-energy neutrinos back to distant galaxies.",
+   "Many questions remain. Physicists still do not know the exact masses of neutrinos, nor whether the neutrino might be its own antiparticle, a property that could help explain why the universe contains more matter than antimatter. The ghost particle that Pauli feared could never be found may yet hold the answer to why anything exists at all."
+  ],
+  "questions": [
+   {
+    "prompt": "Most neutrinos that reach Earth pass straight through it.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жерден өтіп кетеді.",
+    "evidence": "travel through the entire Earth and out the other side"
+   },
+   {
+    "prompt": "Why did Pauli propose the neutrino?",
+    "options": [
+     "To explain the colour of stars",
+     "To win a prize",
+     "To rescue the law of conservation of energy",
+     "To design a reactor"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "who was trying to rescue the law of conservation of energy",
+    "explain_kk": "Энергия сақталу заңын құтқару."
+   },
+   {
+    "prompt": "How did Pauli feel about his proposal?",
+    "options": [
+     "Proud and confident",
+     "Uneasy, since the particle might never be detected",
+     "Indifferent",
+     "Angry"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "He was so uneasy about the idea",
+    "explain_kk": "Мазасызданған."
+   },
+   {
+    "prompt": "Cowan and Reines detected neutrinos using a nuclear reactor.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Реактор.",
+    "evidence": "using the intense flood of neutrinos from a nuclear reactor"
+   },
+   {
+    "prompt": "Why are neutrinos so hard to detect?",
+    "options": [
+     "They have no charge and interact only via gravity and the weak force",
+     "They are very large",
+     "They move slowly",
+     "They exist only in space"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they carry no electric charge and are affected only by gravity and the weak nuclear force",
+    "explain_kk": "Заряды жоқ."
+   },
+   {
+    "prompt": "Why are neutrino detectors usually built underground?",
+    "options": [
+     "It is cheaper",
+     "To keep them warm",
+     "For secrecy",
+     "To shield them from other cosmic radiation"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "deep underground to shield them from other cosmic radiation",
+    "explain_kk": "Басқа сәулеленуден қорғау."
+   },
+   {
+    "prompt": "What is Super-Kamiokande?",
+    "options": [
+     "A telescope in space",
+     "A nuclear reactor",
+     "A huge tank of ultra-pure water with light sensors",
+     "A particle accelerator"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a tank holding 50,000 tonnes of ultra-pure water",
+    "explain_kk": "Таза су толтырылған резервуар."
+   },
+   {
+    "prompt": "What was the 'solar neutrino' puzzle?",
+    "options": [
+     "Too many neutrinos were detected",
+     "Only a third to a half of predicted neutrinos were detected",
+     "The Sun produced no neutrinos",
+     "Neutrinos were too fast"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "recorded only about a third to a half of the solar neutrinos predicted",
+    "explain_kk": "Болжамның үштен бірі–жартысы."
+   },
+   {
+    "prompt": "Neutrino oscillation shows that neutrinos have mass.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Массасы бар.",
+    "evidence": "Oscillation is only possible if neutrinos have mass"
+   },
+   {
+    "prompt": "What was special about the 1987 supernova neutrinos?",
+    "options": [
+     "They arrived before the light",
+     "They were the first ever detected",
+     "They came from the Sun",
+     "They were massless"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "arriving hours before the light",
+    "explain_kk": "Жарықтан бұрын жетті."
+   },
+   {
+    "prompt": "IceCube is located in Japan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Оңтүстік полюс.",
+    "evidence": "At the South Pole, the IceCube Observatory"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Neutrinos come in three types, or '___'. (1 word)",
+    "accept": [
+     "flavours"
+    ],
+    "focus": "vocab",
+    "evidence": "three types, or 'flavours'",
+    "explain_kk": "flavour – түр (физикада)."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The change between neutrino types is called ___. (1 word)",
+    "accept": [
+     "oscillation"
+    ],
+    "focus": "vocab",
+    "evidence": "a phenomenon called oscillation",
+    "explain_kk": "oscillation – тербеліс, ауысу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "elusive",
+    "ipa": "/iˈluːsɪv/",
+    "pos": "adjective",
+    "kk": "ұстатпайтын",
+    "example": "An elusive answer."
+   },
+   {
+    "word": "devised",
+    "ipa": "/dɪˈvaɪzd/",
+    "pos": "verb",
+    "kk": "ойлап табылды",
+    "example": "A plan was devised."
+   },
+   {
+    "word": "conservation",
+    "ipa": "/ˌkɒnsəˈveɪʃn/",
+    "pos": "noun",
+    "kk": "сақталу",
+    "example": "Conservation of energy."
+   },
+   {
+    "word": "decay",
+    "ipa": "/dɪˈkeɪ/",
+    "pos": "noun",
+    "kk": "ыдырау",
+    "example": "Radioactive decay."
+   },
+   {
+    "word": "postulating",
+    "ipa": "/ˈpɒstjuleɪtɪŋ/",
+    "pos": "verb",
+    "kk": "болжап ұсыну",
+    "example": "Postulating a new particle."
+   },
+   {
+    "word": "emerging",
+    "ipa": "/ɪˈmɜːdʒɪŋ/",
+    "pos": "verb",
+    "kk": "шығу",
+    "example": "Emerging from the tunnel."
+   },
+   {
+    "word": "shield",
+    "ipa": "/ʃiːld/",
+    "pos": "verb",
+    "kk": "қорғау",
+    "example": "Shield your eyes."
+   },
+   {
+    "word": "sensors",
+    "ipa": "/ˈsensəz/",
+    "pos": "noun",
+    "kk": "сенсорлар",
+    "example": "Light sensors."
+   },
+   {
+    "word": "resolution",
+    "ipa": "/ˌrezəˈluːʃn/",
+    "pos": "noun",
+    "kk": "шешім",
+    "example": "The resolution of the problem."
+   },
+   {
+    "word": "oscillation",
+    "ipa": "/ˌɒsɪˈleɪʃn/",
+    "pos": "noun",
+    "kk": "тербеліс",
+    "example": "Neutrino oscillation."
+   },
+   {
+    "word": "burst",
+    "ipa": "/bɜːst/",
+    "pos": "noun",
+    "kk": "жарылыс, лек",
+    "example": "A burst of light."
+   },
+   {
+    "word": "antiparticle",
+    "ipa": "/ˈæntipɑːtɪkl/",
+    "pos": "noun",
+    "kk": "антибөлшек",
+    "example": "The positron is an antiparticle."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-154",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Effective altruism: doing the most good",
+  "minutes": 13,
+  "text": [
+   "In 1972, the Australian philosopher Peter Singer published an essay that has troubled readers ever since. Imagine, he wrote, that you are walking past a shallow pond and see a small child drowning. You could easily wade in and save the child, but you would ruin your expensive shoes. Almost everyone agrees that you must save the child; the shoes are trivial in comparison. Singer then asked why the situation is morally different when the child is dying of a preventable disease in a distant country and could be saved by a donation of similar cost. Distance, he argued, does not change our obligations.",
+   "Singer's argument became one of the foundations of effective altruism, a movement that emerged in the late 2000s, particularly among students and academics at Oxford. Its central idea is that we should use evidence and careful reasoning to determine how to do the most good with our resources, whether money, time or careers. Not all charitable activities are equally effective: according to some estimates, the most cost-effective programmes can be hundreds of times more impactful per dollar than typical ones. Organisations such as GiveWell evaluate charities in detail and recommend those, such as providers of insecticide-treated bed nets against malaria, that save or improve the most lives per dollar.",
+   "Effective altruists have also encouraged people to think strategically about their careers. Some have advocated 'earning to give': taking a highly paid job, for instance in finance, in order to donate a large share of one's income. Others focus on working directly on problems they consider neglected and important.",
+   "The movement has attracted substantial criticism. Some philosophers argue that its focus on measurable outcomes favours interventions that are easy to quantify, such as distributing medicines, over efforts to change political systems or address the structural causes of poverty, whose effects are harder to measure. Others object to its impartiality: is it really wrong to prefer helping one's own family or community?",
+   "In recent years, part of the movement has turned towards 'longtermism', the view that because vast numbers of people may live in the future, reducing risks that could end human civilisation, such as engineered pandemics or uncontrolled artificial intelligence, should be a top priority. Critics see this shift as speculative and as diverting attention from suffering that is certain and present.",
+   "The movement's reputation was badly damaged in 2022 by the collapse of the cryptocurrency exchange FTX, whose founder, Sam Bankman-Fried, had been one of its most prominent supporters and was later convicted of fraud. The scandal raised uncomfortable questions about whether 'earning to give' can justify ethically dubious means. Still, the basic question Singer posed remains difficult to dismiss: if we can prevent great suffering at small cost to ourselves, why don't we?"
+  ],
+  "questions": [
+   {
+    "prompt": "What does Singer's drowning child example ask?",
+    "options": [
+     "Whether shoes are valuable",
+     "How to swim",
+     "Whether children should be supervised",
+     "Why distance should change our duty to help"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "why the situation is morally different when the child is dying",
+    "explain_kk": "Қашықтық міндетті өзгерте ме?"
+   },
+   {
+    "prompt": "Almost everyone agrees that saving the child matters more than the shoes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Баланы құтқару керек.",
+    "evidence": "Almost everyone agrees that you must save the child"
+   },
+   {
+    "prompt": "Where did effective altruism emerge in the late 2000s?",
+    "options": [
+     "In Silicon Valley only",
+     "In Australia",
+     "Among students and academics at Oxford",
+     "In government offices"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "particularly among students and academics at Oxford",
+    "explain_kk": "Оксфорд."
+   },
+   {
+    "prompt": "What is the central idea of effective altruism?",
+    "options": [
+     "Give to any charity",
+     "Use evidence and reasoning to do the most good",
+     "Help only one's family",
+     "Avoid charity"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "use evidence and careful reasoning to determine how to do the most good",
+    "explain_kk": "Дәлелге сүйену."
+   },
+   {
+    "prompt": "According to some estimates, the best programmes are only slightly better than typical ones.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жүздеген есе тиімді.",
+    "evidence": "can be hundreds of times more impactful per dollar"
+   },
+   {
+    "prompt": "What does GiveWell do?",
+    "options": [
+     "Evaluates charities and recommends the most effective",
+     "Distributes medicine itself",
+     "Collects taxes",
+     "Trains doctors"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Organisations such as GiveWell evaluate charities in detail",
+    "explain_kk": "Қайырымдылық ұйымдарын бағалайды."
+   },
+   {
+    "prompt": "What is 'earning to give'?",
+    "options": [
+     "Volunteering for free",
+     "Working for a charity",
+     "Investing in crypto",
+     "Taking a high-paid job to donate much of one's income"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "taking a highly paid job, for instance in finance, in order to donate a large share",
+    "explain_kk": "Көп тауып, көп беру."
+   },
+   {
+    "prompt": "What is one criticism about measurable outcomes?",
+    "options": [
+     "They are too expensive",
+     "They ignore medicine",
+     "They favour easily quantified interventions over systemic change",
+     "They are illegal"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "favours interventions that are easy to quantify",
+    "explain_kk": "Өлшенетінге басымдық."
+   },
+   {
+    "prompt": "What is 'longtermism'?",
+    "options": [
+     "Helping only the elderly",
+     "Prioritising the reduction of risks that could end civilisation",
+     "Saving money for retirement",
+     "Building long roads"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "reducing risks that could end human civilisation",
+    "explain_kk": "Өркениетке төнетін қауіптерді азайту."
+   },
+   {
+    "prompt": "Critics see longtermism as speculative.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Болжамды.",
+    "evidence": "Critics see this shift as speculative"
+   },
+   {
+    "prompt": "Sam Bankman-Fried was acquitted of fraud.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сотталды.",
+    "evidence": "was later convicted of fraud"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Singer argued that ___ does not change our obligations. (1 word)",
+    "accept": [
+     "distance"
+    ],
+    "focus": "vocab",
+    "evidence": "Distance, he argued, does not change our obligations",
+    "explain_kk": "distance – қашықтық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some object to the movement's ___, asking whether preferring one's family is wrong. (1 word)",
+    "accept": [
+     "impartiality"
+    ],
+    "focus": "vocab",
+    "evidence": "object to its impartiality",
+    "explain_kk": "impartiality – бейтараптық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "drowning",
+    "ipa": "/ˈdraʊnɪŋ/",
+    "pos": "adjective",
+    "kk": "суға батып бара жатқан",
+    "example": "A drowning man."
+   },
+   {
+    "word": "wade",
+    "ipa": "/weɪd/",
+    "pos": "verb",
+    "kk": "суды кешіп өту",
+    "example": "Wade across the river."
+   },
+   {
+    "word": "trivial",
+    "ipa": "/ˈtrɪviəl/",
+    "pos": "adjective",
+    "kk": "елеусіз",
+    "example": "A trivial matter."
+   },
+   {
+    "word": "obligations",
+    "ipa": "/ˌɒblɪˈɡeɪʃnz/",
+    "pos": "noun",
+    "kk": "міндеттер",
+    "example": "Moral obligations."
+   },
+   {
+    "word": "altruism",
+    "ipa": "/ˈæltruɪzəm/",
+    "pos": "noun",
+    "kk": "альтруизм",
+    "example": "An act of altruism."
+   },
+   {
+    "word": "impactful",
+    "ipa": "/ɪmˈpæktfl/",
+    "pos": "adjective",
+    "kk": "ықпалды",
+    "example": "An impactful programme."
+   },
+   {
+    "word": "insecticide",
+    "ipa": "/ɪnˈsektɪsaɪd/",
+    "pos": "noun",
+    "kk": "инсектицид",
+    "example": "Insecticide kills mosquitoes."
+   },
+   {
+    "word": "quantify",
+    "ipa": "/ˈkwɒntɪfaɪ/",
+    "pos": "verb",
+    "kk": "сандық өлшеу",
+    "example": "Hard to quantify."
+   },
+   {
+    "word": "impartiality",
+    "ipa": "/ɪmˌpɑːʃiˈæləti/",
+    "pos": "noun",
+    "kk": "бейтараптық",
+    "example": "Judicial impartiality."
+   },
+   {
+    "word": "speculative",
+    "ipa": "/ˈspekjələtɪv/",
+    "pos": "adjective",
+    "kk": "болжамды",
+    "example": "A speculative theory."
+   },
+   {
+    "word": "convicted",
+    "ipa": "/kənˈvɪktɪd/",
+    "pos": "verb",
+    "kk": "сотталды",
+    "example": "He was convicted of theft."
+   },
+   {
+    "word": "dubious",
+    "ipa": "/ˈdjuːbiəs/",
+    "pos": "adjective",
+    "kk": "күмәнді",
+    "example": "Dubious methods."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-155",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "city",
+  "title": "Building a capital on the steppe",
+  "minutes": 13,
+  "text": [
+   "On 10 December 1997, Kazakhstan officially moved its capital from Almaty, the country's largest city, to Akmola, a modest provincial town in the northern steppe. A few months later, the city was renamed Astana, meaning simply 'capital' in Kazakh. In 2019 it was renamed Nur-Sultan in honour of the first president, and in 2022 it returned to the name Astana. Within a generation, a town of fewer than 300,000 people had become a city of well over a million, filled with futuristic architecture.",
+   "The decision surprised many observers at the time. Almaty had an established infrastructure, universities, a pleasant climate and a picturesque mountain setting. Akmola, by contrast, endured winters in which temperatures regularly fell below minus thirty degrees, making it one of the coldest capitals in the world, along with Ulaanbaatar.",
+   "Officials offered several reasons for the move. Almaty lies in a seismically active zone and had been badly damaged by earthquakes in the past; it also had little room to expand, hemmed in by mountains. A more central location was presented as better for governing a vast country and for transport links. Analysts have also pointed to less openly stated motives: strengthening the state's presence in the north, where a large share of the population was ethnically Russian at the time, and creating a symbol of a new, independent nation, free of associations with the Soviet past.",
+   "Building the city required enormous investment, much of it funded by oil revenues. The Japanese architect Kisho Kurokawa won an international competition for the master plan, and prominent foreign architects designed landmark buildings, including Norman Foster's Khan Shatyr, a giant transparent tent containing a shopping and entertainment centre, and the Palace of Peace and Reconciliation, a glass pyramid. The Baiterek tower, representing a mythical tree of life with a golden egg at its top, became the city's emblem.",
+   "Kazakhstan is not alone in building a new capital. Brazil created Brasília in the 1950s, Nigeria moved its capital to Abuja, and Indonesia is building Nusantara on Borneo. Such projects share common ambitions, to unify a nation, to stimulate development in neglected regions and to project a modern image, and common criticisms: high costs, the risk of creating cities designed for officials rather than residents, and a sense that monumental architecture may prioritise symbolism over everyday needs.",
+   "Today Astana is home to government ministries, international events and a growing population drawn by job opportunities. Almaty remains the country's commercial and cultural heart. The relationship between the two cities, one old and organic, the other new and planned, reflects broader questions about how a young state chooses to represent itself."
+  ],
+  "questions": [
+   {
+    "prompt": "Astana means 'capital' in Kazakh.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "«Астана».",
+    "evidence": "meaning simply 'capital' in Kazakh"
+   },
+   {
+    "prompt": "Which names has the city had, according to the text?",
+    "options": [
+     "Akmola, Astana, Nur-Sultan, Astana",
+     "Almaty, Astana",
+     "Akmola only",
+     "Astana, Almaty, Nur-Sultan"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "renamed Astana",
+    "explain_kk": "Ақмола → Астана → Нұр-Сұлтан → Астана."
+   },
+   {
+    "prompt": "The capital moved in 1997.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1997.",
+    "evidence": "On 10 December 1997"
+   },
+   {
+    "prompt": "Why did the decision surprise observers?",
+    "options": [
+     "Almaty was too small",
+     "Akmola was larger",
+     "Nobody lived in Akmola",
+     "Almaty had good infrastructure and climate while Akmola had harsh winters"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Almaty had an established infrastructure",
+    "explain_kk": "Алматы ыңғайлы еді."
+   },
+   {
+    "prompt": "Which official reason relates to geology?",
+    "options": [
+     "Almaty had no water",
+     "Akmola has oil",
+     "Almaty lies in a seismically active zone",
+     "Mountains are beautiful"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Almaty lies in a seismically active zone",
+    "explain_kk": "Сейсмикалық белсенді аймақ."
+   },
+   {
+    "prompt": "What less openly stated motive have analysts suggested?",
+    "options": [
+     "Moving closer to China",
+     "Strengthening the state's presence in the north",
+     "Escaping floods",
+     "Reducing taxes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "strengthening the state's presence in the north",
+    "explain_kk": "Солтүстікте позицияны нығайту."
+   },
+   {
+    "prompt": "Who designed the master plan?",
+    "options": [
+     "Kisho Kurokawa",
+     "Norman Foster",
+     "A Brazilian team",
+     "Local students"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Kisho Kurokawa won an international competition for the master plan",
+    "explain_kk": "Кисё Курокава."
+   },
+   {
+    "prompt": "What is Khan Shatyr?",
+    "options": [
+     "A tower",
+     "A university",
+     "A mosque",
+     "A giant transparent tent with shopping and entertainment"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a giant transparent tent containing a shopping and entertainment centre",
+    "explain_kk": "Мөлдір шатыр."
+   },
+   {
+    "prompt": "The Baiterek represents a tree of life with a golden egg.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бәйтерек.",
+    "evidence": "representing a mythical tree of life with a golden egg at its top"
+   },
+   {
+    "prompt": "What is one common criticism of new capitals?",
+    "options": [
+     "They are too cheap",
+     "They have no buildings",
+     "They may be designed for officials rather than residents",
+     "They are always small"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the risk of creating cities designed for officials rather than residents",
+    "explain_kk": "Шенеуніктерге арналған қала."
+   },
+   {
+    "prompt": "Almaty lost all its universities after the move.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Almaty was ___ in by mountains, with little room to expand. (1 word)",
+    "accept": [
+     "hemmed"
+    ],
+    "focus": "vocab",
+    "evidence": "hemmed in by mountains",
+    "explain_kk": "hemmed in – қоршалған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Monumental architecture may prioritise ___ over everyday needs. (1 word)",
+    "accept": [
+     "symbolism"
+    ],
+    "focus": "vocab",
+    "evidence": "prioritise symbolism over everyday needs",
+    "explain_kk": "symbolism – символизм."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "modest",
+    "ipa": "/ˈmɒdɪst/",
+    "pos": "adjective",
+    "kk": "қарапайым, шағын",
+    "example": "A modest house."
+   },
+   {
+    "word": "futuristic",
+    "ipa": "/ˌfjuːtʃəˈrɪstɪk/",
+    "pos": "adjective",
+    "kk": "футуристік",
+    "example": "Futuristic design."
+   },
+   {
+    "word": "infrastructure",
+    "ipa": "/ˈɪnfrəstrʌktʃə/",
+    "pos": "noun",
+    "kk": "инфрақұрылым",
+    "example": "Roads are infrastructure."
+   },
+   {
+    "word": "picturesque",
+    "ipa": "/ˌpɪktʃəˈresk/",
+    "pos": "adjective",
+    "kk": "көркем, әсем",
+    "example": "A picturesque village."
+   },
+   {
+    "word": "endured",
+    "ipa": "/ɪnˈdjʊəd/",
+    "pos": "verb",
+    "kk": "төзді",
+    "example": "They endured hardship."
+   },
+   {
+    "word": "seismically",
+    "ipa": "/ˈsaɪzmɪkli/",
+    "pos": "adverb",
+    "kk": "сейсмикалық тұрғыдан",
+    "example": "A seismically active area."
+   },
+   {
+    "word": "hemmed in",
+    "ipa": "/hemd ɪn/",
+    "pos": "phrasal verb",
+    "kk": "қоршалған",
+    "example": "Hemmed in by hills."
+   },
+   {
+    "word": "revenues",
+    "ipa": "/ˈrevənjuːz/",
+    "pos": "noun",
+    "kk": "кірістер",
+    "example": "Oil revenues."
+   },
+   {
+    "word": "emblem",
+    "ipa": "/ˈembləm/",
+    "pos": "noun",
+    "kk": "нышан, эмблема",
+    "example": "The city's emblem."
+   },
+   {
+    "word": "stimulate",
+    "ipa": "/ˈstɪmjuleɪt/",
+    "pos": "verb",
+    "kk": "ынталандыру",
+    "example": "Stimulate growth."
+   },
+   {
+    "word": "symbolism",
+    "ipa": "/ˈsɪmbəlɪzəm/",
+    "pos": "noun",
+    "kk": "символизм",
+    "example": "Religious symbolism."
+   },
+   {
+    "word": "organic",
+    "ipa": "/ɔːˈɡænɪk/",
+    "pos": "adjective",
+    "kk": "табиғи өскен",
+    "example": "Organic growth."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

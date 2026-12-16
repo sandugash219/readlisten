@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "b1-r-161",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "What are eyebrows for?",
+  "minutes": 8,
+  "text": [
+   "Most of the hair on the human body has become thin and almost invisible over millions of years of evolution. Our eyebrows, however, have stayed thick and clear. Scientists believe this is not an accident: eyebrows have at least two important jobs.",
+   "The first job is practical. Eyebrows help to protect our eyes. Their shape and the direction in which the hairs grow guide sweat and rainwater away from the eyes and towards the sides of the face. Without them, salty sweat would run straight into our eyes when we work hard or run, making it difficult to see. Eyebrows may also reduce bright light a little and catch small pieces of dust.",
+   "The second job, which researchers now think may be even more important, is communication. Eyebrows move all the time when we speak. We raise them when we are surprised or asking a question, pull them together when we are angry or worried, and lift them quickly for a moment when we greet someone we know. This quick 'eyebrow flash' is used in cultures all over the world.",
+   "Eyebrows also help us recognise faces. In a 2003 experiment at the Massachusetts Institute of Technology, people were shown photos of famous people with either their eyes or their eyebrows removed. Surprisingly, participants found it harder to recognise the faces without eyebrows than without eyes.",
+   "Some scientists have suggested that our ancestors' heavy brow ridges, the bony areas above the eyes, made them look aggressive. As our faces became flatter, mobile eyebrows allowed humans to show a much wider range of friendly and complex emotions. That may have helped people to cooperate and live in larger groups.",
+   "So next time you shape or pluck your eyebrows, remember that they are not just decoration. They are an important part of how we talk to one another without words."
+  ],
+  "questions": [
+   {
+    "prompt": "Eyebrows have become thinner over evolution, like most body hair.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қалың күйінде қалған.",
+    "evidence": "Our eyebrows, however, have stayed thick and clear"
+   },
+   {
+    "prompt": "How do eyebrows protect the eyes?",
+    "options": [
+     "By closing them",
+     "By guiding sweat and rain away from them",
+     "By making tears",
+     "By keeping them warm"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "guide sweat and rainwater away from the eyes",
+    "explain_kk": "Терді бұрады."
+   },
+   {
+    "prompt": "What do we do with our eyebrows when we are surprised?",
+    "options": [
+     "Raise them",
+     "Pull them together",
+     "Lower them",
+     "Nothing"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "We raise them when we are surprised",
+    "explain_kk": "Көтереміз."
+   },
+   {
+    "prompt": "The 'eyebrow flash' is used only in Western cultures.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бүкіл әлемде.",
+    "evidence": "is used in cultures all over the world"
+   },
+   {
+    "prompt": "What did the 2003 MIT experiment show?",
+    "options": [
+     "Eyes are more important for recognition than eyebrows",
+     "Nobody recognised famous people",
+     "Eyebrows change with age",
+     "Faces without eyebrows were harder to recognise than faces without eyes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "participants found it harder to recognise the faces without eyebrows than without eyes",
+    "explain_kk": "Қассыз тану қиынырақ."
+   },
+   {
+    "prompt": "What are 'brow ridges'?",
+    "options": [
+     "Hair above the eyes",
+     "Lines on the forehead",
+     "Bony areas above the eyes",
+     "Eyelashes"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "brow ridges, the bony areas above the eyes",
+    "explain_kk": "Қас үстіндегі сүйек."
+   },
+   {
+    "prompt": "How might mobile eyebrows have helped early humans?",
+    "options": [
+     "To see better at night",
+     "To show friendly and complex emotions and cooperate",
+     "To look more aggressive",
+     "To hunt faster"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "allowed humans to show a much wider range of friendly and complex emotions",
+    "explain_kk": "Эмоция көрсетіп, ынтымақтасу."
+   },
+   {
+    "prompt": "Researchers think communication may be the more important job of eyebrows.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қарым-қатынас.",
+    "evidence": "researchers now think may be even more important, is communication"
+   },
+   {
+    "prompt": "Women's eyebrows move more than men's.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Without eyebrows, salty ___ would run into our eyes. (1 word)",
+    "accept": [
+     "sweat"
+    ],
+    "focus": "vocab",
+    "evidence": "salty sweat would run straight into our eyes",
+    "explain_kk": "sweat – тер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Eyebrows help us talk to one another without ___. (1 word)",
+    "accept": [
+     "words"
+    ],
+    "focus": "vocab",
+    "evidence": "without words",
+    "explain_kk": "words – сөздер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "invisible",
+    "ipa": "/ɪnˈvɪzəbl/",
+    "pos": "adjective",
+    "kk": "көрінбейтін",
+    "example": "Air is invisible."
+   },
+   {
+    "word": "evolution",
+    "ipa": "/ˌiːvəˈluːʃn/",
+    "pos": "noun",
+    "kk": "эволюция",
+    "example": "Darwin's theory of evolution."
+   },
+   {
+    "word": "practical",
+    "ipa": "/ˈpræktɪkl/",
+    "pos": "adjective",
+    "kk": "практикалық",
+    "example": "A practical solution."
+   },
+   {
+    "word": "sweat",
+    "ipa": "/swet/",
+    "pos": "noun",
+    "kk": "тер",
+    "example": "He was covered in sweat."
+   },
+   {
+    "word": "greet",
+    "ipa": "/ɡriːt/",
+    "pos": "verb",
+    "kk": "амандасу",
+    "example": "Greet your guests."
+   },
+   {
+    "word": "recognise",
+    "ipa": "/ˈrekəɡnaɪz/",
+    "pos": "verb",
+    "kk": "тану",
+    "example": "I didn't recognise you."
+   },
+   {
+    "word": "removed",
+    "ipa": "/rɪˈmuːvd/",
+    "pos": "verb",
+    "kk": "алынып тасталған",
+    "example": "The stain was removed."
+   },
+   {
+    "word": "aggressive",
+    "ipa": "/əˈɡresɪv/",
+    "pos": "adjective",
+    "kk": "агрессивті",
+    "example": "An aggressive dog."
+   },
+   {
+    "word": "cooperate",
+    "ipa": "/kəʊˈɒpəreɪt/",
+    "pos": "verb",
+    "kk": "ынтымақтасу",
+    "example": "We must cooperate."
+   },
+   {
+    "word": "pluck",
+    "ipa": "/plʌk/",
+    "pos": "verb",
+    "kk": "жұлу",
+    "example": "Pluck the feathers."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-162",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Asyk: the game of the steppe",
+  "minutes": 8,
+  "text": [
+   "Long before video games and smartphones, children across the Kazakh steppe played with small bones. Asyk are the knucklebones of sheep, and the game played with them, asyk atu, is one of the oldest traditional games in Central Asia. Archaeologists have found asyk in ancient burials, which shows that people have played with them for thousands of years.",
+   "An asyk has four different sides, and each side has its own name. Because the bone is not a perfect shape, it can land on any of these sides when it is thrown, a little like a dice. In some games, the side on which the asyk lands decides who wins. In the most popular version, players place a line of asyk on the ground and take turns trying to knock them out with a special, heavier bone called the 'saka'. Some players even filled their saka with lead to make it heavier and more accurate.",
+   "Asyk was more than entertainment. Parents and grandparents believed that the game developed important skills: concentration, accuracy, quick counting and patience. Children learned to plan their moves and to win and lose fairly. Boys often kept their best asyk in special bags and painted them in bright colours.",
+   "In the twentieth century, as life moved to cities and new toys appeared, asyk became less common. In recent years, however, the game has made a comeback. Schools organise asyk competitions, and national and international tournaments are held, with official rules and teams from different countries. In 2016, asyk atu was included in the programme of the World Nomad Games in Kyrgyzstan.",
+   "Many teachers say that the game helps children develop fine motor skills and spend time outdoors with friends. For many adults, the sound of bones hitting each other brings back warm memories of childhood in the auyl."
+  ],
+  "questions": [
+   {
+    "prompt": "Asyk are made from the knucklebones of sheep.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қойдың asyk-ы.",
+    "evidence": "Asyk are the knucklebones of sheep"
+   },
+   {
+    "prompt": "Asyk is a modern invention.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мыңдаған жылдық.",
+    "evidence": "people have played with them for thousands of years"
+   },
+   {
+    "prompt": "Why is an asyk compared to a dice?",
+    "options": [
+     "It can land on different sides when thrown",
+     "It is square",
+     "It has numbers",
+     "It is made of plastic"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it can land on any of these sides when it is thrown, a little like a dice",
+    "explain_kk": "Әртүрлі жағымен түседі."
+   },
+   {
+    "prompt": "What is the 'saka'?",
+    "options": [
+     "A bag for asyk",
+     "A type of sheep",
+     "A score card",
+     "A heavier bone used to knock out other asyk"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a special, heavier bone called the 'saka'",
+    "explain_kk": "Сақа."
+   },
+   {
+    "prompt": "Why did some players fill their saka with lead?",
+    "options": [
+     "To make it beautiful",
+     "To sell it",
+     "To make it heavier and more accurate",
+     "To hide it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "to make it heavier and more accurate",
+    "explain_kk": "Ауыр әрі дәл болу үшін."
+   },
+   {
+    "prompt": "Which skill is NOT mentioned as developed by the game?",
+    "options": [
+     "Concentration",
+     "Singing",
+     "Accuracy",
+     "Patience"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "concentration, accuracy, quick counting and patience",
+    "explain_kk": "Ән айту аталмаған."
+   },
+   {
+    "prompt": "The game became less common in the twentieth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сирек ойналды.",
+    "evidence": "asyk became less common"
+   },
+   {
+    "prompt": "What happened in 2016?",
+    "options": [
+     "Asyk atu was included in the World Nomad Games",
+     "Asyk was banned in schools",
+     "The first asyk was found",
+     "A new type of asyk was made"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "asyk atu was included in the programme of the World Nomad Games",
+    "explain_kk": "Көшпенділер ойындары."
+   },
+   {
+    "prompt": "Girls were not allowed to play asyk.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In recent years, the game has made a ___. (1 word)",
+    "accept": [
+     "comeback"
+    ],
+    "focus": "vocab",
+    "evidence": "the game has made a comeback",
+    "explain_kk": "comeback – қайта оралу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Teachers say the game develops fine ___ skills. (1 word)",
+    "accept": [
+     "motor"
+    ],
+    "focus": "vocab",
+    "evidence": "fine motor skills",
+    "explain_kk": "fine motor skills – ұсақ моторика."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "knucklebones",
+    "ipa": "/ˈnʌklbəʊnz/",
+    "pos": "noun",
+    "kk": "asyk сүйектері",
+    "example": "Children played with knucklebones."
+   },
+   {
+    "word": "burials",
+    "ipa": "/ˈberiəlz/",
+    "pos": "noun",
+    "kk": "жерлеу орындары",
+    "example": "Ancient burials."
+   },
+   {
+    "word": "knock",
+    "ipa": "/nɒk/",
+    "pos": "verb",
+    "kk": "қағу, ұру",
+    "example": "Knock the ball out."
+   },
+   {
+    "word": "accurate",
+    "ipa": "/ˈækjərət/",
+    "pos": "adjective",
+    "kk": "дәл",
+    "example": "An accurate shot."
+   },
+   {
+    "word": "concentration",
+    "ipa": "/ˌkɒnsnˈtreɪʃn/",
+    "pos": "noun",
+    "kk": "зейін",
+    "example": "Chess needs concentration."
+   },
+   {
+    "word": "patience",
+    "ipa": "/ˈpeɪʃns/",
+    "pos": "noun",
+    "kk": "шыдамдылық",
+    "example": "Teaching needs patience."
+   },
+   {
+    "word": "fairly",
+    "ipa": "/ˈfeəli/",
+    "pos": "adverb",
+    "kk": "әділ",
+    "example": "Treat everyone fairly."
+   },
+   {
+    "word": "tournaments",
+    "ipa": "/ˈtʊənəmənts/",
+    "pos": "noun",
+    "kk": "турнирлер",
+    "example": "Chess tournaments."
+   },
+   {
+    "word": "outdoors",
+    "ipa": "/ˌaʊtˈdɔːz/",
+    "pos": "adverb",
+    "kk": "далада",
+    "example": "Children play outdoors."
+   },
+   {
+    "word": "memories",
+    "ipa": "/ˈmeməriz/",
+    "pos": "noun",
+    "kk": "естеліктер",
+    "example": "Happy memories."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on facts about the traditional game asyk atu"
+  }
+ },
+ {
+  "id": "b1-r-163",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "How does a solar panel make electricity?",
+  "minutes": 8,
+  "text": [
+   "Every hour, the Sun sends more energy to the Earth than all of humanity uses in a whole year. Solar panels are one way of capturing a small part of that energy and turning it directly into electricity, without any moving parts, noise or smoke.",
+   "Most solar panels are made of silicon, the same material used in computer chips. Silicon is a semiconductor, which means it can conduct electricity under certain conditions. A solar cell contains two thin layers of silicon that have been treated with small amounts of other elements. One layer has extra electrons, and the other has places where electrons are missing. Where the two layers meet, an electric field forms.",
+   "Sunlight is made of tiny packets of energy called photons. When a photon hits the solar cell, it can give its energy to an electron and knock it free from its atom. The electric field then pushes the free electrons in one direction. If the cell is connected to a wire, these moving electrons create an electric current that can power a lamp, charge a phone or flow into the electricity grid. This process is called the photovoltaic effect, from the Greek word for light, 'photo', and 'volt', a unit of electricity.",
+   "A typical modern panel turns about twenty per cent of the sunlight that hits it into electricity. The rest is reflected or turns into heat. In fact, panels work less well when they are very hot, so a cold, sunny day can be better for them than a hot summer afternoon.",
+   "Solar power has become much cheaper. The price of solar panels has fallen by around ninety per cent since 2010, and in many countries solar is now one of the cheapest ways to produce electricity. Its main weakness is clear: panels produce nothing at night and less on cloudy days. That is why scientists and engineers are working hard on better batteries to store solar energy for later."
+  ],
+  "questions": [
+   {
+    "prompt": "The Sun sends more energy to Earth in an hour than humans use in a year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бір сағатта.",
+    "evidence": "Every hour, the Sun sends more energy to the Earth than all of humanity uses in a whole year"
+   },
+   {
+    "prompt": "Solar panels have many moving parts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қозғалмалы бөлшегі жоқ.",
+    "evidence": "without any moving parts"
+   },
+   {
+    "prompt": "What material are most solar panels made of?",
+    "options": [
+     "Copper",
+     "Plastic",
+     "Iron",
+     "Silicon"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Most solar panels are made of silicon",
+    "explain_kk": "Кремний."
+   },
+   {
+    "prompt": "What is a semiconductor?",
+    "options": [
+     "A material that never conducts electricity",
+     "A type of battery",
+     "A material that can conduct electricity under certain conditions",
+     "A kind of glass"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "it can conduct electricity under certain conditions",
+    "explain_kk": "Белгілі жағдайда ток өткізеді."
+   },
+   {
+    "prompt": "What happens when a photon hits the cell?",
+    "options": [
+     "The cell becomes cold",
+     "It can knock an electron free",
+     "It creates smoke",
+     "It stops the current"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "knock it free from its atom",
+    "explain_kk": "Электронды босатады."
+   },
+   {
+    "prompt": "What pushes the free electrons in one direction?",
+    "options": [
+     "The electric field",
+     "The wind",
+     "Gravity",
+     "The battery"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The electric field then pushes the free electrons in one direction",
+    "explain_kk": "Электр өрісі."
+   },
+   {
+    "prompt": "A typical panel converts about half of the sunlight into electricity.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шамамен 20%.",
+    "evidence": "about twenty per cent"
+   },
+   {
+    "prompt": "Why can a cold sunny day be good for solar panels?",
+    "options": [
+     "Cold makes the Sun brighter",
+     "There is no wind",
+     "Snow reflects light into them",
+     "Panels work less well when very hot"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "panels work less well when they are very hot",
+    "explain_kk": "Ыстықта нашар жұмыс істейді."
+   },
+   {
+    "prompt": "Kazakhstan produces most of its electricity from solar panels.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Changing light directly into electricity is called the ___ effect. (1 word)",
+    "accept": [
+     "photovoltaic"
+    ],
+    "focus": "vocab",
+    "evidence": "the photovoltaic effect",
+    "explain_kk": "photovoltaic – фотоэлектрлік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Engineers are working on better ___ to store solar energy. (1 word)",
+    "accept": [
+     "batteries"
+    ],
+    "focus": "vocab",
+    "evidence": "better batteries to store solar energy",
+    "explain_kk": "batteries – аккумуляторлар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "capturing",
+    "ipa": "/ˈkæptʃərɪŋ/",
+    "pos": "verb",
+    "kk": "ұстау, жинау",
+    "example": "Capturing energy."
+   },
+   {
+    "word": "semiconductor",
+    "ipa": "/ˌsemikənˈdʌktə/",
+    "pos": "noun",
+    "kk": "жартылай өткізгіш",
+    "example": "Silicon is a semiconductor."
+   },
+   {
+    "word": "conduct",
+    "ipa": "/kənˈdʌkt/",
+    "pos": "verb",
+    "kk": "өткізу",
+    "example": "Metals conduct heat."
+   },
+   {
+    "word": "layers",
+    "ipa": "/ˈleɪəz/",
+    "pos": "noun",
+    "kk": "қабаттар",
+    "example": "Two layers of paint."
+   },
+   {
+    "word": "electrons",
+    "ipa": "/ɪˈlektrɒnz/",
+    "pos": "noun",
+    "kk": "электрондар",
+    "example": "Electrons have a negative charge."
+   },
+   {
+    "word": "photons",
+    "ipa": "/ˈfəʊtɒnz/",
+    "pos": "noun",
+    "kk": "фотондар",
+    "example": "Light is made of photons."
+   },
+   {
+    "word": "current",
+    "ipa": "/ˈkʌrənt/",
+    "pos": "noun",
+    "kk": "ток",
+    "example": "Electric current."
+   },
+   {
+    "word": "reflected",
+    "ipa": "/rɪˈflektɪd/",
+    "pos": "verb",
+    "kk": "шағылысты",
+    "example": "Light is reflected by mirrors."
+   },
+   {
+    "word": "weakness",
+    "ipa": "/ˈwiːknəs/",
+    "pos": "noun",
+    "kk": "әлсіз жағы",
+    "example": "Everyone has a weakness."
+   },
+   {
+    "word": "store",
+    "ipa": "/stɔː/",
+    "pos": "verb",
+    "kk": "сақтау",
+    "example": "Store food in the fridge."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-164",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "growth",
+  "title": "Why is it so hard to say 'no'?",
+  "minutes": 8,
+  "text": [
+   "A classmate asks you to help with their project when you are already busy. A colleague wants you to cover their shift. A relative asks for a favour you do not really want to do. You know you should refuse, but somehow you hear yourself saying 'Yes, of course.' If this sounds familiar, you are not alone.",
+   "Psychologists say there are several reasons why saying no feels difficult. Humans are social animals, and for most of our history, being accepted by the group was necessary for survival. Refusing a request can feel like a risk to a relationship. Many people also want to be seen as kind and helpful, and they worry that a 'no' will make others think badly of them. In some cultures, including many in Central Asia, refusing an older person or a guest can seem especially rude.",
+   "Research suggests that we often overestimate how negatively others will react. In a series of studies published in 2021, people who imagined turning down an invitation expected the other person to feel much more hurt and angry than they actually did. Most people understand that others have their own plans and limits.",
+   "Always saying yes has costs. People who cannot refuse often feel stressed and tired, have less time for their own goals and may start to feel resentful towards the people they are helping. Ironically, help given unwillingly is often of lower quality.",
+   "Experts offer some practical advice. First, give yourself time: instead of answering immediately, say 'Let me check and get back to you.' Second, keep your answer short and polite; you do not need to give a long excuse. Third, if you want to, offer an alternative, such as helping at another time. Finally, remember that saying no to one thing means saying yes to something else, such as your studies, your health or your family.",
+   "Learning to say no is not about being selfish. It is about being honest, and about respecting your own time as much as other people's."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the writer say about people who find it hard to refuse?",
+    "options": [
+     "They are rare",
+     "They are always rude",
+     "Many people have this problem",
+     "They are lazy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "you are not alone",
+    "explain_kk": "Көп адамда бар."
+   },
+   {
+    "prompt": "Why might being accepted by a group have been important in the past?",
+    "options": [
+     "It was fashionable",
+     "It was necessary for survival",
+     "It was required by law",
+     "It brought money"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "being accepted by the group was necessary for survival",
+    "explain_kk": "Тірі қалу үшін."
+   },
+   {
+    "prompt": "Refusing older people can seem especially rude in some cultures.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Үлкендерге бас тарту.",
+    "evidence": "refusing an older person or a guest can seem especially rude"
+   },
+   {
+    "prompt": "What did the 2021 studies find?",
+    "options": [
+     "People expected much stronger hurt than actually happened",
+     "People react more angrily than expected",
+     "People never refuse invitations",
+     "Invitations are rare"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "expected the other person to feel much more hurt and angry than they actually did",
+    "explain_kk": "Асыра бағалаймыз."
+   },
+   {
+    "prompt": "People who always say yes usually have more time for their goals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Уақыты аз.",
+    "evidence": "have less time for their own goals"
+   },
+   {
+    "prompt": "What is ironic about help given unwillingly?",
+    "options": [
+     "It is always appreciated",
+     "It is free",
+     "It is faster",
+     "It is often of lower quality"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "help given unwillingly is often of lower quality",
+    "explain_kk": "Сапасы төмен."
+   },
+   {
+    "prompt": "What is the first piece of advice?",
+    "options": [
+     "Say no immediately",
+     "Give a long excuse",
+     "Give yourself time before answering",
+     "Avoid the person"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "give yourself time",
+    "explain_kk": "Уақыт ал."
+   },
+   {
+    "prompt": "Experts recommend giving a long and detailed excuse.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қажет емес.",
+    "evidence": "you do not need to give a long excuse"
+   },
+   {
+    "prompt": "What does 'saying no to one thing means saying yes to something else' suggest?",
+    "options": [
+     "You should say yes to everyone",
+     "Refusing protects time for other priorities",
+     "Two answers are the same",
+     "Nothing matters"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "saying yes to something else, such as your studies, your health or your family",
+    "explain_kk": "Басқа маңызды нәрсеге уақыт."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "People who cannot refuse may start to feel ___ towards others. (1 word)",
+    "accept": [
+     "resentful"
+    ],
+    "focus": "vocab",
+    "evidence": "may start to feel resentful",
+    "explain_kk": "resentful – өкпелі, ызалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Learning to say no is not about being ___. (1 word)",
+    "accept": [
+     "selfish"
+    ],
+    "focus": "vocab",
+    "evidence": "not about being selfish",
+    "explain_kk": "selfish – өзімшіл."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "refuse",
+    "ipa": "/rɪˈfjuːz/",
+    "pos": "verb",
+    "kk": "бас тарту",
+    "example": "He refused to help."
+   },
+   {
+    "word": "shift",
+    "ipa": "/ʃɪft/",
+    "pos": "noun",
+    "kk": "ауысым",
+    "example": "A night shift."
+   },
+   {
+    "word": "favour",
+    "ipa": "/ˈfeɪvə/",
+    "pos": "noun",
+    "kk": "көмек, жақсылық",
+    "example": "Can you do me a favour?"
+   },
+   {
+    "word": "survival",
+    "ipa": "/səˈvaɪvl/",
+    "pos": "noun",
+    "kk": "тірі қалу",
+    "example": "The fight for survival."
+   },
+   {
+    "word": "overestimate",
+    "ipa": "/ˌəʊvərˈestɪmeɪt/",
+    "pos": "verb",
+    "kk": "асыра бағалау",
+    "example": "Don't overestimate yourself."
+   },
+   {
+    "word": "turning down",
+    "ipa": "/ˈtɜːnɪŋ daʊn/",
+    "pos": "phrasal verb",
+    "kk": "бас тарту",
+    "example": "Turning down a job offer."
+   },
+   {
+    "word": "resentful",
+    "ipa": "/rɪˈzentfl/",
+    "pos": "adjective",
+    "kk": "өкпелі",
+    "example": "She felt resentful."
+   },
+   {
+    "word": "unwillingly",
+    "ipa": "/ʌnˈwɪlɪŋli/",
+    "pos": "adverb",
+    "kk": "еріксіз",
+    "example": "He agreed unwillingly."
+   },
+   {
+    "word": "alternative",
+    "ipa": "/ɔːlˈtɜːnətɪv/",
+    "pos": "noun",
+    "kk": "балама",
+    "example": "Is there an alternative?"
+   },
+   {
+    "word": "selfish",
+    "ipa": "/ˈselfɪʃ/",
+    "pos": "adjective",
+    "kk": "өзімшіл",
+    "example": "Don't be selfish."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-165",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "travel",
+  "title": "The Trans-Siberian: a week on a train",
+  "minutes": 8,
+  "text": [
+   "Imagine getting on a train in Moscow and staying on it for almost a week. The Trans-Siberian Railway, which connects Moscow with Vladivostok on the Pacific coast, is the longest railway line in the world, at about 9,300 kilometres. A direct journey takes around six or seven days and crosses seven time zones.",
+   "The railway was built between 1891 and 1916. It was one of the greatest engineering projects of its time. Thousands of workers, including soldiers and prisoners, laid the tracks through forests, swamps and mountains, often in extreme cold. The most difficult section went around Lake Baikal, the deepest lake in the world, where engineers had to build dozens of tunnels and bridges. Before this section was finished, trains were carried across the lake on ferries, and in winter tracks were even laid on the ice.",
+   "For Russia, the railway was very important. It connected the distant east of the country with the centre, helped millions of people move to Siberia and made it possible to transport goods such as wood, coal and grain.",
+   "Today, many travellers take the train not because it is fast, but because it is an adventure. Passengers sleep in small compartments, drink tea from glasses in metal holders and watch endless forests of birch trees pass by the window. At longer stops, local people sell homemade food on the platforms. Many travellers say that the best part of the journey is meeting other passengers and sharing stories, food and sometimes language lessons.",
+   "There are also branch lines. The Trans-Mongolian route goes south through Ulaanbaatar to Beijing, and the Trans-Manchurian route goes through north-eastern China.",
+   "Is a week on a train boring? Some travellers admit that the days start to feel the same. But for others, being slowly carried across a continent, with no internet and nothing to do but read and look out of the window, is exactly what makes the journey special."
+  ],
+  "questions": [
+   {
+    "prompt": "The Trans-Siberian is the longest railway line in the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ең ұзын.",
+    "evidence": "is the longest railway line in the world"
+   },
+   {
+    "prompt": "How long does a direct journey take?",
+    "options": [
+     "Around six or seven days",
+     "Two days",
+     "Two weeks",
+     "One month"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "A direct journey takes around six or seven days",
+    "explain_kk": "6–7 күн."
+   },
+   {
+    "prompt": "The railway was completed in less than ten years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "25 жыл.",
+    "evidence": "built between 1891 and 1916"
+   },
+   {
+    "prompt": "Why was the section around Lake Baikal the most difficult?",
+    "options": [
+     "It was very hot",
+     "There were no workers",
+     "It was too flat",
+     "Engineers had to build many tunnels and bridges"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "engineers had to build dozens of tunnels and bridges",
+    "explain_kk": "Көп туннель мен көпір."
+   },
+   {
+    "prompt": "How were trains moved across Lake Baikal before the section was finished?",
+    "options": [
+     "By plane",
+     "By road",
+     "On ferries, and on ice in winter",
+     "They were not moved"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "trains were carried across the lake on ferries, and in winter tracks were even laid on the ice",
+    "explain_kk": "Паром мен мұз."
+   },
+   {
+    "prompt": "Why was the railway important for Russia?",
+    "options": [
+     "It was for tourists only",
+     "It connected the east with the centre",
+     "It replaced all ships",
+     "It went to Europe"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "It connected the distant east of the country with the centre",
+    "explain_kk": "Шығысты орталықпен байланыстырды."
+   },
+   {
+    "prompt": "Why do many people take the train today?",
+    "options": [
+     "It is an adventure",
+     "It is the fastest way",
+     "It is free",
+     "Planes are banned"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "because it is an adventure",
+    "explain_kk": "Шытырман оқиға."
+   },
+   {
+    "prompt": "The Trans-Mongolian route goes through Ulaanbaatar.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ұланбатыр арқылы.",
+    "evidence": "goes south through Ulaanbaatar to Beijing"
+   },
+   {
+    "prompt": "Tickets for the Trans-Siberian are cheaper than plane tickets.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Passengers sleep in small ___. (1 word)",
+    "accept": [
+     "compartments"
+    ],
+    "focus": "vocab",
+    "evidence": "Passengers sleep in small compartments",
+    "explain_kk": "compartment – купе."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Out of the window, travellers see endless forests of ___ trees. (1 word)",
+    "accept": [
+     "birch"
+    ],
+    "focus": "vocab",
+    "evidence": "endless forests of birch trees",
+    "explain_kk": "birch – қайың."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "time zones",
+    "ipa": "/ˈtaɪm zəʊnz/",
+    "pos": "noun",
+    "kk": "уақыт белдеулері",
+    "example": "Russia has eleven time zones."
+   },
+   {
+    "word": "engineering",
+    "ipa": "/ˌendʒɪˈnɪərɪŋ/",
+    "pos": "noun",
+    "kk": "инженерия",
+    "example": "An engineering project."
+   },
+   {
+    "word": "tracks",
+    "ipa": "/træks/",
+    "pos": "noun",
+    "kk": "рельстер",
+    "example": "Railway tracks."
+   },
+   {
+    "word": "swamps",
+    "ipa": "/swɒmps/",
+    "pos": "noun",
+    "kk": "батпақтар",
+    "example": "Mosquitoes live in swamps."
+   },
+   {
+    "word": "ferries",
+    "ipa": "/ˈferiz/",
+    "pos": "noun",
+    "kk": "паромдар",
+    "example": "Ferries cross the river."
+   },
+   {
+    "word": "transport",
+    "ipa": "/trænˈspɔːt/",
+    "pos": "verb",
+    "kk": "тасымалдау",
+    "example": "Transport goods by train."
+   },
+   {
+    "word": "compartments",
+    "ipa": "/kəmˈpɑːtmənts/",
+    "pos": "noun",
+    "kk": "купелер",
+    "example": "Sleeping compartments."
+   },
+   {
+    "word": "platforms",
+    "ipa": "/ˈplætfɔːmz/",
+    "pos": "noun",
+    "kk": "перрондар",
+    "example": "Wait on platform 3."
+   },
+   {
+    "word": "branch",
+    "ipa": "/brɑːntʃ/",
+    "pos": "noun",
+    "kk": "тармақ",
+    "example": "A branch line."
+   },
+   {
+    "word": "continent",
+    "ipa": "/ˈkɒntɪnənt/",
+    "pos": "noun",
+    "kk": "құрлық",
+    "example": "Asia is a continent."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

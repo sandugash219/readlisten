@@ -1,0 +1,1350 @@
+[
+ {
+  "id": "c1-r-181",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Semmelweis and the tragedy of being right too early",
+  "minutes": 13,
+  "text": [
+   "In the 1840s, the Vienna General Hospital ran two maternity clinics side by side. Admission alternated between them by day of the week, so the women who arrived were broadly similar. Yet their fates were not. In the First Clinic, staffed by doctors and medical students, the death rate from puerperal fever, a devastating infection after childbirth, was often around ten per cent, and in some months far higher. In the Second Clinic, staffed by midwives, it was typically a third of that. The difference was so well known that women begged to be admitted to the Second Clinic, and some preferred to give birth in the street.",
+   "Ignaz Semmelweis, a young Hungarian assistant physician in the First Clinic, was determined to find out why. He examined one hypothesis after another and found that none fitted the data: overcrowding, the position of women during birth, even the psychological effect of a priest walking through the ward ringing a bell. The decisive clue came in 1847, when his colleague Jakob Kolletschka was accidentally cut with a scalpel during an autopsy and died of an illness whose symptoms closely resembled those of puerperal fever.",
+   "Semmelweis reasoned that doctors and students, who routinely moved directly from dissecting corpses to examining women in labour, were carrying 'cadaverous particles' on their hands. Midwives performed no autopsies. In May 1847 he required everyone entering the ward to wash their hands in a solution of chlorinated lime. Within months, mortality in the First Clinic fell dramatically, to levels comparable with the midwives' clinic.",
+   "One might expect such results to have been greeted with enthusiasm. Instead, Semmelweis met indifference and hostility. His theory implied that doctors themselves were killing their patients, an accusation many found offensive. It also contradicted prevailing beliefs that disease arose from imbalances in the body or from 'miasma', bad air. Semmelweis did not help his own cause: he was slow to publish, and when he did, he responded to critics with increasingly bitter open letters, calling some of them murderers.",
+   "His contract in Vienna was not renewed, and he returned to Hungary. His mental health deteriorated, and in 1865 he was committed to an asylum, where he died two weeks later, probably from an infected wound sustained after being beaten by guards. Only in the following decades, through the work of Louis Pasteur on microbes and Joseph Lister on antiseptic surgery, did germ theory provide the explanation that Semmelweis had lacked.",
+   "His name survives in the term 'Semmelweis reflex', the tendency to reject new evidence because it contradicts established norms. His story is often told as a simple tale of a genius ignored by fools. Historians offer a more nuanced lesson: being right is not enough; persuading others also requires evidence presented clearly, an explanation of mechanism and some ability to bring sceptics along."
+  ],
+  "questions": [
+   {
+    "prompt": "Why were the women in the two clinics broadly similar?",
+    "options": [
+     "They came from the same village",
+     "Admission alternated by day of the week",
+     "They were all wealthy",
+     "They chose their clinic"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Admission alternated between them by day of the week",
+    "explain_kk": "Күнге қарай кезекпен қабылданды."
+   },
+   {
+    "prompt": "The death rate was higher in the clinic staffed by midwives.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Акушерлерде төмен.",
+    "evidence": "In the Second Clinic, staffed by midwives, it was typically a third of that"
+   },
+   {
+    "prompt": "Why did some women prefer to give birth in the street?",
+    "options": [
+     "They feared the First Clinic's high death rate",
+     "It was cheaper",
+     "They were refused entry",
+     "Doctors told them to"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "women begged to be admitted to the Second Clinic, and some preferred to give birth in the street",
+    "explain_kk": "Бірінші клиникадан қорықты."
+   },
+   {
+    "prompt": "What was the decisive clue?",
+    "options": [
+     "A priest's bell",
+     "A change in diet",
+     "A new building",
+     "The death of a colleague after a scalpel cut during an autopsy"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "his colleague Jakob Kolletschka was accidentally cut with a scalpel during an autopsy",
+    "explain_kk": "Колечканың өлімі."
+   },
+   {
+    "prompt": "What did Semmelweis believe doctors were carrying?",
+    "options": [
+     "Bad air",
+     "Poisonous medicine",
+     "'Cadaverous particles' on their hands",
+     "Dirty clothes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "carrying 'cadaverous particles' on their hands",
+    "explain_kk": "Қолдарындағы мәйіт бөлшектері."
+   },
+   {
+    "prompt": "Handwashing with chlorinated lime reduced mortality dramatically.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "mortality in the First Clinic fell dramatically"
+   },
+   {
+    "prompt": "Why did many doctors find his theory offensive?",
+    "options": [
+     "It was written in Hungarian",
+     "It implied doctors were killing their patients",
+     "It was too expensive",
+     "It praised midwives"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "His theory implied that doctors themselves were killing their patients",
+    "explain_kk": "Дәрігерлерді кінәлады."
+   },
+   {
+    "prompt": "What is 'miasma'?",
+    "options": [
+     "Bad air believed to cause disease",
+     "A type of soap",
+     "A Hungarian city",
+     "A surgical tool"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "from 'miasma', bad air",
+    "explain_kk": "Лас ауа."
+   },
+   {
+    "prompt": "How did Semmelweis harm his own cause?",
+    "options": [
+     "He published too quickly",
+     "He stopped washing hands",
+     "He moved to Paris",
+     "He was slow to publish and attacked critics bitterly"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "he was slow to publish, and when he did, he responded to critics with increasingly bitter open letters",
+    "explain_kk": "Кеш жариялап, сыншыларға ашуланды."
+   },
+   {
+    "prompt": "Semmelweis lived to see germ theory widely accepted.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көрмей кетті.",
+    "evidence": "he died two weeks later"
+   },
+   {
+    "prompt": "What is the 'Semmelweis reflex'?",
+    "options": [
+     "Washing hands quickly",
+     "A medical reflex test",
+     "Rejecting new evidence that contradicts established norms",
+     "Fear of hospitals"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the tendency to reject new evidence because it contradicts established norms",
+    "explain_kk": "Жаңа дәлелді жоққа шығару."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The infection after childbirth was called ___ fever. (1 word)",
+    "accept": [
+     "puerperal"
+    ],
+    "focus": "vocab",
+    "evidence": "puerperal fever",
+    "explain_kk": "puerperal – босанғаннан кейінгі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Joseph Lister worked on ___ surgery. (1 word)",
+    "accept": [
+     "antiseptic"
+    ],
+    "focus": "vocab",
+    "evidence": "antiseptic surgery",
+    "explain_kk": "antiseptic – антисептикалық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "maternity",
+    "ipa": "/məˈtɜːnəti/",
+    "pos": "noun",
+    "kk": "перзентхана, ана болу",
+    "example": "A maternity clinic."
+   },
+   {
+    "word": "alternated",
+    "ipa": "/ˈɔːltəneɪtɪd/",
+    "pos": "verb",
+    "kk": "кезектесті",
+    "example": "Days alternated."
+   },
+   {
+    "word": "devastating",
+    "ipa": "/ˈdevəsteɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "күйрететін",
+    "example": "A devastating infection."
+   },
+   {
+    "word": "midwives",
+    "ipa": "/ˈmɪdwaɪvz/",
+    "pos": "noun",
+    "kk": "акушерлер",
+    "example": "Trained midwives."
+   },
+   {
+    "word": "autopsy",
+    "ipa": "/ˈɔːtɒpsi/",
+    "pos": "noun",
+    "kk": "мәйітті сою",
+    "example": "During an autopsy."
+   },
+   {
+    "word": "dissecting",
+    "ipa": "/dɪˈsektɪŋ/",
+    "pos": "verb",
+    "kk": "сою, тілу",
+    "example": "Dissecting corpses."
+   },
+   {
+    "word": "mortality",
+    "ipa": "/mɔːˈtæləti/",
+    "pos": "noun",
+    "kk": "өлім-жітім",
+    "example": "Mortality fell."
+   },
+   {
+    "word": "indifference",
+    "ipa": "/ɪnˈdɪfrəns/",
+    "pos": "noun",
+    "kk": "немқұрайдылық",
+    "example": "Met with indifference."
+   },
+   {
+    "word": "prevailing",
+    "ipa": "/prɪˈveɪlɪŋ/",
+    "pos": "adjective",
+    "kk": "үстем",
+    "example": "Prevailing beliefs."
+   },
+   {
+    "word": "deteriorated",
+    "ipa": "/dɪˈtɪəriəreɪtɪd/",
+    "pos": "verb",
+    "kk": "нашарлады",
+    "example": "His health deteriorated."
+   },
+   {
+    "word": "asylum",
+    "ipa": "/əˈsaɪləm/",
+    "pos": "noun",
+    "kk": "жындыхана, психиатриялық аурухана",
+    "example": "Committed to an asylum."
+   },
+   {
+    "word": "sceptics",
+    "ipa": "/ˈskeptɪks/",
+    "pos": "noun",
+    "kk": "скептиктер",
+    "example": "Convince the sceptics."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-182",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Adam Smith beyond the invisible hand",
+  "minutes": 13,
+  "text": [
+   "Few thinkers are quoted as often, or as selectively, as Adam Smith. The Scottish philosopher is widely regarded as the father of modern economics, and his name is regularly invoked in defence of free markets and minimal government. Yet a closer reading of his work reveals a more complex and in some ways surprising figure.",
+   "Smith's 'An Inquiry into the Nature and Causes of the Wealth of Nations', published in 1776, opens with a famous description of a pin factory. A single worker, untrained and making pins alone, could perhaps make one pin a day, and certainly not twenty. But when the process was divided into about eighteen distinct operations, ten workers could together produce some 48,000 pins a day. The division of labour, Smith argued, was the main source of the growth of productivity and wealth.",
+   "He also explained how markets coordinate the activities of millions of people without central direction. 'It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner,' he wrote, 'but from their regard to their own interest.' The phrase 'invisible hand', now treated as the emblem of his thought, appears only once in 'The Wealth of Nations', in a passage about investors preferring to support domestic industry.",
+   "What is often forgotten is that Smith's first major book, 'The Theory of Moral Sentiments' of 1759, was a study of ethics. In it he argued that human beings are naturally capable of sympathy, the ability to imagine ourselves in another's situation, and that we judge our own conduct by imagining how it would appear to an 'impartial spectator'. Smith did not see self-interest as the whole of human nature; markets functioned within a framework of moral norms, trust and law.",
+   "Nor was he an uncritical friend of business. He warned that 'people of the same trade seldom meet together, even for merriment and diversion, but the conversation ends in a conspiracy against the public, or in some contrivance to raise prices'. He was deeply suspicious of monopolies and of merchants' influence on government. He also recognised a dark side of the division of labour: a worker who spends his whole life performing a few simple operations, he wrote, 'generally becomes as stupid and ignorant as it is possible for a human creature to become'. To counter this, he advocated publicly supported education for ordinary people.",
+   "Smith's legacy is therefore contested. Free-market economists emphasise his analysis of competition and his criticism of government interference. Others point to his concern with morality, his hostility to concentrated economic power and his support for public goods. Perhaps the most accurate conclusion is that he belongs fully to neither camp, and that reading him in full is the best defence against using him as a slogan."
+  ],
+  "questions": [
+   {
+    "prompt": "How is Adam Smith often used today?",
+    "options": [
+     "To argue for communism",
+     "In defence of free markets and minimal government",
+     "To promote religion",
+     "To criticise economics"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "invoked in defence of free markets and minimal government",
+    "explain_kk": "Еркін нарықты қорғау үшін."
+   },
+   {
+    "prompt": "What does the pin factory example illustrate?",
+    "options": [
+     "The productivity gains from the division of labour",
+     "The danger of machines",
+     "The cost of pins",
+     "Poor working conditions"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The division of labour, Smith argued, was the main source of the growth of productivity",
+    "explain_kk": "Еңбек бөлінісі."
+   },
+   {
+    "prompt": "According to Smith, a single untrained worker could make twenty pins a day easily.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір түйреуіш.",
+    "evidence": "could perhaps make one pin a day, and certainly not twenty"
+   },
+   {
+    "prompt": "What is the point of the butcher, brewer and baker quotation?",
+    "options": [
+     "They are generous people",
+     "Food should be free",
+     "Bakers are dishonest",
+     "Markets work through people pursuing their own interest"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "but from their regard to their own interest",
+    "explain_kk": "Жеке мүдде."
+   },
+   {
+    "prompt": "The phrase 'invisible hand' appears many times in 'The Wealth of Nations'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір-ақ рет.",
+    "evidence": "appears only once in 'The Wealth of Nations'"
+   },
+   {
+    "prompt": "What was 'The Theory of Moral Sentiments' about?",
+    "options": [
+     "Banking",
+     "War",
+     "Ethics and sympathy",
+     "Agriculture"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "was a study of ethics",
+    "explain_kk": "Әдеп пен эмпатия."
+   },
+   {
+    "prompt": "What is the 'impartial spectator'?",
+    "options": [
+     "A judge in court",
+     "An imagined observer by whom we judge our own conduct",
+     "A football referee",
+     "A government official"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "we judge our own conduct by imagining how it would appear to an 'impartial spectator'",
+    "explain_kk": "Бейтарап бақылаушы."
+   },
+   {
+    "prompt": "What did Smith warn about people of the same trade?",
+    "options": [
+     "Their meetings often end in conspiracies to raise prices",
+     "They never meet",
+     "They are lazy",
+     "They pay too much tax"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the conversation ends in a conspiracy against the public",
+    "explain_kk": "Бағаны көтеру сөз байласуы."
+   },
+   {
+    "prompt": "What dark side of the division of labour did Smith recognise?",
+    "options": [
+     "It increased prices",
+     "It reduced trade",
+     "It harmed factories",
+     "Repetitive work could make workers ignorant"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "generally becomes as stupid and ignorant as it is possible",
+    "explain_kk": "Бір сарынды жұмыс адамды надан етеді."
+   },
+   {
+    "prompt": "What did Smith propose to counter this?",
+    "options": [
+     "Banning factories",
+     "Higher wages only",
+     "Publicly supported education",
+     "Longer holidays"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "he advocated publicly supported education",
+    "explain_kk": "Қоғамдық білім беру."
+   },
+   {
+    "prompt": "What is the writer's conclusion about Smith's legacy?",
+    "options": [
+     "He was a pure free-market thinker",
+     "He belongs fully to neither camp",
+     "He opposed markets",
+     "He was a socialist"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "he belongs fully to neither camp",
+    "explain_kk": "Ешбір лагерьге толық жатпайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Smith was deeply suspicious of ___. (1 word)",
+    "accept": [
+     "monopolies"
+    ],
+    "focus": "vocab",
+    "evidence": "deeply suspicious of monopolies",
+    "explain_kk": "monopoly – монополия."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Smith argued that humans are naturally capable of ___. (1 word)",
+    "accept": [
+     "sympathy"
+    ],
+    "focus": "vocab",
+    "evidence": "naturally capable of sympathy",
+    "explain_kk": "sympathy – жанашырлық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "selectively",
+    "ipa": "/sɪˈlektɪvli/",
+    "pos": "adverb",
+    "kk": "іріктеп",
+    "example": "Quoted selectively."
+   },
+   {
+    "word": "invoked",
+    "ipa": "/ɪnˈvəʊkt/",
+    "pos": "verb",
+    "kk": "сілтеме жасалды",
+    "example": "His name is invoked."
+   },
+   {
+    "word": "distinct",
+    "ipa": "/dɪˈstɪŋkt/",
+    "pos": "adjective",
+    "kk": "жеке, бөлек",
+    "example": "Distinct operations."
+   },
+   {
+    "word": "productivity",
+    "ipa": "/ˌprɒdʌkˈtɪvəti/",
+    "pos": "noun",
+    "kk": "өнімділік",
+    "example": "Higher productivity."
+   },
+   {
+    "word": "benevolence",
+    "ipa": "/bəˈnevələns/",
+    "pos": "noun",
+    "kk": "қайырымдылық",
+    "example": "Out of benevolence."
+   },
+   {
+    "word": "emblem",
+    "ipa": "/ˈembləm/",
+    "pos": "noun",
+    "kk": "символ, белгі",
+    "example": "The emblem of his thought."
+   },
+   {
+    "word": "impartial",
+    "ipa": "/ɪmˈpɑːʃl/",
+    "pos": "adjective",
+    "kk": "бейтарап",
+    "example": "An impartial spectator."
+   },
+   {
+    "word": "merriment",
+    "ipa": "/ˈmerimənt/",
+    "pos": "noun",
+    "kk": "көңіл көтеру",
+    "example": "Merriment and diversion."
+   },
+   {
+    "word": "contrivance",
+    "ipa": "/kənˈtraɪvəns/",
+    "pos": "noun",
+    "kk": "айла",
+    "example": "Some contrivance."
+   },
+   {
+    "word": "monopolies",
+    "ipa": "/məˈnɒpəliz/",
+    "pos": "noun",
+    "kk": "монополиялар",
+    "example": "Suspicious of monopolies."
+   },
+   {
+    "word": "advocated",
+    "ipa": "/ˈædvəkeɪtɪd/",
+    "pos": "verb",
+    "kk": "жақтады",
+    "example": "He advocated education."
+   },
+   {
+    "word": "contested",
+    "ipa": "/kənˈtestɪd/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "A contested legacy."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-183",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Claude Shannon and the birth of information theory",
+  "minutes": 13,
+  "text": [
+   "Every text message, video call and streamed song depends on ideas set out in a single paper published in 1948. Its author, Claude Shannon, was a mathematician and engineer at Bell Telephone Laboratories in the United States, and the paper, 'A Mathematical Theory of Communication', founded an entire field: information theory.",
+   "Shannon had already shown his originality a decade earlier. In his master's thesis of 1937, often described as one of the most important ever written, he demonstrated that the logical algebra developed by the nineteenth-century mathematician George Boole could be used to design and simplify electrical switching circuits. This insight became a foundation of digital computer design.",
+   "His 1948 paper took a radically abstract approach. Shannon deliberately set aside the meaning of messages, which he considered irrelevant to the engineering problem. What mattered was how to reproduce at one point a message selected at another point. Information, in his sense, measures uncertainty: the more unpredictable a message, the more information it carries. He proposed measuring information in binary digits, or 'bits', a term he credited to his colleague John Tukey, and he defined a quantity he called entropy, borrowing a word from physics, to express the average information produced by a source.",
+   "One practical consequence is that much ordinary communication is redundant. In English, for example, letters are far from equally likely, and certain letters predictably follow others, which is why we can often read words with missing letters. This redundancy can be removed to compress data, the principle behind formats that make files smaller.",
+   "Shannon's most surprising result concerned noise. Every communication channel, whether a telephone line or a radio link, introduces errors. Intuition suggests that to reduce errors you must send messages more slowly or repeat them many times. Shannon proved instead that every channel has a definite maximum rate, its capacity, and that below this rate it is possible, with clever coding, to transmit information with as few errors as desired. The theorem did not say how to build such codes, and engineers spent decades finding practical ones, but it showed what was possible. Error-correcting codes descended from this insight now protect data on phones, discs and spacecraft.",
+   "Shannon himself was famously playful. He rode a unicycle through the corridors of Bell Labs while juggling, built a mechanical mouse named Theseus that could learn its way through a maze, and designed a machine whose only function was to switch itself off. Behind the games lay a mind that saw deep simplicity in complex problems, and the digital world we inhabit is, to a remarkable degree, built on his abstractions."
+  ],
+  "questions": [
+   {
+    "prompt": "Where did Shannon work when he published his 1948 paper?",
+    "options": [
+     "Bell Telephone Laboratories",
+     "MIT",
+     "IBM",
+     "Harvard"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "at Bell Telephone Laboratories",
+    "explain_kk": "Bell зертханасы."
+   },
+   {
+    "prompt": "What did Shannon's 1937 master's thesis show?",
+    "options": [
+     "How to build radios",
+     "How to send letters",
+     "That computers can think",
+     "That Boolean algebra could design switching circuits"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "could be used to design and simplify electrical switching circuits",
+    "explain_kk": "Буль алгебрасы схемаларда."
+   },
+   {
+    "prompt": "Shannon considered the meaning of messages central to his theory.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мағынаны есепке алмады.",
+    "evidence": "Shannon deliberately set aside the meaning of messages"
+   },
+   {
+    "prompt": "In Shannon's sense, what does information measure?",
+    "options": [
+     "Truth",
+     "Length",
+     "Uncertainty",
+     "Beauty"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Information, in his sense, measures uncertainty",
+    "explain_kk": "Белгісіздік."
+   },
+   {
+    "prompt": "Shannon credited the term 'bit' to John Tukey.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a term he credited to his colleague John Tukey"
+   },
+   {
+    "prompt": "Why can we often read English words with missing letters?",
+    "options": [
+     "English is easy",
+     "English is redundant: letters follow predictable patterns",
+     "Our eyes are fast",
+     "Letters are all equally likely"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "certain letters predictably follow others",
+    "explain_kk": "Артықшылық (редунданттылық)."
+   },
+   {
+    "prompt": "What is redundancy removal used for?",
+    "options": [
+     "Making files smaller",
+     "Adding noise",
+     "Translating",
+     "Encrypting passwords"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "This redundancy can be removed to compress data",
+    "explain_kk": "Деректерді сығу."
+   },
+   {
+    "prompt": "What does intuition suggest about reducing errors?",
+    "options": [
+     "Send faster",
+     "Use shorter words",
+     "Ignore noise",
+     "Send more slowly or repeat messages"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "you must send messages more slowly or repeat them many times",
+    "explain_kk": "Баяу жіберу не қайталау."
+   },
+   {
+    "prompt": "What did Shannon prove about channel capacity?",
+    "options": [
+     "Errors can never be reduced",
+     "Capacity is infinite",
+     "Below capacity, information can be sent with as few errors as desired",
+     "Noise does not exist"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "below this rate it is possible, with clever coding, to transmit information with as few errors as desired",
+    "explain_kk": "Сыйымдылықтан төмен – қатесіз беру мүмкін."
+   },
+   {
+    "prompt": "Shannon's theorem explained exactly how to build the best codes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Айтпады.",
+    "evidence": "The theorem did not say how to build such codes"
+   },
+   {
+    "prompt": "What does the writer suggest by describing Shannon's games?",
+    "options": [
+     "He was not serious about work",
+     "His playfulness accompanied a deep, simplifying mind",
+     "He wasted time",
+     "He preferred toys to science"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Behind the games lay a mind that saw deep simplicity in complex problems",
+    "explain_kk": "Ойын артында терең ақыл."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Shannon borrowed the word ___ from physics. (1 word)",
+    "accept": [
+     "entropy"
+    ],
+    "focus": "vocab",
+    "evidence": "a quantity he called entropy",
+    "explain_kk": "entropy – энтропия."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Shannon built a mechanical mouse named ___. (1 word)",
+    "accept": [
+     "Theseus"
+    ],
+    "focus": "vocab",
+    "evidence": "a mechanical mouse named Theseus",
+    "explain_kk": "Тесей."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "originality",
+    "ipa": "/əˌrɪdʒəˈnæləti/",
+    "pos": "noun",
+    "kk": "бірегейлік",
+    "example": "Great originality."
+   },
+   {
+    "word": "thesis",
+    "ipa": "/ˈθiːsɪs/",
+    "pos": "noun",
+    "kk": "диссертация",
+    "example": "A master's thesis."
+   },
+   {
+    "word": "algebra",
+    "ipa": "/ˈældʒɪbrə/",
+    "pos": "noun",
+    "kk": "алгебра",
+    "example": "Boolean algebra."
+   },
+   {
+    "word": "abstract",
+    "ipa": "/ˈæbstrækt/",
+    "pos": "adjective",
+    "kk": "абстрактілі",
+    "example": "An abstract approach."
+   },
+   {
+    "word": "irrelevant",
+    "ipa": "/ɪˈreləvənt/",
+    "pos": "adjective",
+    "kk": "қатысы жоқ",
+    "example": "Irrelevant details."
+   },
+   {
+    "word": "binary",
+    "ipa": "/ˈbaɪnəri/",
+    "pos": "adjective",
+    "kk": "екілік",
+    "example": "Binary digits."
+   },
+   {
+    "word": "redundant",
+    "ipa": "/rɪˈdʌndənt/",
+    "pos": "adjective",
+    "kk": "артық",
+    "example": "Redundant information."
+   },
+   {
+    "word": "compress",
+    "ipa": "/kəmˈpres/",
+    "pos": "verb",
+    "kk": "сығу",
+    "example": "Compress files."
+   },
+   {
+    "word": "capacity",
+    "ipa": "/kəˈpæsəti/",
+    "pos": "noun",
+    "kk": "сыйымдылық",
+    "example": "Channel capacity."
+   },
+   {
+    "word": "transmit",
+    "ipa": "/trænzˈmɪt/",
+    "pos": "verb",
+    "kk": "беру, жіберу",
+    "example": "Transmit data."
+   },
+   {
+    "word": "juggling",
+    "ipa": "/ˈdʒʌɡlɪŋ/",
+    "pos": "verb",
+    "kk": "жонглёрлық",
+    "example": "Riding and juggling."
+   },
+   {
+    "word": "abstractions",
+    "ipa": "/æbˈstrækʃnz/",
+    "pos": "noun",
+    "kk": "абстракциялар",
+    "example": "Mathematical abstractions."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-184",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Behaviourism: the science that ignored the mind",
+  "minutes": 13,
+  "text": [
+   "In 1913, the American psychologist John B. Watson published what became known as the behaviourist manifesto. Psychology, he argued, should abandon the study of consciousness, which could not be observed or measured, and focus entirely on observable behaviour. Its goal should be the prediction and control of behaviour, just as in other natural sciences. For roughly half a century, this programme dominated American psychology.",
+   "Behaviourists built on the work of the Russian physiologist Ivan Pavlov, who had shown that dogs could learn to salivate at a signal, such as a sound, that had repeatedly preceded food. Watson applied this classical conditioning to humans in a notorious 1920 experiment with an infant known as 'Little Albert'. By making a loud, frightening noise whenever the child touched a white rat, Watson and his assistant Rosalie Rayner taught him to fear the rat and, apparently, other furry objects. The study would be considered seriously unethical today.",
+   "The most influential behaviourist, however, was B. F. Skinner of Harvard. Skinner studied what he called operant conditioning: the way behaviour is shaped by its consequences. In his experimental chamber, later known as the 'Skinner box', a rat or pigeon could press a lever or peck a key and receive food. Skinner discovered that the pattern of rewards mattered enormously. Behaviour rewarded on an unpredictable schedule, after a variable number of responses, proved especially persistent, a finding often used to explain the appeal of gambling machines.",
+   "Skinner's ambitions extended far beyond the laboratory. During the Second World War, he worked on 'Project Pigeon', training pigeons to guide missiles by pecking at images of targets; the project was cancelled. In his novel 'Walden Two' and later in 'Beyond Freedom and Dignity', he argued that society should be deliberately designed to reinforce desirable behaviour, and that notions of free will were illusions.",
+   "The decline of behaviourism began with a famous critique. In 1959 the linguist Noam Chomsky published a review of Skinner's book on language, arguing that children acquire language far too quickly and creatively to be explained by reinforcement alone; they produce sentences they have never heard. Along with developments in computing and the study of memory, Chomsky's critique helped launch the 'cognitive revolution', which brought internal mental processes back into psychology.",
+   "Yet behaviourism has not disappeared. Its techniques underpin effective treatments for phobias and anxiety, methods of animal training, and programmes for some children with developmental conditions. They are also visible in the design of apps and games that use points, streaks and unpredictable rewards to keep users engaged. The mind returned to psychology, but the power of consequences to shape behaviour remains as real as Skinner claimed."
+  ],
+  "questions": [
+   {
+    "prompt": "What did Watson argue psychology should study?",
+    "options": [
+     "Observable behaviour",
+     "Dreams",
+     "Consciousness",
+     "The soul"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "focus entirely on observable behaviour",
+    "explain_kk": "Бақыланатын мінез-құлық."
+   },
+   {
+    "prompt": "Behaviourism dominated American psychology for about fifty years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "For roughly half a century, this programme dominated American psychology"
+   },
+   {
+    "prompt": "What did Pavlov show?",
+    "options": [
+     "Dogs can talk",
+     "Rats fear noise",
+     "Pigeons can read",
+     "Dogs could learn to salivate at a signal preceding food"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "dogs could learn to salivate at a signal",
+    "explain_kk": "Сигналға сілекей бөлу."
+   },
+   {
+    "prompt": "How was Little Albert taught to fear the rat?",
+    "options": [
+     "By showing him pictures",
+     "By punishing his parents",
+     "By making a loud noise when he touched it",
+     "By hiding it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "By making a loud, frightening noise whenever the child touched a white rat",
+    "explain_kk": "Қатты дыбыс арқылы."
+   },
+   {
+    "prompt": "The Little Albert study would be considered ethical today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Этикаға жат.",
+    "evidence": "would be considered seriously unethical today"
+   },
+   {
+    "prompt": "What is operant conditioning?",
+    "options": [
+     "Learning by watching",
+     "Behaviour shaped by its consequences",
+     "Learning in sleep",
+     "Genetic behaviour"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the way behaviour is shaped by its consequences",
+    "explain_kk": "Салдар арқылы қалыптасу."
+   },
+   {
+    "prompt": "Which reward pattern produced especially persistent behaviour?",
+    "options": [
+     "Unpredictable, variable schedules",
+     "Every response rewarded",
+     "No rewards",
+     "Rewards only on weekends"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Behaviour rewarded on an unpredictable schedule",
+    "explain_kk": "Болжап болмайтын сыйақы."
+   },
+   {
+    "prompt": "What was 'Project Pigeon'?",
+    "options": [
+     "A study of pigeon nests",
+     "A racing club",
+     "A novel",
+     "Training pigeons to guide missiles"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "training pigeons to guide missiles",
+    "explain_kk": "Зымыран бағыттау."
+   },
+   {
+    "prompt": "What did Skinner argue about free will?",
+    "options": [
+     "It is essential",
+     "It explains everything",
+     "It is an illusion",
+     "He never mentioned it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "notions of free will were illusions",
+    "explain_kk": "Елес."
+   },
+   {
+    "prompt": "What was Chomsky's main objection?",
+    "options": [
+     "Animals cannot learn",
+     "Children learn language too quickly and creatively for reinforcement alone",
+     "Skinner's book was too long",
+     "Language is genetic only in birds"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "children acquire language far too quickly and creatively to be explained by reinforcement alone",
+    "explain_kk": "Тіл тым тез, шығармашылықпен меңгеріледі."
+   },
+   {
+    "prompt": "Where can behaviourist techniques be seen today?",
+    "options": [
+     "In treatments for phobias and in app design",
+     "Only in old textbooks",
+     "Nowhere",
+     "Only in zoos"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "underpin effective treatments for phobias and anxiety",
+    "explain_kk": "Емдеу мен қосымшалар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Chomsky's critique helped launch the '___ revolution'. (1 word)",
+    "accept": [
+     "cognitive"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'cognitive revolution'",
+    "explain_kk": "cognitive – когнитивтік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Watson's 1913 statement became known as the behaviourist ___. (1 word)",
+    "accept": [
+     "manifesto"
+    ],
+    "focus": "vocab",
+    "evidence": "the behaviourist manifesto",
+    "explain_kk": "manifesto – манифест."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "manifesto",
+    "ipa": "/ˌmænɪˈfestəʊ/",
+    "pos": "noun",
+    "kk": "манифест",
+    "example": "A political manifesto."
+   },
+   {
+    "word": "consciousness",
+    "ipa": "/ˈkɒnʃəsnəs/",
+    "pos": "noun",
+    "kk": "сана",
+    "example": "Human consciousness."
+   },
+   {
+    "word": "physiologist",
+    "ipa": "/ˌfɪziˈɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "физиолог",
+    "example": "A Russian physiologist."
+   },
+   {
+    "word": "salivate",
+    "ipa": "/ˈsælɪveɪt/",
+    "pos": "verb",
+    "kk": "сілекей бөлу",
+    "example": "Dogs salivate."
+   },
+   {
+    "word": "notorious",
+    "ipa": "/nəʊˈtɔːriəs/",
+    "pos": "adjective",
+    "kk": "атышулы",
+    "example": "A notorious experiment."
+   },
+   {
+    "word": "infant",
+    "ipa": "/ˈɪnfənt/",
+    "pos": "noun",
+    "kk": "нәресте",
+    "example": "A young infant."
+   },
+   {
+    "word": "unethical",
+    "ipa": "/ʌnˈeθɪkl/",
+    "pos": "adjective",
+    "kk": "әдепсіз, этикаға жат",
+    "example": "Unethical research."
+   },
+   {
+    "word": "persistent",
+    "ipa": "/pəˈsɪstənt/",
+    "pos": "adjective",
+    "kk": "табанды, тұрақты",
+    "example": "Persistent behaviour."
+   },
+   {
+    "word": "reinforce",
+    "ipa": "/ˌriːɪnˈfɔːs/",
+    "pos": "verb",
+    "kk": "бекіту",
+    "example": "Reinforce behaviour."
+   },
+   {
+    "word": "critique",
+    "ipa": "/krɪˈtiːk/",
+    "pos": "noun",
+    "kk": "сын",
+    "example": "A famous critique."
+   },
+   {
+    "word": "phobias",
+    "ipa": "/ˈfəʊbiəz/",
+    "pos": "noun",
+    "kk": "фобиялар",
+    "example": "Treating phobias."
+   },
+   {
+    "word": "engaged",
+    "ipa": "/ɪnˈɡeɪdʒd/",
+    "pos": "adjective",
+    "kk": "қызығып тартылған",
+    "example": "Keep users engaged."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-185",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Dostoevsky in Semey: the exile who found his voice",
+  "minutes": 13,
+  "text": [
+   "On the morning of 22 December 1849, a group of young men was led onto Semyonovsky Square in St Petersburg. They had been arrested for belonging to a discussion circle that read banned socialist writings, and they had just been sentenced to death. Among them was a 28-year-old writer, Fyodor Dostoevsky. The first prisoners were tied to posts and hoods were pulled over their heads. Then, at the last moment, a messenger arrived with an announcement: the Tsar had commuted the sentence. The execution had been a carefully staged performance.",
+   "Dostoevsky never forgot those minutes, and the experience of standing before death reappears in his later novels. His actual punishment was four years of hard labour in a prison in Omsk, in Siberia, followed by compulsory service as a soldier. In 1854 he was sent to Semipalatinsk, today's Semey, in north-eastern Kazakhstan, where he remained until 1859.",
+   "Life in the small frontier town on the Irtysh was hard but far freer than prison. Dostoevsky gradually rose from private to officer, gained access to books, and began to write again. In Semey he fell passionately in love with Maria Isaeva, the wife of a local official; after her husband's death they married in 1857, a troubled union marked by illness and jealousy. He also formed a friendship with Baron Alexander Wrangel, a young prosecutor who supported him and later wrote valuable memoirs of the period.",
+   "One of the most remarkable relationships of his Siberian years was with Shokan Valikhanov, the brilliant Kazakh scholar and officer in the Russian service, whom he met in Omsk. Their letters show warm mutual respect. Dostoevsky encouraged Valikhanov to dedicate himself to serving his own people and to explain the Kazakh world to Russians, describing him as someone uniquely placed to do so.",
+   "The prison years transformed Dostoevsky's thinking. Living among criminals and peasants, he lost his faith in abstract revolutionary theories and developed a deep, sometimes troubled, religious conviction and a fascination with the moral depths of ordinary people. His prison experiences became the basis of 'Notes from the House of the Dead', and the intellectual journey that began there shaped masterpieces such as 'Crime and Punishment', 'The Idiot' and 'The Brothers Karamazov'. In 'The Idiot', the prince describes the thoughts of a man waiting to be executed, a scene drawn directly from his own memory.",
+   "Today the house where Dostoevsky lived in Semey is a literary memorial museum, and a monument shows him together with Valikhanov. For readers in Kazakhstan, it is a reminder that one of the world's greatest novelists spent some of his most formative years on the steppe."
+  ],
+  "questions": [
+   {
+    "prompt": "Why had the young men been arrested?",
+    "options": [
+     "For theft",
+     "For murder",
+     "For desertion",
+     "For belonging to a circle that read banned socialist writings"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "belonging to a discussion circle that read banned socialist writings",
+    "explain_kk": "Тыйым салынған әдебиет оқыды."
+   },
+   {
+    "prompt": "What does 'commuted the sentence' mean?",
+    "options": [
+     "Cancelled all punishment",
+     "Made it harsher",
+     "Replaced it with a lighter punishment",
+     "Delayed it by a day"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the Tsar had commuted the sentence",
+    "explain_kk": "Жазаны жеңілдетті."
+   },
+   {
+    "prompt": "The execution scene was a staged performance.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "The execution had been a carefully staged performance"
+   },
+   {
+    "prompt": "Where did Dostoevsky serve his hard labour?",
+    "options": [
+     "In Semey",
+     "In Omsk",
+     "In Moscow",
+     "In St Petersburg"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "four years of hard labour in a prison in Omsk",
+    "explain_kk": "Омбы."
+   },
+   {
+    "prompt": "Dostoevsky lived in Semey from 1854 to 1859.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "where he remained until 1859"
+   },
+   {
+    "prompt": "How was life in Semey compared with prison?",
+    "options": [
+     "Hard but far freer",
+     "Much harder",
+     "Exactly the same",
+     "Luxurious"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "hard but far freer than prison",
+    "explain_kk": "Қиын, бірақ еркінірек."
+   },
+   {
+    "prompt": "Who was Maria Isaeva?",
+    "options": [
+     "Dostoevsky's sister",
+     "A Kazakh poet",
+     "A prison guard",
+     "The wife of a local official whom he later married"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Maria Isaeva, the wife of a local official; after her husband's death they married",
+    "explain_kk": "Кейін әйелі болды."
+   },
+   {
+    "prompt": "Why are Wrangel's memoirs valuable?",
+    "options": [
+     "They are poems",
+     "They criticise Dostoevsky",
+     "They describe the period of Dostoevsky's exile",
+     "They are about Valikhanov only"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "later wrote valuable memoirs of the period",
+    "explain_kk": "Сол кезең туралы естеліктер."
+   },
+   {
+    "prompt": "What did Dostoevsky encourage Valikhanov to do?",
+    "options": [
+     "Leave Kazakhstan",
+     "Serve his own people and explain the Kazakh world to Russians",
+     "Become a novelist",
+     "Join the army"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "to dedicate himself to serving his own people and to explain the Kazakh world to Russians",
+    "explain_kk": "Өз халқына қызмет ету."
+   },
+   {
+    "prompt": "How did prison change Dostoevsky's thinking?",
+    "options": [
+     "He lost faith in abstract revolutionary theories",
+     "He became more revolutionary",
+     "He stopped writing",
+     "He became an atheist"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "he lost his faith in abstract revolutionary theories",
+    "explain_kk": "Абстракт теориялардан бас тартты."
+   },
+   {
+    "prompt": "How is the mock execution reflected in 'The Idiot'?",
+    "options": [
+     "A character escapes prison",
+     "It is not reflected",
+     "A soldier fights a duel",
+     "The prince describes the thoughts of a man waiting to be executed"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "the prince describes the thoughts of a man waiting to be executed",
+    "explain_kk": "Жазалануды күткен адам."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "His prison experiences became the basis of 'Notes from the House of the ___'. (1 word)",
+    "accept": [
+     "Dead"
+    ],
+    "focus": "vocab",
+    "evidence": "'Notes from the House of the Dead'",
+    "explain_kk": "Dead – өлілер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A monument in Semey shows Dostoevsky together with ___. (1 word)",
+    "accept": [
+     "Valikhanov"
+    ],
+    "focus": "vocab",
+    "evidence": "together with Valikhanov",
+    "explain_kk": "Уәлиханов."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "arrested",
+    "ipa": "/əˈrestɪd/",
+    "pos": "verb",
+    "kk": "тұтқындалды",
+    "example": "They were arrested."
+   },
+   {
+    "word": "sentenced",
+    "ipa": "/ˈsentənst/",
+    "pos": "verb",
+    "kk": "үкім шығарылды",
+    "example": "Sentenced to death."
+   },
+   {
+    "word": "commuted",
+    "ipa": "/kəˈmjuːtɪd/",
+    "pos": "verb",
+    "kk": "жеңілдетілді",
+    "example": "The sentence was commuted."
+   },
+   {
+    "word": "staged",
+    "ipa": "/steɪdʒd/",
+    "pos": "adjective",
+    "kk": "қойылым ретінде жасалған",
+    "example": "A staged execution."
+   },
+   {
+    "word": "compulsory",
+    "ipa": "/kəmˈpʌlsəri/",
+    "pos": "adjective",
+    "kk": "міндетті",
+    "example": "Compulsory service."
+   },
+   {
+    "word": "frontier",
+    "ipa": "/ˈfrʌntɪə/",
+    "pos": "adjective",
+    "kk": "шекаралық",
+    "example": "A frontier town."
+   },
+   {
+    "word": "passionately",
+    "ipa": "/ˈpæʃənətli/",
+    "pos": "adverb",
+    "kk": "құштарлықпен",
+    "example": "Passionately in love."
+   },
+   {
+    "word": "jealousy",
+    "ipa": "/ˈdʒeləsi/",
+    "pos": "noun",
+    "kk": "қызғаныш",
+    "example": "Illness and jealousy."
+   },
+   {
+    "word": "prosecutor",
+    "ipa": "/ˈprɒsɪkjuːtə/",
+    "pos": "noun",
+    "kk": "прокурор",
+    "example": "A young prosecutor."
+   },
+   {
+    "word": "conviction",
+    "ipa": "/kənˈvɪkʃn/",
+    "pos": "noun",
+    "kk": "сенім",
+    "example": "Religious conviction."
+   },
+   {
+    "word": "masterpieces",
+    "ipa": "/ˈmɑːstəpiːsɪz/",
+    "pos": "noun",
+    "kk": "туындылар",
+    "example": "Literary masterpieces."
+   },
+   {
+    "word": "formative",
+    "ipa": "/ˈfɔːmətɪv/",
+    "pos": "adjective",
+    "kk": "қалыптастырушы",
+    "example": "Formative years."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

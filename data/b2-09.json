@@ -1,0 +1,1242 @@
+[
+ {
+  "id": "b2-r-141",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Living light: the secret of bioluminescence",
+  "minutes": 11,
+  "text": [
+   "On certain summer nights, beaches in places as different as the Maldives, Puerto Rico and California glow an eerie blue. Each breaking wave lights up, and footprints in the wet sand sparkle for a moment before fading. The effect is not caused by pollution or by moonlight, but by billions of tiny living organisms producing their own light, a phenomenon known as bioluminescence.",
+   "Bioluminescence is the result of a chemical reaction inside an organism's body. A light-emitting molecule, generally called luciferin, reacts with oxygen with the help of an enzyme known as luciferase. The reaction releases energy in the form of visible light rather than heat, which is why it is sometimes described as 'cold light'. The chemical details vary greatly between species, and scientists believe the ability evolved independently dozens of times.",
+   "On land, the most familiar examples are fireflies, which flash in patterns to attract mates, and certain fungi that make rotting wood glow faintly at night. But the true kingdom of bioluminescence is the ocean. A study published in 2017 by researchers at the Monterey Bay Aquarium Research Institute analysed years of deep-sea video recordings and found that roughly three quarters of the animals observed could produce light.",
+   "In the dark depths, light serves many purposes. The anglerfish dangles a glowing lure in front of its mouth to attract prey. Some squid and shrimp release clouds of luminous fluid to confuse predators, much as an octopus uses ink in shallower water. Many fish and squid have light-producing organs on their bellies that match the faint sunlight from above, making their silhouettes almost invisible to predators looking up from below, a strategy called counter-illumination. Others may use light to communicate or to recognise members of their own species.",
+   "The glowing waves seen on beaches are usually caused by single-celled organisms called dinoflagellates. When the water is disturbed, they emit brief flashes. One theory, known as the 'burglar alarm' hypothesis, suggests that the light attracts larger predators that may eat the small creatures feeding on the dinoflagellates.",
+   "Bioluminescence has also proved valuable to science. A green fluorescent protein discovered in a jellyfish has become one of the most important tools in biology, allowing researchers to make specific cells or proteins glow so that they can be tracked under a microscope. Its discovery and development earned the Nobel Prize in Chemistry in 2008. The ocean's living lights, once a sailor's mystery, now illuminate the inner workings of cells."
+  ],
+  "questions": [
+   {
+    "prompt": "The glowing waves are caused by pollution.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ластану емес.",
+    "evidence": "The effect is not caused by pollution"
+   },
+   {
+    "prompt": "What is luciferase?",
+    "options": [
+     "A light-emitting molecule",
+     "An enzyme that helps the light reaction",
+     "A type of fish",
+     "A kind of pollution"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "an enzyme known as luciferase",
+    "explain_kk": "Фермент."
+   },
+   {
+    "prompt": "Why is bioluminescence called 'cold light'?",
+    "options": [
+     "The energy is released as light rather than heat",
+     "It only occurs in cold water",
+     "It is blue",
+     "It happens at night"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "releases energy in the form of visible light rather than heat",
+    "explain_kk": "Жылу емес, жарық бөлінеді."
+   },
+   {
+    "prompt": "Scientists believe bioluminescence evolved only once.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ондаған рет тәуелсіз дамыған.",
+    "evidence": "evolved independently dozens of times"
+   },
+   {
+    "prompt": "Why do fireflies flash?",
+    "options": [
+     "To scare predators",
+     "To find food",
+     "To keep warm",
+     "To attract mates"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "flash in patterns to attract mates",
+    "explain_kk": "Жұп табу үшін."
+   },
+   {
+    "prompt": "About three quarters of deep-sea animals observed could produce light.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шамамен төрттен үші.",
+    "evidence": "roughly three quarters of the animals observed could produce light"
+   },
+   {
+    "prompt": "How does the anglerfish use light?",
+    "options": [
+     "To communicate with mates",
+     "To hide from predators",
+     "As a lure to attract prey",
+     "To see in the dark"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "dangles a glowing lure in front of its mouth to attract prey",
+    "explain_kk": "Жемін азғыру үшін."
+   },
+   {
+    "prompt": "What is counter-illumination?",
+    "options": [
+     "Releasing luminous ink",
+     "Matching light from above to hide one's silhouette",
+     "Flashing to warn others",
+     "Glowing to attract mates"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "match the faint sunlight from above, making their silhouettes almost invisible",
+    "explain_kk": "Жоғарыдағы жарыққа сәйкестендіріп, көлеңкені жасыру."
+   },
+   {
+    "prompt": "According to the 'burglar alarm' hypothesis, what does the light do?",
+    "options": [
+     "Attracts larger predators to eat the dinoflagellates' attackers",
+     "Warns other dinoflagellates",
+     "Helps them reproduce",
+     "Scares away humans"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "the light attracts larger predators that may eat the small creatures feeding on the dinoflagellates",
+    "explain_kk": "Шабуылдаушыларды жейтін ірі жыртқыштарды шақырады."
+   },
+   {
+    "prompt": "Green fluorescent protein was discovered in a jellyfish.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Медузадан табылған.",
+    "evidence": "A green fluorescent protein discovered in a jellyfish"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Dinoflagellates are ___ organisms, consisting of one cell. (1 word)",
+    "accept": [
+     "single-celled"
+    ],
+    "focus": "vocab",
+    "evidence": "single-celled organisms called dinoflagellates",
+    "explain_kk": "single-celled – бір жасушалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some squid release clouds of ___ fluid to confuse predators. (1 word)",
+    "accept": [
+     "luminous"
+    ],
+    "focus": "vocab",
+    "evidence": "clouds of luminous fluid",
+    "explain_kk": "luminous – жарқыраған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "eerie",
+    "ipa": "/ˈɪəri/",
+    "pos": "adjective",
+    "kk": "үрейлі, жұмбақ",
+    "example": "There was an eerie silence."
+   },
+   {
+    "word": "sparkle",
+    "ipa": "/ˈspɑːkl/",
+    "pos": "verb",
+    "kk": "жарқырау",
+    "example": "Her eyes sparkle with joy."
+   },
+   {
+    "word": "organisms",
+    "ipa": "/ˈɔːɡənɪzəmz/",
+    "pos": "noun",
+    "kk": "ағзалар",
+    "example": "Tiny organisms live in the soil."
+   },
+   {
+    "word": "emitting",
+    "ipa": "/ɪˈmɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "шығаратын",
+    "example": "A light-emitting diode is an LED."
+   },
+   {
+    "word": "rotting",
+    "ipa": "/ˈrɒtɪŋ/",
+    "pos": "adjective",
+    "kk": "шіріген",
+    "example": "The rotting fruit smelled bad."
+   },
+   {
+    "word": "depths",
+    "ipa": "/depθs/",
+    "pos": "noun",
+    "kk": "тереңдіктер",
+    "example": "Strange fish live in the ocean depths."
+   },
+   {
+    "word": "lure",
+    "ipa": "/lʊə/",
+    "pos": "noun",
+    "kk": "жем, азғыру",
+    "example": "Fishermen use a lure to catch fish."
+   },
+   {
+    "word": "luminous",
+    "ipa": "/ˈluːmɪnəs/",
+    "pos": "adjective",
+    "kk": "жарқыраған",
+    "example": "The watch has luminous hands."
+   },
+   {
+    "word": "silhouettes",
+    "ipa": "/ˌsɪluˈets/",
+    "pos": "noun",
+    "kk": "сұлбалар",
+    "example": "We saw silhouettes against the sky."
+   },
+   {
+    "word": "fluorescent",
+    "ipa": "/flɔːˈresnt/",
+    "pos": "adjective",
+    "kk": "флуоресцентті",
+    "example": "She wore a fluorescent jacket."
+   },
+   {
+    "word": "illuminate",
+    "ipa": "/ɪˈluːmɪneɪt/",
+    "pos": "verb",
+    "kk": "жарықтандыру",
+    "example": "Lamps illuminate the street."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-142",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Do you really need to detox?",
+  "minutes": 11,
+  "text": [
+   "After holidays full of rich food, social media fills with advertisements for detox teas, juice cleanses, foot pads and special diets that promise to flush 'toxins' from the body. The detox industry is worth billions, and its message is intuitively appealing: modern life fills us with harmful substances, and we need help to get rid of them. Most doctors and scientists, however, are deeply sceptical.",
+   "The first problem is vagueness. Real toxins, such as alcohol, certain drugs or poisonous chemicals, are specific substances with measurable effects. Detox products rarely say which toxins they remove or provide evidence that the levels of those substances fall. In 2009, a British charity called Sense About Science contacted the makers of fifteen detox products and asked what toxins their products removed. According to the charity, none of the companies could clearly identify the toxins or show evidence that they were eliminated.",
+   "The second problem is that the body already has a highly effective detox system. The liver breaks down harmful substances and converts them into forms that can be removed. The kidneys filter the blood and excrete waste in urine. The lungs remove carbon dioxide, the gut eliminates waste, and the skin acts as a barrier. In healthy people, these organs work continuously without the need for special teas or juices.",
+   "Some detox products are not merely useless but potentially harmful. Certain 'detox teas' contain laxatives, which can cause dehydration and disturb the balance of minerals in the body if used regularly. Extreme juice fasts can lead to low energy, dizziness and, in people with some medical conditions, serious complications. Foot pads that turn dark overnight have been shown in tests to change colour simply when exposed to moisture, such as sweat.",
+   "Why, then, do people often feel better after a detox programme? Part of the answer is that such programmes usually involve drinking more water, eating more fruit and vegetables, and avoiding alcohol and heavily processed food for a while. These changes can genuinely improve how people feel, but the benefit comes from the healthier habits, not from the removal of mysterious toxins. Expectation, or the placebo effect, may also play a role.",
+   "Medical detoxification does exist, but it refers to something quite different: the supervised treatment of people with dangerous levels of alcohol, drugs or poisons in their bodies. For everyone else, the advice from health experts is unglamorous but reliable: drink enough water, eat a varied diet, sleep well, exercise and look after the organs that already do the job for free."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the detox industry's main message?",
+    "options": [
+     "People should see doctors more often",
+     "Exercise is unnecessary",
+     "Water is harmful",
+     "Modern life fills us with harmful substances we need help to remove"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "modern life fills us with harmful substances, and we need help to get rid of them",
+    "explain_kk": "Зиянды заттарды шығару керек."
+   },
+   {
+    "prompt": "Most doctors strongly support detox products.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күмәнмен қарайды.",
+    "evidence": "Most doctors and scientists, however, are deeply sceptical"
+   },
+   {
+    "prompt": "What is the 'first problem' with detox products?",
+    "options": [
+     "They are too expensive",
+     "They taste bad",
+     "They rarely specify which toxins they remove",
+     "They are illegal"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Detox products rarely say which toxins they remove",
+    "explain_kk": "Нақты қандай уды шығаратыны айтылмайды."
+   },
+   {
+    "prompt": "All fifteen companies clearly identified the toxins their products removed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешқайсысы анықтай алмаған.",
+    "evidence": "none of the companies could clearly identify the toxins"
+   },
+   {
+    "prompt": "Which organ filters the blood and removes waste in urine?",
+    "options": [
+     "The liver",
+     "The kidneys",
+     "The lungs",
+     "The skin"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The kidneys filter the blood and excrete waste in urine",
+    "explain_kk": "Бүйрек."
+   },
+   {
+    "prompt": "Why can some detox teas be harmful?",
+    "options": [
+     "They contain laxatives that can cause dehydration",
+     "They contain sugar",
+     "They are too hot",
+     "They contain caffeine only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "contain laxatives, which can cause dehydration",
+    "explain_kk": "Іш жүргізгіш – сусыздану."
+   },
+   {
+    "prompt": "Why do detox foot pads turn dark?",
+    "options": [
+     "They absorb toxins",
+     "They are dirty",
+     "They contain metal",
+     "They react to moisture such as sweat"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "change colour simply when exposed to moisture, such as sweat",
+    "explain_kk": "Ылғалдан түсі өзгереді."
+   },
+   {
+    "prompt": "Why might people feel better after a detox programme?",
+    "options": [
+     "Toxins are removed",
+     "The teas contain vitamins",
+     "They adopt healthier habits for a while",
+     "They sleep less"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the benefit comes from the healthier habits",
+    "explain_kk": "Сау әдеттер."
+   },
+   {
+    "prompt": "Expectation may contribute to people feeling better.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Плацебо рөлі болуы мүмкін.",
+    "evidence": "Expectation, or the placebo effect, may also play a role"
+   },
+   {
+    "prompt": "Medical detoxification is the same as commercial detox products.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мүлдем басқа.",
+    "evidence": "it refers to something quite different"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The kidneys ___ waste in urine. (1 word)",
+    "accept": [
+     "excrete"
+    ],
+    "focus": "vocab",
+    "evidence": "excrete waste in urine",
+    "explain_kk": "excrete – шығару."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The experts' advice is ___ but reliable, meaning not exciting. (1 word)",
+    "accept": [
+     "unglamorous"
+    ],
+    "focus": "vocab",
+    "evidence": "unglamorous but reliable",
+    "explain_kk": "unglamorous – қарапайым, жарқылсыз."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "cleanses",
+    "ipa": "/ˈklenzɪz/",
+    "pos": "noun",
+    "kk": "тазарту бағдарламалары",
+    "example": "Juice cleanses are popular online."
+   },
+   {
+    "word": "flush",
+    "ipa": "/flʌʃ/",
+    "pos": "verb",
+    "kk": "шайып шығару",
+    "example": "Drink water to flush your system."
+   },
+   {
+    "word": "toxins",
+    "ipa": "/ˈtɒksɪnz/",
+    "pos": "noun",
+    "kk": "токсиндер, улар",
+    "example": "Some plants contain toxins."
+   },
+   {
+    "word": "vagueness",
+    "ipa": "/ˈveɪɡnəs/",
+    "pos": "noun",
+    "kk": "бұлыңғырлық",
+    "example": "The vagueness of the answer annoyed me."
+   },
+   {
+    "word": "eliminated",
+    "ipa": "/ɪˈlɪmɪneɪtɪd/",
+    "pos": "verb",
+    "kk": "жойылды, шығарылды",
+    "example": "The team was eliminated."
+   },
+   {
+    "word": "excrete",
+    "ipa": "/ɪkˈskriːt/",
+    "pos": "verb",
+    "kk": "шығару (ағзадан)",
+    "example": "The body excretes waste."
+   },
+   {
+    "word": "laxatives",
+    "ipa": "/ˈlæksətɪvz/",
+    "pos": "noun",
+    "kk": "іш жүргізетін дәрілер",
+    "example": "Laxatives should be used carefully."
+   },
+   {
+    "word": "dehydration",
+    "ipa": "/ˌdiːhaɪˈdreɪʃn/",
+    "pos": "noun",
+    "kk": "сусыздану",
+    "example": "Dehydration causes headaches."
+   },
+   {
+    "word": "dizziness",
+    "ipa": "/ˈdɪzinəs/",
+    "pos": "noun",
+    "kk": "бас айналу",
+    "example": "She felt dizziness in the heat."
+   },
+   {
+    "word": "complications",
+    "ipa": "/ˌkɒmplɪˈkeɪʃnz/",
+    "pos": "noun",
+    "kk": "асқынулар",
+    "example": "There were complications after surgery."
+   },
+   {
+    "word": "supervised",
+    "ipa": "/ˈsuːpəvaɪzd/",
+    "pos": "adjective",
+    "kk": "бақылаудағы",
+    "example": "Children need supervised play."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-143",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "city",
+  "title": "What happens when a city removes cars?",
+  "minutes": 11,
+  "text": [
+   "For most of the twentieth century, cities were redesigned around the car. Streets were widened, squares became car parks and pedestrians were pushed onto narrow pavements. In recent decades, however, a growing number of cities have been moving in the opposite direction, removing cars from their centres and reclaiming space for people. The results have often surprised even the planners.",
+   "One of the earliest examples is Pontevedra, a small city in north-western Spain. In 1999, its newly elected mayor began removing private cars from the historic centre. Pavements were widened, traffic lights were removed and many streets became pedestrian zones, while deliveries and residents' access were still allowed under strict rules. Shopkeepers initially protested, fearing they would lose customers. Over the following years, however, the centre became busier, the population of the urban area grew, and road deaths fell dramatically.",
+   "Oslo, the capital of Norway, chose a different approach. Rather than banning cars outright, the city removed most on-street parking spaces from the centre around 2017 to 2019 and replaced them with bicycle lanes, benches, small parks and play areas. Driving into the centre remained legal but became far less convenient. Officials reported that pedestrian activity increased and that the city recorded no cyclist or pedestrian deaths in traffic in 2019.",
+   "Paris has pursued an even more ambitious transformation. Under Mayor Anne Hidalgo, roads along the banks of the River Seine were closed to traffic and turned into promenades, hundreds of kilometres of bicycle lanes were created, and many streets outside schools were pedestrianised. The changes were controversial, and some critics argued that traffic simply moved to other roads, increasing congestion elsewhere.",
+   "Research on such schemes points to a phenomenon called 'traffic evaporation'. Planners often predict chaos when roads are closed, assuming that the same number of cars will crowd onto neighbouring streets. In many cases, however, a significant share of the traffic simply disappears, as people change their routes, travel at different times, switch to public transport or cycling, or decide not to make some journeys at all. The reverse is also true: building new roads tends to generate new traffic, a pattern known as induced demand.",
+   "Car-free schemes are not suitable everywhere. They work best in compact centres with good public transport, and they must address the needs of disabled people, deliveries and emergency services. Yet the experience of many cities suggests that streets are not fixed: they reflect choices about who public space is for."
+  ],
+  "questions": [
+   {
+    "prompt": "How were cities redesigned for most of the twentieth century?",
+    "options": [
+     "Around pedestrians",
+     "Around the car",
+     "Around trains",
+     "Around parks"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "cities were redesigned around the car",
+    "explain_kk": "Көлікке бейімделген."
+   },
+   {
+    "prompt": "Pontevedra's mayor began removing cars in 1999.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1999 ж.",
+    "evidence": "In 1999, its newly elected mayor began removing private cars"
+   },
+   {
+    "prompt": "Deliveries were completely banned in Pontevedra's centre.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қатаң ережемен рұқсат.",
+    "evidence": "deliveries and residents' access were still allowed under strict rules"
+   },
+   {
+    "prompt": "How did Pontevedra's shopkeepers react at first?",
+    "options": [
+     "They protested, fearing loss of customers",
+     "They celebrated",
+     "They moved away",
+     "They ignored it"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Shopkeepers initially protested",
+    "explain_kk": "Наразылық білдірген."
+   },
+   {
+    "prompt": "How was Oslo's approach different?",
+    "options": [
+     "It banned all cars",
+     "It built more roads",
+     "It closed shops",
+     "It removed most parking rather than banning cars"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Rather than banning cars outright, the city removed most on-street parking spaces",
+    "explain_kk": "Тұрақтарды алып тастады."
+   },
+   {
+    "prompt": "Oslo recorded no pedestrian or cyclist traffic deaths in 2019.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2019 ж. қаза болмаған.",
+    "evidence": "recorded no cyclist or pedestrian deaths in traffic in 2019"
+   },
+   {
+    "prompt": "What criticism was made of the changes in Paris?",
+    "options": [
+     "They were too cheap",
+     "They made the river dirty",
+     "Traffic simply moved to other roads",
+     "Nobody used the bicycle lanes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "traffic simply moved to other roads, increasing congestion elsewhere",
+    "explain_kk": "Кептеліс басқа жерге ауысты."
+   },
+   {
+    "prompt": "What is 'traffic evaporation'?",
+    "options": [
+     "Cars running out of fuel",
+     "A share of traffic disappearing when roads are closed",
+     "Pollution rising into the sky",
+     "Roads drying after rain"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "a significant share of the traffic simply disappears",
+    "explain_kk": "Жол жабылғанда көлік азаяды."
+   },
+   {
+    "prompt": "What is 'induced demand'?",
+    "options": [
+     "New roads generating new traffic",
+     "Shops attracting more customers",
+     "Higher fuel prices",
+     "More public transport"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "building new roads tends to generate new traffic",
+    "explain_kk": "Жаңа жол жаңа көлік тудырады."
+   },
+   {
+    "prompt": "Where do car-free schemes work best, according to the text?",
+    "options": [
+     "In any city",
+     "In rural areas",
+     "In cities without shops",
+     "In compact centres with good public transport"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "They work best in compact centres with good public transport",
+    "explain_kk": "Ықшам орталық, жақсы көлік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Cities have been ___ space for people, taking it back from cars. (1 word)",
+    "accept": [
+     "reclaiming"
+    ],
+    "focus": "vocab",
+    "evidence": "reclaiming space for people",
+    "explain_kk": "reclaim – қайтарып алу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Roads along the Seine were turned into ___ for walking. (1 word)",
+    "accept": [
+     "promenades"
+    ],
+    "focus": "vocab",
+    "evidence": "turned into promenades",
+    "explain_kk": "promenade – серуен жолы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pedestrians",
+    "ipa": "/pəˈdestriənz/",
+    "pos": "noun",
+    "kk": "жаяу жүргіншілер",
+    "example": "Pedestrians must use the crossing."
+   },
+   {
+    "word": "reclaiming",
+    "ipa": "/rɪˈkleɪmɪŋ/",
+    "pos": "verb",
+    "kk": "қайтарып алу",
+    "example": "They are reclaiming the land."
+   },
+   {
+    "word": "historic",
+    "ipa": "/hɪˈstɒrɪk/",
+    "pos": "adjective",
+    "kk": "тарихи",
+    "example": "We visited the historic centre."
+   },
+   {
+    "word": "outright",
+    "ipa": "/ˈaʊtraɪt/",
+    "pos": "adverb",
+    "kk": "толықтай, біржола",
+    "example": "They banned smoking outright."
+   },
+   {
+    "word": "convenient",
+    "ipa": "/kənˈviːniənt/",
+    "pos": "adjective",
+    "kk": "ыңғайлы",
+    "example": "The bus stop is convenient."
+   },
+   {
+    "word": "ambitious",
+    "ipa": "/æmˈbɪʃəs/",
+    "pos": "adjective",
+    "kk": "ауқымды",
+    "example": "It is an ambitious project."
+   },
+   {
+    "word": "promenades",
+    "ipa": "/ˌprɒməˈnɑːdz/",
+    "pos": "noun",
+    "kk": "серуен жолдары",
+    "example": "We walked along the promenades."
+   },
+   {
+    "word": "controversial",
+    "ipa": "/ˌkɒntrəˈvɜːʃl/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "The decision was controversial."
+   },
+   {
+    "word": "congestion",
+    "ipa": "/kənˈdʒestʃən/",
+    "pos": "noun",
+    "kk": "кептеліс",
+    "example": "Traffic congestion is a big problem."
+   },
+   {
+    "word": "generate",
+    "ipa": "/ˈdʒenəreɪt/",
+    "pos": "verb",
+    "kk": "тудыру",
+    "example": "The project will generate jobs."
+   },
+   {
+    "word": "compact",
+    "ipa": "/kəmˈpækt/",
+    "pos": "adjective",
+    "kk": "ықшам",
+    "example": "The town has a compact centre."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-144",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Why vinyl records came back",
+  "minutes": 11,
+  "text": [
+   "In the early 2000s, the vinyl record seemed destined for the museum. Compact discs had replaced it decades earlier, and digital downloads and then streaming services were making physical music formats look obsolete. Yet over the following two decades, something unexpected happened. Sales of vinyl began to grow, year after year, and in the United States in 2022 more vinyl albums were sold than CDs for the first time since the 1980s.",
+   "The revival is puzzling at first glance. Streaming offers almost unlimited music for a monthly fee, instantly and anywhere. A vinyl record, by contrast, is expensive, fragile, heavy and inconvenient. It must be stored carefully, played on special equipment and turned over after about twenty minutes. Why would anyone choose it?",
+   "Part of the answer lies in the experience. Listening to a record is a deliberate act. People choose an album, take it out of its sleeve, place the needle and usually listen to a whole side rather than skipping between tracks. Many listeners describe this as a welcome contrast to the endless, distracted scrolling of digital life. The large cover, often with artwork, lyrics and notes, also turns the album into an object to look at and hold.",
+   "Ownership matters too. Music on streaming services can disappear if licensing agreements change, and listeners never truly possess it. A record collection, on the other hand, is tangible and personal, a visible expression of taste that can be displayed, shared and passed on. Surveys have suggested that some buyers do not even own a record player and purchase vinyl mainly as a collectible or a way of supporting artists they love.",
+   "Sound quality is the most debated factor. Enthusiasts often describe vinyl as 'warmer' than digital formats. Audio engineers point out that, in purely technical terms, high-quality digital recordings can reproduce sound more accurately and without the crackles and wear of vinyl. What listeners perceive as warmth may partly reflect the particular way records are mastered, and partly the pleasure of the ritual itself.",
+   "The revival has its limits. Vinyl still represents a small share of total music revenue, which is dominated by streaming, and production has at times struggled to keep up with demand because there are relatively few pressing plants. Nevertheless, the return of the record shows that technological progress does not always move in a straight line. Sometimes, people choose the slower, less efficient option precisely because it offers something that convenience cannot."
+  ],
+  "questions": [
+   {
+    "prompt": "In the early 2000s, vinyl seemed to have no future.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Мұражайға тағдырланған сияқты.",
+    "evidence": "the vinyl record seemed destined for the museum"
+   },
+   {
+    "prompt": "In 2022, US vinyl album sales exceeded CD sales.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "CD-ден көп.",
+    "evidence": "in 2022 more vinyl albums were sold than CDs"
+   },
+   {
+    "prompt": "Why does the writer call the revival 'puzzling'?",
+    "options": [
+     "Vinyl is cheap",
+     "Records sound worse",
+     "Streaming is far more convenient",
+     "CDs are popular"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Streaming offers almost unlimited music for a monthly fee, instantly and anywhere",
+    "explain_kk": "Стриминг әлдеқайда ыңғайлы."
+   },
+   {
+    "prompt": "How is listening to a record described?",
+    "options": [
+     "As a background activity",
+     "As a deliberate act",
+     "As stressful",
+     "As expensive only"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Listening to a record is a deliberate act",
+    "explain_kk": "Саналы әрекет."
+   },
+   {
+    "prompt": "What do many listeners see as a benefit of records?",
+    "options": [
+     "They offer a contrast to distracted digital life",
+     "They can skip tracks easily",
+     "They are lighter than phones",
+     "They never wear out"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "a welcome contrast to the endless, distracted scrolling of digital life",
+    "explain_kk": "Цифрлық шашыраңқылыққа қарама-қарсы."
+   },
+   {
+    "prompt": "Music on streaming services is permanently owned by listeners.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Иесі болмайды.",
+    "evidence": "listeners never truly possess it"
+   },
+   {
+    "prompt": "All vinyl buyers own a record player.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірінде ойнатқыш жоқ.",
+    "evidence": "some buyers do not even own a record player"
+   },
+   {
+    "prompt": "What do audio engineers say about sound quality?",
+    "options": [
+     "Vinyl is always technically better",
+     "There is no difference",
+     "CDs are worst",
+     "High-quality digital can be more accurate"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "high-quality digital recordings can reproduce sound more accurately",
+    "explain_kk": "Цифрлық дәлірек болуы мүмкін."
+   },
+   {
+    "prompt": "What may explain the perceived 'warmth' of vinyl?",
+    "options": [
+     "The colour of records",
+     "Louder volume",
+     "Mastering and the pleasure of the ritual",
+     "Better speakers"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "partly reflect the particular way records are mastered, and partly the pleasure of the ritual itself",
+    "explain_kk": "Мастеринг және рәсім ләззаты."
+   },
+   {
+    "prompt": "Vinyl now earns more money than streaming.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Стриминг басым.",
+    "evidence": "Vinyl still represents a small share of total music revenue, which is dominated by streaming"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some buyers purchase vinyl mainly as a ___, an object to collect. (1 word)",
+    "accept": [
+     "collectible"
+    ],
+    "focus": "vocab",
+    "evidence": "purchase vinyl mainly as a collectible",
+    "explain_kk": "collectible – коллекциялық зат."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A record collection is ___ and personal, unlike streaming. (1 word)",
+    "accept": [
+     "tangible"
+    ],
+    "focus": "vocab",
+    "evidence": "is tangible and personal",
+    "explain_kk": "tangible – қолмен ұстауға болатын."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "destined",
+    "ipa": "/ˈdestɪnd/",
+    "pos": "adjective",
+    "kk": "тағдырланған",
+    "example": "He was destined to be a star."
+   },
+   {
+    "word": "obsolete",
+    "ipa": "/ˈɒbsəliːt/",
+    "pos": "adjective",
+    "kk": "ескірген",
+    "example": "Typewriters are obsolete."
+   },
+   {
+    "word": "revival",
+    "ipa": "/rɪˈvaɪvl/",
+    "pos": "noun",
+    "kk": "жаңғыру",
+    "example": "There is a revival of old games."
+   },
+   {
+    "word": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "pos": "adjective",
+    "kk": "морт, нәзік",
+    "example": "Glass is fragile."
+   },
+   {
+    "word": "deliberate",
+    "ipa": "/dɪˈlɪbərət/",
+    "pos": "adjective",
+    "kk": "саналы, әдейі",
+    "example": "It was a deliberate choice."
+   },
+   {
+    "word": "sleeve",
+    "ipa": "/sliːv/",
+    "pos": "noun",
+    "kk": "қап (пластинка)",
+    "example": "Put the record back in its sleeve."
+   },
+   {
+    "word": "licensing",
+    "ipa": "/ˈlaɪsnsɪŋ/",
+    "pos": "noun",
+    "kk": "лицензиялау",
+    "example": "Licensing rules changed."
+   },
+   {
+    "word": "tangible",
+    "ipa": "/ˈtændʒəbl/",
+    "pos": "adjective",
+    "kk": "нақты, ұстауға болатын",
+    "example": "Books are tangible objects."
+   },
+   {
+    "word": "collectible",
+    "ipa": "/kəˈlektəbl/",
+    "pos": "noun",
+    "kk": "коллекциялық зат",
+    "example": "Old stamps are collectibles."
+   },
+   {
+    "word": "enthusiasts",
+    "ipa": "/ɪnˈθjuːziæsts/",
+    "pos": "noun",
+    "kk": "әуесқойлар",
+    "example": "Car enthusiasts met at the show."
+   },
+   {
+    "word": "ritual",
+    "ipa": "/ˈrɪtʃuəl/",
+    "pos": "noun",
+    "kk": "рәсім",
+    "example": "Morning tea is my ritual."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-145",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "people",
+  "title": "Alikhan Bokeikhanov: scholar and statesman",
+  "minutes": 11,
+  "text": [
+   "Among the figures who shaped modern Kazakh national consciousness, few played as many roles as Alikhan Bokeikhanov. He was a scientist, a journalist, a translator and a statesman, and he headed the Alash Orda government, the first attempt to create a modern Kazakh state, during the turbulent years after the Russian Revolution.",
+   "Bokeikhanov was born in 1866 in the Karkaraly area of central Kazakhstan, into a family descended from Genghis Khan through the Kazakh khans. After studying in Karkaraly and Omsk, he graduated from the Forestry Institute in St Petersburg in 1894, an unusual achievement for a Kazakh of his time. He took part in scientific expeditions that studied the soils, climate and economy of the steppe, and he wrote extensively on Kazakh history, ethnography and agriculture.",
+   "Bokeikhanov was deeply concerned about the policies of the Russian Empire, especially the settlement of peasants on land traditionally used by Kazakh herders. He argued that nomadic and semi-nomadic communities needed legal protection of their pastures and access to modern education. To reach a wider audience, he wrote for newspapers, and together with Akhmet Baitursynuly and Mirzhakyp Dulatuly he was closely associated with 'Qazaq', an influential Kazakh-language newspaper founded in 1913.",
+   "After the collapse of the Russian monarchy in 1917, Kazakh leaders gathered in Orenburg and proclaimed an autonomous Alash government, with Bokeikhanov as its head. Its programme included Kazakh-language education, protection of land rights and a democratic form of government. The autonomy, however, existed during a civil war and had little time or resources to build institutions. By 1920, Soviet power had been established across the region, and Alash Orda was dissolved.",
+   "In the following years, Bokeikhanov worked as a researcher and translator, but he and other Alash leaders were increasingly treated with suspicion. He was arrested several times, and in 1937 he was sentenced to death and shot in Moscow. For decades his name was largely absent from official history.",
+   "Since the late Soviet period, and especially after independence, Bokeikhanov and his colleagues have been rehabilitated and are widely honoured. Their story is now central to debates about Kazakhstan's twentieth century: a generation of educated reformers who sought to modernise their society while protecting its culture, and who paid for that vision with their lives."
+  ],
+  "questions": [
+   {
+    "prompt": "Which of these roles did Bokeikhanov NOT have, according to the text?",
+    "options": [
+     "Scientist",
+     "Military general",
+     "Journalist",
+     "Translator"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "He was a scientist, a journalist, a translator and a statesman",
+    "explain_kk": "Әскери генерал аталмаған."
+   },
+   {
+    "prompt": "Bokeikhanov headed the Alash Orda government.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Басшысы болған.",
+    "evidence": "he headed the Alash Orda government"
+   },
+   {
+    "prompt": "What did Bokeikhanov study in St Petersburg?",
+    "options": [
+     "Forestry",
+     "Medicine",
+     "Law",
+     "Music"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "graduated from the Forestry Institute in St Petersburg",
+    "explain_kk": "Орман шаруашылығы."
+   },
+   {
+    "prompt": "Graduating from such an institute was common for Kazakhs at that time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек жетістік.",
+    "evidence": "an unusual achievement for a Kazakh of his time"
+   },
+   {
+    "prompt": "What worried Bokeikhanov about Russian imperial policy?",
+    "options": [
+     "High taxes on books",
+     "Lack of railways",
+     "Military service",
+     "Settlement of peasants on Kazakh herders' land"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the settlement of peasants on land traditionally used by Kazakh herders",
+    "explain_kk": "Шаруаларды қазақ жеріне қоныстандыру."
+   },
+   {
+    "prompt": "Why did he write for newspapers?",
+    "options": [
+     "To earn money",
+     "To become famous abroad",
+     "To reach a wider audience",
+     "To learn Russian"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "To reach a wider audience",
+    "explain_kk": "Кең аудиторияға жету."
+   },
+   {
+    "prompt": "The newspaper 'Qazaq' was founded in 1913.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1913 ж.",
+    "evidence": "founded in 1913"
+   },
+   {
+    "prompt": "Where was the Alash autonomy proclaimed?",
+    "options": [
+     "Almaty",
+     "Orenburg",
+     "Moscow",
+     "Semey"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Kazakh leaders gathered in Orenburg",
+    "explain_kk": "Орынборда."
+   },
+   {
+    "prompt": "Why did the autonomy have difficulty building institutions?",
+    "options": [
+     "It existed during a civil war with little time and resources",
+     "It had too much money",
+     "Nobody supported it",
+     "It was too large"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "existed during a civil war and had little time or resources",
+    "explain_kk": "Азамат соғысы, уақыт пен ресурс аз."
+   },
+   {
+    "prompt": "Bokeikhanov died of natural causes in 1937.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Атылған.",
+    "evidence": "in 1937 he was sentenced to death and shot in Moscow"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Alash leaders were later ___, officially cleared of the charges. (1 word)",
+    "accept": [
+     "rehabilitated"
+    ],
+    "focus": "vocab",
+    "evidence": "have been rehabilitated",
+    "explain_kk": "rehabilitate – ақтау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bokeikhanov wrote on Kazakh history, ___ and agriculture. (1 word)",
+    "accept": [
+     "ethnography"
+    ],
+    "focus": "vocab",
+    "evidence": "history, ethnography and agriculture",
+    "explain_kk": "ethnography – этнография."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "consciousness",
+    "ipa": "/ˈkɒnʃəsnəs/",
+    "pos": "noun",
+    "kk": "сана",
+    "example": "National consciousness grew."
+   },
+   {
+    "word": "statesman",
+    "ipa": "/ˈsteɪtsmən/",
+    "pos": "noun",
+    "kk": "мемлекет қайраткері",
+    "example": "He was a great statesman."
+   },
+   {
+    "word": "turbulent",
+    "ipa": "/ˈtɜːbjələnt/",
+    "pos": "adjective",
+    "kk": "аласапыран",
+    "example": "It was a turbulent period."
+   },
+   {
+    "word": "descended",
+    "ipa": "/dɪˈsendɪd/",
+    "pos": "verb",
+    "kk": "тегі шыққан",
+    "example": "She is descended from a noble family."
+   },
+   {
+    "word": "expeditions",
+    "ipa": "/ˌekspəˈdɪʃnz/",
+    "pos": "noun",
+    "kk": "экспедициялар",
+    "example": "They joined two expeditions."
+   },
+   {
+    "word": "ethnography",
+    "ipa": "/eθˈnɒɡrəfi/",
+    "pos": "noun",
+    "kk": "этнография",
+    "example": "He studied the ethnography of the steppe."
+   },
+   {
+    "word": "settlement",
+    "ipa": "/ˈsetlmənt/",
+    "pos": "noun",
+    "kk": "қоныстандыру",
+    "example": "The settlement of new land began."
+   },
+   {
+    "word": "monarchy",
+    "ipa": "/ˈmɒnəki/",
+    "pos": "noun",
+    "kk": "монархия",
+    "example": "The monarchy ended in 1917."
+   },
+   {
+    "word": "proclaimed",
+    "ipa": "/prəˈkleɪmd/",
+    "pos": "verb",
+    "kk": "жариялады",
+    "example": "They proclaimed independence."
+   },
+   {
+    "word": "dissolved",
+    "ipa": "/dɪˈzɒlvd/",
+    "pos": "verb",
+    "kk": "таратылды",
+    "example": "The parliament was dissolved."
+   },
+   {
+    "word": "rehabilitated",
+    "ipa": "/ˌriːəˈbɪlɪteɪtɪd/",
+    "pos": "verb",
+    "kk": "ақталды",
+    "example": "Many victims were rehabilitated."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

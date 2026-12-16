@@ -1,0 +1,956 @@
+[
+ {
+  "id": "a2-r-126",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Why do onions make us cry?",
+  "minutes": 6,
+  "text": [
+   "Cutting onions is one of the most common jobs in the kitchen, and also one of the most unpleasant. After a few seconds, your eyes start to sting, and soon tears are running down your face. But the onion is not sad. It is defending itself.",
+   "An onion is made of many layers of cells. Inside these cells there are special chemicals. When the onion is whole, these chemicals are kept apart. But when you cut it with a knife, you break the cells, and the chemicals mix. This creates a gas that floats up into the air.",
+   "When the gas reaches your eyes, it reacts with the water on their surface and irritates them. Your eyes then make more tears to wash the gas away. In nature, this reaction protects the onion from animals that want to eat it.",
+   "There are several ways to cry less. First, use a very sharp knife. A sharp knife cuts the cells cleanly and breaks fewer of them, so less gas is released. Second, put the onion in the fridge for half an hour before you cut it, because cold slows down the chemical reaction. Some cooks also cut onions near an open window or under a kitchen fan.",
+   "Some people believe that chewing gum stops the tears. Scientists are not sure this really works.",
+   "Interestingly, scientists in Japan and New Zealand have developed a 'tearless' onion. It does not make the gas, so you can cut it without crying, and it tastes a little sweeter."
+  ],
+  "questions": [
+   {
+    "prompt": "The onion makes us cry because it is defending itself.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Өзін қорғайды.",
+    "evidence": "It is defending itself."
+   },
+   {
+    "prompt": "What happens when you cut an onion?",
+    "options": [
+     "The onion becomes sweeter",
+     "The cells break and chemicals mix",
+     "Water comes out of the cells",
+     "Nothing changes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "you break the cells, and the chemicals mix",
+    "explain_kk": "Жасушалар бұзылып, химикаттар араласады."
+   },
+   {
+    "prompt": "The chemicals are mixed when the onion is whole.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бүтін пиязда бөлек тұрады.",
+    "evidence": "When the onion is whole, these chemicals are kept apart"
+   },
+   {
+    "prompt": "Why do our eyes make more tears?",
+    "options": [
+     "To wash the gas away",
+     "To see better",
+     "Because they are tired",
+     "Because the onion is cold"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Your eyes then make more tears to wash the gas away",
+    "explain_kk": "Газды жуып кету үшін."
+   },
+   {
+    "prompt": "Why is a sharp knife better?",
+    "options": [
+     "It is safer",
+     "It is faster to clean",
+     "It makes the onion colder",
+     "It breaks fewer cells"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "breaks fewer of them, so less gas is released",
+    "explain_kk": "Жасушаларды аз бұзады."
+   },
+   {
+    "prompt": "Scientists have proved that chewing gum stops tears.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлелденбеген.",
+    "evidence": "Scientists are not sure this really works."
+   },
+   {
+    "prompt": "The tearless onion is cheaper than normal onions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Баға туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Putting the onion in the ___ slows down the chemical reaction. (1 word)",
+    "accept": [
+     "fridge"
+    ],
+    "focus": "detail",
+    "evidence": "put the onion in the fridge",
+    "explain_kk": "fridge – тоңазытқыш."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The gas ___ your eyes, making them sting. (1 word)",
+    "accept": [
+     "irritates"
+    ],
+    "focus": "vocab",
+    "evidence": "irritates them",
+    "explain_kk": "irritate – тітіркендіру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sting",
+    "ipa": "/stɪŋ/",
+    "pos": "verb",
+    "kk": "ашу, шымшу",
+    "example": "Soap can make your eyes sting."
+   },
+   {
+    "word": "tears",
+    "ipa": "/tɪəz/",
+    "pos": "noun",
+    "kk": "көз жасы",
+    "example": "Tears ran down her face."
+   },
+   {
+    "word": "layers",
+    "ipa": "/ˈleɪəz/",
+    "pos": "noun",
+    "kk": "қабаттар",
+    "example": "The cake has three layers."
+   },
+   {
+    "word": "cells",
+    "ipa": "/selz/",
+    "pos": "noun",
+    "kk": "жасушалар",
+    "example": "All living things are made of cells."
+   },
+   {
+    "word": "floats",
+    "ipa": "/fləʊts/",
+    "pos": "verb",
+    "kk": "қалқиды",
+    "example": "Smoke floats up into the sky."
+   },
+   {
+    "word": "irritates",
+    "ipa": "/ˈɪrɪteɪts/",
+    "pos": "verb",
+    "kk": "тітіркендіреді",
+    "example": "Dust irritates my nose."
+   },
+   {
+    "word": "sharp",
+    "ipa": "/ʃɑːp/",
+    "pos": "adjective",
+    "kk": "өткір",
+    "example": "Be careful, the knife is sharp."
+   },
+   {
+    "word": "released",
+    "ipa": "/rɪˈliːst/",
+    "pos": "verb",
+    "kk": "бөлініп шықты",
+    "example": "Heat is released when wood burns."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-127",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "The story of the QR code",
+  "minutes": 6,
+  "text": [
+   "You see them everywhere: on restaurant menus, tickets, posters and even gravestones. These small black-and-white squares are called QR codes, and they were invented in Japan more than thirty years ago.",
+   "In 1994, an engineer named Masahiro Hara worked for Denso Wave, a company that made parts for cars. Factory workers used barcodes to follow car parts, but a normal barcode can hold only about twenty characters, and workers had to scan many barcodes for each box. Hara wanted a code that could hold much more information and be read very quickly. The name QR comes from 'Quick Response'.",
+   "Hara got his idea while playing the board game Go, which uses black and white stones on a grid. A QR code is also a grid of small black and white squares. It can store several thousand characters. The three big squares in the corners tell the scanner where the code is and which way it is turned, so you can scan it from any angle.",
+   "QR codes are also very strong. Even if part of the code is dirty or damaged, a phone can often still read it, because the information is repeated inside the code.",
+   "Denso Wave decided not to charge money for using the code. Because it was free, companies around the world started to use it. QR codes became really popular after phones got good cameras, and even more during the COVID-19 pandemic, when restaurants replaced paper menus with codes.",
+   "But be careful: criminals sometimes put fake QR codes on posters to send people to dangerous websites. Always check the link before you enter any personal information."
+  ],
+  "questions": [
+   {
+    "prompt": "QR codes were invented in Japan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жапонияда ойлап табылған.",
+    "evidence": "they were invented in Japan"
+   },
+   {
+    "prompt": "What problem did Hara want to solve?",
+    "options": [
+     "Cars were too expensive",
+     "Workers were too slow to drive",
+     "Barcodes held too little information",
+     "Phones had no cameras"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "a normal barcode can hold only about twenty characters",
+    "explain_kk": "Штрихкод аз ақпарат сыйғызады."
+   },
+   {
+    "prompt": "What does 'QR' stand for?",
+    "options": [
+     "Quick Reading",
+     "Quick Response",
+     "Quality Record",
+     "Question Reply"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The name QR comes from 'Quick Response'.",
+    "explain_kk": "Quick Response."
+   },
+   {
+    "prompt": "Hara's idea came from a board game.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Го ойынынан.",
+    "evidence": "Hara got his idea while playing the board game Go"
+   },
+   {
+    "prompt": "What do the three big squares in the corners do?",
+    "options": [
+     "They help the scanner find the code and its direction",
+     "They make the code look nice",
+     "They store the website address",
+     "They show the price"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "tell the scanner where the code is and which way it is turned",
+    "explain_kk": "Орны мен бағытын көрсетеді."
+   },
+   {
+    "prompt": "A QR code cannot be read if part of it is damaged.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Зақымдалса да жиі оқылады.",
+    "evidence": "Even if part of the code is dirty or damaged, a phone can often still read it"
+   },
+   {
+    "prompt": "Why did companies around the world start using QR codes?",
+    "options": [
+     "Denso Wave paid them",
+     "The government forced them",
+     "It was the only code",
+     "The code was free to use"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Because it was free, companies around the world started to use it",
+    "explain_kk": "Тегін болды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Criminals sometimes put ___ QR codes on posters. (1 word)",
+    "accept": [
+     "fake"
+    ],
+    "focus": "vocab",
+    "evidence": "put fake QR codes on posters",
+    "explain_kk": "fake – жалған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A QR code is a ___ of small black and white squares. (1 word)",
+    "accept": [
+     "grid"
+    ],
+    "focus": "vocab",
+    "evidence": "A QR code is also a grid",
+    "explain_kk": "grid – тор."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "gravestones",
+    "ipa": "/ˈɡreɪvstəʊnz/",
+    "pos": "noun",
+    "kk": "құлпытастар",
+    "example": "Old gravestones stood in the field."
+   },
+   {
+    "word": "engineer",
+    "ipa": "/ˌendʒɪˈnɪə/",
+    "pos": "noun",
+    "kk": "инженер",
+    "example": "My brother is an engineer."
+   },
+   {
+    "word": "barcodes",
+    "ipa": "/ˈbɑːkəʊdz/",
+    "pos": "noun",
+    "kk": "штрихкодтар",
+    "example": "The shop scans barcodes."
+   },
+   {
+    "word": "characters",
+    "ipa": "/ˈkærəktəz/",
+    "pos": "noun",
+    "kk": "таңбалар",
+    "example": "Your password needs eight characters."
+   },
+   {
+    "word": "grid",
+    "ipa": "/ɡrɪd/",
+    "pos": "noun",
+    "kk": "тор",
+    "example": "Draw a grid of ten squares."
+   },
+   {
+    "word": "angle",
+    "ipa": "/ˈæŋɡl/",
+    "pos": "noun",
+    "kk": "бұрыш",
+    "example": "Take the photo from a different angle."
+   },
+   {
+    "word": "damaged",
+    "ipa": "/ˈdæmɪdʒd/",
+    "pos": "adjective",
+    "kk": "зақымдалған",
+    "example": "The box was damaged."
+   },
+   {
+    "word": "charge",
+    "ipa": "/tʃɑːdʒ/",
+    "pos": "verb",
+    "kk": "ақы алу",
+    "example": "They don't charge for delivery."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-128",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "How emperor penguins survive the winter",
+  "minutes": 6,
+  "text": [
+   "Imagine standing outside for two months in the dark, in temperatures of minus forty degrees and winds of over one hundred kilometres per hour, without eating anything. This is what male emperor penguins do every winter in Antarctica.",
+   "Emperor penguins are the largest penguins in the world. They can be more than one metre tall. Unlike most animals, they breed during the Antarctic winter. The female lays one egg and then goes back to the sea to feed, because she has lost a lot of energy. The male stays behind and keeps the egg on top of his feet, under a warm fold of skin.",
+   "How do the males survive? First, their bodies are built for the cold. They have a thick layer of fat and several layers of feathers that keep heat in. Second, and most importantly, they work as a team. Thousands of males stand very close together in a group called a huddle. Inside the huddle, the temperature can be much warmer than outside.",
+   "The huddle is always moving slowly. Birds on the outside get cold, so they push towards the middle, and the warm birds in the centre move to the edge. In this way, everyone gets a turn in the warm centre.",
+   "After about two months, the chick hatches. By this time, the male has lost a lot of weight. Soon the female returns with food, and the tired father finally walks to the sea to eat.",
+   "Today, emperor penguins face a new danger. As the climate warms, the sea ice they need for breeding is melting earlier in some areas."
+  ],
+  "questions": [
+   {
+    "prompt": "Male emperor penguins eat regularly during the winter.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тамақ жемейді.",
+    "evidence": "without eating anything"
+   },
+   {
+    "prompt": "Emperor penguins are the biggest penguins.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ең ірі пингвиндер.",
+    "evidence": "Emperor penguins are the largest penguins in the world."
+   },
+   {
+    "prompt": "Why does the female go back to the sea?",
+    "options": [
+     "To find a new partner",
+     "To escape the cold",
+     "To feed and recover energy",
+     "To build a nest"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "goes back to the sea to feed, because she has lost a lot of energy",
+    "explain_kk": "Қоректену үшін."
+   },
+   {
+    "prompt": "Where does the male keep the egg?",
+    "options": [
+     "In a nest of stones",
+     "On his feet under a fold of skin",
+     "In the water",
+     "Under the snow"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "keeps the egg on top of his feet, under a warm fold of skin",
+    "explain_kk": "Аяғының үстінде."
+   },
+   {
+    "prompt": "According to the text, what is the most important way males survive?",
+    "options": [
+     "Working together in a huddle",
+     "Their long beaks",
+     "Sleeping all the time",
+     "Eating snow"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "most importantly, they work as a team",
+    "explain_kk": "Бірлесіп топтасу."
+   },
+   {
+    "prompt": "Why does the huddle keep moving?",
+    "options": [
+     "To find food",
+     "Because of the wind",
+     "To protect the females",
+     "So every bird gets time in the warm centre"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "everyone gets a turn in the warm centre",
+    "explain_kk": "Әрқайсысы ортаға кезекпен кіреді."
+   },
+   {
+    "prompt": "The female comes back after the chick hatches.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Балапан шыққан соң оралады.",
+    "evidence": "Soon the female returns with food"
+   },
+   {
+    "prompt": "Scientists count the penguins every year from planes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Бұл туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Penguins stand close together in a group called a ___. (1 word)",
+    "accept": [
+     "huddle"
+    ],
+    "focus": "vocab",
+    "evidence": "a group called a huddle",
+    "explain_kk": "huddle – тығыз топ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The sea ___ that penguins need is melting earlier. (1 word)",
+    "accept": [
+     "ice"
+    ],
+    "focus": "detail",
+    "evidence": "the sea ice they need for breeding",
+    "explain_kk": "sea ice – теңіз мұзы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "breed",
+    "ipa": "/briːd/",
+    "pos": "verb",
+    "kk": "көбею",
+    "example": "Many birds breed in spring."
+   },
+   {
+    "word": "lays",
+    "ipa": "/leɪz/",
+    "pos": "verb",
+    "kk": "(жұмыртқа) салады",
+    "example": "The hen lays an egg every day."
+   },
+   {
+    "word": "fold",
+    "ipa": "/fəʊld/",
+    "pos": "noun",
+    "kk": "қатпар",
+    "example": "There was a fold in the paper."
+   },
+   {
+    "word": "feathers",
+    "ipa": "/ˈfeðəz/",
+    "pos": "noun",
+    "kk": "қауырсындар",
+    "example": "Birds have feathers."
+   },
+   {
+    "word": "huddle",
+    "ipa": "/ˈhʌdl/",
+    "pos": "noun",
+    "kk": "тығыз топ",
+    "example": "The players stood in a huddle."
+   },
+   {
+    "word": "edge",
+    "ipa": "/edʒ/",
+    "pos": "noun",
+    "kk": "шет",
+    "example": "Don't stand near the edge."
+   },
+   {
+    "word": "hatches",
+    "ipa": "/ˈhætʃɪz/",
+    "pos": "verb",
+    "kk": "(жұмыртқадан) шығады",
+    "example": "The chick hatches after two months."
+   },
+   {
+    "word": "melting",
+    "ipa": "/ˈmeltɪŋ/",
+    "pos": "verb",
+    "kk": "еріп жатыр",
+    "example": "The snow is melting."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-129",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "Gennady Golovkin: the boxer from Karaganda",
+  "minutes": 6,
+  "text": [
+   "Gennady Golovkin is one of the most famous sportsmen in the history of Kazakhstan. Boxing fans around the world know him by his short nickname, 'GGG', from the first letters of his full name, Gennady Gennadyevich Golovkin.",
+   "He was born in 1982 in Karaganda, an industrial city in central Kazakhstan. He started boxing at the age of eight, together with his twin brother Max. As a young boxer, he trained hard in a simple local gym.",
+   "Golovkin had a very successful amateur career. In 2003 he became world amateur champion, and in 2004 he won a silver medal at the Olympic Games in Athens. After that, he decided to become a professional boxer.",
+   "As a professional, he fought in the middleweight division. He was famous for his powerful punches, and he won many of his fights by knockout. For several years, he defended his world title again and again, and many experts called him one of the best boxers in the world.",
+   "His two fights against the Mexican boxer Saul 'Canelo' Alvarez in 2017 and 2018 were among the biggest boxing events of those years. The first ended in a draw, and Canelo won the second by a very close decision. Many fans still argue about the results.",
+   "Outside the ring, Golovkin is known as a calm and polite person who always smiles. He often says that respect for opponents is very important. For many young people in Kazakhstan, he is an example of how hard work and discipline can lead to success."
+  ],
+  "questions": [
+   {
+    "prompt": "'GGG' comes from the letters of Golovkin's name.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Аты-жөнінің бас әріптері.",
+    "evidence": "from the first letters of his full name"
+   },
+   {
+    "prompt": "Golovkin was born in Almaty.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қарағандыда туған.",
+    "evidence": "He was born in 1982 in Karaganda"
+   },
+   {
+    "prompt": "Golovkin has a twin brother.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Егіз інісі бар.",
+    "evidence": "together with his twin brother Max"
+   },
+   {
+    "prompt": "What did Golovkin win at the 2004 Olympics?",
+    "options": [
+     "A gold medal",
+     "A bronze medal",
+     "A silver medal",
+     "Nothing"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "won a silver medal at the Olympic Games in Athens",
+    "explain_kk": "Күміс медаль."
+   },
+   {
+    "prompt": "What was Golovkin famous for as a professional?",
+    "options": [
+     "His fast feet",
+     "His powerful punches",
+     "His long arms",
+     "His funny interviews"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "He was famous for his powerful punches",
+    "explain_kk": "Күшті соққылары."
+   },
+   {
+    "prompt": "What was the result of the first fight against Canelo?",
+    "options": [
+     "It was a draw",
+     "Golovkin won",
+     "Canelo won",
+     "It was cancelled"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The first ended in a draw",
+    "explain_kk": "Тең аяқталды."
+   },
+   {
+    "prompt": "All fans agree about the results of the Canelo fights.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көп жанкүйер әлі дауласады.",
+    "evidence": "Many fans still argue about the results."
+   },
+   {
+    "prompt": "What does Golovkin often say is important?",
+    "options": [
+     "Money",
+     "Winning quickly",
+     "Being famous",
+     "Respect for opponents"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "respect for opponents is very important",
+    "explain_kk": "Қарсыласқа құрмет."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "He won many fights by ___. (1 word)",
+    "accept": [
+     "knockout"
+    ],
+    "focus": "vocab",
+    "evidence": "he won many of his fights by knockout",
+    "explain_kk": "knockout – нокаут."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "nickname",
+    "ipa": "/ˈnɪkneɪm/",
+    "pos": "noun",
+    "kk": "лақап ат",
+    "example": "His nickname is 'Bear'."
+   },
+   {
+    "word": "industrial",
+    "ipa": "/ɪnˈdʌstriəl/",
+    "pos": "adjective",
+    "kk": "өнеркәсіптік",
+    "example": "Karaganda is an industrial city."
+   },
+   {
+    "word": "twin",
+    "ipa": "/twɪn/",
+    "pos": "noun",
+    "kk": "егіз",
+    "example": "She has a twin sister."
+   },
+   {
+    "word": "amateur",
+    "ipa": "/ˈæmətə/",
+    "pos": "adjective",
+    "kk": "әуесқой",
+    "example": "He plays in an amateur team."
+   },
+   {
+    "word": "professional",
+    "ipa": "/prəˈfeʃənl/",
+    "pos": "adjective",
+    "kk": "кәсіби",
+    "example": "She is a professional singer."
+   },
+   {
+    "word": "punches",
+    "ipa": "/ˈpʌntʃɪz/",
+    "pos": "noun",
+    "kk": "соққылар",
+    "example": "He threw three quick punches."
+   },
+   {
+    "word": "draw",
+    "ipa": "/drɔː/",
+    "pos": "noun",
+    "kk": "тең ойын",
+    "example": "The match ended in a draw."
+   },
+   {
+    "word": "opponents",
+    "ipa": "/əˈpəʊnənts/",
+    "pos": "noun",
+    "kk": "қарсыластар",
+    "example": "He beat all his opponents."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-130",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "money",
+  "title": "The 50/30/20 rule",
+  "minutes": 6,
+  "text": [
+   "Many people get their salary or pocket money and, a few weeks later, wonder where it all went. One simple way to control your money is the 50/30/20 rule. It was made popular in 2005 by the American writer Elizabeth Warren and her daughter Amelia in a book about personal finance.",
+   "The idea is to divide the money you receive after tax into three parts. Fifty per cent goes to needs: things you must pay for, such as rent, food, transport and bills. Thirty per cent goes to wants: things that make life nicer but that you could live without, like eating in cafés, new clothes, concerts or a better phone. The last twenty per cent goes to savings, or to paying back any debts.",
+   "Here is an example. Aliya earns 300,000 tenge a month. Following the rule, she can spend 150,000 on needs and 90,000 on wants, and she should save 60,000.",
+   "The rule is popular because it is easy to remember and does not ask you to write down every small purchase. It also allows you to enjoy some of your money without feeling guilty.",
+   "However, the rule does not work for everyone. In big cities, rent can be so high that needs take much more than half of a person's income. Students with a small income may not be able to save twenty per cent. Experts say that the exact numbers are less important than the habit: know where your money goes, and save something every month, even if it is a small amount."
+  ],
+  "questions": [
+   {
+    "prompt": "Elizabeth Warren wrote the book alone.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қызымен бірге жазған.",
+    "evidence": "Elizabeth Warren and her daughter Amelia"
+   },
+   {
+    "prompt": "What does the first 50% pay for?",
+    "options": [
+     "Holidays",
+     "Savings",
+     "Things you must pay for",
+     "Gifts"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Fifty per cent goes to needs: things you must pay for",
+    "explain_kk": "Қажеттіліктер."
+   },
+   {
+    "prompt": "Which of these is a 'want'?",
+    "options": [
+     "Rent",
+     "A concert",
+     "Bus tickets",
+     "Electricity bill"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "concerts",
+    "explain_kk": "Концерт – қалау, міндетті емес."
+   },
+   {
+    "prompt": "The last twenty per cent can be used to pay back debts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қарызды төлеуге де болады.",
+    "evidence": "goes to savings, or to paying back any debts"
+   },
+   {
+    "prompt": "How much should Aliya save each month?",
+    "options": [
+     "60,000 tenge",
+     "150,000 tenge",
+     "90,000 tenge",
+     "30,000 tenge"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "she should save 60,000",
+    "explain_kk": "60 000 теңге."
+   },
+   {
+    "prompt": "Why is the rule popular?",
+    "options": [
+     "It makes you rich quickly",
+     "Banks require it",
+     "It is the law",
+     "It is easy and you don't record every purchase"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "it is easy to remember and does not ask you to write down every small purchase",
+    "explain_kk": "Есте сақтау оңай."
+   },
+   {
+    "prompt": "The rule works well for everyone in big cities.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Үлкен қалада жалдау қымбат.",
+    "evidence": "In big cities, rent can be so high that needs take much more than half"
+   },
+   {
+    "prompt": "Elizabeth Warren was a teacher before writing the book.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Experts say the most important thing is the ___ of saving something every month. (1 word)",
+    "accept": [
+     "habit"
+    ],
+    "focus": "vocab",
+    "evidence": "less important than the habit",
+    "explain_kk": "habit – әдет."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "salary",
+    "ipa": "/ˈsæləri/",
+    "pos": "noun",
+    "kk": "жалақы",
+    "example": "Her salary is paid monthly."
+   },
+   {
+    "word": "pocket money",
+    "ipa": "/ˈpɒkɪt ˌmʌni/",
+    "pos": "noun",
+    "kk": "қалта ақша",
+    "example": "I get pocket money every week."
+   },
+   {
+    "word": "finance",
+    "ipa": "/ˈfaɪnæns/",
+    "pos": "noun",
+    "kk": "қаржы",
+    "example": "She studies finance."
+   },
+   {
+    "word": "bills",
+    "ipa": "/bɪlz/",
+    "pos": "noun",
+    "kk": "төлемдер, шоттар",
+    "example": "We pay the bills every month."
+   },
+   {
+    "word": "savings",
+    "ipa": "/ˈseɪvɪŋz/",
+    "pos": "noun",
+    "kk": "жинақ",
+    "example": "He keeps his savings in a bank."
+   },
+   {
+    "word": "debts",
+    "ipa": "/dets/",
+    "pos": "noun",
+    "kk": "қарыздар",
+    "example": "She paid all her debts."
+   },
+   {
+    "word": "purchase",
+    "ipa": "/ˈpɜːtʃəs/",
+    "pos": "noun",
+    "kk": "сатып алу",
+    "example": "Keep the receipt for your purchase."
+   },
+   {
+    "word": "guilty",
+    "ipa": "/ˈɡɪlti/",
+    "pos": "adjective",
+    "kk": "кінәлі",
+    "example": "I feel guilty about eating cake."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

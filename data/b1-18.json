@@ -1,0 +1,1161 @@
+[
+ {
+  "id": "b1-r-191",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why does the sea go in and out?",
+  "minutes": 8,
+  "text": [
+   "If you spend a day on a beach by the ocean, you will notice that the water does not stay in the same place. Twice a day it rises and covers the sand, and twice a day it falls back again. These changes are called tides, and their main cause is something far away in the sky: the Moon.",
+   "The Moon's gravity pulls on everything on Earth, including the oceans. The water on the side of the Earth closest to the Moon is pulled a little more strongly, so it forms a bulge, a kind of small hill of water. Surprisingly, there is also a bulge on the opposite side of the Earth. This happens because the Moon pulls the Earth itself more strongly than it pulls the water on the far side, so that water is 'left behind'.",
+   "As the Earth turns once a day, most places pass through both bulges. That is why many coasts have two high tides and two low tides about every 24 hours and 50 minutes. The extra 50 minutes is because the Moon is also moving along its orbit, so the Earth needs a little more time to 'catch up' with it.",
+   "The Sun affects tides too, but less, because it is so much further away. When the Sun, Moon and Earth are in a line, at new moon and full moon, their pulls combine and create especially high and low tides, called spring tides. The name has nothing to do with the season. When the Sun and Moon pull at right angles, the tides are weaker. These are called neap tides.",
+   "The size of the tide depends a lot on the shape of the coast. In most open oceans, the difference between high and low water is less than a metre. But in some narrow bays it is huge. In the Bay of Fundy in Canada, the water can rise and fall by about 16 metres, the height of a five-storey building.",
+   "Enclosed seas, such as the Mediterranean or the Caspian, have very small tides, because they are not connected widely enough to the open ocean. So if you swim in the Caspian Sea, you will hardly notice the tide at all."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main cause of tides?",
+    "options": [
+     "The wind",
+     "The Moon",
+     "Earthquakes",
+     "Rivers"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "their main cause is something far away in the sky: the Moon",
+    "explain_kk": "Ай."
+   },
+   {
+    "prompt": "What is a 'bulge' in this text?",
+    "options": [
+     "A kind of small hill of water",
+     "A wave",
+     "A storm",
+     "A beach"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "it forms a bulge, a kind of small hill of water",
+    "explain_kk": "Су дөңесі."
+   },
+   {
+    "prompt": "There is a bulge of water only on the side closest to the Moon.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екі жақта.",
+    "evidence": "there is also a bulge on the opposite side of the Earth"
+   },
+   {
+    "prompt": "Why is there a bulge on the far side of the Earth?",
+    "options": [
+     "The Sun pulls it",
+     "It is colder there",
+     "Wind pushes it",
+     "The Moon pulls the Earth more strongly than that water"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the Moon pulls the Earth itself more strongly than it pulls the water on the far side",
+    "explain_kk": "Су «артта қалады»."
+   },
+   {
+    "prompt": "How often do many coasts have high tides?",
+    "options": [
+     "Once a week",
+     "Once a month",
+     "Twice about every 24 hours and 50 minutes",
+     "Every hour"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "two high tides and two low tides about every 24 hours and 50 minutes",
+    "explain_kk": "Тәулігіне екі рет."
+   },
+   {
+    "prompt": "Why are there an extra 50 minutes?",
+    "options": [
+     "The Earth slows down",
+     "The Moon moves along its orbit",
+     "Clocks are wrong",
+     "The Sun moves"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the Moon is also moving along its orbit",
+    "explain_kk": "Ай орбитамен қозғалады."
+   },
+   {
+    "prompt": "Spring tides happen only in the spring season.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Маусымға қатысы жоқ.",
+    "evidence": "The name has nothing to do with the season"
+   },
+   {
+    "prompt": "When do neap tides happen?",
+    "options": [
+     "When the Sun and Moon pull at right angles",
+     "At full moon",
+     "At new moon",
+     "In winter"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "When the Sun and Moon pull at right angles",
+    "explain_kk": "Тік бұрыш."
+   },
+   {
+    "prompt": "The Bay of Fundy has very large tides.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "can rise and fall by about 16 metres"
+   },
+   {
+    "prompt": "Why does the Caspian Sea have very small tides?",
+    "options": [
+     "It is too salty",
+     "It is too deep",
+     "It is frozen",
+     "It is not widely connected to the open ocean"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they are not connected widely enough to the open ocean",
+    "explain_kk": "Мұхитпен байланысы жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Especially high and low tides are called ___ tides. (1 word)",
+    "accept": [
+     "spring"
+    ],
+    "focus": "vocab",
+    "evidence": "called spring tides",
+    "explain_kk": "spring tide – толысу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tides",
+    "ipa": "/taɪdz/",
+    "pos": "noun",
+    "kk": "су тасуы мен қайтуы",
+    "example": "High and low tides."
+   },
+   {
+    "word": "gravity",
+    "ipa": "/ˈɡrævəti/",
+    "pos": "noun",
+    "kk": "тартылыс күші",
+    "example": "The Moon's gravity."
+   },
+   {
+    "word": "bulge",
+    "ipa": "/bʌldʒ/",
+    "pos": "noun",
+    "kk": "дөңес",
+    "example": "A bulge of water."
+   },
+   {
+    "word": "opposite",
+    "ipa": "/ˈɒpəzɪt/",
+    "pos": "adjective",
+    "kk": "қарсы",
+    "example": "The opposite side."
+   },
+   {
+    "word": "coasts",
+    "ipa": "/kəʊsts/",
+    "pos": "noun",
+    "kk": "жағалаулар",
+    "example": "Rocky coasts."
+   },
+   {
+    "word": "orbit",
+    "ipa": "/ˈɔːbɪt/",
+    "pos": "noun",
+    "kk": "орбита",
+    "example": "The Moon's orbit."
+   },
+   {
+    "word": "combine",
+    "ipa": "/kəmˈbaɪn/",
+    "pos": "verb",
+    "kk": "бірігу",
+    "example": "Their pulls combine."
+   },
+   {
+    "word": "bays",
+    "ipa": "/beɪz/",
+    "pos": "noun",
+    "kk": "шығанақтар",
+    "example": "Narrow bays."
+   },
+   {
+    "word": "enclosed",
+    "ipa": "/ɪnˈkləʊzd/",
+    "pos": "adjective",
+    "kk": "тұйық",
+    "example": "Enclosed seas."
+   },
+   {
+    "word": "hardly",
+    "ipa": "/ˈhɑːdli/",
+    "pos": "adverb",
+    "kk": "әрең",
+    "example": "You will hardly notice."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on basic physics of tides"
+  }
+ },
+ {
+  "id": "b1-r-192",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Why is your keyboard QWERTY?",
+  "minutes": 8,
+  "text": [
+   "Look at the top row of letters on almost any computer keyboard or phone in the English-speaking world: Q, W, E, R, T, Y. This strange order is not alphabetical, and it is not designed to make typing fast. So why do we use it?",
+   "The story begins in the 1860s and 1870s in the United States, with an inventor named Christopher Latham Sholes. Together with partners, he developed one of the first practical typewriters. Early versions had the keys in alphabetical order. Over several years, Sholes changed the arrangement many times, and by 1873, when the company Remington began making his machine, the keyboard looked very similar to the one we use today.",
+   "A popular explanation is that Sholes wanted to slow typists down. On early typewriters, each key moved a metal arm, and if two arms next to each other were used quickly, they could hit each other and get stuck. Separating common letter pairs, such as T and H, reduced this problem. Some historians doubt this story and believe that other reasons, such as the needs of telegraph operators who used the machines, were also important. The truth may be a mix of several factors.",
+   "Later, people tried to create better layouts. The most famous is the Dvorak keyboard, patented in 1936 by August Dvorak, an American professor. It places the most common letters in the middle row, so that the fingers move less. Supporters say it is faster and more comfortable, but studies have not shown a large advantage, and very few people use it.",
+   "Why has QWERTY survived even though typewriters disappeared long ago? The main reason is habit. Millions of people learned to type on it, schools teach it, and companies produce it. Changing would cost a lot of time and effort for a small benefit. Economists use QWERTY as a classic example of how an early choice can become 'locked in'.",
+   "Of course, not everyone uses QWERTY. In France and Belgium, many people use AZERTY, and in Germany QWERTZ. And the Kazakh keyboard has its own layout, with special keys for letters such as Ә, Ө and Ү."
+  ],
+  "questions": [
+   {
+    "prompt": "The QWERTY order is alphabetical.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әліпби ретімен емес.",
+    "evidence": "This strange order is not alphabetical"
+   },
+   {
+    "prompt": "Who developed one of the first practical typewriters?",
+    "options": [
+     "August Dvorak",
+     "Thomas Edison",
+     "Christopher Latham Sholes",
+     "Remington"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "an inventor named Christopher Latham Sholes",
+    "explain_kk": "Шоулз."
+   },
+   {
+    "prompt": "Sholes's early typewriters had alphabetical keys.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Early versions had the keys in alphabetical order"
+   },
+   {
+    "prompt": "According to the popular explanation, what problem did QWERTY solve?",
+    "options": [
+     "Keys were too small",
+     "Metal arms could hit each other and get stuck",
+     "Typists were too slow",
+     "Paper was expensive"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they could hit each other and get stuck",
+    "explain_kk": "Иінтіректер кептеліп қалатын."
+   },
+   {
+    "prompt": "All historians agree with the 'slow down typists' story.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі күмәнданады.",
+    "evidence": "Some historians doubt this story"
+   },
+   {
+    "prompt": "What is the idea of the Dvorak keyboard?",
+    "options": [
+     "Most common letters in the middle row",
+     "Letters in alphabetical order",
+     "No vowels",
+     "Two keyboards"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "places the most common letters in the middle row",
+    "explain_kk": "Жиі әріптер ортаңғы қатарда."
+   },
+   {
+    "prompt": "Studies show Dvorak is much faster than QWERTY.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Үлкен артықшылық жоқ.",
+    "evidence": "studies have not shown a large advantage"
+   },
+   {
+    "prompt": "What is the main reason QWERTY has survived?",
+    "options": [
+     "It is the fastest",
+     "Law",
+     "It is cheaper",
+     "Habit"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The main reason is habit",
+    "explain_kk": "Әдет."
+   },
+   {
+    "prompt": "What does 'locked in' mean here?",
+    "options": [
+     "Kept in a safe",
+     "Broken",
+     "Hard to change after becoming established",
+     "Secret"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "an early choice can become 'locked in'",
+    "explain_kk": "Өзгерту қиын."
+   },
+   {
+    "prompt": "Which layout is common in Germany?",
+    "options": [
+     "AZERTY",
+     "QWERTZ",
+     "Dvorak",
+     "QWERTY only"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "in Germany QWERTZ",
+    "explain_kk": "QWERTZ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some historians think the needs of ___ operators were also important. (1 word)",
+    "accept": [
+     "telegraph"
+    ],
+    "focus": "vocab",
+    "evidence": "telegraph operators",
+    "explain_kk": "telegraph – телеграф."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "alphabetical",
+    "ipa": "/ˌælfəˈbetɪkl/",
+    "pos": "adjective",
+    "kk": "әліпби бойынша",
+    "example": "Alphabetical order."
+   },
+   {
+    "word": "typewriters",
+    "ipa": "/ˈtaɪpraɪtəz/",
+    "pos": "noun",
+    "kk": "жазу машиналары",
+    "example": "Old typewriters."
+   },
+   {
+    "word": "arrangement",
+    "ipa": "/əˈreɪndʒmənt/",
+    "pos": "noun",
+    "kk": "орналасу",
+    "example": "The key arrangement."
+   },
+   {
+    "word": "typists",
+    "ipa": "/ˈtaɪpɪsts/",
+    "pos": "noun",
+    "kk": "машинисткалар",
+    "example": "Fast typists."
+   },
+   {
+    "word": "stuck",
+    "ipa": "/stʌk/",
+    "pos": "adjective",
+    "kk": "кептеліп қалған",
+    "example": "The keys got stuck."
+   },
+   {
+    "word": "factors",
+    "ipa": "/ˈfæktəz/",
+    "pos": "noun",
+    "kk": "факторлар",
+    "example": "Several factors."
+   },
+   {
+    "word": "layouts",
+    "ipa": "/ˈleɪaʊts/",
+    "pos": "noun",
+    "kk": "пішімдер",
+    "example": "Keyboard layouts."
+   },
+   {
+    "word": "patented",
+    "ipa": "/ˈpætntɪd/",
+    "pos": "verb",
+    "kk": "патенттелді",
+    "example": "It was patented."
+   },
+   {
+    "word": "advantage",
+    "ipa": "/ədˈvɑːntɪdʒ/",
+    "pos": "noun",
+    "kk": "артықшылық",
+    "example": "A large advantage."
+   },
+   {
+    "word": "survived",
+    "ipa": "/səˈvaɪvd/",
+    "pos": "verb",
+    "kk": "сақталып қалды",
+    "example": "It survived."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the typewriter keyboard"
+  }
+ },
+ {
+  "id": "b1-r-193",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "The potato: a travelling vegetable",
+  "minutes": 8,
+  "text": [
+   "In Kazakhstan, potatoes are so common that people sometimes call them 'the second bread'. But the potato is not originally from Europe or Asia. Its home is the Andes mountains of South America, in what is now Peru and Bolivia.",
+   "People in the Andes began growing potatoes thousands of years ago, probably around 7,000 to 10,000 years ago. The plant was well suited to the cold, high mountains, where many other crops could not grow. Over time, farmers developed an enormous number of varieties, of many shapes and colours: yellow, red, purple and even blue. In Peru today, there are still thousands of local types. The Incas also learned to freeze-dry potatoes in the cold mountain air, making a food called chuño that could be stored for years.",
+   "Spanish explorers brought the potato to Europe in the second half of the sixteenth century. At first, many Europeans were suspicious of it. It grew underground, it was not mentioned in the Bible, and some people thought it caused illness. In some places it was used mainly as food for animals.",
+   "Slowly, attitudes changed. Governments realised that potatoes could feed many people from a small piece of land. In France, the pharmacist Antoine-Augustin Parmentier became a great supporter of the potato. According to a popular story, he placed guards around his potato field during the day to make people think the plants were valuable. At night, the guards left, and local people came to 'steal' the potatoes and plant them themselves.",
+   "The potato also brought tragedy. In Ireland, many poor families depended almost completely on it. When a plant disease called potato blight destroyed harvests in the 1840s, around one million people died of hunger and disease, and about a million more left the country.",
+   "Today the potato is one of the most important food crops in the world, and China is the largest producer. There is even an International Potato Center in Lima, Peru, which works to protect the many traditional varieties and to develop new ones that can survive climate change."
+  ],
+  "questions": [
+   {
+    "prompt": "Where does the potato originally come from?",
+    "options": [
+     "The Andes in South America",
+     "Europe",
+     "China",
+     "Kazakhstan"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Its home is the Andes mountains of South America",
+    "explain_kk": "Анд таулары."
+   },
+   {
+    "prompt": "People started growing potatoes only 500 years ago.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мыңдаған жыл бұрын.",
+    "evidence": "probably around 7,000 to 10,000 years ago"
+   },
+   {
+    "prompt": "Why was the potato well suited to the Andes?",
+    "options": [
+     "It needs a lot of rain",
+     "It grows on trees",
+     "It needs no soil",
+     "It could grow in the cold, high mountains"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "well suited to the cold, high mountains",
+    "explain_kk": "Суық биік тауға бейім."
+   },
+   {
+    "prompt": "What is chuño?",
+    "options": [
+     "A type of bread",
+     "A potato disease",
+     "Freeze-dried potatoes that could be stored for years",
+     "An Inca city"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "making a food called chuño that could be stored for years",
+    "explain_kk": "Мұздатып кептірілген картоп."
+   },
+   {
+    "prompt": "Why were Europeans suspicious of potatoes at first?",
+    "options": [
+     "They were too expensive",
+     "They grew underground and some thought they caused illness",
+     "They tasted sweet",
+     "They were blue"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "some people thought it caused illness",
+    "explain_kk": "Жер астында өседі, ауру тудырады деп ойлады."
+   },
+   {
+    "prompt": "Why did Parmentier place guards around his field, according to the story?",
+    "options": [
+     "To make people think the potatoes were valuable",
+     "To stop animals",
+     "To protect himself",
+     "For a festival"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "to make people think the plants were valuable",
+    "explain_kk": "Құнды деп ойлату үшін."
+   },
+   {
+    "prompt": "The guards stayed at the field day and night.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Түнде кетті.",
+    "evidence": "At night, the guards left"
+   },
+   {
+    "prompt": "What caused the Irish famine in the 1840s?",
+    "options": [
+     "War",
+     "Drought",
+     "Floods",
+     "Potato blight destroying harvests"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a plant disease called potato blight destroyed harvests",
+    "explain_kk": "Картоп ауруы."
+   },
+   {
+    "prompt": "Around one million people died in the Irish famine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "around one million people died"
+   },
+   {
+    "prompt": "India is the largest producer of potatoes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қытай.",
+    "evidence": "China is the largest producer"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The International Potato Center is in ___, Peru. (1 word)",
+    "accept": [
+     "Lima"
+    ],
+    "focus": "vocab",
+    "evidence": "in Lima, Peru",
+    "explain_kk": "Лима."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "varieties",
+    "ipa": "/vəˈraɪətiz/",
+    "pos": "noun",
+    "kk": "сорттар",
+    "example": "Many varieties."
+   },
+   {
+    "word": "suited",
+    "ipa": "/ˈsuːtɪd/",
+    "pos": "adjective",
+    "kk": "қолайлы",
+    "example": "Well suited to the cold."
+   },
+   {
+    "word": "crops",
+    "ipa": "/krɒps/",
+    "pos": "noun",
+    "kk": "дақылдар",
+    "example": "Food crops."
+   },
+   {
+    "word": "stored",
+    "ipa": "/stɔːd/",
+    "pos": "verb",
+    "kk": "сақталды",
+    "example": "Stored for years."
+   },
+   {
+    "word": "explorers",
+    "ipa": "/ɪkˈsplɔːrəz/",
+    "pos": "noun",
+    "kk": "зерттеушілер",
+    "example": "Spanish explorers."
+   },
+   {
+    "word": "suspicious",
+    "ipa": "/səˈspɪʃəs/",
+    "pos": "adjective",
+    "kk": "күдікті",
+    "example": "Suspicious of strangers."
+   },
+   {
+    "word": "attitudes",
+    "ipa": "/ˈætɪtjuːdz/",
+    "pos": "noun",
+    "kk": "көзқарастар",
+    "example": "Attitudes changed."
+   },
+   {
+    "word": "pharmacist",
+    "ipa": "/ˈfɑːməsɪst/",
+    "pos": "noun",
+    "kk": "фармацевт",
+    "example": "A French pharmacist."
+   },
+   {
+    "word": "blight",
+    "ipa": "/blaɪt/",
+    "pos": "noun",
+    "kk": "өсімдік ауруы",
+    "example": "Potato blight."
+   },
+   {
+    "word": "harvests",
+    "ipa": "/ˈhɑːvɪsts/",
+    "pos": "noun",
+    "kk": "өнімдер",
+    "example": "Poor harvests."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the potato"
+  }
+ },
+ {
+  "id": "b1-r-194",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "language",
+  "title": "The surprising story of emoji",
+  "minutes": 8,
+  "text": [
+   "Today billions of people send emoji every day: smiling faces, hearts, thumbs up and thousands of other small pictures. But where did they come from?",
+   "The first widely used set of emoji was created in Japan in 1999 by Shigetaka Kurita, who worked for the mobile phone company NTT DoCoMo. At that time, messages on phones were very short, and Kurita wanted to give people a simple way to show feelings and information. He designed 176 small pictures, each only 12 by 12 pixels, including symbols for weather, food and emotions. His original set is now in the collection of the Museum of Modern Art in New York.",
+   "The word 'emoji' comes from Japanese: 'e' means picture and 'moji' means character. It has nothing to do with the English word 'emotion', although many people think it does.",
+   "For years, emoji were mainly a Japanese phenomenon, and different phone companies used different systems. Things changed in 2010, when emoji were added to Unicode, the international standard that allows computers everywhere to display the same characters. After that, Apple and Google included emoji keyboards in their phones, and their popularity exploded. In 2015, Oxford Dictionaries even chose the 'Face with Tears of Joy' emoji as its 'word' of the year.",
+   "Emoji can make messages warmer and help to show tone, which is often difficult in writing. However, they can also cause misunderstandings. The same emoji may look slightly different on different phones. And meanings can depend on age and culture. For example, many young people see a simple thumbs up as cold or even rude, while older people use it to mean 'OK, good'. In some countries, certain hand gestures are offensive.",
+   "New emoji are added every year after a long approval process. Anyone can propose one, but they must show that it would be widely used. Recent additions have tried to represent more skin tones, cultures and people with disabilities. In this way, these tiny pictures reflect how our world and our values are changing."
+  ],
+  "questions": [
+   {
+    "prompt": "Who created the first widely used emoji set?",
+    "options": [
+     "An American programmer",
+     "Apple",
+     "Shigetaka Kurita",
+     "Oxford Dictionaries"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "created in Japan in 1999 by Shigetaka Kurita",
+    "explain_kk": "Сигэтака Курита."
+   },
+   {
+    "prompt": "Why did Kurita create emoji?",
+    "options": [
+     "To make games",
+     "To give people a simple way to show feelings and information",
+     "To replace letters",
+     "For advertising"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a simple way to show feelings and information",
+    "explain_kk": "Сезімді оңай көрсету."
+   },
+   {
+    "prompt": "Kurita's original set had 176 pictures.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "He designed 176 small pictures"
+   },
+   {
+    "prompt": "The word 'emoji' comes from the English word 'emotion'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жапон сөзі.",
+    "evidence": "It has nothing to do with the English word 'emotion'"
+   },
+   {
+    "prompt": "What does 'moji' mean?",
+    "options": [
+     "Character",
+     "Picture",
+     "Face",
+     "Phone"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "'moji' means character",
+    "explain_kk": "Таңба."
+   },
+   {
+    "prompt": "What happened in 2010?",
+    "options": [
+     "Emoji were banned",
+     "Kurita died",
+     "Apple invented emoji",
+     "Emoji were added to Unicode"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "when emoji were added to Unicode",
+    "explain_kk": "Unicode-қа қосылды."
+   },
+   {
+    "prompt": "Why was adding emoji to Unicode important?",
+    "options": [
+     "It made them free",
+     "It made them larger",
+     "It allowed computers everywhere to display the same characters",
+     "It removed Japanese emoji"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "allows computers everywhere to display the same characters",
+    "explain_kk": "Барлық құрылғыда бірдей көрсету."
+   },
+   {
+    "prompt": "How do many young people see a simple thumbs up?",
+    "options": [
+     "As very friendly",
+     "As cold or even rude",
+     "As a joke",
+     "As a question"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "many young people see a simple thumbs up as cold or even rude",
+    "explain_kk": "Суық, тіпті дөрекі."
+   },
+   {
+    "prompt": "An emoji always looks exactly the same on every phone.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әртүрлі болуы мүмкін.",
+    "evidence": "The same emoji may look slightly different on different phones"
+   },
+   {
+    "prompt": "What must people show when proposing a new emoji?",
+    "options": [
+     "That it would be widely used",
+     "That it is beautiful",
+     "That it is Japanese",
+     "That they paid a fee"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they must show that it would be widely used",
+    "explain_kk": "Кең қолданылатынын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kurita's original set is in the Museum of Modern ___ in New York. (1 word)",
+    "accept": [
+     "Art"
+    ],
+    "focus": "vocab",
+    "evidence": "Museum of Modern Art",
+    "explain_kk": "Art – өнер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "widely",
+    "ipa": "/ˈwaɪdli/",
+    "pos": "adverb",
+    "kk": "кеңінен",
+    "example": "Widely used."
+   },
+   {
+    "word": "pixels",
+    "ipa": "/ˈpɪkslz/",
+    "pos": "noun",
+    "kk": "пиксельдер",
+    "example": "12 by 12 pixels."
+   },
+   {
+    "word": "symbols",
+    "ipa": "/ˈsɪmblz/",
+    "pos": "noun",
+    "kk": "таңбалар",
+    "example": "Weather symbols."
+   },
+   {
+    "word": "collection",
+    "ipa": "/kəˈlekʃn/",
+    "pos": "noun",
+    "kk": "жинақ",
+    "example": "A museum collection."
+   },
+   {
+    "word": "phenomenon",
+    "ipa": "/fəˈnɒmɪnən/",
+    "pos": "noun",
+    "kk": "құбылыс",
+    "example": "A Japanese phenomenon."
+   },
+   {
+    "word": "standard",
+    "ipa": "/ˈstændəd/",
+    "pos": "noun",
+    "kk": "стандарт",
+    "example": "An international standard."
+   },
+   {
+    "word": "exploded",
+    "ipa": "/ɪkˈspləʊdɪd/",
+    "pos": "verb",
+    "kk": "күрт өсті",
+    "example": "Popularity exploded."
+   },
+   {
+    "word": "tone",
+    "ipa": "/təʊn/",
+    "pos": "noun",
+    "kk": "үн, рең",
+    "example": "The tone of a message."
+   },
+   {
+    "word": "offensive",
+    "ipa": "/əˈfensɪv/",
+    "pos": "adjective",
+    "kk": "қорлайтын",
+    "example": "An offensive gesture."
+   },
+   {
+    "word": "approval",
+    "ipa": "/əˈpruːvl/",
+    "pos": "noun",
+    "kk": "мақұлдау",
+    "example": "An approval process."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of emoji and Unicode"
+  }
+ },
+ {
+  "id": "b1-r-195",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "city",
+  "title": "Pigeons: the birds that chose the city",
+  "minutes": 8,
+  "text": [
+   "Almost every city in the world has pigeons. They walk between people's feet in squares, sit on roofs and wait near cafés for crumbs. Many people find them annoying. But pigeons have a long and surprising relationship with humans.",
+   "City pigeons are descended from the rock dove, a wild bird that nests on cliffs by the sea and in mountains. For pigeons, tall buildings with ledges and windows look very much like cliffs. That is one reason why they feel so at home in cities. They also find plenty of food there, because humans drop so much of it.",
+   "Pigeons were among the first birds to be domesticated, probably more than 5,000 years ago. People kept them for meat and, later, for carrying messages. Pigeons have an amazing ability to find their way home, even from hundreds of kilometres away. Scientists believe they use several clues at once: the position of the sun, the Earth's magnetic field, smells and perhaps even very low sounds that humans cannot hear.",
+   "This homing ability made them very useful in war. During the First World War, a pigeon named Cher Ami carried a message that helped to save almost 200 American soldiers who were trapped behind enemy lines in 1918. Although the bird was badly injured, it reached its destination. Its body is now kept in a museum in Washington.",
+   "Pigeons are also more intelligent than many people think. In experiments, they have learned to recognise different letters of the alphabet, tell paintings by different artists apart, and even identify signs of cancer in medical images almost as well as trained people.",
+   "However, large numbers of pigeons in cities can cause problems. Their droppings damage buildings and statues and can spread some diseases. Many cities now ask people not to feed them, because extra food leads to more birds. Some use special nesting boxes where workers replace eggs with fake ones to control the population without hurting the birds.",
+   "So the next time you see a pigeon in the street, remember: it is not just a 'flying rat', but one of humanity's oldest animal partners."
+  ],
+  "questions": [
+   {
+    "prompt": "Which wild bird are city pigeons descended from?",
+    "options": [
+     "The sparrow",
+     "The crow",
+     "The eagle",
+     "The rock dove"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "descended from the rock dove",
+    "explain_kk": "Жартас көгершіні."
+   },
+   {
+    "prompt": "Why do pigeons feel at home in cities?",
+    "options": [
+     "Cities are warm",
+     "There are no cats",
+     "Tall buildings look like cliffs",
+     "People build nests for them"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "tall buildings with ledges and windows look very much like cliffs",
+    "explain_kk": "Ғимараттар жартасқа ұқсайды."
+   },
+   {
+    "prompt": "Pigeons were domesticated more than 5,000 years ago.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "probably more than 5,000 years ago"
+   },
+   {
+    "prompt": "Which clue do pigeons probably NOT use to find home?",
+    "options": [
+     "The sun",
+     "Maps drawn by humans",
+     "The Earth's magnetic field",
+     "Smells"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the position of the sun, the Earth's magnetic field, smells",
+    "explain_kk": "Карта қолданбайды."
+   },
+   {
+    "prompt": "What did Cher Ami do?",
+    "options": [
+     "Carried a message that helped save almost 200 soldiers",
+     "Won a race",
+     "Found a treasure",
+     "Flew around the world"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "helped to save almost 200 American soldiers",
+    "explain_kk": "Хабар жеткізді."
+   },
+   {
+    "prompt": "Cher Ami was not injured during its flight.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ауыр жараланды.",
+    "evidence": "Although the bird was badly injured"
+   },
+   {
+    "prompt": "What have pigeons learned in experiments?",
+    "options": [
+     "To speak",
+     "To read books",
+     "To drive",
+     "To recognise letters and tell paintings apart"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "learned to recognise different letters of the alphabet, tell paintings by different artists apart",
+    "explain_kk": "Әріптер мен суреттерді ажырату."
+   },
+   {
+    "prompt": "Why do many cities ask people not to feed pigeons?",
+    "options": [
+     "Pigeons get sick from bread",
+     "It is expensive",
+     "Extra food leads to more birds",
+     "Pigeons bite"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "extra food leads to more birds",
+    "explain_kk": "Құстар көбейеді."
+   },
+   {
+    "prompt": "How do some cities control pigeon numbers?",
+    "options": [
+     "By shooting them",
+     "By replacing eggs with fake ones",
+     "By moving them to the countryside",
+     "By using poison"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "workers replace eggs with fake ones",
+    "explain_kk": "Жасанды жұмыртқа."
+   },
+   {
+    "prompt": "Pigeon droppings can damage buildings.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Their droppings damage buildings and statues"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Pigeons wait near cafés for ___. (1 word)",
+    "accept": [
+     "crumbs"
+    ],
+    "focus": "vocab",
+    "evidence": "wait near cafés for crumbs",
+    "explain_kk": "crumbs – үгінділер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "crumbs",
+    "ipa": "/krʌmz/",
+    "pos": "noun",
+    "kk": "үгінділер",
+    "example": "Bread crumbs."
+   },
+   {
+    "word": "annoying",
+    "ipa": "/əˈnɔɪɪŋ/",
+    "pos": "adjective",
+    "kk": "мазасыздандыратын",
+    "example": "An annoying noise."
+   },
+   {
+    "word": "nests",
+    "ipa": "/nests/",
+    "pos": "verb",
+    "kk": "ұя салады",
+    "example": "The bird nests on cliffs."
+   },
+   {
+    "word": "cliffs",
+    "ipa": "/klɪfs/",
+    "pos": "noun",
+    "kk": "жартастар",
+    "example": "Sea cliffs."
+   },
+   {
+    "word": "ledges",
+    "ipa": "/ˈledʒɪz/",
+    "pos": "noun",
+    "kk": "шығыңқы жиектер",
+    "example": "Window ledges."
+   },
+   {
+    "word": "magnetic",
+    "ipa": "/mæɡˈnetɪk/",
+    "pos": "adjective",
+    "kk": "магниттік",
+    "example": "The magnetic field."
+   },
+   {
+    "word": "trapped",
+    "ipa": "/træpt/",
+    "pos": "adjective",
+    "kk": "қамалып қалған",
+    "example": "Trapped soldiers."
+   },
+   {
+    "word": "destination",
+    "ipa": "/ˌdestɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "баратын жер",
+    "example": "It reached its destination."
+   },
+   {
+    "word": "droppings",
+    "ipa": "/ˈdrɒpɪŋz/",
+    "pos": "noun",
+    "kk": "саңғырық",
+    "example": "Bird droppings."
+   },
+   {
+    "word": "population",
+    "ipa": "/ˌpɒpjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "саны, популяция",
+    "example": "Control the population."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on pigeon domestication and navigation"
+  }
+ }
+]

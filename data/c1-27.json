@@ -1,0 +1,1346 @@
+[
+ {
+  "id": "c1-r-231",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The cuckoo's deception: an evolutionary arms race",
+  "minutes": 13,
+  "text": [
+   "Every spring in Europe and much of Asia, the familiar two-note call of the common cuckoo announces the arrival of a bird with a remarkable and rather ruthless way of life. The cuckoo never builds a nest, never sits on its eggs and never feeds its young. Instead, it tricks other species into doing all of this work for it. Biologists call this strategy brood parasitism.",
+   "The deception begins with the egg. A female cuckoo watches carefully as small birds such as reed warblers or meadow pipits build their nests. When the host is away, she swoops in, removes one of the host's eggs and lays one of her own in its place, often in about ten seconds. Speed matters: if the host returns and sees her, it is more likely to become suspicious.",
+   "Remarkably, cuckoo eggs frequently resemble those of their hosts in colour and pattern. Different female cuckoos specialise in different host species, and each lineage of females tends to lay eggs that match the eggs of its particular host. This mimicry has evolved because many hosts have learned to recognise and reject eggs that look unusual, either throwing them out or abandoning the nest altogether.",
+   "The cuckoo chick's behaviour is even more striking. It usually hatches slightly earlier than the host's own chicks, and within hours, still blind and naked, it pushes the host's eggs or chicks out of the nest one by one, balancing them on its back. From then on, it receives all the food its foster parents bring. A single cuckoo chick, however, is a lot to feed, and it soon grows much larger than the adults caring for it. Researchers have found that it produces a rapid begging call that sounds like an entire brood of hungry host chicks, persuading the parents to work even harder.",
+   "Scientists describe the relationship as an evolutionary arms race. Each improvement in the hosts' defences, such as better recognition of foreign eggs, puts pressure on cuckoos to improve their deception, and vice versa. Some hosts appear to be at an early stage of this race. Dunnocks in Britain, for example, accept cuckoo eggs that look nothing like their own, which suggests that cuckoos began exploiting them relatively recently, and that they have not yet had time to evolve defences.",
+   "Common cuckoo numbers have declined sharply in parts of Europe in recent decades. Because the birds migrate to Africa each winter, researchers have used tiny satellite tags to follow their journeys, discovering that conditions along their migration routes, as well as changes in the populations of their hosts and the caterpillars they eat, may all contribute to the decline. The cuckoo's cunning strategy, it seems, offers little protection against a rapidly changing world."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main focus of the text?",
+    "options": [
+     "How cuckoos build nests",
+     "The cuckoo's strategy of using other birds to raise its young",
+     "Bird migration to Africa",
+     "The songs of small birds"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "it tricks other species into doing all of this work for it",
+    "explain_kk": "Басқа құстарды пайдалану."
+   },
+   {
+    "prompt": "Cuckoos build simple nests for their eggs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ұя салмайды.",
+    "evidence": "The cuckoo never builds a nest"
+   },
+   {
+    "prompt": "Why does the female cuckoo lay her egg very quickly?",
+    "options": [
+     "To avoid making the host suspicious",
+     "To save energy",
+     "Because eggs break easily",
+     "To lay more eggs"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "if the host returns and sees her, it is more likely to become suspicious",
+    "explain_kk": "Күдіктенбеу үшін."
+   },
+   {
+    "prompt": "Why have cuckoo eggs evolved to look like host eggs?",
+    "options": [
+     "Because cuckoos prefer those colours",
+     "To keep eggs warm",
+     "By chance only",
+     "Because hosts reject unusual eggs"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "many hosts have learned to recognise and reject eggs that look unusual",
+    "explain_kk": "Иелер бөтен жұмыртқаны лақтырады."
+   },
+   {
+    "prompt": "The word 'lineage' in paragraph 3 is closest in meaning to",
+    "options": [
+     "a nest",
+     "a colour",
+     "a line of descent",
+     "a song"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "each lineage of females",
+    "explain_kk": "lineage – тұқым тармағы."
+   },
+   {
+    "prompt": "What does the cuckoo chick do soon after hatching?",
+    "options": [
+     "Sings loudly",
+     "Pushes the host's eggs or chicks out of the nest",
+     "Flies away",
+     "Waits for its mother"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "it pushes the host's eggs or chicks out of the nest one by one",
+    "explain_kk": "Басқаларын лақтырады."
+   },
+   {
+    "prompt": "Why does the cuckoo chick make a rapid begging call?",
+    "options": [
+     "To sound like a whole brood and get more food",
+     "To call its real mother",
+     "To scare predators",
+     "To practise singing"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "sounds like an entire brood of hungry host chicks",
+    "explain_kk": "Бүкіл балапандар сияқты."
+   },
+   {
+    "prompt": "The cuckoo chick stays smaller than its foster parents.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Олардан үлкен болады.",
+    "evidence": "it soon grows much larger than the adults caring for it"
+   },
+   {
+    "prompt": "What does the behaviour of dunnocks suggest?",
+    "options": [
+     "They are clever at spotting eggs",
+     "They are not hosts",
+     "They eat cuckoo eggs",
+     "Cuckoos started using them fairly recently"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "cuckoos began exploiting them relatively recently",
+    "explain_kk": "Жақында ғана пайдаланыла бастаған."
+   },
+   {
+    "prompt": "What does the term 'arms race' mean here?",
+    "options": [
+     "A real war between birds",
+     "A competition for food",
+     "Each side's improvements push the other to improve",
+     "Migration speed"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Each improvement in the hosts' defences",
+    "explain_kk": "Бірін-бірі жетілдіруге мәжбүрлеу."
+   },
+   {
+    "prompt": "Satellite tags showed that cuckoos stay in Europe all winter.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Африкаға ұшады.",
+    "evidence": "the birds migrate to Africa each winter"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Biologists call the cuckoo's strategy brood ___. (1 word)",
+    "accept": [
+     "parasitism"
+    ],
+    "focus": "vocab",
+    "evidence": "Biologists call this strategy brood parasitism",
+    "explain_kk": "parasitism – паразиттік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Cuckoo eggs show ___, resembling the eggs of their hosts. (1 word)",
+    "accept": [
+     "mimicry"
+    ],
+    "focus": "vocab",
+    "evidence": "This mimicry has evolved",
+    "explain_kk": "mimicry – еліктеу, ұқсастық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ruthless",
+    "ipa": "/ˈruːθləs/",
+    "pos": "adjective",
+    "kk": "мейірімсіз",
+    "example": "A ruthless enemy."
+   },
+   {
+    "word": "deception",
+    "ipa": "/dɪˈsepʃn/",
+    "pos": "noun",
+    "kk": "алдау",
+    "example": "Clever deception."
+   },
+   {
+    "word": "swoops",
+    "ipa": "/swuːps/",
+    "pos": "verb",
+    "kk": "құйылып түседі",
+    "example": "The eagle swoops."
+   },
+   {
+    "word": "suspicious",
+    "ipa": "/səˈspɪʃəs/",
+    "pos": "adjective",
+    "kk": "күдікті",
+    "example": "A suspicious look."
+   },
+   {
+    "word": "resemble",
+    "ipa": "/rɪˈzembl/",
+    "pos": "verb",
+    "kk": "ұқсау",
+    "example": "You resemble your father."
+   },
+   {
+    "word": "lineage",
+    "ipa": "/ˈlɪniɪdʒ/",
+    "pos": "noun",
+    "kk": "тұқым тармағы",
+    "example": "An ancient lineage."
+   },
+   {
+    "word": "mimicry",
+    "ipa": "/ˈmɪmɪkri/",
+    "pos": "noun",
+    "kk": "еліктеу",
+    "example": "Animal mimicry."
+   },
+   {
+    "word": "hatches",
+    "ipa": "/ˈhætʃɪz/",
+    "pos": "verb",
+    "kk": "жұмыртқадан шығады",
+    "example": "The chick hatches."
+   },
+   {
+    "word": "foster",
+    "ipa": "/ˈfɒstə/",
+    "pos": "adjective",
+    "kk": "асырап алған",
+    "example": "Foster parents."
+   },
+   {
+    "word": "brood",
+    "ipa": "/bruːd/",
+    "pos": "noun",
+    "kk": "бір ұядағы балапандар",
+    "example": "A brood of chicks."
+   },
+   {
+    "word": "exploiting",
+    "ipa": "/ɪkˈsplɔɪtɪŋ/",
+    "pos": "verb",
+    "kk": "пайдалану",
+    "example": "Exploiting resources."
+   },
+   {
+    "word": "cunning",
+    "ipa": "/ˈkʌnɪŋ/",
+    "pos": "adjective",
+    "kk": "айлакер",
+    "example": "A cunning plan."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-232",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The 'wood wide web': do trees really talk?",
+  "minutes": 13,
+  "text": [
+   "In 1997, the Canadian forest ecologist Suzanne Simard published a study that captured the public imagination. Using radioactive and stable forms of carbon, she showed that carbon could move from birch trees to nearby Douglas fir trees through the underground threads of fungi that connect their roots. The journal that published her work put it on its cover with a memorable phrase: the 'wood wide web'.",
+   "The basic biology behind the idea is well established. The roots of most plants form partnerships, known as mycorrhizas, with fungi. The fungi's thin threads extend far into the soil, gathering water and nutrients such as phosphorus and passing them to the plant; in return, the plant supplies the fungi with sugars produced by photosynthesis. Because a single fungus can connect to several plants, and a single plant to several fungi, forests may be laced with shared underground networks.",
+   "Over the following decades, these findings inspired a powerful story. Popular books, documentaries and talks described trees as social beings that communicate, cooperate and care for one another. Large, old 'mother trees' were said to recognise their own offspring and send them nutrients, while dying trees supposedly passed their remaining resources to their neighbours. Some writers suggested that forests behave almost like a single intelligent organism.",
+   "In recent years, however, some scientists have urged caution. In 2023, a team of researchers led by Justine Karst reviewed the field and concluded that the most dramatic claims were not well supported by the evidence. Many studies, they argued, could not show whether resources really travelled through fungal networks rather than, for example, through the soil. The evidence that such transfers significantly help young trees to grow was inconsistent, and claims about 'mother trees' favouring their relatives rested on very few studies. The reviewers also found that positive results were cited far more often than studies that found no effect, creating an impression of greater certainty than the data justified.",
+   "Supporters of the network idea responded that field research in forests is extremely difficult, and that absence of proof is not proof of absence. Most scientists on both sides agree that mycorrhizal fungi are vital to forest health and that underground connections exist. The disagreement concerns how important these networks are, and whether words such as 'communication' and 'cooperation' describe them accurately or project human qualities onto plants and fungi.",
+   "The debate offers a broader lesson about how science reaches the public. A striking metaphor can make complex research memorable and inspire concern for nature, but it can also run ahead of the evidence. For readers, the challenge is to enjoy the wonder of the forest floor while remembering that the most appealing stories are not always the most accurate ones."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To prove that trees talk",
+     "To present the 'wood wide web' idea and the debate over how far it is supported",
+     "To explain how to plant forests",
+     "To describe Simard's childhood"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "some scientists have urged caution",
+    "explain_kk": "Идея және оның дәлелдері туралы пікірталас."
+   },
+   {
+    "prompt": "Simard showed that carbon could move between trees through fungal threads.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "carbon could move from birch trees to nearby Douglas fir trees through the underground threads of fungi"
+   },
+   {
+    "prompt": "What do plants give fungi in a mycorrhizal partnership?",
+    "options": [
+     "Sugars from photosynthesis",
+     "Water",
+     "Phosphorus",
+     "Seeds"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the plant supplies the fungi with sugars",
+    "explain_kk": "Қант."
+   },
+   {
+    "prompt": "The word 'laced' in paragraph 2 is closest in meaning to",
+    "options": [
+     "emptied",
+     "burned",
+     "coloured",
+     "crossed through by many threads"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "forests may be laced with shared underground networks",
+    "explain_kk": "laced – торланған."
+   },
+   {
+    "prompt": "What were 'mother trees' said to do?",
+    "options": [
+     "Produce more seeds",
+     "Attack other trees",
+     "Recognise offspring and send them nutrients",
+     "Live without fungi"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "recognise their own offspring and send them nutrients",
+    "explain_kk": "Ұрпағына қоректік зат береді."
+   },
+   {
+    "prompt": "What did Karst's 2023 review conclude?",
+    "options": [
+     "All claims were proven",
+     "The most dramatic claims were not well supported",
+     "Fungi do not exist in forests",
+     "Trees are intelligent"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the most dramatic claims were not well supported by the evidence",
+    "explain_kk": "Ең таңғажайып тұжырымдар дәлелденбеген."
+   },
+   {
+    "prompt": "What problem did the reviewers find with how studies were cited?",
+    "options": [
+     "Positive results were cited far more than studies with no effect",
+     "Old studies were ignored",
+     "Too few studies were cited overall",
+     "Studies were written in other languages"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "positive results were cited far more often than studies that found no effect",
+    "explain_kk": "Оң нәтижелер көбірек сілтемеленген."
+   },
+   {
+    "prompt": "Supporters of the network idea accepted all of the criticisms.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қарсы дәлел келтірді.",
+    "evidence": "absence of proof is not proof of absence"
+   },
+   {
+    "prompt": "On what do most scientists on both sides agree?",
+    "options": [
+     "Trees communicate like humans",
+     "Mother trees are proven",
+     "Fungi harm forests",
+     "Mycorrhizal fungi are vital and underground connections exist"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "mycorrhizal fungi are vital to forest health and that underground connections exist",
+    "explain_kk": "Саңырауқұлақтар маңызды, байланыс бар."
+   },
+   {
+    "prompt": "What concern is raised about words like 'communication'?",
+    "options": [
+     "They are too technical",
+     "They are not in dictionaries",
+     "They may project human qualities onto plants and fungi",
+     "They are illegal"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "project human qualities onto plants and fungi",
+    "explain_kk": "Адамға тән қасиетті телу."
+   },
+   {
+    "prompt": "What broader lesson does the writer draw?",
+    "options": [
+     "Metaphors should never be used",
+     "Appealing stories can run ahead of the evidence",
+     "Scientists should not talk to the public",
+     "Forests are not interesting"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "it can also run ahead of the evidence",
+    "explain_kk": "Әдемі әңгіме дәлелден озуы мүмкін."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Partnerships between plant roots and fungi are known as ___. (1 word)",
+    "accept": [
+     "mycorrhizas"
+    ],
+    "focus": "vocab",
+    "evidence": "known as mycorrhizas",
+    "explain_kk": "микориза."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Absence of proof is not proof of ___. (1 word)",
+    "accept": [
+     "absence"
+    ],
+    "focus": "vocab",
+    "evidence": "absence of proof is not proof of absence",
+    "explain_kk": "absence – жоқтық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ecologist",
+    "ipa": "/iˈkɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "эколог",
+    "example": "A forest ecologist."
+   },
+   {
+    "word": "captured",
+    "ipa": "/ˈkæptʃəd/",
+    "pos": "verb",
+    "kk": "баурап алды",
+    "example": "The story captured attention."
+   },
+   {
+    "word": "radioactive",
+    "ipa": "/ˌreɪdiəʊˈæktɪv/",
+    "pos": "adjective",
+    "kk": "радиоактивті",
+    "example": "Radioactive material."
+   },
+   {
+    "word": "established",
+    "ipa": "/ɪˈstæblɪʃt/",
+    "pos": "adjective",
+    "kk": "қалыптасқан",
+    "example": "A well-established fact."
+   },
+   {
+    "word": "laced",
+    "ipa": "/leɪst/",
+    "pos": "adjective",
+    "kk": "торланған",
+    "example": "Laced with paths."
+   },
+   {
+    "word": "offspring",
+    "ipa": "/ˈɒfsprɪŋ/",
+    "pos": "noun",
+    "kk": "ұрпақ",
+    "example": "Parents and offspring."
+   },
+   {
+    "word": "supposedly",
+    "ipa": "/səˈpəʊzɪdli/",
+    "pos": "adverb",
+    "kk": "имиш, айтуынша",
+    "example": "Supposedly true."
+   },
+   {
+    "word": "urged",
+    "ipa": "/ɜːdʒd/",
+    "pos": "verb",
+    "kk": "шақырды",
+    "example": "They urged caution."
+   },
+   {
+    "word": "inconsistent",
+    "ipa": "/ˌɪnkənˈsɪstənt/",
+    "pos": "adjective",
+    "kk": "біркелкі емес",
+    "example": "Inconsistent results."
+   },
+   {
+    "word": "justified",
+    "ipa": "/ˈdʒʌstɪfaɪd/",
+    "pos": "verb",
+    "kk": "негіздеді",
+    "example": "The data justified it."
+   },
+   {
+    "word": "project",
+    "ipa": "/prəˈdʒekt/",
+    "pos": "verb",
+    "kk": "телу",
+    "example": "Project feelings onto others."
+   },
+   {
+    "word": "appealing",
+    "ipa": "/əˈpiːlɪŋ/",
+    "pos": "adjective",
+    "kk": "тартымды",
+    "example": "An appealing idea."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-233",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Nature's secrets of long life",
+  "minutes": 13,
+  "text": [
+   "Human beings have always dreamed of living longer, and modern medicine has helped many people reach ages that would once have seemed extraordinary. Yet some animals put even the oldest humans to shame, and a few appear to have escaped the normal process of ageing altogether. Studying them may help scientists understand why we grow old.",
+   "Consider the so-called immortal jellyfish, a tiny creature only a few millimetres across, found in oceans around the world. Like other jellyfish, it begins life as a polyp attached to the sea floor and later develops into a free-swimming adult. But when it is injured, starving or stressed, this species can do something astonishing: it can transform its adult body back into a polyp, effectively starting its life cycle again. In principle, it could repeat this process indefinitely. In practice, most individuals are eaten or killed by disease, so 'biologically immortal' does not mean impossible to kill.",
+   "Other animals simply live for an extraordinarily long time. In 2016, scientists estimated the ages of Greenland sharks by analysing the lenses of their eyes, which form before birth and do not change afterwards. The largest shark in the study was estimated to be at least 272 years old, and possibly close to four hundred, making the species the longest-lived vertebrate known. These sharks grow only about a centimetre a year and may not reach maturity until they are around 150. Bowhead whales, which live in Arctic waters, can also live for more than two hundred years; old harpoon tips from the nineteenth century have been found embedded in living whales.",
+   "Perhaps the most intriguing case is the naked mole-rat, a small, wrinkled, almost hairless rodent that lives in underground colonies in East Africa. It can live for more than thirty years, roughly ten times longer than a mouse of similar size. Even more surprisingly, a large study published in 2018 found that, unlike almost all other mammals, its risk of dying does not appear to increase as it gets older. It also rarely develops cancer.",
+   "What explains such differences? Scientists point to several factors. Animals that live in cold environments, such as Greenland sharks, often have slow metabolisms. Species that face few predators, such as large whales or animals protected underground, can afford to invest in long-term repair of their bodies rather than rapid reproduction. Researchers are studying the cells of naked mole-rats and whales to identify mechanisms that protect them against cancer and cellular damage.",
+   "None of this means that humans will soon live for centuries. Ageing is a complex process involving many systems in the body, and most experts believe there is no single 'secret' to be discovered. But by learning how other species slow, delay or even reverse ageing, researchers hope to find ways to help people stay healthy for longer, which may be a more realistic goal than living for ever."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "Animals that live unusually long and what they may teach us about ageing",
+     "How to live for ever",
+     "The history of medicine",
+     "Arctic fishing"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Studying them may help scientists understand why we grow old",
+    "explain_kk": "Ұзақ өмір сүретін жануарлар."
+   },
+   {
+    "prompt": "What can the immortal jellyfish do?",
+    "options": [
+     "Live without water",
+     "Grow to enormous size",
+     "Avoid all predators",
+     "Turn its adult body back into a polyp"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "it can transform its adult body back into a polyp",
+    "explain_kk": "Полипке қайта айналады."
+   },
+   {
+    "prompt": "'Biologically immortal' means the jellyfish cannot be killed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өлмейді дегені емес.",
+    "evidence": "'biologically immortal' does not mean impossible to kill"
+   },
+   {
+    "prompt": "How did scientists estimate the ages of Greenland sharks?",
+    "options": [
+     "By counting rings on their teeth",
+     "By measuring their length",
+     "By analysing the lenses of their eyes",
+     "By tagging them for decades"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "by analysing the lenses of their eyes",
+    "explain_kk": "Көз линзасы арқылы."
+   },
+   {
+    "prompt": "Greenland sharks grow very quickly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өте баяу өседі.",
+    "evidence": "grow only about a centimetre a year"
+   },
+   {
+    "prompt": "What evidence shows that bowhead whales live a long time?",
+    "options": [
+     "Written records from sailors",
+     "Old harpoon tips found in living whales",
+     "Their size",
+     "Photographs"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "old harpoon tips from the nineteenth century have been found embedded in living whales",
+    "explain_kk": "Ескі гарпун ұштары."
+   },
+   {
+    "prompt": "What is surprising about naked mole-rats?",
+    "options": [
+     "Their risk of dying does not seem to increase with age",
+     "They live in trees",
+     "They are very large",
+     "They live alone"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "its risk of dying does not appear to increase as it gets older",
+    "explain_kk": "Жасы ұлғайғанда өлім қаупі артпайды."
+   },
+   {
+    "prompt": "The word 'embedded' in paragraph 3 is closest in meaning to",
+    "options": [
+     "floating",
+     "painted",
+     "broken",
+     "fixed firmly inside"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "found embedded in living whales",
+    "explain_kk": "embedded – ішіне еніп қалған."
+   },
+   {
+    "prompt": "Why might animals with few predators live longer?",
+    "options": [
+     "They eat more",
+     "They sleep more",
+     "They can invest in long-term body repair",
+     "They are smaller"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "can afford to invest in long-term repair of their bodies",
+    "explain_kk": "Ұзақ мерзімді қалпына келтіруге."
+   },
+   {
+    "prompt": "Most experts believe there is a single secret to stopping ageing.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жалғыз құпия жоқ.",
+    "evidence": "most experts believe there is no single 'secret'"
+   },
+   {
+    "prompt": "What goal does the writer consider more realistic?",
+    "options": [
+     "Living for centuries",
+     "Helping people stay healthy for longer",
+     "Copying jellyfish exactly",
+     "Stopping all diseases"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "help people stay healthy for longer",
+    "explain_kk": "Ұзағырақ сау жүру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Greenland shark is the longest-lived ___ known. (1 word)",
+    "accept": [
+     "vertebrate"
+    ],
+    "focus": "vocab",
+    "evidence": "the longest-lived vertebrate known",
+    "explain_kk": "vertebrate – омыртқалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Animals in cold environments often have slow ___. (1 word)",
+    "accept": [
+     "metabolisms"
+    ],
+    "focus": "vocab",
+    "evidence": "often have slow metabolisms",
+    "explain_kk": "metabolism – зат алмасу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ageing",
+    "ipa": "/ˈeɪdʒɪŋ/",
+    "pos": "noun",
+    "kk": "қартаю",
+    "example": "The process of ageing."
+   },
+   {
+    "word": "polyp",
+    "ipa": "/ˈpɒlɪp/",
+    "pos": "noun",
+    "kk": "полип",
+    "example": "A coral polyp."
+   },
+   {
+    "word": "starving",
+    "ipa": "/ˈstɑːvɪŋ/",
+    "pos": "adjective",
+    "kk": "аш",
+    "example": "Starving animals."
+   },
+   {
+    "word": "indefinitely",
+    "ipa": "/ɪnˈdefɪnətli/",
+    "pos": "adverb",
+    "kk": "шексіз",
+    "example": "Closed indefinitely."
+   },
+   {
+    "word": "lenses",
+    "ipa": "/ˈlenzɪz/",
+    "pos": "noun",
+    "kk": "линзалар",
+    "example": "Camera lenses."
+   },
+   {
+    "word": "vertebrate",
+    "ipa": "/ˈvɜːtɪbrət/",
+    "pos": "noun",
+    "kk": "омыртқалы",
+    "example": "Fish are vertebrates."
+   },
+   {
+    "word": "maturity",
+    "ipa": "/məˈtʃʊərəti/",
+    "pos": "noun",
+    "kk": "жетілу",
+    "example": "Reach maturity."
+   },
+   {
+    "word": "embedded",
+    "ipa": "/ɪmˈbedɪd/",
+    "pos": "adjective",
+    "kk": "еніп қалған",
+    "example": "Embedded in rock."
+   },
+   {
+    "word": "wrinkled",
+    "ipa": "/ˈrɪŋkld/",
+    "pos": "adjective",
+    "kk": "әжімді",
+    "example": "Wrinkled skin."
+   },
+   {
+    "word": "rodent",
+    "ipa": "/ˈrəʊdnt/",
+    "pos": "noun",
+    "kk": "кеміргіш",
+    "example": "Mice are rodents."
+   },
+   {
+    "word": "reproduction",
+    "ipa": "/ˌriːprəˈdʌkʃn/",
+    "pos": "noun",
+    "kk": "көбею",
+    "example": "Rapid reproduction."
+   },
+   {
+    "word": "mechanisms",
+    "ipa": "/ˈmekənɪzəmz/",
+    "pos": "noun",
+    "kk": "механизмдер",
+    "example": "Defence mechanisms."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-234",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Lucy and the branching story of human origins",
+  "minutes": 13,
+  "text": [
+   "On 24 November 1974, the American palaeoanthropologist Donald Johanson and his student Tom Gray were searching a dry gully at Hadar, in the Afar region of Ethiopia, when Johanson noticed a small piece of arm bone on the ground. Nearby they found more bones: parts of a skull, a jaw, ribs, a pelvis and a thigh bone. Eventually the team recovered around forty per cent of a single skeleton, an extraordinary proportion for a fossil of such age. That evening, as the team celebrated in their camp, a Beatles song, 'Lucy in the Sky with Diamonds', was playing repeatedly. The skeleton became known as Lucy. In Ethiopia she is also called Dinkinesh, meaning 'you are marvellous'.",
+   "Lucy lived about 3.2 million years ago and belonged to a species called Australopithecus afarensis. She was small, just over a metre tall, and her brain was roughly the size of a chimpanzee's. Yet the shape of her pelvis and knee showed clearly that she walked upright on two legs. This was a crucial discovery: it demonstrated that our ancestors began walking upright long before they developed large brains, overturning a common assumption that bigger brains came first.",
+   "Other evidence soon supported this conclusion. In 1978, at Laetoli in Tanzania, a team led by Mary Leakey discovered a trail of footprints preserved in volcanic ash about 3.6 million years ago. They were made by individuals walking upright with a fully human-like stride.",
+   "Lucy's arms were relatively long and her fingers curved, suggesting that her species still spent considerable time climbing trees. In 2016, researchers who studied fractures in her bones proposed that she may have died after falling from a tree, although other scientists argue that the breaks occurred after death as the fossil was buried.",
+   "For decades, Lucy was often presented as a key link in a straight line leading from apes to modern humans. Since then, many new discoveries have complicated that picture. Scientists now describe human evolution less as a ladder and more as a branching bush, with several related species living at the same time, some of them evolutionary dead ends. Genetic studies have even shown that modern humans interbred with other human groups: most people of non-African descent carry a small percentage of DNA inherited from Neanderthals.",
+   "Lucy is no longer the oldest known human relative, but she remains one of the most famous fossils in the world. Her bones are kept at the National Museum of Ethiopia in Addis Ababa, where visitors can see a replica of the skeleton of a small, upright-walking creature whose discovery changed the way we understand our own origins."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "The discovery of Lucy and how it changed views of human evolution",
+     "The history of Ethiopia",
+     "The Beatles' music",
+     "How to find fossils"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "whose discovery changed the way we understand our own origins",
+    "explain_kk": "Люси және адамның шығуы."
+   },
+   {
+    "prompt": "The team found almost the entire skeleton of Lucy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "40 пайызы.",
+    "evidence": "around forty per cent of a single skeleton"
+   },
+   {
+    "prompt": "Where did the name 'Lucy' come from?",
+    "options": [
+     "Johanson's daughter",
+     "An Ethiopian word",
+     "A museum",
+     "A Beatles song played at the camp"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a Beatles song, 'Lucy in the Sky with Diamonds', was playing",
+    "explain_kk": "Битлз әні."
+   },
+   {
+    "prompt": "Why was Lucy's discovery crucial?",
+    "options": [
+     "She had a very large brain",
+     "She was the first fossil ever found",
+     "She showed upright walking came before large brains",
+     "She used tools"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "our ancestors began walking upright long before they developed large brains",
+    "explain_kk": "Тік жүру үлкен мидан бұрын."
+   },
+   {
+    "prompt": "The word 'overturning' in paragraph 2 is closest in meaning to",
+    "options": [
+     "supporting",
+     "proving wrong",
+     "repeating",
+     "explaining"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "overturning a common assumption",
+    "explain_kk": "overturn – теріске шығару."
+   },
+   {
+    "prompt": "What did the Laetoli footprints show?",
+    "options": [
+     "Individuals walked upright with a human-like stride",
+     "Animals walked on four legs",
+     "People used shoes",
+     "A volcano killed many people"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "made by individuals walking upright with a fully human-like stride",
+    "explain_kk": "Адамға ұқсас жүріс."
+   },
+   {
+    "prompt": "What do Lucy's long arms and curved fingers suggest?",
+    "options": [
+     "She could swim",
+     "She was very tall",
+     "She made tools",
+     "Her species still climbed trees a lot"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "her species still spent considerable time climbing trees",
+    "explain_kk": "Ағашқа өрмелеген."
+   },
+   {
+    "prompt": "All scientists agree that Lucy died falling from a tree.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Келіспейді.",
+    "evidence": "other scientists argue that the breaks occurred after death"
+   },
+   {
+    "prompt": "How do scientists now describe human evolution?",
+    "options": [
+     "As a straight ladder",
+     "As a circle",
+     "As a branching bush",
+     "As a single species"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "more as a branching bush",
+    "explain_kk": "Бұталы ағаш."
+   },
+   {
+    "prompt": "Most people of non-African descent carry some Neanderthal DNA.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "most people of non-African descent carry a small percentage of DNA inherited from Neanderthals"
+   },
+   {
+    "prompt": "Lucy is the oldest known human relative.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Енді ең көнесі емес.",
+    "evidence": "Lucy is no longer the oldest known human relative"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In Ethiopia Lucy is also called ___. (1 word)",
+    "accept": [
+     "Dinkinesh"
+    ],
+    "focus": "vocab",
+    "evidence": "In Ethiopia she is also called Dinkinesh",
+    "explain_kk": "Динкинеш."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Lucy's bones are kept in the National Museum of Ethiopia in Addis ___. (1 word)",
+    "accept": [
+     "Ababa"
+    ],
+    "focus": "vocab",
+    "evidence": "in Addis Ababa",
+    "explain_kk": "Аддис-Абеба."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "gully",
+    "ipa": "/ˈɡʌli/",
+    "pos": "noun",
+    "kk": "сай, жыра",
+    "example": "A dry gully."
+   },
+   {
+    "word": "pelvis",
+    "ipa": "/ˈpelvɪs/",
+    "pos": "noun",
+    "kk": "жамбас",
+    "example": "A broken pelvis."
+   },
+   {
+    "word": "proportion",
+    "ipa": "/prəˈpɔːʃn/",
+    "pos": "noun",
+    "kk": "үлес, бөлік",
+    "example": "A large proportion."
+   },
+   {
+    "word": "upright",
+    "ipa": "/ˈʌpraɪt/",
+    "pos": "adverb",
+    "kk": "тік",
+    "example": "Walk upright."
+   },
+   {
+    "word": "overturning",
+    "ipa": "/ˌəʊvəˈtɜːnɪŋ/",
+    "pos": "verb",
+    "kk": "теріске шығару",
+    "example": "Overturning old ideas."
+   },
+   {
+    "word": "assumption",
+    "ipa": "/əˈsʌmpʃn/",
+    "pos": "noun",
+    "kk": "болжам",
+    "example": "A wrong assumption."
+   },
+   {
+    "word": "stride",
+    "ipa": "/straɪd/",
+    "pos": "noun",
+    "kk": "адым",
+    "example": "A long stride."
+   },
+   {
+    "word": "fractures",
+    "ipa": "/ˈfræktʃəz/",
+    "pos": "noun",
+    "kk": "сынықтар",
+    "example": "Bone fractures."
+   },
+   {
+    "word": "buried",
+    "ipa": "/ˈberid/",
+    "pos": "verb",
+    "kk": "көмілді",
+    "example": "The bones were buried."
+   },
+   {
+    "word": "interbred",
+    "ipa": "/ˌɪntəˈbred/",
+    "pos": "verb",
+    "kk": "будандасты",
+    "example": "Species interbred."
+   },
+   {
+    "word": "descent",
+    "ipa": "/dɪˈsent/",
+    "pos": "noun",
+    "kk": "шығу тегі",
+    "example": "Of African descent."
+   },
+   {
+    "word": "replica",
+    "ipa": "/ˈreplɪkə/",
+    "pos": "noun",
+    "kk": "көшірме",
+    "example": "A replica of the statue."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-235",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Lucky charms and lucky people: the psychology of fortune",
+  "minutes": 13,
+  "text": [
+   "Many hotels have no thirteenth floor, footballers wear the same socks for every match, and students carry lucky pens into exams. Even people who insist they are not superstitious often knock on wood or avoid walking under ladders, just in case. Why do such beliefs persist in an age of science, and is there any truth to the idea that some people are simply luckier than others?",
+   "Superstitious behaviour may have deep roots. In a famous experiment in 1948, the psychologist B. F. Skinner gave hungry pigeons food at regular intervals, regardless of what they did. Many birds developed strange rituals, turning in circles or bobbing their heads, as if they believed their actions caused the food to appear. Skinner argued that accidental coincidences between behaviour and reward could create similar beliefs in humans.",
+   "Psychologists have also identified what they call the illusion of control. In a classic study by Ellen Langer, office workers took part in a lottery. Some were allowed to choose their own ticket, while others were simply given one. Later, when asked to sell their tickets, those who had chosen their own demanded far more money, as if their choice had increased their chances of winning, which it had not.",
+   "Could superstitions ever help? A widely reported study in 2010 found that people who were told they were using a 'lucky' golf ball performed better at putting than those who were not. The idea was that the belief boosted their confidence. However, later attempts to repeat the experiment with larger groups failed to find the same effect, a reminder that striking findings in psychology need to be confirmed before they are trusted. Rituals may still help some people by reducing anxiety before stressful events, but there is little evidence that charms themselves change outcomes.",
+   "What about people who consider themselves lucky? The British psychologist Richard Wiseman studied hundreds of volunteers who described themselves as exceptionally lucky or unlucky. In one test, he asked them to count the photographs in a newspaper. Most unlucky participants took about two minutes. Most lucky ones took seconds, because on the second page, in large letters, was a message: 'Stop counting. There are 43 photographs in this newspaper.' The unlucky people, focused anxiously on their task, tended to miss it.",
+   "Wiseman concluded that 'lucky' people tend to be more relaxed and open to opportunities, more willing to try new experiences and talk to strangers, and better at seeing the positive side of misfortune. In this sense, he suggested, luck is partly a way of behaving rather than a mysterious force, and it can be learned. Chance events will always play a role in our lives, but how we notice and respond to them may matter more than any lucky charm."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "The history of hotels",
+     "Psychological research on superstition and luck",
+     "How to win the lottery",
+     "Golf techniques"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "is there any truth to the idea that some people are simply luckier than others?",
+    "explain_kk": "Ырым мен сәттілік психологиясы."
+   },
+   {
+    "prompt": "What did Skinner's pigeons do?",
+    "options": [
+     "Developed strange rituals as if their actions produced food",
+     "Refused to eat",
+     "Learned to count",
+     "Flew away"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Many birds developed strange rituals",
+    "explain_kk": "Ырым тәрізді әрекеттер."
+   },
+   {
+    "prompt": "In Skinner's experiment, food depended on the pigeons' behaviour.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әрекетіне байланысты емес.",
+    "evidence": "regardless of what they did"
+   },
+   {
+    "prompt": "What does Langer's lottery study demonstrate?",
+    "options": [
+     "People prefer money to tickets",
+     "Lotteries are fair",
+     "Office workers are lucky",
+     "The illusion of control"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "what they call the illusion of control",
+    "explain_kk": "Бақылау елесі."
+   },
+   {
+    "prompt": "Why did people who chose their own tickets demand more money?",
+    "options": [
+     "Their tickets were more likely to win",
+     "They were richer",
+     "They felt their choice increased their chances",
+     "They were told to"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "as if their choice had increased their chances of winning, which it had not",
+    "explain_kk": "Таңдау мүмкіндікті арттырады деп сезінді."
+   },
+   {
+    "prompt": "Later studies confirmed the 'lucky golf ball' effect.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Расталмады.",
+    "evidence": "later attempts to repeat the experiment with larger groups failed to find the same effect"
+   },
+   {
+    "prompt": "According to the text, how might rituals help some people?",
+    "options": [
+     "By changing the outcome",
+     "By reducing anxiety",
+     "By making them richer",
+     "By improving eyesight"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "reducing anxiety before stressful events",
+    "explain_kk": "Мазасыздықты азайту."
+   },
+   {
+    "prompt": "Why did lucky participants finish the newspaper task quickly?",
+    "options": [
+     "They noticed a message telling them the answer",
+     "They counted faster",
+     "They cheated",
+     "They had seen the newspaper before"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "'Stop counting. There are 43 photographs in this newspaper.'",
+    "explain_kk": "Хабарламаны байқады."
+   },
+   {
+    "prompt": "The word 'misfortune' in the last paragraph is closest in meaning to",
+    "options": [
+     "wealth",
+     "friendship",
+     "success",
+     "bad luck"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "the positive side of misfortune",
+    "explain_kk": "misfortune – сәтсіздік."
+   },
+   {
+    "prompt": "What did Wiseman conclude about luck?",
+    "options": [
+     "It is a mysterious force",
+     "It is genetic",
+     "It is partly a way of behaving that can be learned",
+     "It depends on lucky charms"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "luck is partly a way of behaving rather than a mysterious force",
+    "explain_kk": "Мінез-құлық, үйренуге болады."
+   },
+   {
+    "prompt": "Wiseman studied volunteers from many different countries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Many hotels have no ___ floor. (1 word)",
+    "accept": [
+     "thirteenth"
+    ],
+    "focus": "vocab",
+    "evidence": "Many hotels have no thirteenth floor",
+    "explain_kk": "thirteenth – он үшінші."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Lucky people tend to be more relaxed and open to ___. (1 word)",
+    "accept": [
+     "opportunities"
+    ],
+    "focus": "vocab",
+    "evidence": "more relaxed and open to opportunities",
+    "explain_kk": "opportunity – мүмкіндік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "insist",
+    "ipa": "/ɪnˈsɪst/",
+    "pos": "verb",
+    "kk": "табандап айту",
+    "example": "They insist they are right."
+   },
+   {
+    "word": "superstitious",
+    "ipa": "/ˌsuːpəˈstɪʃəs/",
+    "pos": "adjective",
+    "kk": "ырымшыл",
+    "example": "A superstitious person."
+   },
+   {
+    "word": "persist",
+    "ipa": "/pəˈsɪst/",
+    "pos": "verb",
+    "kk": "сақталу",
+    "example": "Problems persist."
+   },
+   {
+    "word": "intervals",
+    "ipa": "/ˈɪntəvlz/",
+    "pos": "noun",
+    "kk": "аралықтар",
+    "example": "At regular intervals."
+   },
+   {
+    "word": "rituals",
+    "ipa": "/ˈrɪtʃuəlz/",
+    "pos": "noun",
+    "kk": "рәсімдер",
+    "example": "Morning rituals."
+   },
+   {
+    "word": "bobbing",
+    "ipa": "/ˈbɒbɪŋ/",
+    "pos": "verb",
+    "kk": "бас изеу, тербелу",
+    "example": "Bobbing heads."
+   },
+   {
+    "word": "coincidences",
+    "ipa": "/kəʊˈɪnsɪdənsɪz/",
+    "pos": "noun",
+    "kk": "кездейсоқ сәйкестіктер",
+    "example": "Strange coincidences."
+   },
+   {
+    "word": "illusion",
+    "ipa": "/ɪˈluːʒn/",
+    "pos": "noun",
+    "kk": "елес",
+    "example": "An illusion of safety."
+   },
+   {
+    "word": "striking",
+    "ipa": "/ˈstraɪkɪŋ/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "A striking result."
+   },
+   {
+    "word": "anxiously",
+    "ipa": "/ˈæŋkʃəsli/",
+    "pos": "adverb",
+    "kk": "алаңдап",
+    "example": "Waiting anxiously."
+   },
+   {
+    "word": "misfortune",
+    "ipa": "/ˌmɪsˈfɔːtʃuːn/",
+    "pos": "noun",
+    "kk": "бақытсыздық",
+    "example": "A series of misfortunes."
+   },
+   {
+    "word": "charm",
+    "ipa": "/tʃɑːm/",
+    "pos": "noun",
+    "kk": "тұмар",
+    "example": "A lucky charm."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

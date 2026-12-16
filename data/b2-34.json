@@ -1,0 +1,1310 @@
+[
+ {
+  "id": "b2-r-266",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The Venus flytrap: a plant that can count",
+  "minutes": 11,
+  "text": [
+   "Most plants are quietly eaten by animals. The Venus flytrap turns this relationship around. With its leaves shaped like open jaws, lined with spiky 'teeth', it catches and digests insects and spiders. Charles Darwin was so impressed that he called it 'one of the most wonderful plants in the world'.",
+   "Surprisingly, this famous plant grows naturally in only one small part of the world: wet, boggy areas in North and South Carolina, in the United States, mostly within about 100 kilometres of the city of Wilmington. The soil there is poor in nutrients, especially nitrogen, which plants need to grow. Catching animals is the flytrap's clever solution. It still makes its own food from sunlight, like other plants, but insects provide the extra nutrients that the soil lacks.",
+   "Each trap is a leaf with two halves. On the inside surface are several tiny trigger hairs. When an insect brushes against one hair, the plant produces a small electrical signal, but the trap stays open. Only if a second hair is touched within about twenty seconds does the trap snap shut, in roughly a tenth of a second. In other words, the plant counts. This system prevents it from wasting energy on raindrops or falling bits of leaves, which usually touch a hair only once.",
+   "The counting does not stop there. Researchers in Germany found in 2016 that the trap keeps track of further touches as the trapped insect struggles. After around five signals, the plant starts producing digestive juices. The more the prisoner moves, the more digestive chemicals the trap releases. Over the next week or so, the soft parts of the insect are dissolved and absorbed, and then the trap opens again, leaving only a dry shell behind.",
+   "Closing a trap is expensive for the plant. Each trap can only close a limited number of times before it turns black and dies, which is why people who repeatedly poke flytraps for fun can seriously harm them. The gaps between the 'teeth' are also useful: very small insects can escape, because they are not worth the effort of digestion.",
+   "Sadly, the Venus flytrap is now threatened in the wild. Its wetland habitat has been drained for building, and some people dig up wild plants to sell, even though this is illegal in North Carolina. Fortunately, flytraps are easy to grow from seed, so anyone who wants one can buy a plant raised in a nursery rather than one stolen from nature."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "How to grow plants at home",
+     "How the Venus flytrap catches and digests prey, and why it needs to",
+     "The life of insects in wetlands",
+     "Charles Darwin's travels"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "it catches and digests insects and spiders",
+    "explain_kk": "Шыбынаулағыш өсімдік қалай жұмыс істейді."
+   },
+   {
+    "prompt": "Venus flytraps grow naturally in many parts of the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бір шағын аймақта.",
+    "evidence": "grows naturally in only one small part of the world"
+   },
+   {
+    "prompt": "Why does the flytrap catch insects?",
+    "options": [
+     "To get nutrients missing from the soil",
+     "Because it cannot make food from sunlight",
+     "To protect itself from animals",
+     "To spread its seeds"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "insects provide the extra nutrients that the soil lacks",
+    "explain_kk": "Топырақта жоқ қоректік заттар үшін."
+   },
+   {
+    "prompt": "What happens when an insect touches only one trigger hair?",
+    "options": [
+     "The trap closes immediately",
+     "The plant releases digestive juices",
+     "The trap turns black",
+     "The trap stays open"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "but the trap stays open",
+    "explain_kk": "Қақпан ашық қалады."
+   },
+   {
+    "prompt": "The trap needs two touches within about twenty seconds to close.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Only if a second hair is touched within about twenty seconds does the trap snap shut"
+   },
+   {
+    "prompt": "Why is the counting system useful?",
+    "options": [
+     "It helps the plant grow taller",
+     "It attracts more insects",
+     "It stops the plant wasting energy on things like raindrops",
+     "It makes the trap close more slowly"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "prevents it from wasting energy on raindrops",
+    "explain_kk": "Энергияны босқа жұмсамау."
+   },
+   {
+    "prompt": "According to paragraph 4, what makes the trap release more digestive chemicals?",
+    "options": [
+     "Warm weather",
+     "More movement by the trapped insect",
+     "Larger insects only",
+     "Sunlight"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The more the prisoner moves, the more digestive chemicals the trap releases",
+    "explain_kk": "Жәндік көп қозғалған сайын."
+   },
+   {
+    "prompt": "The word 'absorbed' in paragraph 4 is closest in meaning to",
+    "options": [
+     "taken in",
+     "thrown away",
+     "frozen",
+     "coloured"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "dissolved and absorbed",
+    "explain_kk": "absorbed – сіңірілді."
+   },
+   {
+    "prompt": "A trap can open and close an unlimited number of times.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шектеулі рет қана.",
+    "evidence": "can only close a limited number of times"
+   },
+   {
+    "prompt": "Why can very small insects escape?",
+    "options": [
+     "The trap cannot sense them",
+     "They are too fast",
+     "They are poisonous",
+     "They are not worth the effort of digestion"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they are not worth the effort of digestion",
+    "explain_kk": "Қорытуға тұрмайды."
+   },
+   {
+    "prompt": "Flytraps sold in shops are always taken from the wild.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The soil where flytraps grow is poor in nutrients, especially ___. (1 word)",
+    "accept": [
+     "nitrogen"
+    ],
+    "focus": "vocab",
+    "evidence": "especially nitrogen",
+    "explain_kk": "nitrogen – азот."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Instead of a wild plant, people should buy one raised in a ___. (1 word)",
+    "accept": [
+     "nursery"
+    ],
+    "focus": "vocab",
+    "evidence": "a plant raised in a nursery",
+    "explain_kk": "nursery – көшет өсіретін питомник."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "jaws",
+    "ipa": "/dʒɔːz/",
+    "pos": "noun",
+    "kk": "жақтар, иек",
+    "example": "The shark's jaws."
+   },
+   {
+    "word": "digests",
+    "ipa": "/daɪˈdʒests/",
+    "pos": "verb",
+    "kk": "қорытады",
+    "example": "The stomach digests food."
+   },
+   {
+    "word": "boggy",
+    "ipa": "/ˈbɒɡi/",
+    "pos": "adjective",
+    "kk": "батпақты",
+    "example": "Boggy ground."
+   },
+   {
+    "word": "nutrients",
+    "ipa": "/ˈnjuːtriənts/",
+    "pos": "noun",
+    "kk": "қоректік заттар",
+    "example": "Food full of nutrients."
+   },
+   {
+    "word": "trigger",
+    "ipa": "/ˈtrɪɡə/",
+    "pos": "noun",
+    "kk": "іске қосқыш",
+    "example": "A trigger for the alarm."
+   },
+   {
+    "word": "snap",
+    "ipa": "/snæp/",
+    "pos": "verb",
+    "kk": "шарт етіп жабылу",
+    "example": "The box snapped shut."
+   },
+   {
+    "word": "struggles",
+    "ipa": "/ˈstrʌɡlz/",
+    "pos": "verb",
+    "kk": "бұлқынады",
+    "example": "The fish struggles in the net."
+   },
+   {
+    "word": "dissolved",
+    "ipa": "/dɪˈzɒlvd/",
+    "pos": "verb",
+    "kk": "ерітілді",
+    "example": "Sugar dissolved in tea."
+   },
+   {
+    "word": "poke",
+    "ipa": "/pəʊk/",
+    "pos": "verb",
+    "kk": "түрту",
+    "example": "Don't poke the cat."
+   },
+   {
+    "word": "habitat",
+    "ipa": "/ˈhæbɪtæt/",
+    "pos": "noun",
+    "kk": "мекендеу ортасы",
+    "example": "A natural habitat."
+   },
+   {
+    "word": "drained",
+    "ipa": "/dreɪnd/",
+    "pos": "verb",
+    "kk": "құрғатылды",
+    "example": "The lake was drained."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on botanical research, including Böhm et al. (2016) on trap counting"
+  }
+ },
+ {
+  "id": "b2-r-267",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Earworms: why songs get stuck in your head",
+  "minutes": 11,
+  "text": [
+   "You hear a few seconds of a song in a shop, and for the rest of the day it keeps playing in your mind, over and over, whether you like it or not. This experience is so common that it has a name: an earworm. Psychologists call it 'involuntary musical imagery', which simply means music that appears in your head without you choosing it.",
+   "Earworms are remarkably widespread. In a large survey in Finland, almost 90 per cent of people said they experienced them at least once a week. Usually, the earworm is not a whole song but a short fragment, often part of the chorus, which repeats like a loop. Most earworms last only a few minutes, but some return again and again for hours.",
+   "What makes a tune 'sticky'? A study at Goldsmiths, University of London, compared songs that people often reported as earworms with similar songs that rarely got stuck. The sticky songs tended to be faster, with a melody whose overall shape was simple and easy to remember, but which also contained some unusual jumps or repeated notes that made it distinctive. Familiarity matters too: songs we have heard recently or many times are more likely to come back.",
+   "Situations also play a role. Earworms often arrive when our minds are not busy, such as when we are walking, showering or doing routine housework. Stress, tiredness and certain memories can trigger them as well. Seeing a word or a person connected with a song may be enough to start the music playing in our heads.",
+   "One explanation for why earworms repeat is connected to unfinished tasks. Our brains tend to remember things that feel incomplete, so if we hear only part of a song, the mind may keep 'replaying' it, as if trying to finish it. This is why some people find that listening to the whole song helps the earworm to fade, although for others it only makes things worse.",
+   "If an earworm becomes annoying, scientists have some suggestions. Researchers at the University of Reading found that chewing gum reduced the number of times people 'heard' a song in their heads, possibly because chewing uses the same mouth muscles involved in silent singing. Another strategy is to do a task that is moderately challenging, like a crossword or a puzzle, which keeps the brain occupied. Tasks that are too easy leave space for the music to return, while tasks that are too hard make us lose focus.",
+   "In the end, most researchers see earworms as harmless, a sign of how deeply music is connected to memory. For the vast majority of people, they are a mild annoyance rather than a real problem."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to write popular songs",
+     "The history of pop music",
+     "Why songs get stuck in our heads and how to stop them",
+     "Problems with hearing"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "it keeps playing in your mind, over and over",
+    "explain_kk": "Әннің ойда қалуы."
+   },
+   {
+    "prompt": "What does 'involuntary musical imagery' mean, according to the text?",
+    "options": [
+     "Music you choose to imagine",
+     "Music that appears in your head without you choosing it",
+     "Music videos",
+     "Music played in shops"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "music that appears in your head without you choosing it",
+    "explain_kk": "Еріксіз естілетін әуен."
+   },
+   {
+    "prompt": "According to a Finnish survey, most people experience earworms weekly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә, 90%-ға жуық.",
+    "evidence": "almost 90 per cent of people said they experienced them at least once a week"
+   },
+   {
+    "prompt": "What part of a song usually becomes an earworm?",
+    "options": [
+     "A short fragment, often from the chorus",
+     "The whole song",
+     "Only the introduction",
+     "The lyrics without the melody"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a short fragment, often part of the chorus",
+    "explain_kk": "Қайырмадан шағын үзінді."
+   },
+   {
+    "prompt": "Which feature did 'sticky' songs tend to have?",
+    "options": [
+     "A slow tempo",
+     "No repeated notes",
+     "Very long lyrics",
+     "A simple overall melody with some unusual features"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a melody whose overall shape was simple and easy to remember",
+    "explain_kk": "Қарапайым, бірақ ерекше әуен."
+   },
+   {
+    "prompt": "Earworms often come when the mind is not busy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Earworms often arrive when our minds are not busy"
+   },
+   {
+    "prompt": "The word 'distinctive' in paragraph 3 is closest in meaning to",
+    "options": [
+     "boring",
+     "very loud",
+     "easy to recognise as different",
+     "old-fashioned"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "made it distinctive",
+    "explain_kk": "distinctive – ерекше, оңай ажыратылатын."
+   },
+   {
+    "prompt": "Why might earworms keep repeating?",
+    "options": [
+     "Songs are too loud",
+     "The brain tends to remember things that feel incomplete",
+     "People sing them aloud",
+     "Radios repeat them"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Our brains tend to remember things that feel incomplete",
+    "explain_kk": "Аяқталмаған нәрсені ми есте сақтайды."
+   },
+   {
+    "prompt": "Listening to the whole song always stops an earworm.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбіреуге керісінше әсер етеді.",
+    "evidence": "although for others it only makes things worse"
+   },
+   {
+    "prompt": "Why might chewing gum help?",
+    "options": [
+     "It uses mouth muscles involved in silent singing",
+     "It makes people sleepy",
+     "It improves hearing",
+     "It reduces stress hormones"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "chewing uses the same mouth muscles involved in silent singing",
+    "explain_kk": "Ауыз бұлшықеттері."
+   },
+   {
+    "prompt": "Earworms are more common in women than in men.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A task that is moderately challenging keeps the brain ___. (1 word)",
+    "accept": [
+     "occupied"
+    ],
+    "focus": "vocab",
+    "evidence": "which keeps the brain occupied",
+    "explain_kk": "occupied – бос емес, айналысып жатқан."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "For most people, earworms are a mild ___ rather than a real problem. (1 word)",
+    "accept": [
+     "annoyance"
+    ],
+    "focus": "vocab",
+    "evidence": "a mild annoyance rather than a real problem",
+    "explain_kk": "annoyance – мазасыздық, тітіркену."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "involuntary",
+    "ipa": "/ɪnˈvɒləntri/",
+    "pos": "adjective",
+    "kk": "еріксіз",
+    "example": "An involuntary reaction."
+   },
+   {
+    "word": "widespread",
+    "ipa": "/ˈwaɪdspred/",
+    "pos": "adjective",
+    "kk": "кең таралған",
+    "example": "A widespread problem."
+   },
+   {
+    "word": "fragment",
+    "ipa": "/ˈfræɡmənt/",
+    "pos": "noun",
+    "kk": "үзінді",
+    "example": "A fragment of glass."
+   },
+   {
+    "word": "loop",
+    "ipa": "/luːp/",
+    "pos": "noun",
+    "kk": "қайталанатын шеңбер",
+    "example": "The video plays in a loop."
+   },
+   {
+    "word": "melody",
+    "ipa": "/ˈmelədi/",
+    "pos": "noun",
+    "kk": "әуен",
+    "example": "A beautiful melody."
+   },
+   {
+    "word": "distinctive",
+    "ipa": "/dɪˈstɪŋktɪv/",
+    "pos": "adjective",
+    "kk": "ерекше",
+    "example": "A distinctive voice."
+   },
+   {
+    "word": "familiarity",
+    "ipa": "/fəˌmɪliˈærəti/",
+    "pos": "noun",
+    "kk": "таныстық",
+    "example": "Familiarity with the city."
+   },
+   {
+    "word": "routine",
+    "ipa": "/ruːˈtiːn/",
+    "pos": "adjective",
+    "kk": "күнделікті",
+    "example": "Routine work."
+   },
+   {
+    "word": "fade",
+    "ipa": "/feɪd/",
+    "pos": "verb",
+    "kk": "біртіндеп жоғалу",
+    "example": "The colour will fade."
+   },
+   {
+    "word": "moderately",
+    "ipa": "/ˈmɒdərətli/",
+    "pos": "adverb",
+    "kk": "орташа",
+    "example": "Moderately difficult."
+   },
+   {
+    "word": "harmless",
+    "ipa": "/ˈhɑːmləs/",
+    "pos": "adjective",
+    "kk": "зиянсыз",
+    "example": "A harmless joke."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research by Liikkanen (2012), Jakubowski et al. (2016) and Beaman et al. (2015)"
+  }
+ },
+ {
+  "id": "b2-r-268",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why do our fingers wrinkle in water?",
+  "minutes": 11,
+  "text": [
+   "Spend more than a few minutes in a bath or a swimming pool, and the skin on your fingers and toes becomes wrinkled, a bit like a raisin. For a long time, most people assumed that the explanation was simple: the outer layer of skin absorbs water, swells and folds. It turns out that the real story is more interesting.",
+   "An important clue came from doctors in the 1930s. They noticed that if the nerves in a patient's finger had been cut, that finger did not wrinkle in water, even though its skin was just as wet as the others. If wrinkling were only about skin soaking up water, nerves should make no difference. Instead, it seems that wrinkling is an active process controlled by the nervous system.",
+   "Here is what scientists think happens. When the skin is in water for around five minutes, the nervous system causes the blood vessels under the skin of the fingertips to narrow. The soft tissue beneath the skin loses some volume, and because the skin is attached to the tissue underneath at certain points, its surface is pulled into ridges and valleys. Doctors sometimes even use this effect as a simple test to check whether the nerves in a person's hand are working properly.",
+   "But why would the body bother to do this? One popular idea is that wrinkles work like the treads on a car tyre. Tyre treads help to channel water away so that the tyre can grip a wet road. In 2013, researchers at Newcastle University asked volunteers to move wet marbles and other objects from one container to another. People with wrinkled fingers completed the task faster than people with smooth fingers, while the difference disappeared when the objects were dry.",
+   "If this theory is correct, the ability may have helped our ancestors to collect food from wet places, such as streams and seashores, or to walk on wet surfaces with wrinkled toes. However, not every study has found the same result. A later experiment found no clear advantage for wrinkled fingers, so the debate is not completely settled.",
+   "Whatever its purpose, finger wrinkling is a good example of how the body often does more than it appears to. A change that seems to be a simple accident of chemistry may in fact be a carefully controlled response, shaped over a long history of human evolution."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the text?",
+    "options": [
+     "Baths are bad for the skin",
+     "Doctors cannot explain wrinkles",
+     "Wrinkles are a sign of old age",
+     "Finger wrinkling is controlled by nerves and may improve grip"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "wrinkling is an active process controlled by the nervous system",
+    "explain_kk": "Әжімдер нерв арқылы басқарылады."
+   },
+   {
+    "prompt": "People have long believed that wrinkling happens because skin absorbs water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "most people assumed that the explanation was simple: the outer layer of skin absorbs water"
+   },
+   {
+    "prompt": "What did doctors notice in the 1930s?",
+    "options": [
+     "Wrinkles caused infections",
+     "Only children's fingers wrinkled",
+     "Fingers with cut nerves did not wrinkle",
+     "Warm water stopped wrinkling"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "that finger did not wrinkle in water",
+    "explain_kk": "Нерві кесілген саусақ әжімденбеді."
+   },
+   {
+    "prompt": "Why was this observation important?",
+    "options": [
+     "It proved that water is harmful",
+     "It showed wrinkling is not just skin soaking up water",
+     "It explained how nerves grow",
+     "It led to a new medicine"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "If wrinkling were only about skin soaking up water, nerves should make no difference",
+    "explain_kk": "Тек су сіңіру емес екенін көрсетті."
+   },
+   {
+    "prompt": "What happens to the blood vessels under the fingertips?",
+    "options": [
+     "They narrow",
+     "They get wider",
+     "They disappear",
+     "They fill with water"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "to narrow",
+    "explain_kk": "Тарылады."
+   },
+   {
+    "prompt": "Doctors can use finger wrinkling to test whether nerves in the hand are working.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "use this effect as a simple test to check whether the nerves"
+   },
+   {
+    "prompt": "Why does the writer compare wrinkles to tyre treads?",
+    "options": [
+     "Both are made of rubber",
+     "Both wear out quickly",
+     "Both are decorative",
+     "Both may help grip on wet surfaces"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "help to channel water away so that the tyre can grip a wet road",
+    "explain_kk": "Дымқыл бетте ұстау."
+   },
+   {
+    "prompt": "In the Newcastle study, wrinkled fingers helped with dry objects too.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Құрғақ заттарда айырма болмады.",
+    "evidence": "the difference disappeared when the objects were dry"
+   },
+   {
+    "prompt": "The word 'settled' in paragraph 5 is closest in meaning to",
+    "options": [
+     "started",
+     "forgotten",
+     "decided",
+     "calm"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the debate is not completely settled",
+    "explain_kk": "settled – шешілген."
+   },
+   {
+    "prompt": "How does the writer describe the scientific debate?",
+    "options": [
+     "It is completely finished",
+     "Not all studies agree",
+     "No one has studied it",
+     "It is only about animals"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "not every study has found the same result",
+    "explain_kk": "Зерттеулер бір-біріне сәйкес келмейді."
+   },
+   {
+    "prompt": "Finger wrinkling happens faster in salt water than in fresh water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Wrinkled skin has ridges and ___. (1 word)",
+    "accept": [
+     "valleys"
+    ],
+    "focus": "vocab",
+    "evidence": "pulled into ridges and valleys",
+    "explain_kk": "valleys – ойыстар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In the 2013 study, volunteers moved wet ___ between containers. (1 word)",
+    "accept": [
+     "marbles"
+    ],
+    "focus": "vocab",
+    "evidence": "move wet marbles",
+    "explain_kk": "marbles – шыны шариктер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "wrinkled",
+    "ipa": "/ˈrɪŋkld/",
+    "pos": "adjective",
+    "kk": "әжімденген",
+    "example": "A wrinkled shirt."
+   },
+   {
+    "word": "raisin",
+    "ipa": "/ˈreɪzn/",
+    "pos": "noun",
+    "kk": "мейіз",
+    "example": "Raisins are dried grapes."
+   },
+   {
+    "word": "swells",
+    "ipa": "/swelz/",
+    "pos": "verb",
+    "kk": "ісінеді",
+    "example": "Wood swells in water."
+   },
+   {
+    "word": "clue",
+    "ipa": "/kluː/",
+    "pos": "noun",
+    "kk": "айғақ, кілт",
+    "example": "A clue to the mystery."
+   },
+   {
+    "word": "soaking",
+    "ipa": "/ˈsəʊkɪŋ/",
+    "pos": "verb",
+    "kk": "сіңіру, малыну",
+    "example": "Soaking beans overnight."
+   },
+   {
+    "word": "vessels",
+    "ipa": "/ˈveslz/",
+    "pos": "noun",
+    "kk": "тамырлар",
+    "example": "Blood vessels."
+   },
+   {
+    "word": "ridges",
+    "ipa": "/ˈrɪdʒɪz/",
+    "pos": "noun",
+    "kk": "қыраттар, қатпарлар",
+    "example": "Mountain ridges."
+   },
+   {
+    "word": "treads",
+    "ipa": "/tredz/",
+    "pos": "noun",
+    "kk": "дөңгелек өрнегі (протектор)",
+    "example": "Worn tyre treads."
+   },
+   {
+    "word": "grip",
+    "ipa": "/ɡrɪp/",
+    "pos": "verb",
+    "kk": "мықтап ұстау",
+    "example": "Grip the rope."
+   },
+   {
+    "word": "ancestors",
+    "ipa": "/ˈænsestəz/",
+    "pos": "noun",
+    "kk": "ата-бабалар",
+    "example": "Our ancestors hunted."
+   },
+   {
+    "word": "evolution",
+    "ipa": "/ˌiːvəˈluːʃn/",
+    "pos": "noun",
+    "kk": "эволюция",
+    "example": "The theory of evolution."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research including Kareklas et al. (2013), Newcastle University"
+  }
+ },
+ {
+  "id": "b2-r-269",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Diamonds: from deep underground to your ring",
+  "minutes": 11,
+  "text": [
+   "Diamonds are famous as symbols of love and wealth, but their story begins in a place no human has ever visited. Most natural diamonds formed between about 150 and 200 kilometres below the Earth's surface, where temperatures are above 1,000 degrees Celsius and the pressure is tens of thousands of times greater than at the surface. Under these extreme conditions, carbon atoms are squeezed together into a very tightly connected structure.",
+   "Many diamonds are astonishingly old. Scientists estimate that most of the diamonds mined today formed between one and three billion years ago, long before there were any plants or animals on land. Holding a diamond, in a sense, means holding a piece of the early Earth.",
+   "How did they get from the deep Earth to the surface? The answer is rare and violent volcanic eruptions. Molten rock rising from great depths travelled upward extremely quickly, carrying diamonds with it before they had time to change. When this rock cooled, it formed narrow, carrot-shaped 'pipes' of a rock called kimberlite, named after the town of Kimberley in South Africa, where a famous diamond rush began in the 1870s. Most diamond mines are dug into these pipes.",
+   "Interestingly, diamonds are made of exactly the same element as the graphite in an ordinary pencil. The difference lies only in how the carbon atoms are arranged. In graphite, they form flat layers that slide easily over each other, which is why pencil marks rub off onto paper. In diamond, every atom is firmly linked to four others in a strong three-dimensional network, making it the hardest natural material known.",
+   "Hardness, however, does not mean diamonds are indestructible. A sharp blow can split a diamond along certain directions, and because they are made of carbon, diamonds can actually burn at very high temperatures in the presence of oxygen, as the French chemist Antoine Lavoisier showed in the eighteenth century.",
+   "Today, diamonds can also be made in laboratories. Since the 1950s, scientists have been able to recreate the high pressure and temperature of the deep Earth, and newer methods grow diamonds from carbon-rich gas. Lab-grown diamonds are chemically the same as natural ones, and only specialist equipment can tell them apart. Their arrival has started a lively debate in the jewellery industry, as they are usually much cheaper and avoid some of the environmental and social problems linked to mining.",
+   "Finally, the idea that diamonds are extremely rare is partly a result of clever marketing. The famous advertising slogan 'A Diamond Is Forever', created in 1947, helped to make diamond engagement rings a tradition in many countries. Their beauty is real, but their price has as much to do with history and business as with geology."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How diamonds form, what they are made of and how their value is shaped",
+     "How to choose a wedding ring",
+     "The history of South Africa",
+     "Dangers of volcanoes"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "their story begins in a place no human has ever visited",
+    "explain_kk": "Алмаздың шығу тегі мен құны."
+   },
+   {
+    "prompt": "Where did most natural diamonds form?",
+    "options": [
+     "On the Earth's surface",
+     "In the ocean",
+     "In meteorites",
+     "About 150–200 km below the surface"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "between about 150 and 200 kilometres below the Earth's surface",
+    "explain_kk": "150–200 км тереңдікте."
+   },
+   {
+    "prompt": "Most mined diamonds are younger than land animals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Құрлықтағы жануарлардан әлдеқайда ескі.",
+    "evidence": "long before there were any plants or animals on land"
+   },
+   {
+    "prompt": "How were diamonds brought to the surface?",
+    "options": [
+     "By rivers",
+     "By earthquakes",
+     "By rare and violent volcanic eruptions",
+     "By human digging only"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "rare and violent volcanic eruptions",
+    "explain_kk": "Сирек, күшті жанартау атқылаулары."
+   },
+   {
+    "prompt": "Kimberlite is named after a town in South Africa.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "named after the town of Kimberley in South Africa"
+   },
+   {
+    "prompt": "What is the difference between diamond and graphite?",
+    "options": [
+     "They are made of different elements",
+     "The arrangement of carbon atoms",
+     "Diamond contains oxygen",
+     "Graphite is heavier"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The difference lies only in how the carbon atoms are arranged",
+    "explain_kk": "Атомдардың орналасуы."
+   },
+   {
+    "prompt": "Why do pencil marks rub off onto paper?",
+    "options": [
+     "Graphite layers slide easily over each other",
+     "Graphite is wet",
+     "Paper is very hard",
+     "Pencils contain glue"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "flat layers that slide easily over each other",
+    "explain_kk": "Қабаттар оңай сырғиды."
+   },
+   {
+    "prompt": "The word 'indestructible' in paragraph 5 is closest in meaning to",
+    "options": [
+     "very expensive",
+     "easy to find",
+     "shiny",
+     "impossible to damage"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "does not mean diamonds are indestructible",
+    "explain_kk": "indestructible – бұзылмайтын."
+   },
+   {
+    "prompt": "Lab-grown diamonds are chemically different from natural ones.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Химиялық тұрғыдан бірдей.",
+    "evidence": "Lab-grown diamonds are chemically the same as natural ones"
+   },
+   {
+    "prompt": "What is the writer's view of diamond prices?",
+    "options": [
+     "They are based only on rarity",
+     "They will soon fall to zero",
+     "They depend partly on history and marketing",
+     "They are fair and natural"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "their price has as much to do with history and business as with geology",
+    "explain_kk": "Тарих пен маркетингке де байланысты."
+   },
+   {
+    "prompt": "Kazakhstan has several large diamond mines.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Antoine Lavoisier showed that diamonds can burn in the presence of ___. (1 word)",
+    "accept": [
+     "oxygen"
+    ],
+    "focus": "vocab",
+    "evidence": "in the presence of oxygen",
+    "explain_kk": "oxygen – оттегі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The slogan 'A Diamond Is Forever' was created in ___. (number)",
+    "accept": [
+     "1947"
+    ],
+    "focus": "vocab",
+    "evidence": "created in 1947",
+    "explain_kk": "1947 жылы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "squeezed",
+    "ipa": "/skwiːzd/",
+    "pos": "verb",
+    "kk": "қысылды",
+    "example": "She squeezed the lemon."
+   },
+   {
+    "word": "astonishingly",
+    "ipa": "/əˈstɒnɪʃɪŋli/",
+    "pos": "adverb",
+    "kk": "таңғаларлықтай",
+    "example": "Astonishingly fast."
+   },
+   {
+    "word": "eruptions",
+    "ipa": "/ɪˈrʌpʃnz/",
+    "pos": "noun",
+    "kk": "атқылаулар",
+    "example": "Volcanic eruptions."
+   },
+   {
+    "word": "molten",
+    "ipa": "/ˈməʊltən/",
+    "pos": "adjective",
+    "kk": "балқыған",
+    "example": "Molten metal."
+   },
+   {
+    "word": "rush",
+    "ipa": "/rʌʃ/",
+    "pos": "noun",
+    "kk": "ағылу, «қызба»",
+    "example": "The gold rush."
+   },
+   {
+    "word": "graphite",
+    "ipa": "/ˈɡræfaɪt/",
+    "pos": "noun",
+    "kk": "графит",
+    "example": "Pencils contain graphite."
+   },
+   {
+    "word": "indestructible",
+    "ipa": "/ˌɪndɪˈstrʌktəbl/",
+    "pos": "adjective",
+    "kk": "бұзылмайтын",
+    "example": "An indestructible toy."
+   },
+   {
+    "word": "blow",
+    "ipa": "/bləʊ/",
+    "pos": "noun",
+    "kk": "соққы",
+    "example": "A blow to the head."
+   },
+   {
+    "word": "specialist",
+    "ipa": "/ˈspeʃəlɪst/",
+    "pos": "adjective",
+    "kk": "арнайы",
+    "example": "Specialist tools."
+   },
+   {
+    "word": "slogan",
+    "ipa": "/ˈsləʊɡən/",
+    "pos": "noun",
+    "kk": "ұран",
+    "example": "An advertising slogan."
+   },
+   {
+    "word": "geology",
+    "ipa": "/dʒiˈɒlədʒi/",
+    "pos": "noun",
+    "kk": "геология",
+    "example": "She studies geology."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on geological sources on diamond formation and the history of the diamond trade"
+  }
+ },
+ {
+  "id": "b2-r-270",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Hummingbirds: the tiny engines of the bird world",
+  "minutes": 11,
+  "text": [
+   "Hummingbirds are among the most extraordinary animals on the planet. Found only in the Americas, from Alaska to the southern tip of South America, there are more than 360 species. They get their name from the humming sound made by their rapidly beating wings.",
+   "The smallest of them, the bee hummingbird of Cuba, is the smallest bird in the world. It is only about five to six centimetres long and weighs around two grams, less than a coin. Its nest is roughly the size of half a walnut shell, and its eggs are no bigger than coffee beans.",
+   "Hummingbirds are masters of flight. Small species can beat their wings around seventy or eighty times per second, so fast that the wings look like a blur. Unlike most birds, they can hover in one place, fly sideways and even fly backwards. They do this by moving their wings in a figure-of-eight pattern, which produces lifting force on both the forward and the backward stroke.",
+   "All this activity requires enormous amounts of energy. A hummingbird's heart can beat more than 1,000 times per minute during flight, and the birds have the fastest metabolism of any warm-blooded animal. To survive, a hummingbird must feed every few minutes, visiting hundreds of flowers a day to drink sugary nectar with its long tongue. Some species consume roughly their own body weight in nectar every day. They also catch small insects, which provide protein.",
+   "How do they survive the night, when they cannot feed? The answer is a state called torpor, which is similar to a short hibernation. The bird's body temperature drops dramatically, sometimes by more than twenty degrees, and its heart rate slows sharply. This saves a huge amount of energy. In the morning, the hummingbird warms up again and returns to its busy life.",
+   "Despite their tiny size, some hummingbirds make remarkable journeys. The ruby-throated hummingbird, which spends the summer in North America, flies across the Gulf of Mexico to reach its winter home, a non-stop trip of around 800 kilometres. Before leaving, it eats so much that it can nearly double its body weight, storing fat as fuel.",
+   "Hummingbirds are also important for plants. As they feed, pollen sticks to their heads and beaks and is carried from flower to flower. Many plants have developed long, tube-shaped red or orange flowers that suit hummingbirds perfectly. This partnership, built over millions of years, shows how closely the lives of plants and animals can be connected."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "How to keep birds as pets",
+     "The remarkable abilities and lifestyle of hummingbirds",
+     "Birds of Cuba",
+     "Why flowers are red"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Hummingbirds are among the most extraordinary animals on the planet",
+    "explain_kk": "Колибридің ерекше қабілеттері."
+   },
+   {
+    "prompt": "Hummingbirds live on every continent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек Америкада.",
+    "evidence": "Found only in the Americas"
+   },
+   {
+    "prompt": "How heavy is the bee hummingbird?",
+    "options": [
+     "About two grams",
+     "About twenty grams",
+     "About two hundred grams",
+     "About half a kilogram"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "weighs around two grams",
+    "explain_kk": "Шамамен 2 грамм."
+   },
+   {
+    "prompt": "Which of these can hummingbirds do that most birds cannot?",
+    "options": [
+     "Swim underwater",
+     "Walk long distances",
+     "Sing loudly",
+     "Fly backwards"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "even fly backwards",
+    "explain_kk": "Артқа ұша алады."
+   },
+   {
+    "prompt": "How do hummingbirds produce lift on both strokes?",
+    "options": [
+     "By using their tails",
+     "By flying very high",
+     "By moving their wings in a figure-of-eight pattern",
+     "By gliding"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "moving their wings in a figure-of-eight pattern",
+    "explain_kk": "Сегіз пішінді қимыл."
+   },
+   {
+    "prompt": "The word 'consume' in paragraph 4 is closest in meaning to",
+    "options": [
+     "produce",
+     "eat or drink",
+     "avoid",
+     "collect for others"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Some species consume roughly their own body weight",
+    "explain_kk": "consume – тұтыну, жеу/ішу."
+   },
+   {
+    "prompt": "Hummingbirds feed only on nectar.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жәндіктерді де аулайды.",
+    "evidence": "They also catch small insects"
+   },
+   {
+    "prompt": "What is torpor?",
+    "options": [
+     "A sleep-like state in which body temperature drops",
+     "A type of flower",
+     "A migration route",
+     "A hunting technique"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The bird's body temperature drops dramatically",
+    "explain_kk": "Дене қызуы төмендейтін күй."
+   },
+   {
+    "prompt": "Why do hummingbirds enter torpor at night?",
+    "options": [
+     "To hide from predators",
+     "To grow feathers",
+     "To digest insects",
+     "To save energy when they cannot feed"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "This saves a huge amount of energy",
+    "explain_kk": "Энергия үнемдеу үшін."
+   },
+   {
+    "prompt": "The ruby-throated hummingbird crosses the Gulf of Mexico without stopping.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a non-stop trip of around 800 kilometres"
+   },
+   {
+    "prompt": "Hummingbirds live longer than most other birds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Before migrating, the ruby-throated hummingbird stores ___ as fuel. (1 word)",
+    "accept": [
+     "fat"
+    ],
+    "focus": "vocab",
+    "evidence": "storing fat as fuel",
+    "explain_kk": "fat – май."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "As hummingbirds feed, ___ sticks to their heads and beaks. (1 word)",
+    "accept": [
+     "pollen"
+    ],
+    "focus": "vocab",
+    "evidence": "pollen sticks to their heads and beaks",
+    "explain_kk": "pollen – тозаң."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "species",
+    "ipa": "/ˈspiːʃiːz/",
+    "pos": "noun",
+    "kk": "түр",
+    "example": "An endangered species."
+   },
+   {
+    "word": "walnut",
+    "ipa": "/ˈwɔːlnʌt/",
+    "pos": "noun",
+    "kk": "грек жаңғағы",
+    "example": "A walnut tree."
+   },
+   {
+    "word": "blur",
+    "ipa": "/blɜː/",
+    "pos": "noun",
+    "kk": "бұлыңғыр бейне",
+    "example": "The cars were a blur."
+   },
+   {
+    "word": "hover",
+    "ipa": "/ˈhɒvə/",
+    "pos": "verb",
+    "kk": "бір орында қалықтау",
+    "example": "A helicopter can hover."
+   },
+   {
+    "word": "stroke",
+    "ipa": "/strəʊk/",
+    "pos": "noun",
+    "kk": "қимыл, сермеу",
+    "example": "A swimming stroke."
+   },
+   {
+    "word": "metabolism",
+    "ipa": "/məˈtæbəlɪzəm/",
+    "pos": "noun",
+    "kk": "зат алмасу",
+    "example": "A fast metabolism."
+   },
+   {
+    "word": "nectar",
+    "ipa": "/ˈnektə/",
+    "pos": "noun",
+    "kk": "гүл шірнесі",
+    "example": "Bees collect nectar."
+   },
+   {
+    "word": "torpor",
+    "ipa": "/ˈtɔːpə/",
+    "pos": "noun",
+    "kk": "ұйқылы-ояу сірескен күй",
+    "example": "Animals in torpor."
+   },
+   {
+    "word": "hibernation",
+    "ipa": "/ˌhaɪbəˈneɪʃn/",
+    "pos": "noun",
+    "kk": "қысқы ұйқы",
+    "example": "Bears go into hibernation."
+   },
+   {
+    "word": "dramatically",
+    "ipa": "/drəˈmætɪkli/",
+    "pos": "adverb",
+    "kk": "күрт",
+    "example": "Prices rose dramatically."
+   },
+   {
+    "word": "partnership",
+    "ipa": "/ˈpɑːtnəʃɪp/",
+    "pos": "noun",
+    "kk": "серіктестік",
+    "example": "A business partnership."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on ornithological sources on hummingbird physiology and migration"
+  }
+ }
+]

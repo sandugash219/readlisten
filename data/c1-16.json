@@ -1,0 +1,1348 @@
+[
+ {
+  "id": "c1-r-176",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Machiavelli's 'The Prince': handbook for tyrants or honest realism?",
+  "minutes": 13,
+  "text": [
+   "In 1513, Niccolò Machiavelli was living in forced retirement on his farm outside Florence. A year earlier he had been a senior diplomat and administrator of the Florentine Republic; when the Medici family returned to power, he was dismissed, briefly imprisoned and tortured on suspicion of conspiracy. In the evenings, he later wrote, he would change out of his muddy clothes, put on formal robes and enter in imagination the courts of the ancients to converse with them. The fruit of these conversations was a short treatise, 'The Prince', dedicated to Lorenzo de' Medici, perhaps in the hope of regaining employment.",
+   "The book was not published until 1532, five years after its author's death, but it quickly became notorious. Its originality lay in its refusal to describe rulers as they ought to be. Earlier 'mirrors for princes' had urged rulers to cultivate Christian virtues such as generosity, mercy and honesty. Machiavelli argued that a ruler who always behaved virtuously in a world where many do not would soon be ruined. A prince must therefore 'learn to be able not to be good', and to use or abandon virtue according to necessity.",
+   "Some of his advice has become infamous. Asked whether it is better to be loved or feared, he answered that it would be best to be both, but since that is difficult, it is safer to be feared than loved, provided the prince avoids being hated. Cruelty, if necessary, should be applied quickly and all at once, while benefits should be given gradually so that they are savoured. Appearances matter enormously: a ruler need not possess all the good qualities, but must seem to possess them.",
+   "Central to his thought are two concepts. 'Fortuna', fortune, represents the unpredictable forces that shape political events; Machiavelli compared it to a violent river that can be controlled only if dykes are built in calm times. 'Virtù' is not moral virtue but a combination of energy, skill and decisiveness that allows a leader to master circumstances.",
+   "The book's reputation was quickly sealed: in 1559 it was placed on the Catholic Church's Index of Prohibited Books, and 'Machiavellian' became a synonym for cunning and unscrupulous. Yet interpretations differ sharply. Machiavelli's longer work, the 'Discourses on Livy', is an enthusiastic defence of republican government. Rousseau suggested that 'The Prince' was really a book for republicans, exposing the methods of tyrants. Others read it as satire, or as a founding text of political realism that separates the study of politics from moral wishful thinking.",
+   "What is beyond dispute is its influence. By insisting on looking at power as it is actually exercised, Machiavelli posed a question that every generation must answer anew: can good ends justify questionable means, and who decides?"
+  ],
+  "questions": [
+   {
+    "prompt": "Why was Machiavelli living on his farm in 1513?",
+    "options": [
+     "He had retired voluntarily",
+     "He had been dismissed after the Medici returned to power",
+     "He was a farmer by profession",
+     "He was hiding from the plague"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "when the Medici family returned to power, he was dismissed",
+    "explain_kk": "Медичилер қайта келгенде қызметтен босатылды."
+   },
+   {
+    "prompt": "Why might he have dedicated the book to Lorenzo de' Medici?",
+    "options": [
+     "In the hope of regaining employment",
+     "They were close friends",
+     "Lorenzo paid for it",
+     "It was required by law"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "perhaps in the hope of regaining employment",
+    "explain_kk": "Қызметке оралу үмітімен."
+   },
+   {
+    "prompt": "'The Prince' was published during Machiavelli's lifetime.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қайтыс болғаннан кейін.",
+    "evidence": "The book was not published until 1532, five years after its author's death"
+   },
+   {
+    "prompt": "How did 'The Prince' differ from earlier 'mirrors for princes'?",
+    "options": [
+     "It praised Christian virtues",
+     "It was written in Latin",
+     "It was a novel",
+     "It described rulers as they are, not as they ought to be"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Its originality lay in its refusal to describe rulers as they ought to be",
+    "explain_kk": "Шындыққа сай сипаттады."
+   },
+   {
+    "prompt": "What does 'learn to be able not to be good' mean?",
+    "options": [
+     "Always be cruel",
+     "Never be generous",
+     "Be prepared to abandon virtue when necessary",
+     "Ignore advisers"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "to use or abandon virtue according to necessity",
+    "explain_kk": "Қажет болса ізгіліктен бас тарту."
+   },
+   {
+    "prompt": "Machiavelli said it is best to be feared rather than both loved and feared.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екеуі де болғаны дұрыс деді.",
+    "evidence": "it would be best to be both"
+   },
+   {
+    "prompt": "How should benefits be given, according to Machiavelli?",
+    "options": [
+     "All at once",
+     "Gradually, so they are savoured",
+     "Only to the army",
+     "Never"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "benefits should be given gradually so that they are savoured",
+    "explain_kk": "Біртіндеп."
+   },
+   {
+    "prompt": "What does the river metaphor suggest about fortune?",
+    "options": [
+     "It can be managed if preparations are made in calm times",
+     "It can never be controlled",
+     "It always helps leaders",
+     "It is the same as virtue"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "can be controlled only if dykes are built in calm times",
+    "explain_kk": "Алдын ала дайындық."
+   },
+   {
+    "prompt": "What is 'virtù' in Machiavelli's sense?",
+    "options": [
+     "Moral goodness",
+     "Religious faith",
+     "Wealth",
+     "Energy, skill and decisiveness"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a combination of energy, skill and decisiveness",
+    "explain_kk": "Жігер, шеберлік, батылдық."
+   },
+   {
+    "prompt": "The book was placed on the Catholic Index of Prohibited Books.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "in 1559 it was placed on the Catholic Church's Index of Prohibited Books"
+   },
+   {
+    "prompt": "Why do some readers doubt that Machiavelli supported tyranny?",
+    "options": [
+     "He never mentioned tyrants",
+     "He became a monk",
+     "His 'Discourses on Livy' defends republican government",
+     "He burned the book"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "is an enthusiastic defence of republican government",
+    "explain_kk": "Республиканы қорғаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Machiavelli compared fortune to a violent ___. (1 word)",
+    "accept": [
+     "river"
+    ],
+    "focus": "vocab",
+    "evidence": "compared it to a violent river",
+    "explain_kk": "river – өзен."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "'Machiavellian' became a synonym for cunning and ___. (1 word)",
+    "accept": [
+     "unscrupulous"
+    ],
+    "focus": "vocab",
+    "evidence": "cunning and unscrupulous",
+    "explain_kk": "unscrupulous – арсыз, ар-ұятсыз."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "diplomat",
+    "ipa": "/ˈdɪpləmæt/",
+    "pos": "noun",
+    "kk": "дипломат",
+    "example": "A senior diplomat."
+   },
+   {
+    "word": "conspiracy",
+    "ipa": "/kənˈspɪrəsi/",
+    "pos": "noun",
+    "kk": "қастандық",
+    "example": "Suspected of conspiracy."
+   },
+   {
+    "word": "treatise",
+    "ipa": "/ˈtriːtɪs/",
+    "pos": "noun",
+    "kk": "трактат",
+    "example": "A political treatise."
+   },
+   {
+    "word": "notorious",
+    "ipa": "/nəʊˈtɔːriəs/",
+    "pos": "adjective",
+    "kk": "атышулы",
+    "example": "A notorious book."
+   },
+   {
+    "word": "cultivate",
+    "ipa": "/ˈkʌltɪveɪt/",
+    "pos": "verb",
+    "kk": "дамыту",
+    "example": "Cultivate virtues."
+   },
+   {
+    "word": "infamous",
+    "ipa": "/ˈɪnfəməs/",
+    "pos": "adjective",
+    "kk": "жаман атақты",
+    "example": "Infamous advice."
+   },
+   {
+    "word": "savoured",
+    "ipa": "/ˈseɪvəd/",
+    "pos": "verb",
+    "kk": "ләззат алды",
+    "example": "Savoured slowly."
+   },
+   {
+    "word": "dykes",
+    "ipa": "/daɪks/",
+    "pos": "noun",
+    "kk": "бөгеттер",
+    "example": "Build dykes."
+   },
+   {
+    "word": "decisiveness",
+    "ipa": "/dɪˈsaɪsɪvnəs/",
+    "pos": "noun",
+    "kk": "шешімділік",
+    "example": "Skill and decisiveness."
+   },
+   {
+    "word": "unscrupulous",
+    "ipa": "/ʌnˈskruːpjələs/",
+    "pos": "adjective",
+    "kk": "арсыз",
+    "example": "An unscrupulous ruler."
+   },
+   {
+    "word": "satire",
+    "ipa": "/ˈsætaɪə/",
+    "pos": "noun",
+    "kk": "сатира",
+    "example": "Political satire."
+   },
+   {
+    "word": "justify",
+    "ipa": "/ˈdʒʌstɪfaɪ/",
+    "pos": "verb",
+    "kk": "ақтау",
+    "example": "Ends justify means."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-177",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "language",
+  "title": "Does language shape thought?",
+  "minutes": 13,
+  "text": [
+   "Do speakers of different languages think differently? The idea is old, but it is most closely associated with the American linguist Benjamin Lee Whorf, who in the 1930s and 1940s argued that the structure of a language shapes how its speakers perceive and understand the world. His most famous claim concerned the Hopi people of Arizona, whose language, he said, contained no words or grammatical forms referring to time as a flowing quantity. Hopi speakers, he concluded, must conceive of time very differently from Europeans.",
+   "In its strong form, sometimes called linguistic determinism, the hypothesis holds that language limits what we are able to think: concepts for which we lack words would be inaccessible to us. This version has few defenders today. Its foundations were badly shaken when the linguist Ekkehart Malotki published a detailed study in 1983 showing that Hopi does in fact have many expressions for time, including tenses, units and even words for calendars. More generally, people clearly can think about things for which they have no word; otherwise new words could never be invented.",
+   "A weaker version, known as linguistic relativity, has however enjoyed a revival thanks to careful experimental research. Russian, for example, has two separate basic words for blue: 'goluboy' for light blue and 'siniy' for dark blue. In a 2007 study, Russian speakers were faster at distinguishing shades of blue that crossed this boundary than shades within one category, while English speakers showed no such advantage. Strikingly, the effect disappeared when participants were asked to perform a verbal task at the same time, suggesting that language was actively involved in perception.",
+   "Even more striking evidence comes from languages that describe space using cardinal directions rather than terms like 'left' and 'right'. Speakers of Kuuk Thaayorre, an Aboriginal language of northern Australia, say things like 'there is an ant on your south-west leg'. To speak this way, they must constantly keep track of their orientation, and studies by the cognitive scientist Lera Boroditsky and others suggest that they do so remarkably well, even in unfamiliar buildings. When asked to arrange pictures in temporal order, they tended to lay them out from east to west, regardless of which way they were facing.",
+   "Critics caution that many reported effects are small, sometimes difficult to replicate, and that culture and environment may influence both language and thought. It can be hard to tell whether a language causes a habit of mind or merely reflects it.",
+   "The emerging picture is more modest than Whorf's but still intriguing. Language does not imprison thought, yet it may act as a set of habits, directing attention towards some distinctions and away from others. Learning a new language, in that sense, may also mean learning to notice the world differently."
+  ],
+  "questions": [
+   {
+    "prompt": "What did Whorf claim about the Hopi language?",
+    "options": [
+     "It had no words for colours",
+     "It had no words or forms referring to time as a flowing quantity",
+     "It was the oldest language",
+     "It had no verbs"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "contained no words or grammatical forms referring to time as a flowing quantity",
+    "explain_kk": "Уақыт сөздері жоқ деді."
+   },
+   {
+    "prompt": "What is linguistic determinism?",
+    "options": [
+     "The idea that language limits what we can think",
+     "The study of grammar",
+     "The idea that all languages are equal",
+     "A method of learning languages"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "language limits what we are able to think",
+    "explain_kk": "Тіл ойлауды шектейді."
+   },
+   {
+    "prompt": "Malotki's study supported Whorf's claims about Hopi.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жоққа шығарды.",
+    "evidence": "showing that Hopi does in fact have many expressions for time"
+   },
+   {
+    "prompt": "What argument against strong determinism does the writer give?",
+    "options": [
+     "Languages change slowly",
+     "Hopi has disappeared",
+     "Scientists disagree",
+     "New words could never be invented if we could not think without words"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "otherwise new words could never be invented",
+    "explain_kk": "Жаңа сөздер пайда болмас еді."
+   },
+   {
+    "prompt": "What is special about Russian colour terms?",
+    "options": [
+     "Russian has no word for blue",
+     "Russian has ten words for red",
+     "Russian has two basic words for light and dark blue",
+     "Russian uses English words"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "has two separate basic words for blue",
+    "explain_kk": "Көктің екі сөзі."
+   },
+   {
+    "prompt": "What happened when participants did a verbal task at the same time?",
+    "options": [
+     "The Russian advantage increased",
+     "The effect disappeared",
+     "They stopped seeing colours",
+     "English speakers became faster"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the effect disappeared",
+    "explain_kk": "Әсер жоғалды."
+   },
+   {
+    "prompt": "What does the disappearing effect suggest?",
+    "options": [
+     "Language was actively involved in perception",
+     "Colour vision differs genetically",
+     "The experiment failed",
+     "Russians are faster thinkers"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "suggesting that language was actively involved in perception",
+    "explain_kk": "Тіл қабылдауға қатысады."
+   },
+   {
+    "prompt": "How do Kuuk Thaayorre speakers describe space?",
+    "options": [
+     "Using left and right",
+     "Using numbers",
+     "Using colours",
+     "Using cardinal directions"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "describe space using cardinal directions",
+    "explain_kk": "Дүние тараптары."
+   },
+   {
+    "prompt": "Kuuk Thaayorre speakers arranged pictures from east to west.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "they tended to lay them out from east to west"
+   },
+   {
+    "prompt": "What problem with research do critics point out?",
+    "options": [
+     "The effects are huge",
+     "No experiments exist",
+     "Effects are small and sometimes hard to replicate",
+     "Only one language was studied"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "many reported effects are small, sometimes difficult to replicate",
+    "explain_kk": "Әлсіз, қайталау қиын."
+   },
+   {
+    "prompt": "What is the writer's overall conclusion?",
+    "options": [
+     "Language imprisons thought",
+     "Language may act as habits directing attention",
+     "Language has no effect on thought",
+     "Whorf was completely right"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "it may act as a set of habits, directing attention",
+    "explain_kk": "Тіл – зейін әдеттері."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The weaker version is known as linguistic ___. (1 word)",
+    "accept": [
+     "relativity"
+    ],
+    "focus": "vocab",
+    "evidence": "known as linguistic relativity",
+    "explain_kk": "relativity – салыстырмалылық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kuuk Thaayorre speakers must constantly keep track of their ___. (1 word)",
+    "accept": [
+     "orientation"
+    ],
+    "focus": "vocab",
+    "evidence": "keep track of their orientation",
+    "explain_kk": "orientation – бағдар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "perceive",
+    "ipa": "/pəˈsiːv/",
+    "pos": "verb",
+    "kk": "қабылдау",
+    "example": "Perceive the world."
+   },
+   {
+    "word": "conceive",
+    "ipa": "/kənˈsiːv/",
+    "pos": "verb",
+    "kk": "ой елегінен өткізу",
+    "example": "Conceive of time."
+   },
+   {
+    "word": "determinism",
+    "ipa": "/dɪˈtɜːmɪnɪzəm/",
+    "pos": "noun",
+    "kk": "детерминизм",
+    "example": "Linguistic determinism."
+   },
+   {
+    "word": "inaccessible",
+    "ipa": "/ˌɪnækˈsesəbl/",
+    "pos": "adjective",
+    "kk": "қолжетімсіз",
+    "example": "Inaccessible ideas."
+   },
+   {
+    "word": "revival",
+    "ipa": "/rɪˈvaɪvl/",
+    "pos": "noun",
+    "kk": "қайта жандану",
+    "example": "A revival of interest."
+   },
+   {
+    "word": "shades",
+    "ipa": "/ʃeɪdz/",
+    "pos": "noun",
+    "kk": "реңктер",
+    "example": "Shades of blue."
+   },
+   {
+    "word": "cardinal",
+    "ipa": "/ˈkɑːdɪnl/",
+    "pos": "adjective",
+    "kk": "негізгі",
+    "example": "Cardinal directions."
+   },
+   {
+    "word": "orientation",
+    "ipa": "/ˌɔːriənˈteɪʃn/",
+    "pos": "noun",
+    "kk": "бағдар",
+    "example": "Sense of orientation."
+   },
+   {
+    "word": "temporal",
+    "ipa": "/ˈtempərəl/",
+    "pos": "adjective",
+    "kk": "уақыттық",
+    "example": "Temporal order."
+   },
+   {
+    "word": "replicate",
+    "ipa": "/ˈreplɪkeɪt/",
+    "pos": "verb",
+    "kk": "қайталау",
+    "example": "Replicate a study."
+   },
+   {
+    "word": "intriguing",
+    "ipa": "/ɪnˈtriːɡɪŋ/",
+    "pos": "adjective",
+    "kk": "қызықтыратын",
+    "example": "An intriguing idea."
+   },
+   {
+    "word": "imprison",
+    "ipa": "/ɪmˈprɪzn/",
+    "pos": "verb",
+    "kk": "тұтқындау",
+    "example": "Imprison thought."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-178",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "space",
+  "title": "Black holes: from mathematical curiosity to photograph",
+  "minutes": 13,
+  "text": [
+   "In 1915 Albert Einstein published his general theory of relativity, which describes gravity not as a force but as the curvature of space and time by mass and energy. Within months, the German physicist Karl Schwarzschild, serving as an artillery officer on the Russian front, found an exact solution to Einstein's equations. It implied something disturbing: if enough mass were compressed into a small enough region, gravity would become so strong that nothing, not even light, could escape. Schwarzschild died the following year of an illness contracted at the front. Einstein himself doubted that such objects could exist in nature.",
+   "For decades, these 'frozen stars', later named black holes, remained a mathematical curiosity. Their boundary, the event horizon, marks the point of no return: anything that crosses it is cut off from the rest of the universe. In the 1960s and 1970s, however, theoretical work showed that black holes should form naturally when very massive stars collapse at the end of their lives, and astronomers began to find candidates. The X-ray source Cygnus X-1, discovered in 1964, turned out to be a massive invisible object orbiting a giant star, consistent only with a black hole.",
+   "Astronomers also gathered evidence for supermassive black holes, millions or billions of times the mass of the Sun, at the centres of galaxies. Decades of observations tracking stars orbiting the centre of the Milky Way revealed an object about four million times the mass of the Sun packed into a tiny region; the Nobel Prize in Physics in 2020 recognised this work.",
+   "Two further breakthroughs transformed black holes from inferred objects into directly detected ones. In September 2015, the LIGO detectors in the United States registered gravitational waves, ripples in space-time produced by the collision of two black holes more than a billion light years away. Then, in 2019, the Event Horizon Telescope, a network of radio observatories across the globe acting as one Earth-sized instrument, released the first image of a black hole's shadow, at the centre of the galaxy M87. A similar image of the Milky Way's own black hole followed in 2022.",
+   "Black holes also pose deep theoretical puzzles. In 1974 Stephen Hawking showed that, once quantum effects are taken into account, black holes should emit faint radiation and very slowly lose mass, eventually evaporating. This raised the so-called information paradox: if a black hole disappears, what happens to the information about everything that fell into it? Quantum mechanics suggests that information cannot be destroyed, while relativity seems to imply that it is lost. Resolving the conflict is regarded as one of the keys to a theory of quantum gravity.",
+   "Objects that Einstein doubted have thus become some of the most important laboratories in physics, places where our two best theories of nature collide."
+  ],
+  "questions": [
+   {
+    "prompt": "How does general relativity describe gravity?",
+    "options": [
+     "As the curvature of space and time",
+     "As a magnetic force",
+     "As a type of light",
+     "As friction"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "describes gravity not as a force but as the curvature of space and time",
+    "explain_kk": "Кеңістік-уақыт қисаюы."
+   },
+   {
+    "prompt": "Schwarzschild found his solution while serving in the army.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Әскерде жүргенде.",
+    "evidence": "serving as an artillery officer on the Russian front"
+   },
+   {
+    "prompt": "Einstein was convinced that black holes existed in nature.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күмәнданды.",
+    "evidence": "Einstein himself doubted that such objects could exist"
+   },
+   {
+    "prompt": "What is the event horizon?",
+    "options": [
+     "The centre of a black hole",
+     "A type of star",
+     "A telescope",
+     "The point of no return"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "marks the point of no return",
+    "explain_kk": "Қайтымсыз шекара."
+   },
+   {
+    "prompt": "What made Cygnus X-1 a black hole candidate?",
+    "options": [
+     "It was very bright in visible light",
+     "It exploded",
+     "A massive invisible object orbited a giant star",
+     "It was very close to Earth"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a massive invisible object orbiting a giant star",
+    "explain_kk": "Көрінбейтін массивті нысан."
+   },
+   {
+    "prompt": "What did the 2020 Nobel Prize recognise?",
+    "options": [
+     "The first photo of a black hole",
+     "Observations revealing a massive object at the Milky Way's centre",
+     "Hawking radiation",
+     "LIGO"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the Nobel Prize in Physics in 2020 recognised this work",
+    "explain_kk": "Құс жолының орталығы."
+   },
+   {
+    "prompt": "What did LIGO detect in 2015?",
+    "options": [
+     "Gravitational waves from colliding black holes",
+     "Light from a black hole",
+     "A new planet",
+     "Radio signals"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "registered gravitational waves",
+    "explain_kk": "Гравитациялық толқындар."
+   },
+   {
+    "prompt": "How did the Event Horizon Telescope work?",
+    "options": [
+     "As a single giant dish in space",
+     "As an X-ray satellite",
+     "As a laser",
+     "As a network of observatories acting as one Earth-sized instrument"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "acting as one Earth-sized instrument",
+    "explain_kk": "Жер көлеміндей желі."
+   },
+   {
+    "prompt": "The first black hole image showed the centre of the Milky Way.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "M87 галактикасы.",
+    "evidence": "at the centre of the galaxy M87"
+   },
+   {
+    "prompt": "What did Hawking show in 1974?",
+    "options": [
+     "Black holes grow forever",
+     "Black holes do not exist",
+     "Black holes should emit faint radiation and slowly evaporate",
+     "Light can escape black holes easily"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "black holes should emit faint radiation and very slowly lose mass",
+    "explain_kk": "Сәуле шығарады, буланады."
+   },
+   {
+    "prompt": "What is the information paradox?",
+    "options": [
+     "Black holes store all books",
+     "Conflict over whether information is destroyed when a black hole evaporates",
+     "Telescopes lose data",
+     "Scientists disagree about names"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "what happens to the information about everything that fell into it?",
+    "explain_kk": "Ақпарат жойыла ма?"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hawking's work requires taking ___ effects into account. (1 word)",
+    "accept": [
+     "quantum"
+    ],
+    "focus": "vocab",
+    "evidence": "once quantum effects are taken into account",
+    "explain_kk": "quantum – кванттық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Before they were called black holes, they were described as 'frozen ___'. (1 word)",
+    "accept": [
+     "stars"
+    ],
+    "focus": "vocab",
+    "evidence": "'frozen stars'",
+    "explain_kk": "stars – жұлдыздар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "curvature",
+    "ipa": "/ˈkɜːvətʃə/",
+    "pos": "noun",
+    "kk": "қисықтық",
+    "example": "The curvature of space."
+   },
+   {
+    "word": "artillery",
+    "ipa": "/ɑːˈtɪləri/",
+    "pos": "noun",
+    "kk": "артиллерия",
+    "example": "An artillery officer."
+   },
+   {
+    "word": "compressed",
+    "ipa": "/kəmˈprest/",
+    "pos": "verb",
+    "kk": "сығылған",
+    "example": "Compressed into a small space."
+   },
+   {
+    "word": "contracted",
+    "ipa": "/kənˈtræktɪd/",
+    "pos": "verb",
+    "kk": "жұқтырды",
+    "example": "Contracted an illness."
+   },
+   {
+    "word": "curiosity",
+    "ipa": "/ˌkjʊəriˈɒsəti/",
+    "pos": "noun",
+    "kk": "қызық нәрсе",
+    "example": "A mathematical curiosity."
+   },
+   {
+    "word": "collapse",
+    "ipa": "/kəˈlæps/",
+    "pos": "verb",
+    "kk": "құлау, күйреу",
+    "example": "Stars collapse."
+   },
+   {
+    "word": "supermassive",
+    "ipa": "/ˌsuːpəˈmæsɪv/",
+    "pos": "adjective",
+    "kk": "аса массивті",
+    "example": "Supermassive black holes."
+   },
+   {
+    "word": "inferred",
+    "ipa": "/ɪnˈfɜːd/",
+    "pos": "adjective",
+    "kk": "жанама түрде анықталған",
+    "example": "Inferred objects."
+   },
+   {
+    "word": "ripples",
+    "ipa": "/ˈrɪplz/",
+    "pos": "noun",
+    "kk": "толқындар",
+    "example": "Ripples in space-time."
+   },
+   {
+    "word": "evaporating",
+    "ipa": "/ɪˈvæpəreɪtɪŋ/",
+    "pos": "verb",
+    "kk": "булану",
+    "example": "Slowly evaporating."
+   },
+   {
+    "word": "paradox",
+    "ipa": "/ˈpærədɒks/",
+    "pos": "noun",
+    "kk": "парадокс",
+    "example": "The information paradox."
+   },
+   {
+    "word": "collide",
+    "ipa": "/kəˈlaɪd/",
+    "pos": "verb",
+    "kk": "соқтығысу",
+    "example": "Theories collide."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-179",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Al-Biruni: the scholar who measured the Earth",
+  "minutes": 13,
+  "text": [
+   "In 973, in the region of Khwarazm, near the lower course of the Amu Darya river in what is now Uzbekistan, a boy was born who would become one of the most versatile scholars of the medieval world. Abu Rayhan al-Biruni wrote on astronomy, mathematics, geography, physics, mineralogy, pharmacology and history, and he combined extraordinary breadth with a rigorous insistence on observation and evidence.",
+   "Al-Biruni's life was shaped by the political turbulence of his age. Khwarazm was conquered in 1017 by Mahmud of Ghazni, the powerful ruler of an empire centred in present-day Afghanistan, and al-Biruni was taken to Ghazni, apparently more as a valued captive than as a free scholar. Yet this misfortune opened new horizons. Mahmud's military campaigns into northern India allowed al-Biruni to spend years there, learning Sanskrit and studying Indian philosophy, science and religion.",
+   "The result, completed around 1030, was a monumental study usually known simply as 'India'. Remarkably for its time, it attempted to describe Indian beliefs and customs on their own terms, relying on original sources and avoiding hostility. Al-Biruni compared Indian ideas with Greek philosophy and frankly criticised his own informants when he thought them wrong. Many scholars regard it as a pioneering work of what we would now call anthropology or comparative religion.",
+   "His most celebrated scientific achievement was a measurement of the Earth's size. Rather than measuring a long distance on the ground, as earlier astronomers had done, he devised a method using a single mountain. First he calculated the mountain's height using trigonometry. Then, from its summit, he measured the angle by which the horizon appeared to dip below the horizontal. From these two values, he could calculate the radius of the Earth. His result, about 6,340 kilometres, is remarkably close to the modern average value of about 6,371 kilometres.",
+   "Al-Biruni was also notable for his intellectual honesty. In a famous exchange of letters with the young Ibn Sina, he challenged several of Aristotle's doctrines with sharp questions. He discussed the possibility that the Earth rotates on its axis, concluding that the question could not be settled by the evidence available to him. He also determined the specific gravity, or relative density, of many metals and minerals with impressive accuracy.",
+   "Al-Biruni died in Ghazni around 1050. Although less famous in the West than some of his contemporaries, he is celebrated across Central Asia and beyond; a crater on the Moon bears his name. His writings remain a model of curiosity disciplined by evidence."
+  ],
+  "questions": [
+   {
+    "prompt": "Where was al-Biruni born?",
+    "options": [
+     "In Khwarazm, near the Amu Darya",
+     "In Baghdad",
+     "In Ghazni",
+     "In India"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "in the region of Khwarazm, near the lower course of the Amu Darya",
+    "explain_kk": "Хорезм."
+   },
+   {
+    "prompt": "What does 'versatile' suggest about al-Biruni?",
+    "options": [
+     "He travelled often",
+     "He wrote only poetry",
+     "He was very rich",
+     "He worked in many different fields"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "wrote on astronomy, mathematics, geography, physics, mineralogy, pharmacology and history",
+    "explain_kk": "Көп салалы."
+   },
+   {
+    "prompt": "Al-Biruni went to Ghazni entirely by his own choice.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тұтқын ретінде.",
+    "evidence": "apparently more as a valued captive than as a free scholar"
+   },
+   {
+    "prompt": "How did Mahmud's campaigns benefit al-Biruni?",
+    "options": [
+     "He became a general",
+     "He became wealthy",
+     "He spent years in India learning Sanskrit",
+     "He returned home"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "allowed al-Biruni to spend years there, learning Sanskrit",
+    "explain_kk": "Үндістанда зерттеу."
+   },
+   {
+    "prompt": "What was unusual about al-Biruni's 'India' for its time?",
+    "options": [
+     "It was very short",
+     "It described Indian beliefs on their own terms without hostility",
+     "It was written in Sanskrit",
+     "It praised Mahmud"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "attempted to describe Indian beliefs and customs on their own terms",
+    "explain_kk": "Өз тұрғысынан, дұшпандықсыз."
+   },
+   {
+    "prompt": "Al-Biruni accepted everything his informants told him.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сынады.",
+    "evidence": "frankly criticised his own informants when he thought them wrong"
+   },
+   {
+    "prompt": "How did al-Biruni's method differ from earlier measurements?",
+    "options": [
+     "He used a single mountain instead of a long ground distance",
+     "He used a ship",
+     "He used the Moon",
+     "He guessed"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Rather than measuring a long distance on the ground ... he devised a method using a single mountain",
+    "explain_kk": "Бір тау арқылы."
+   },
+   {
+    "prompt": "What two values did he need?",
+    "options": [
+     "The weight of the Earth and the Moon",
+     "The length of a day and a year",
+     "The speed of light and sound",
+     "The mountain's height and the dip of the horizon"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "he measured the angle by which the horizon appeared to dip",
+    "explain_kk": "Биіктік және көкжиек бұрышы."
+   },
+   {
+    "prompt": "His result was very close to the modern value.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "is remarkably close to the modern average value"
+   },
+   {
+    "prompt": "What did al-Biruni conclude about the Earth's rotation?",
+    "options": [
+     "It definitely rotates",
+     "It definitely does not rotate",
+     "The evidence available could not settle the question",
+     "He never discussed it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the question could not be settled by the evidence available to him",
+    "explain_kk": "Дәлел жеткіліксіз."
+   },
+   {
+    "prompt": "What does the final sentence suggest?",
+    "options": [
+     "He was careless",
+     "His curiosity was guided by evidence",
+     "He disliked science",
+     "He was mainly a poet"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "curiosity disciplined by evidence",
+    "explain_kk": "Дәлелге негізделген қызығушылық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Al-Biruni calculated the mountain's height using ___. (1 word)",
+    "accept": [
+     "trigonometry"
+    ],
+    "focus": "vocab",
+    "evidence": "using trigonometry",
+    "explain_kk": "trigonometry – тригонометрия."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "He determined the specific ___ of many metals. (1 word)",
+    "accept": [
+     "gravity"
+    ],
+    "focus": "vocab",
+    "evidence": "the specific gravity",
+    "explain_kk": "specific gravity – меншікті салмақ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "versatile",
+    "ipa": "/ˈvɜːsətaɪl/",
+    "pos": "adjective",
+    "kk": "жан-жақты",
+    "example": "A versatile scholar."
+   },
+   {
+    "word": "breadth",
+    "ipa": "/bredθ/",
+    "pos": "noun",
+    "kk": "кеңдік",
+    "example": "Breadth of knowledge."
+   },
+   {
+    "word": "rigorous",
+    "ipa": "/ˈrɪɡərəs/",
+    "pos": "adjective",
+    "kk": "қатаң, мұқият",
+    "example": "Rigorous methods."
+   },
+   {
+    "word": "turbulence",
+    "ipa": "/ˈtɜːbjələns/",
+    "pos": "noun",
+    "kk": "аласапыран",
+    "example": "Political turbulence."
+   },
+   {
+    "word": "captive",
+    "ipa": "/ˈkæptɪv/",
+    "pos": "noun",
+    "kk": "тұтқын",
+    "example": "A valued captive."
+   },
+   {
+    "word": "monumental",
+    "ipa": "/ˌmɒnjuˈmentl/",
+    "pos": "adjective",
+    "kk": "ауқымды",
+    "example": "A monumental study."
+   },
+   {
+    "word": "hostility",
+    "ipa": "/hɒˈstɪləti/",
+    "pos": "noun",
+    "kk": "дұшпандық",
+    "example": "Without hostility."
+   },
+   {
+    "word": "informants",
+    "ipa": "/ɪnˈfɔːmənts/",
+    "pos": "noun",
+    "kk": "ақпарат берушілер",
+    "example": "Local informants."
+   },
+   {
+    "word": "pioneering",
+    "ipa": "/ˌpaɪəˈnɪərɪŋ/",
+    "pos": "adjective",
+    "kk": "жаңашыл",
+    "example": "A pioneering work."
+   },
+   {
+    "word": "summit",
+    "ipa": "/ˈsʌmɪt/",
+    "pos": "noun",
+    "kk": "шың",
+    "example": "The summit of the mountain."
+   },
+   {
+    "word": "trigonometry",
+    "ipa": "/ˌtrɪɡəˈnɒmətri/",
+    "pos": "noun",
+    "kk": "тригонометрия",
+    "example": "Basic trigonometry."
+   },
+   {
+    "word": "crater",
+    "ipa": "/ˈkreɪtə/",
+    "pos": "noun",
+    "kk": "кратер",
+    "example": "A lunar crater."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-180",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "The Anthropocene: naming the age of humans",
+  "minutes": 13,
+  "text": [
+   "Geologists divide Earth's 4.6-billion-year history into a hierarchy of time units: eons, eras, periods, epochs and ages. For the past 11,700 years, since the end of the last ice age, we have officially been living in the Holocene epoch. In 2000, however, the Dutch atmospheric chemist Paul Crutzen, who had shared a Nobel Prize for research on the ozone layer, interrupted a scientific meeting to declare that we were no longer in the Holocene but in the 'Anthropocene', an age defined by human influence on the planet.",
+   "The idea spread rapidly beyond geology. The evidence for human impact is indeed striking. Humans have altered the chemistry of the atmosphere and oceans, moved more sediment than all the world's rivers, driven species to extinction at rates far above the natural background, and created new materials, from concrete and plastics to aluminium, that will leave lasting traces in rock layers. Many indicators of human activity, including population, energy use and fertiliser production, show a sharp rise from around 1950, a period researchers call the 'Great Acceleration'.",
+   "To be formally recognised, however, a new epoch must meet strict criteria. Geologists need a clear signal recorded in rock or sediment worldwide, and usually a single reference site, nicknamed a 'golden spike', where the boundary is best preserved. In 2009 the International Commission on Stratigraphy set up the Anthropocene Working Group to examine the evidence. After years of study, the group proposed that the Anthropocene should begin in the early 1950s, marked by the global fallout of plutonium from nuclear weapons tests, and chose Crawford Lake in Canada, whose undisturbed annual layers of sediment record this signal clearly, as the reference site.",
+   "In March 2024, however, the relevant subcommission voted to reject the proposal. Critics within geology argued that a boundary in the 1950s was too recent and too narrow, ignoring the long history of human influence that began with agriculture thousands of years ago and accelerated with colonialism and industrialisation. Some also felt that the decision was being driven more by politics and public attention than by the needs of stratigraphy, and that the term works better as an informal concept or 'event' than as a formal epoch.",
+   "The vote does not mean that geologists deny human impact; few dispute that it is profound. Rather, it reflects a disagreement about whether the strict tools of geological classification are the right way to describe a process that is ongoing, uneven and still accelerating.",
+   "Whatever its official status, the word 'Anthropocene' has become a powerful cultural idea. It invites us to see humanity as a geological force, and to ask what kind of record of our time we will leave for whoever reads the rocks millions of years from now."
+  ],
+  "questions": [
+   {
+    "prompt": "We are officially living in the Holocene epoch.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "we have officially been living in the Holocene epoch"
+   },
+   {
+    "prompt": "Who first popularised the term 'Anthropocene'?",
+    "options": [
+     "Paul Crutzen",
+     "A geologist from Canada",
+     "The International Commission",
+     "A journalist"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the Dutch atmospheric chemist Paul Crutzen",
+    "explain_kk": "Пол Крутцен."
+   },
+   {
+    "prompt": "Which of these is given as evidence of human impact?",
+    "options": [
+     "Humans have stopped extinctions",
+     "Humans have reduced plastics",
+     "Humans have stabilised the climate",
+     "Humans have moved more sediment than the world's rivers"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "moved more sediment than all the world's rivers",
+    "explain_kk": "Шөгінді тасымалдау."
+   },
+   {
+    "prompt": "What is the 'Great Acceleration'?",
+    "options": [
+     "A space programme",
+     "The end of the ice age",
+     "A sharp rise in human activity indicators from around 1950",
+     "A geological period"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "show a sharp rise from around 1950, a period researchers call the 'Great Acceleration'",
+    "explain_kk": "1950 жылдан бастап күрт өсу."
+   },
+   {
+    "prompt": "What is a 'golden spike'?",
+    "options": [
+     "A gold mine",
+     "A reference site where a boundary is best preserved",
+     "A prize for geologists",
+     "A type of rock"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "a single reference site, nicknamed a 'golden spike'",
+    "explain_kk": "Шекараның эталондық орны."
+   },
+   {
+    "prompt": "What signal did the Working Group propose to mark the start?",
+    "options": [
+     "Plutonium fallout from nuclear tests in the early 1950s",
+     "The first farms",
+     "The invention of the steam engine",
+     "The year 2000"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "marked by the global fallout of plutonium from nuclear weapons tests",
+    "explain_kk": "Плутоний іздері."
+   },
+   {
+    "prompt": "Why was Crawford Lake chosen?",
+    "options": [
+     "It is very deep",
+     "It is in the centre of Canada",
+     "It is polluted",
+     "Its annual sediment layers record the signal clearly"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "whose undisturbed annual layers of sediment record this signal clearly",
+    "explain_kk": "Жылдық қабаттар анық."
+   },
+   {
+    "prompt": "The proposal was accepted in March 2024.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қабылданбады.",
+    "evidence": "voted to reject the proposal"
+   },
+   {
+    "prompt": "Why did some critics oppose a 1950s boundary?",
+    "options": [
+     "It was too old",
+     "It was too expensive",
+     "It ignored the long history of human influence",
+     "It was not in Europe"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "ignoring the long history of human influence that began with agriculture",
+    "explain_kk": "Ұзақ тарихты ескермейді."
+   },
+   {
+    "prompt": "What does the vote reflect, according to the writer?",
+    "options": [
+     "Geologists deny human impact",
+     "Disagreement about whether formal geological tools suit an ongoing process",
+     "Lack of data",
+     "Political pressure to accept"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "reflects a disagreement about whether the strict tools of geological classification are the right way",
+    "explain_kk": "Әдіс туралы келіспеушілік."
+   },
+   {
+    "prompt": "Crutzen shared a Nobel Prize for research on the ozone layer.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "shared a Nobel Prize for research on the ozone layer"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Geologists study rock layers in a field called ___. (1 word)",
+    "accept": [
+     "stratigraphy"
+    ],
+    "focus": "vocab",
+    "evidence": "the needs of stratigraphy",
+    "explain_kk": "stratigraphy – стратиграфия."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Anthropocene invites us to see humanity as a ___ force. (1 word)",
+    "accept": [
+     "geological"
+    ],
+    "focus": "vocab",
+    "evidence": "as a geological force",
+    "explain_kk": "geological – геологиялық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "hierarchy",
+    "ipa": "/ˈhaɪərɑːki/",
+    "pos": "noun",
+    "kk": "иерархия",
+    "example": "A hierarchy of units."
+   },
+   {
+    "word": "epoch",
+    "ipa": "/ˈiːpɒk/",
+    "pos": "noun",
+    "kk": "дәуір",
+    "example": "A geological epoch."
+   },
+   {
+    "word": "atmospheric",
+    "ipa": "/ˌætməsˈferɪk/",
+    "pos": "adjective",
+    "kk": "атмосфералық",
+    "example": "An atmospheric chemist."
+   },
+   {
+    "word": "altered",
+    "ipa": "/ˈɔːltəd/",
+    "pos": "verb",
+    "kk": "өзгертті",
+    "example": "Altered the chemistry."
+   },
+   {
+    "word": "extinction",
+    "ipa": "/ɪkˈstɪŋkʃn/",
+    "pos": "noun",
+    "kk": "жойылу",
+    "example": "Mass extinction."
+   },
+   {
+    "word": "fertiliser",
+    "ipa": "/ˈfɜːtəlaɪzə/",
+    "pos": "noun",
+    "kk": "тыңайтқыш",
+    "example": "Fertiliser production."
+   },
+   {
+    "word": "criteria",
+    "ipa": "/kraɪˈtɪəriə/",
+    "pos": "noun",
+    "kk": "өлшемдер",
+    "example": "Strict criteria."
+   },
+   {
+    "word": "fallout",
+    "ipa": "/ˈfɔːlaʊt/",
+    "pos": "noun",
+    "kk": "радиоактивті жауын",
+    "example": "Nuclear fallout."
+   },
+   {
+    "word": "undisturbed",
+    "ipa": "/ˌʌndɪˈstɜːbd/",
+    "pos": "adjective",
+    "kk": "бұзылмаған",
+    "example": "Undisturbed layers."
+   },
+   {
+    "word": "colonialism",
+    "ipa": "/kəˈləʊniəlɪzəm/",
+    "pos": "noun",
+    "kk": "отаршылдық",
+    "example": "The history of colonialism."
+   },
+   {
+    "word": "profound",
+    "ipa": "/prəˈfaʊnd/",
+    "pos": "adjective",
+    "kk": "терең",
+    "example": "A profound impact."
+   },
+   {
+    "word": "ongoing",
+    "ipa": "/ˈɒnɡəʊɪŋ/",
+    "pos": "adjective",
+    "kk": "жалғасып жатқан",
+    "example": "An ongoing process."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

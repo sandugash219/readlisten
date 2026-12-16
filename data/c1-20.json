@@ -1,0 +1,1340 @@
+[
+ {
+  "id": "c1-r-196",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Wittgenstein: from picture theory to language games",
+  "minutes": 13,
+  "text": [
+   "Ludwig Wittgenstein is unusual among great philosophers in having produced two influential philosophies, the second largely a critique of the first. Born in 1889 into one of the wealthiest families in Vienna, he studied engineering before turning to the foundations of logic at Cambridge under Bertrand Russell, who soon came to regard his student as a genius.",
+   "His early masterpiece, the 'Tractatus Logico-Philosophicus', written partly while he served as a soldier in the First World War and published in 1921, set out what is often called the picture theory of meaning. A meaningful sentence, Wittgenstein argued, functions like a picture: its elements correspond to objects in the world, and their arrangement mirrors a possible arrangement of those objects. A sentence is true if the arrangement it pictures actually exists. From this it followed that much of traditional philosophy, along with ethics and aesthetics, consisted of statements that pictured nothing and were, strictly speaking, nonsense. The book ends with the famous line: 'Whereof one cannot speak, thereof one must be silent.'",
+   "Convinced that he had solved the problems of philosophy, Wittgenstein abandoned the subject. He gave away his share of the family fortune and worked as a primary school teacher in remote Austrian villages, with mixed success, and later as a gardener and architect. Only in 1929 did he return to Cambridge, increasingly doubtful about his earlier views.",
+   "The thinking of this later period, published after his death in 1951 as 'Philosophical Investigations', rejects the idea that language has a single essence. Words, Wittgenstein now argued, do not get their meaning by standing for objects; their meaning is their use within particular activities, which he called 'language games'. Giving orders, telling jokes, describing a room, praying and greeting are all different games with different rules. To understand a word is to know how to use it in the relevant context.",
+   "He illustrated the point with the word 'game' itself. Board games, card games, ball games and the Olympic Games share no single feature that all games have in common. Instead, they are linked by a network of overlapping similarities, which he compared to the resemblances among members of a family. Many philosophical confusions arise, he suggested, when we assume that every word must name a single essence, and then search in vain for it.",
+   "For the later Wittgenstein, philosophy's task was therefore not to build theories but to untangle such confusions, to 'show the fly the way out of the fly-bottle'. His influence on linguistics, anthropology and even artificial intelligence research, where meaning is often modelled through patterns of use, remains considerable."
+  ],
+  "questions": [
+   {
+    "prompt": "What is unusual about Wittgenstein, according to the first paragraph?",
+    "options": [
+     "He studied engineering",
+     "He produced two philosophies, the second criticising the first",
+     "He was Russell's teacher",
+     "He was poor"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "having produced two influential philosophies, the second largely a critique of the first",
+    "explain_kk": "Екі философия, екіншісі біріншісін сынайды."
+   },
+   {
+    "prompt": "Parts of the Tractatus were written during wartime military service.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "written partly while he served as a soldier in the First World War"
+   },
+   {
+    "prompt": "According to the picture theory, when is a sentence true?",
+    "options": [
+     "When the arrangement it pictures actually exists",
+     "When most people agree with it",
+     "When it is logically complex",
+     "When it concerns ethics"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "A sentence is true if the arrangement it pictures actually exists",
+    "explain_kk": "Бейнелеген жағдай шын болса."
+   },
+   {
+    "prompt": "What did the picture theory imply about ethics and aesthetics?",
+    "options": [
+     "They are the most important subjects",
+     "They should be studied scientifically",
+     "They are a kind of logic",
+     "Their statements were strictly speaking nonsense"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "consisted of statements that pictured nothing and were, strictly speaking, nonsense",
+    "explain_kk": "Мағынасыз сөйлемдер."
+   },
+   {
+    "prompt": "After the Tractatus, Wittgenstein became a very rich man.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Байлығын беріп жіберді.",
+    "evidence": "He gave away his share of the family fortune"
+   },
+   {
+    "prompt": "Wittgenstein was a highly successful school teacher.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Табысы әр түрлі болды.",
+    "evidence": "with mixed success"
+   },
+   {
+    "prompt": "In his later philosophy, what gives words their meaning?",
+    "options": [
+     "The objects they stand for",
+     "Their dictionary definitions",
+     "Their use within particular activities",
+     "Their grammar"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "their meaning is their use within particular activities",
+    "explain_kk": "Қолданысы."
+   },
+   {
+    "prompt": "What does the example of the word 'game' show?",
+    "options": [
+     "All games share one essential feature",
+     "Things called by one word may share only overlapping similarities",
+     "Games are a waste of time",
+     "Philosophy is a game"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "they are linked by a network of overlapping similarities",
+    "explain_kk": "Ортақ бір белгі жоқ, ұқсастық торы."
+   },
+   {
+    "prompt": "The phrase 'in vain' in paragraph 5 means",
+    "options": [
+     "without success",
+     "with pride",
+     "for a long time",
+     "carefully"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "search in vain for it",
+    "explain_kk": "in vain – бекер, нәтижесіз."
+   },
+   {
+    "prompt": "Philosophical Investigations was published during Wittgenstein's lifetime.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қайтыс болғаннан кейін.",
+    "evidence": "published after his death in 1951"
+   },
+   {
+    "prompt": "Wittgenstein married late in life.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Wittgenstein called activities with their own rules of word use 'language ___'. (1 word)",
+    "accept": [
+     "games"
+    ],
+    "focus": "vocab",
+    "evidence": "which he called 'language games'",
+    "explain_kk": "language games – тілдік ойындар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "He compared the links between games to the resemblances among members of a ___. (1 word)",
+    "accept": [
+     "family"
+    ],
+    "focus": "vocab",
+    "evidence": "the resemblances among members of a family",
+    "explain_kk": "family resemblance – отбасылық ұқсастық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "critique",
+    "ipa": "/krɪˈtiːk/",
+    "pos": "noun",
+    "kk": "сын",
+    "example": "A sharp critique."
+   },
+   {
+    "word": "foundations",
+    "ipa": "/faʊnˈdeɪʃnz/",
+    "pos": "noun",
+    "kk": "негіздер",
+    "example": "The foundations of maths."
+   },
+   {
+    "word": "correspond",
+    "ipa": "/ˌkɒrəˈspɒnd/",
+    "pos": "verb",
+    "kk": "сәйкес келу",
+    "example": "Words correspond to objects."
+   },
+   {
+    "word": "mirrors",
+    "ipa": "/ˈmɪrəz/",
+    "pos": "verb",
+    "kk": "бейнелейді",
+    "example": "The novel mirrors real life."
+   },
+   {
+    "word": "aesthetics",
+    "ipa": "/iːsˈθetɪks/",
+    "pos": "noun",
+    "kk": "эстетика",
+    "example": "The study of aesthetics."
+   },
+   {
+    "word": "abandoned",
+    "ipa": "/əˈbændənd/",
+    "pos": "verb",
+    "kk": "тастап кетті",
+    "example": "He abandoned the plan."
+   },
+   {
+    "word": "remote",
+    "ipa": "/rɪˈməʊt/",
+    "pos": "adjective",
+    "kk": "шалғай",
+    "example": "A remote village."
+   },
+   {
+    "word": "essence",
+    "ipa": "/ˈesns/",
+    "pos": "noun",
+    "kk": "мән, болмыс",
+    "example": "The essence of the problem."
+   },
+   {
+    "word": "overlapping",
+    "ipa": "/ˌəʊvəˈlæpɪŋ/",
+    "pos": "adjective",
+    "kk": "бір-бірімен қиылысатын",
+    "example": "Overlapping circles."
+   },
+   {
+    "word": "resemblances",
+    "ipa": "/rɪˈzembləns/",
+    "pos": "noun",
+    "kk": "ұқсастықтар",
+    "example": "Family resemblances."
+   },
+   {
+    "word": "untangle",
+    "ipa": "/ʌnˈtæŋɡl/",
+    "pos": "verb",
+    "kk": "шешу, шиеленісті тарқату",
+    "example": "Untangle the wires."
+   },
+   {
+    "word": "considerable",
+    "ipa": "/kənˈsɪdərəbl/",
+    "pos": "adjective",
+    "kk": "едәуір",
+    "example": "A considerable amount."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-197",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Bretton Woods: designing a world economy",
+  "minutes": 13,
+  "text": [
+   "In July 1944, while the Second World War was still being fought, delegates from forty-four countries gathered at a hotel in Bretton Woods, a resort in the mountains of New Hampshire. Their task was extraordinary: to design rules for the world economy that would prevent a repeat of the disasters of the 1930s, when collapsing trade, competitive currency devaluations and mass unemployment had helped to bring extremists to power.",
+   "The conference was dominated by two figures. John Maynard Keynes led the British delegation; Harry Dexter White, a senior official at the US Treasury, represented the United States. Keynes proposed an ambitious international clearing union with its own currency, the 'bancor', which would put pressure on countries with large trade surpluses as well as on those with deficits. White's plan was more modest and, crucially, reflected the interests of the United States, which was by then the world's largest creditor and held most of the world's gold. White's version largely prevailed.",
+   "The resulting system rested on fixed but adjustable exchange rates. The US dollar was tied to gold at thirty-five dollars an ounce, and other currencies were pegged to the dollar. Countries could change their exchange rate only in cases of 'fundamental disequilibrium'. Two new institutions were created: the International Monetary Fund, to lend to countries facing temporary balance-of-payments problems, and the International Bank for Reconstruction and Development, later part of the World Bank, to finance rebuilding and development.",
+   "For roughly a quarter of a century, the system coincided with an exceptional period of growth in Western economies, sometimes called the 'golden age' of capitalism. Whether Bretton Woods caused this prosperity or merely accompanied it remains debated. But the system contained a flaw identified by the economist Robert Triffin. For the world to have enough dollars for trade, the United States had to run persistent deficits, sending dollars abroad. Yet the more dollars accumulated outside the US, the less credible the promise to exchange them for gold became.",
+   "By the late 1960s, the pressure was mounting, as American spending on the Vietnam War and domestic programmes added to the outflow of dollars. On 15 August 1971, President Richard Nixon announced that the United States would no longer convert dollars into gold for foreign governments. By 1973, the major currencies were floating, their values set by markets.",
+   "The IMF and World Bank survived the end of the system that created them, although their roles changed and both have been criticised, particularly for the conditions they attached to loans to developing countries. Kazakhstan joined both in 1992, soon after independence. And the questions debated at Bretton Woods, about how to balance national freedom with international stability, have never gone away."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the main aim of the Bretton Woods conference?",
+    "options": [
+     "To end the Second World War",
+     "To create a single world currency",
+     "To punish Germany",
+     "To design rules preventing a repeat of the 1930s economic disasters"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "to design rules for the world economy that would prevent a repeat of the disasters of the 1930s",
+    "explain_kk": "1930 жылдардағы апатты болдырмау."
+   },
+   {
+    "prompt": "The conference took place after the Second World War had ended.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Соғыс кезінде.",
+    "evidence": "while the Second World War was still being fought"
+   },
+   {
+    "prompt": "What was distinctive about Keynes's proposal?",
+    "options": [
+     "It favoured creditor countries",
+     "It abolished gold",
+     "It would pressure countries with surpluses as well as deficits",
+     "It gave the US control"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "which would put pressure on countries with large trade surpluses as well as on those with deficits",
+    "explain_kk": "Профицитті елдерге де қысым."
+   },
+   {
+    "prompt": "Why did White's plan largely prevail?",
+    "options": [
+     "It was more ambitious",
+     "It reflected the interests of the dominant creditor nation",
+     "Keynes withdrew",
+     "It was cheaper"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "reflected the interests of the United States, which was by then the world's largest creditor",
+    "explain_kk": "АҚШ мүддесі мен күші."
+   },
+   {
+    "prompt": "Under the system, the dollar was tied to gold at thirty-five dollars an ounce.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "The US dollar was tied to gold at thirty-five dollars an ounce"
+   },
+   {
+    "prompt": "Countries could change their exchange rates whenever they wished.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек түбегейлі теңгерімсіздік кезінде.",
+    "evidence": "only in cases of 'fundamental disequilibrium'"
+   },
+   {
+    "prompt": "What was the IMF designed to do?",
+    "options": [
+     "Lend to countries with temporary balance-of-payments problems",
+     "Finance post-war rebuilding",
+     "Set gold prices",
+     "Regulate private banks"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "to lend to countries facing temporary balance-of-payments problems",
+    "explain_kk": "Уақытша төлем теңгерімі мәселесіне несие."
+   },
+   {
+    "prompt": "What does the writer say about the 'golden age' of growth?",
+    "options": [
+     "Bretton Woods clearly caused it",
+     "It happened only in the US",
+     "It ended in 1950",
+     "It is debated whether the system caused it"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "Whether Bretton Woods caused this prosperity or merely accompanied it remains debated",
+    "explain_kk": "Себеп пе, әлде қатар жүрді ме – талас."
+   },
+   {
+    "prompt": "What was the flaw identified by Triffin?",
+    "options": [
+     "Gold was too cheap",
+     "The IMF had too little money",
+     "Supplying dollars required US deficits that undermined confidence in gold convertibility",
+     "Exchange rates were too flexible"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the less credible the promise to exchange them for gold became",
+    "explain_kk": "Доллар көбейген сайын алтынға айырбас сенімсіз болды."
+   },
+   {
+    "prompt": "The word 'credible' in paragraph 4 is closest in meaning to",
+    "options": [
+     "expensive",
+     "believable",
+     "legal",
+     "popular"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the less credible the promise",
+    "explain_kk": "credible – сенімді."
+   },
+   {
+    "prompt": "Nixon's 1971 announcement ended dollar-gold conversion for foreign governments.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "would no longer convert dollars into gold for foreign governments"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Keynes's proposed international currency was called the '___'. (1 word)",
+    "accept": [
+     "bancor"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'bancor'",
+    "explain_kk": "bancor – банкор."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "By 1973, major currencies were ___, with values set by markets. (1 word)",
+    "accept": [
+     "floating"
+    ],
+    "focus": "vocab",
+    "evidence": "the major currencies were floating",
+    "explain_kk": "floating – еркін өзгермелі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "delegates",
+    "ipa": "/ˈdelɪɡəts/",
+    "pos": "noun",
+    "kk": "делегаттар",
+    "example": "Delegates from many countries."
+   },
+   {
+    "word": "devaluations",
+    "ipa": "/ˌdiːvæljuˈeɪʃnz/",
+    "pos": "noun",
+    "kk": "девальвациялар",
+    "example": "Currency devaluations."
+   },
+   {
+    "word": "surpluses",
+    "ipa": "/ˈsɜːpləsɪz/",
+    "pos": "noun",
+    "kk": "профицит, артықтық",
+    "example": "Trade surpluses."
+   },
+   {
+    "word": "deficits",
+    "ipa": "/ˈdefɪsɪts/",
+    "pos": "noun",
+    "kk": "тапшылықтар",
+    "example": "Budget deficits."
+   },
+   {
+    "word": "creditor",
+    "ipa": "/ˈkredɪtə/",
+    "pos": "noun",
+    "kk": "кредитор",
+    "example": "A major creditor."
+   },
+   {
+    "word": "prevailed",
+    "ipa": "/prɪˈveɪld/",
+    "pos": "verb",
+    "kk": "басым түсті",
+    "example": "Common sense prevailed."
+   },
+   {
+    "word": "pegged",
+    "ipa": "/peɡd/",
+    "pos": "verb",
+    "kk": "байланған",
+    "example": "Pegged to the dollar."
+   },
+   {
+    "word": "disequilibrium",
+    "ipa": "/ˌdɪsiːkwɪˈlɪbriəm/",
+    "pos": "noun",
+    "kk": "теңгерімсіздік",
+    "example": "Market disequilibrium."
+   },
+   {
+    "word": "coincided",
+    "ipa": "/ˌkəʊɪnˈsaɪdɪd/",
+    "pos": "verb",
+    "kk": "тұспа-тұс келді",
+    "example": "The events coincided."
+   },
+   {
+    "word": "persistent",
+    "ipa": "/pəˈsɪstənt/",
+    "pos": "adjective",
+    "kk": "тұрақты, ұзаққа созылған",
+    "example": "Persistent rain."
+   },
+   {
+    "word": "credible",
+    "ipa": "/ˈkredəbl/",
+    "pos": "adjective",
+    "kk": "сенімді",
+    "example": "A credible witness."
+   },
+   {
+    "word": "convert",
+    "ipa": "/kənˈvɜːt/",
+    "pos": "verb",
+    "kk": "айырбастау",
+    "example": "Convert dollars to euros."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-198",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Antimatter: the missing half of the universe",
+  "minutes": 13,
+  "text": [
+   "In 1928, the British physicist Paul Dirac wrote down an equation that combined quantum mechanics with Einstein's special theory of relativity to describe the behaviour of electrons. The equation worked beautifully, but it had a puzzling feature: it allowed solutions that seemed to describe electrons with negative energy. Rather than dismiss these as mathematical artefacts, Dirac eventually proposed that they pointed to a new particle, identical to the electron in mass but with the opposite electric charge.",
+   "The prediction was confirmed with remarkable speed. In 1932, the American physicist Carl Anderson, studying cosmic rays with a cloud chamber, photographed a track curving the 'wrong' way in a magnetic field: a particle with the mass of an electron but a positive charge. He called it the positron. Dirac received the Nobel Prize in 1933, Anderson in 1936. It soon became clear that every type of particle has a corresponding antiparticle; antiprotons were produced in a laboratory in 1955.",
+   "When a particle meets its antiparticle, the two annihilate, converting their entire mass into energy according to Einstein's equation E = mc². This makes antimatter the most efficient fuel imaginable in principle. In practice, it is extraordinarily difficult and expensive to make: all the antimatter ever produced at CERN, the European laboratory near Geneva, would amount to only a few billionths of a gram, far too little to power anything. Science-fiction fears about antimatter bombs are therefore, for the foreseeable future, unfounded.",
+   "Antimatter is nevertheless already useful. Positron emission tomography, or PET, a widely used medical imaging technique, depends on it. Patients are given a substance containing a radioactive isotope that emits positrons; when these meet electrons in the body, they annihilate and produce pairs of gamma rays travelling in opposite directions, which detectors use to build images of activity in organs such as the brain.",
+   "The deepest puzzle concerns the universe itself. According to our best theories, the Big Bang should have produced matter and antimatter in equal amounts. Had it done so, the two would have annihilated almost completely, leaving a universe filled with radiation but without galaxies, stars or people. Yet the observable universe appears to consist almost entirely of matter. Something must have tipped the balance very slightly, by around one part in a billion, in matter's favour.",
+   "Physicists have found small differences in the behaviour of matter and antimatter, but so far nowhere near enough to explain the imbalance. Experiments at CERN now trap antihydrogen atoms in magnetic fields to compare them with ordinary hydrogen with extraordinary precision, and in 2023 confirmed that antimatter falls downwards under gravity, as theory predicted. Why we exist at all remains one of the great unanswered questions of physics."
+  ],
+  "questions": [
+   {
+    "prompt": "What puzzling feature did Dirac's equation have?",
+    "options": [
+     "It allowed solutions with negative energy",
+     "It ignored relativity",
+     "It predicted protons",
+     "It did not describe electrons"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it allowed solutions that seemed to describe electrons with negative energy",
+    "explain_kk": "Теріс энергиялы шешімдер."
+   },
+   {
+    "prompt": "How did Dirac interpret these solutions?",
+    "options": [
+     "As mistakes to be ignored",
+     "As proof that relativity was wrong",
+     "As heavier electrons",
+     "As evidence of a new particle with opposite charge"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "they pointed to a new particle, identical to the electron in mass but with the opposite electric charge",
+    "explain_kk": "Жаңа бөлшек."
+   },
+   {
+    "prompt": "Anderson discovered the positron while studying cosmic rays.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "studying cosmic rays with a cloud chamber"
+   },
+   {
+    "prompt": "Anderson received the Nobel Prize before Dirac.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дирак ертерек.",
+    "evidence": "Dirac received the Nobel Prize in 1933, Anderson in 1936"
+   },
+   {
+    "prompt": "What happens when a particle meets its antiparticle?",
+    "options": [
+     "They combine into a heavier particle",
+     "They repel each other",
+     "They annihilate and convert their mass into energy",
+     "Nothing happens"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the two annihilate, converting their entire mass into energy",
+    "explain_kk": "Аннигиляция – массасы энергияға айналады."
+   },
+   {
+    "prompt": "Why does the writer say fears of antimatter bombs are unfounded?",
+    "options": [
+     "Antimatter is harmless",
+     "Only tiny amounts can be produced",
+     "CERN has banned it",
+     "Antimatter does not release energy"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "would amount to only a few billionths of a gram",
+    "explain_kk": "Өте аз мөлшер ғана алынады."
+   },
+   {
+    "prompt": "The word 'unfounded' in paragraph 3 is closest in meaning to",
+    "options": [
+     "without basis",
+     "dangerous",
+     "popular",
+     "secret"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "are therefore, for the foreseeable future, unfounded",
+    "explain_kk": "unfounded – негізсіз."
+   },
+   {
+    "prompt": "PET scans use positrons.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Positron emission tomography, or PET"
+   },
+   {
+    "prompt": "What would have happened if the Big Bang had produced equal amounts of matter and antimatter?",
+    "options": [
+     "More galaxies would exist",
+     "Antimatter would dominate",
+     "Nothing would change",
+     "The universe would contain radiation but no galaxies or people"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "leaving a universe filled with radiation but without galaxies, stars or people",
+    "explain_kk": "Галактикасыз, тек сәулелену."
+   },
+   {
+    "prompt": "Physicists have found differences between matter and antimatter large enough to explain the imbalance.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жеткіліксіз.",
+    "evidence": "nowhere near enough to explain the imbalance"
+   },
+   {
+    "prompt": "CERN experiments in 2023 found that antimatter falls upwards.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Төмен түседі.",
+    "evidence": "confirmed that antimatter falls downwards under gravity"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The antiparticle of the electron is called the ___. (1 word)",
+    "accept": [
+     "positron"
+    ],
+    "focus": "vocab",
+    "evidence": "He called it the positron",
+    "explain_kk": "positron – позитрон."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Experiments at CERN trap ___ atoms in magnetic fields. (1 word)",
+    "accept": [
+     "antihydrogen"
+    ],
+    "focus": "vocab",
+    "evidence": "trap antihydrogen atoms",
+    "explain_kk": "antihydrogen – антисутегі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "artefacts",
+    "ipa": "/ˈɑːtɪfækts/",
+    "pos": "noun",
+    "kk": "жасанды нәтижелер, артефактілер",
+    "example": "Mathematical artefacts."
+   },
+   {
+    "word": "identical",
+    "ipa": "/aɪˈdentɪkl/",
+    "pos": "adjective",
+    "kk": "бірдей",
+    "example": "Identical twins."
+   },
+   {
+    "word": "curving",
+    "ipa": "/ˈkɜːvɪŋ/",
+    "pos": "verb",
+    "kk": "иілу",
+    "example": "A road curving left."
+   },
+   {
+    "word": "corresponding",
+    "ipa": "/ˌkɒrəˈspɒndɪŋ/",
+    "pos": "adjective",
+    "kk": "сәйкес",
+    "example": "The corresponding answer."
+   },
+   {
+    "word": "annihilate",
+    "ipa": "/əˈnaɪəleɪt/",
+    "pos": "verb",
+    "kk": "жою, аннигиляциялану",
+    "example": "Particles annihilate."
+   },
+   {
+    "word": "extraordinarily",
+    "ipa": "/ɪkˈstrɔːdnrəli/",
+    "pos": "adverb",
+    "kk": "ерекше, өте",
+    "example": "Extraordinarily difficult."
+   },
+   {
+    "word": "unfounded",
+    "ipa": "/ʌnˈfaʊndɪd/",
+    "pos": "adjective",
+    "kk": "негізсіз",
+    "example": "Unfounded fears."
+   },
+   {
+    "word": "isotope",
+    "ipa": "/ˈaɪsətəʊp/",
+    "pos": "noun",
+    "kk": "изотоп",
+    "example": "A radioactive isotope."
+   },
+   {
+    "word": "emits",
+    "ipa": "/iˈmɪts/",
+    "pos": "verb",
+    "kk": "шығарады",
+    "example": "The Sun emits light."
+   },
+   {
+    "word": "observable",
+    "ipa": "/əbˈzɜːvəbl/",
+    "pos": "adjective",
+    "kk": "бақыланатын",
+    "example": "The observable universe."
+   },
+   {
+    "word": "tipped",
+    "ipa": "/tɪpt/",
+    "pos": "verb",
+    "kk": "ауыстырды (теңгерімді)",
+    "example": "Tipped the balance."
+   },
+   {
+    "word": "imbalance",
+    "ipa": "/ɪmˈbæləns/",
+    "pos": "noun",
+    "kk": "теңгерімсіздік",
+    "example": "A trade imbalance."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-199",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Tolstoy's 'War and Peace' and the question of who makes history",
+  "minutes": 13,
+  "text": [
+   "Leo Tolstoy's 'War and Peace', published in instalments between 1865 and 1869, is famous for its length, its hundreds of characters and its panoramic portrait of Russian society during the Napoleonic Wars. Less often remembered is that the novel is also an extended argument about history, and that Tolstoy interrupts his story repeatedly, especially towards the end, to make it.",
+   "The question that troubled him was deceptively simple: what causes historical events? Historians of his time, Tolstoy complained, typically explained events through the will of great men. Napoleon invaded Russia in 1812 because he chose to; the war unfolded according to his plans and those of his generals. Tolstoy found this explanation absurd. Hundreds of thousands of men marched across Europe and killed one another, he observed, not because of the decision of a single person but because of the convergence of countless individual wills, each pursuing its own small ends.",
+   "To make his point, Tolstoy portrays Napoleon as vain and self-deceived, a man who believes he is directing events while in reality being carried along by them. At the Battle of Borodino, Napoleon issues orders that cannot be carried out, because the situation on the battlefield changes faster than messages can travel. The Russian commander Kutuzov, by contrast, is shown as wise precisely because he understands his limited power. He dozes during councils of war, avoids unnecessary battles and waits for the French army, overextended and exhausted, to destroy itself.",
+   "Tolstoy compared history to calculus: just as mathematicians understand motion by summing infinitely small quantities, historians should study the infinitely small actions of ordinary people rather than the decisions of rulers. Only by integrating these, he suggested, could we hope to grasp the laws of history, though he doubted whether this could ever be fully achieved.",
+   "Many readers have found these philosophical chapters tiresome; the novelist Ivan Turgenev, among others, complained about them. Critics have also pointed out a tension within the novel. Tolstoy insists that individuals cannot shape history, yet his characters, such as Pierre Bezukhov and Natasha Rostova, experience their own choices as profoundly meaningful. Isaiah Berlin, in his famous essay 'The Hedgehog and the Fox', interpreted Tolstoy as a writer who was by nature a fox, seeing the world in its endless variety, but who longed to be a hedgehog, possessing a single unifying vision.",
+   "Whatever one thinks of his theory, Tolstoy's scepticism about 'great man' history anticipated later approaches that emphasise economic, social and environmental forces. And his central question, how far individuals are free when they are part of vast collective movements, remains very much alive."
+  ],
+  "questions": [
+   {
+    "prompt": "According to the first paragraph, what is often forgotten about War and Peace?",
+    "options": [
+     "Its length",
+     "Its Russian setting",
+     "That it contains an argument about history",
+     "Its many characters"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the novel is also an extended argument about history",
+    "explain_kk": "Тарих туралы пікірталас."
+   },
+   {
+    "prompt": "What view of history did Tolstoy reject?",
+    "options": [
+     "That economics drives history",
+     "That events are caused by the will of great men",
+     "That ordinary people matter",
+     "That history follows laws"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "explained events through the will of great men",
+    "explain_kk": "Ұлы адамдардың еркі."
+   },
+   {
+    "prompt": "How does Tolstoy explain the war of 1812?",
+    "options": [
+     "As the result of the convergence of countless individual wills",
+     "As the result of Napoleon's genius",
+     "As an accident",
+     "As God's punishment"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the convergence of countless individual wills",
+    "explain_kk": "Сансыз жеке еріктердің тоғысуы."
+   },
+   {
+    "prompt": "Tolstoy portrays Napoleon as fully in control of events.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Оқиғалар оны алып кетеді.",
+    "evidence": "a man who believes he is directing events while in reality being carried along by them"
+   },
+   {
+    "prompt": "Why is Kutuzov presented as wise?",
+    "options": [
+     "He gives brilliant orders",
+     "He attacks frequently",
+     "He admires Napoleon",
+     "He understands the limits of his power"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "he understands his limited power",
+    "explain_kk": "Билігінің шектеулі екенін түсінеді."
+   },
+   {
+    "prompt": "Kutuzov waited for the French army to weaken itself.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "waits for the French army, overextended and exhausted, to destroy itself"
+   },
+   {
+    "prompt": "Why does Tolstoy compare history to calculus?",
+    "options": [
+     "Both are difficult subjects",
+     "He studied mathematics",
+     "Both should sum infinitely small quantities",
+     "Calculus was invented in Russia"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "historians should study the infinitely small actions of ordinary people",
+    "explain_kk": "Шексіз кішкене әрекеттерді жинақтау."
+   },
+   {
+    "prompt": "Turgenev admired the philosophical chapters of War and Peace.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шағымданған.",
+    "evidence": "the novelist Ivan Turgenev, among others, complained about them"
+   },
+   {
+    "prompt": "What tension do critics point out in the novel?",
+    "options": [
+     "The battles are inaccurate",
+     "The characters' choices feel meaningful despite Tolstoy's theory",
+     "The novel is too short",
+     "Napoleon is shown too positively"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "his characters, such as Pierre Bezukhov and Natasha Rostova, experience their own choices as profoundly meaningful",
+    "explain_kk": "Кейіпкерлер таңдауын маңызды сезінеді."
+   },
+   {
+    "prompt": "According to Berlin, Tolstoy was",
+    "options": [
+     "a fox who longed to be a hedgehog",
+     "a hedgehog who wanted to be a fox",
+     "neither a fox nor a hedgehog",
+     "a historian rather than a novelist"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "was by nature a fox",
+    "explain_kk": "Түлкі болып, кірпі болуды аңсады."
+   },
+   {
+    "prompt": "The word 'scepticism' in the last paragraph is closest in meaning to",
+    "options": [
+     "enthusiasm",
+     "fear",
+     "ignorance",
+     "doubt"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Tolstoy's scepticism about 'great man' history",
+    "explain_kk": "scepticism – күмән."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "War and Peace was published in ___ between 1865 and 1869. (1 word)",
+    "accept": [
+     "instalments"
+    ],
+    "focus": "vocab",
+    "evidence": "published in instalments",
+    "explain_kk": "instalments – бөлім-бөліммен."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Berlin's famous essay is called 'The ___ and the Fox'. (1 word)",
+    "accept": [
+     "Hedgehog"
+    ],
+    "focus": "vocab",
+    "evidence": "'The Hedgehog and the Fox'",
+    "explain_kk": "hedgehog – кірпі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "instalments",
+    "ipa": "/ɪnˈstɔːlmənts/",
+    "pos": "noun",
+    "kk": "бөліктер (жариялау)",
+    "example": "Paid in instalments."
+   },
+   {
+    "word": "panoramic",
+    "ipa": "/ˌpænəˈræmɪk/",
+    "pos": "adjective",
+    "kk": "кең ауқымды",
+    "example": "A panoramic view."
+   },
+   {
+    "word": "unfolded",
+    "ipa": "/ʌnˈfəʊldɪd/",
+    "pos": "verb",
+    "kk": "өрбіді",
+    "example": "The story unfolded."
+   },
+   {
+    "word": "convergence",
+    "ipa": "/kənˈvɜːdʒəns/",
+    "pos": "noun",
+    "kk": "тоғысу",
+    "example": "A convergence of interests."
+   },
+   {
+    "word": "vain",
+    "ipa": "/veɪn/",
+    "pos": "adjective",
+    "kk": "мақтаншақ",
+    "example": "A vain man."
+   },
+   {
+    "word": "dozes",
+    "ipa": "/ˈdəʊzɪz/",
+    "pos": "verb",
+    "kk": "қалғиды",
+    "example": "He dozes after lunch."
+   },
+   {
+    "word": "overextended",
+    "ipa": "/ˌəʊvərɪkˈstendɪd/",
+    "pos": "adjective",
+    "kk": "шамадан тыс созылған",
+    "example": "An overextended army."
+   },
+   {
+    "word": "integrating",
+    "ipa": "/ˈɪntɪɡreɪtɪŋ/",
+    "pos": "verb",
+    "kk": "біріктіру",
+    "example": "Integrating new ideas."
+   },
+   {
+    "word": "tiresome",
+    "ipa": "/ˈtaɪəsəm/",
+    "pos": "adjective",
+    "kk": "жалықтыратын",
+    "example": "A tiresome task."
+   },
+   {
+    "word": "profoundly",
+    "ipa": "/prəˈfaʊndli/",
+    "pos": "adverb",
+    "kk": "терең",
+    "example": "Profoundly moved."
+   },
+   {
+    "word": "unifying",
+    "ipa": "/ˈjuːnɪfaɪɪŋ/",
+    "pos": "adjective",
+    "kk": "біріктіруші",
+    "example": "A unifying idea."
+   },
+   {
+    "word": "scepticism",
+    "ipa": "/ˈskeptɪsɪzəm/",
+    "pos": "noun",
+    "kk": "күмәншілдік",
+    "example": "Healthy scepticism."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-200",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Botai: did the first horse riders live in Kazakhstan?",
+  "minutes": 13,
+  "text": [
+   "Few animals have changed human history as profoundly as the horse. Horses transformed transport, warfare, farming and communication across Eurasia, and the culture of the Kazakh steppe has been bound up with them for millennia. Yet where and when people first domesticated horses has been one of archaeology's most persistent puzzles, and for two decades a site in northern Kazakhstan stood at the centre of the debate.",
+   "Botai, near the modern city of Petropavl, is a settlement dating to around 3500 BC, excavated from the 1980s onwards by the Kazakh archaeologist Viktor Zaibert. Its inhabitants lived in semi-underground houses, and the site has yielded an astonishing number of animal bones, more than three hundred thousand, of which well over ninety per cent belong to horses. Clearly, horses were central to life at Botai. The question was whether they were hunted wild animals or domesticated ones.",
+   "Several lines of evidence pointed to domestication. In 2009, a team led by Alan Outram reported traces of mare's milk fats on Botai pottery, suggesting that the inhabitants milked horses, a practice that implies some control over the animals. Some horse teeth showed wear that might have been caused by a bit, the mouthpiece used to control a ridden horse. Enclosures that appeared to be corrals were identified by changes in soil chemistry consistent with concentrated dung. For many researchers, Botai seemed to provide the earliest evidence of horse domestication anywhere.",
+   "Then, in 2018, a genetic study complicated the story dramatically. When researchers sequenced ancient DNA from Botai horses, they found that these animals were not the ancestors of modern domestic horses. Instead, they were most closely related to Przewalski's horses, long thought to be the last truly wild horses on Earth. If the Botai horses had been domesticated, then Przewalski's horses were not truly wild but feral, descended from animals that had escaped human control.",
+   "A further study in 2021 traced the ancestry of modern domestic horses to the western Eurasian steppe, in the lower Volga-Don region of what is now southern Russia, around 2200 BC. From there, these horses spread rapidly across Asia and Europe within a few centuries, largely replacing other horse populations, a process closely linked with the spread of spoked-wheel chariots.",
+   "Debate about Botai continues. Some scholars now doubt the evidence for bits and argue that Botai people may have been specialised hunters, perhaps managing wild herds rather than fully domesticating them. Others maintain that the milk residues are hard to explain without domestication. Either way, Botai remains crucial to understanding one of humanity's most important partnerships, and a reminder that the history of the steppe is far older than written records."
+  ],
+  "questions": [
+   {
+    "prompt": "Why has Botai been important in archaeology?",
+    "options": [
+     "It is the oldest city in Kazakhstan",
+     "It contains royal tombs",
+     "It was central to the debate about horse domestication",
+     "It was a trading centre"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "a site in northern Kazakhstan stood at the centre of the debate",
+    "explain_kk": "Жылқыны қолға үйрету талқысының орталығы."
+   },
+   {
+    "prompt": "Most of the animal bones found at Botai belong to horses.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә, 90%-дан астамы.",
+    "evidence": "well over ninety per cent belong to horses"
+   },
+   {
+    "prompt": "Why does the discovery of mare's milk fats suggest domestication?",
+    "options": [
+     "Wild horses produce no milk",
+     "Milking implies some control over the animals",
+     "Milk was used for pottery",
+     "Only kings drank milk"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "a practice that implies some control over the animals",
+    "explain_kk": "Сауу – бақылауды білдіреді."
+   },
+   {
+    "prompt": "What might the wear on some horse teeth indicate?",
+    "options": [
+     "The use of a bit for riding",
+     "Disease",
+     "Old age",
+     "A grass diet"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "wear that might have been caused by a bit",
+    "explain_kk": "Ауыздықтың ізі."
+   },
+   {
+    "prompt": "How were possible corrals identified?",
+    "options": [
+     "From written records",
+     "From wooden posts",
+     "From paintings",
+     "From changes in soil chemistry"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "identified by changes in soil chemistry consistent with concentrated dung",
+    "explain_kk": "Топырақ химиясы бойынша."
+   },
+   {
+    "prompt": "The 2018 study showed Botai horses were ancestors of modern domestic horses.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ата-тегі емес.",
+    "evidence": "these animals were not the ancestors of modern domestic horses"
+   },
+   {
+    "prompt": "What did the 2018 study imply about Przewalski's horses?",
+    "options": [
+     "They are extinct",
+     "They came from Russia",
+     "They may be feral rather than truly wild",
+     "They were never ridden"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Przewalski's horses were not truly wild but feral",
+    "explain_kk": "Жабайыланған болуы мүмкін."
+   },
+   {
+    "prompt": "The word 'feral' in paragraph 4 is closest in meaning to",
+    "options": [
+     "very fast",
+     "descended from domestic animals that returned to the wild",
+     "extremely rare",
+     "bred for racing"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "not truly wild but feral, descended from animals that had escaped human control",
+    "explain_kk": "feral – қайта жабайыланған."
+   },
+   {
+    "prompt": "Modern domestic horses originated in the lower Volga-Don region.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the lower Volga-Don region"
+   },
+   {
+    "prompt": "Modern domestic horses spread slowly over many thousands of years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше ғасырда тез тарады.",
+    "evidence": "spread rapidly across Asia and Europe within a few centuries"
+   },
+   {
+    "prompt": "What is the writer's conclusion about Botai?",
+    "options": [
+     "It remains crucial whatever the outcome of the debate",
+     "It has been proven irrelevant",
+     "It was a myth",
+     "It should be closed to research"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "Botai remains crucial to understanding one of humanity's most important partnerships",
+    "explain_kk": "Қалай болса да маңызды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Modern horses spread together with spoked-wheel ___. (1 word)",
+    "accept": [
+     "chariots"
+    ],
+    "focus": "vocab",
+    "evidence": "spoked-wheel chariots",
+    "explain_kk": "chariots – соғыс арбалары."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Botai was excavated by the Kazakh archaeologist Viktor ___. (1 word)",
+    "accept": [
+     "Zaibert"
+    ],
+    "focus": "vocab",
+    "evidence": "Viktor Zaibert",
+    "explain_kk": "Зайберт – қазақстандық археолог."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "domesticated",
+    "ipa": "/dəˈmestɪkeɪtɪd/",
+    "pos": "verb",
+    "kk": "қолға үйретілді",
+    "example": "Dogs were domesticated early."
+   },
+   {
+    "word": "millennia",
+    "ipa": "/mɪˈleniə/",
+    "pos": "noun",
+    "kk": "мыңжылдықтар",
+    "example": "Over millennia."
+   },
+   {
+    "word": "excavated",
+    "ipa": "/ˈekskəveɪtɪd/",
+    "pos": "verb",
+    "kk": "қазылды",
+    "example": "The site was excavated."
+   },
+   {
+    "word": "inhabitants",
+    "ipa": "/ɪnˈhæbɪtənts/",
+    "pos": "noun",
+    "kk": "тұрғындар",
+    "example": "Local inhabitants."
+   },
+   {
+    "word": "yielded",
+    "ipa": "/ˈjiːldɪd/",
+    "pos": "verb",
+    "kk": "берді (нәтиже)",
+    "example": "The search yielded results."
+   },
+   {
+    "word": "pottery",
+    "ipa": "/ˈpɒtəri/",
+    "pos": "noun",
+    "kk": "қыш ыдыс",
+    "example": "Ancient pottery."
+   },
+   {
+    "word": "enclosures",
+    "ipa": "/ɪnˈkləʊʒəz/",
+    "pos": "noun",
+    "kk": "қоршаулар",
+    "example": "Animal enclosures."
+   },
+   {
+    "word": "dung",
+    "ipa": "/dʌŋ/",
+    "pos": "noun",
+    "kk": "көң",
+    "example": "Horse dung."
+   },
+   {
+    "word": "sequenced",
+    "ipa": "/ˈsiːkwənst/",
+    "pos": "verb",
+    "kk": "тізбегін анықтады",
+    "example": "They sequenced the genome."
+   },
+   {
+    "word": "feral",
+    "ipa": "/ˈferəl/",
+    "pos": "adjective",
+    "kk": "қайта жабайыланған",
+    "example": "Feral cats."
+   },
+   {
+    "word": "ancestry",
+    "ipa": "/ˈænsestri/",
+    "pos": "noun",
+    "kk": "ата-тек",
+    "example": "Kazakh ancestry."
+   },
+   {
+    "word": "residues",
+    "ipa": "/ˈrezɪdjuːz/",
+    "pos": "noun",
+    "kk": "қалдықтар",
+    "example": "Chemical residues."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

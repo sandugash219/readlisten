@@ -1,0 +1,1150 @@
+[
+ {
+  "id": "b1-r-216",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "Basketball: a game invented in two weeks",
+  "minutes": 8,
+  "text": [
+   "Most sports developed slowly over hundreds of years, and nobody knows exactly who invented them. Basketball is different. We know the inventor, the place and even the month it was created: December 1891.",
+   "James Naismith was a Canadian teacher of physical education at a college in Springfield, Massachusetts, in the United States. His boss gave him a difficult task. In winter, the weather was too cold and snowy for students to play football or baseball outside, and the young men were bored and restless doing exercises in the gym. Naismith had fourteen days to invent a new indoor game that was active but not too rough.",
+   "Naismith thought carefully about the problem. He decided that players should not run with the ball, because this led to tackling, which was dangerous on a hard floor. Instead, they would have to pass it. He also decided that the goal should be above the players' heads, so that they would need skill and accuracy rather than strength to score. He asked the school caretaker for two boxes, but the caretaker could only find two old peach baskets. Naismith nailed them to the balcony of the gym, about three metres high. This is still the height of a basketball hoop today.",
+   "Naismith wrote thirteen simple rules and pinned them to the gym's notice board. The first game was played by eighteen students, nine on each team, with a football. Only one goal was scored. Because the baskets still had bottoms, someone had to climb a ladder to get the ball out every time a team scored. It took several years before people thought of cutting a hole in the bottom.",
+   "The game spread very quickly, partly because many of Naismith's students were training to become sports teachers and took it to other schools. Women started playing almost immediately, and the first women's college game took place in 1893. Basketball became an Olympic sport in 1936 at the Berlin Games, and Naismith, then seventy-four, was there to watch.",
+   "Today, basketball is played by hundreds of millions of people around the world, and the NBA, the professional league in North America, is watched in more than two hundred countries. Not bad for a game invented in two weeks to stop bored students from causing trouble."
+  ],
+  "questions": [
+   {
+    "prompt": "What is unusual about basketball compared with most sports?",
+    "options": [
+     "It is very old",
+     "We know exactly who invented it and when",
+     "It is played outside",
+     "It has no rules"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "We know the inventor, the place and even the month",
+    "explain_kk": "Кім, қашан ойлап тапқаны белгілі."
+   },
+   {
+    "prompt": "Why did Naismith need to invent a new game?",
+    "options": [
+     "Students were bored indoors during the cold winter",
+     "Students wanted a new hobby",
+     "The college had no money",
+     "Football was banned"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the young men were bored and restless doing exercises in the gym",
+    "explain_kk": "Қыста жабық залда жалықты."
+   },
+   {
+    "prompt": "Naismith had a month to invent the game.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Он төрт күн.",
+    "evidence": "Naismith had fourteen days"
+   },
+   {
+    "prompt": "Why did Naismith decide players should not run with the ball?",
+    "options": [
+     "It was too slow",
+     "The gym was small",
+     "It was boring",
+     "It led to dangerous tackling"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "this led to tackling, which was dangerous on a hard floor",
+    "explain_kk": "Қауіпті күрестен сақтау."
+   },
+   {
+    "prompt": "Why was the goal placed above the players' heads?",
+    "options": [
+     "To save space",
+     "Because baskets were there already",
+     "To make scoring depend on skill, not strength",
+     "To make the game faster"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "so that they would need skill and accuracy rather than strength to score",
+    "explain_kk": "Күш емес, шеберлік керек."
+   },
+   {
+    "prompt": "The caretaker gave Naismith two boxes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шабдалы себеттері.",
+    "evidence": "the caretaker could only find two old peach baskets"
+   },
+   {
+    "prompt": "The first game had many goals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бір гол.",
+    "evidence": "Only one goal was scored"
+   },
+   {
+    "prompt": "Why did someone need a ladder in the early games?",
+    "options": [
+     "To fix the lights",
+     "To take the ball out of the basket",
+     "To watch the game",
+     "To reach the balcony seats"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "someone had to climb a ladder to get the ball out",
+    "explain_kk": "Допты алу үшін."
+   },
+   {
+    "prompt": "Why did basketball spread so quickly?",
+    "options": [
+     "Many of Naismith's students became sports teachers",
+     "It was on television",
+     "The government promoted it",
+     "It was cheap to watch"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "many of Naismith's students were training to become sports teachers",
+    "explain_kk": "Студенттері мұғалім болды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Naismith nailed the baskets to the ___ of the gym. (1 word)",
+    "accept": [
+     "balcony"
+    ],
+    "focus": "vocab",
+    "evidence": "nailed them to the balcony of the gym",
+    "explain_kk": "balcony – балкон."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Basketball became an Olympic sport at the ___ Games in 1936. (1 word)",
+    "accept": [
+     "Berlin"
+    ],
+    "focus": "vocab",
+    "evidence": "at the Berlin Games",
+    "explain_kk": "Berlin – Берлин."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "restless",
+    "ipa": "/ˈrestləs/",
+    "pos": "adjective",
+    "kk": "тынымсыз, мазасыз",
+    "example": "Restless children."
+   },
+   {
+    "word": "rough",
+    "ipa": "/rʌf/",
+    "pos": "adjective",
+    "kk": "дөрекі, қатты",
+    "example": "A rough game."
+   },
+   {
+    "word": "tackling",
+    "ipa": "/ˈtæklɪŋ/",
+    "pos": "noun",
+    "kk": "күресіп доп алу",
+    "example": "Hard tackling."
+   },
+   {
+    "word": "accuracy",
+    "ipa": "/ˈækjərəsi/",
+    "pos": "noun",
+    "kk": "дәлдік",
+    "example": "Shooting accuracy."
+   },
+   {
+    "word": "caretaker",
+    "ipa": "/ˈkeəteɪkə/",
+    "pos": "noun",
+    "kk": "күтуші, қараушы",
+    "example": "The school caretaker."
+   },
+   {
+    "word": "nailed",
+    "ipa": "/neɪld/",
+    "pos": "verb",
+    "kk": "шегеледі",
+    "example": "He nailed a sign."
+   },
+   {
+    "word": "hoop",
+    "ipa": "/huːp/",
+    "pos": "noun",
+    "kk": "шеңбер, сақина",
+    "example": "A basketball hoop."
+   },
+   {
+    "word": "pinned",
+    "ipa": "/pɪnd/",
+    "pos": "verb",
+    "kk": "түйреді, ілді",
+    "example": "Pinned to the wall."
+   },
+   {
+    "word": "ladder",
+    "ipa": "/ˈlædə/",
+    "pos": "noun",
+    "kk": "саты",
+    "example": "Climb a ladder."
+   },
+   {
+    "word": "league",
+    "ipa": "/liːɡ/",
+    "pos": "noun",
+    "kk": "лига",
+    "example": "A football league."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of basketball and James Naismith"
+  }
+ },
+ {
+  "id": "b1-r-217",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The amazing journey of the monarch butterfly",
+  "minutes": 8,
+  "text": [
+   "Every autumn, millions of orange and black monarch butterflies begin one of the most remarkable journeys in the animal world. They fly from Canada and the northern United States to a few mountain forests in central Mexico, a distance of up to four thousand five hundred kilometres. For an insect that weighs less than a gram, this is an incredible achievement.",
+   "What makes the journey even more surprising is that no single butterfly makes the full round trip. Monarchs that are born in summer live for only a few weeks. But the generation born at the end of summer is different. These butterflies live for up to eight or nine months, long enough to fly south, spend the winter in Mexico and start the journey north in spring. On the way back, they lay eggs and die. It then takes three or four more generations to reach Canada again. This means that the butterflies flying to Mexico each autumn have never been there before, yet they find the same forests, sometimes even the same trees, that their great-great-grandparents used.",
+   "How do they do it? Scientists believe monarchs use the Sun as a compass, together with an internal clock in their antennae that helps them adjust for the Sun's movement during the day. On cloudy days, they may also use the Earth's magnetic field.",
+   "In Mexico, the monarchs gather in huge numbers on fir trees high in the mountains, where the cool temperature helps them save energy. A single tree can be covered by thousands of butterflies, and the branches sometimes bend under their weight. The place was unknown to scientists until 1975, when it was found with the help of local people.",
+   "Unfortunately, the number of monarchs has fallen sharply in recent decades. One main reason is the loss of milkweed, the only plant that monarch caterpillars can eat. Farmers' use of chemicals to kill weeds has destroyed much of it. Climate change and the cutting of trees in Mexico are also problems. In 2022, the migratory monarch was added to a list of endangered animals by an international conservation organisation.",
+   "Many people are now trying to help. Schools, families and gardeners across North America are planting milkweed, and Mexico has created a special reserve to protect the forests where the butterflies spend the winter."
+  ],
+  "questions": [
+   {
+    "prompt": "How far can monarchs fly to Mexico?",
+    "options": [
+     "Up to 450 kilometres",
+     "Up to 45,000 kilometres",
+     "Up to 1,000 kilometres",
+     "Up to 4,500 kilometres"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a distance of up to four thousand five hundred kilometres",
+    "explain_kk": "4500 км-ге дейін."
+   },
+   {
+    "prompt": "Each butterfly makes the full round trip.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешқайсысы толық айналып келмейді.",
+    "evidence": "no single butterfly makes the full round trip"
+   },
+   {
+    "prompt": "What is special about the generation born at the end of summer?",
+    "options": [
+     "It is larger",
+     "It cannot fly",
+     "It lives much longer",
+     "It stays in Canada"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "These butterflies live for up to eight or nine months",
+    "explain_kk": "Ұзақ өмір сүреді."
+   },
+   {
+    "prompt": "Why is it surprising that monarchs find the same forests?",
+    "options": [
+     "The forests move",
+     "The butterflies have never been there before",
+     "The forests are very large",
+     "They fly at night"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "have never been there before",
+    "explain_kk": "Бұрын онда болмаған."
+   },
+   {
+    "prompt": "Monarchs have an internal clock in their antennae.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "an internal clock in their antennae"
+   },
+   {
+    "prompt": "Why do monarchs stay high in the mountains in Mexico?",
+    "options": [
+     "The cool temperature helps them save energy",
+     "To find food",
+     "To hide from birds",
+     "There are more flowers"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the cool temperature helps them save energy",
+    "explain_kk": "Энергия үнемдеу."
+   },
+   {
+    "prompt": "Scientists have known about the winter site for centuries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1975 жылға дейін белгісіз.",
+    "evidence": "The place was unknown to scientists until 1975"
+   },
+   {
+    "prompt": "Why is the loss of milkweed a problem?",
+    "options": [
+     "Butterflies sleep on it",
+     "It gives shade",
+     "It attracts birds",
+     "It is the only plant monarch caterpillars can eat"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the only plant that monarch caterpillars can eat",
+    "explain_kk": "Жұлдызқұрттың жалғыз азығы."
+   },
+   {
+    "prompt": "Monarch butterflies are also found in Australia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Farmers use chemicals to kill ___, which destroys milkweed. (1 word)",
+    "accept": [
+     "weeds"
+    ],
+    "focus": "vocab",
+    "evidence": "chemicals to kill weeds",
+    "explain_kk": "weeds – арамшөптер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mexico created a special ___ to protect the forests. (1 word)",
+    "accept": [
+     "reserve"
+    ],
+    "focus": "vocab",
+    "evidence": "a special reserve",
+    "explain_kk": "reserve – қорық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "remarkable",
+    "ipa": "/rɪˈmɑːkəbl/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "A remarkable story."
+   },
+   {
+    "word": "generation",
+    "ipa": "/ˌdʒenəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "ұрпақ",
+    "example": "The younger generation."
+   },
+   {
+    "word": "antennae",
+    "ipa": "/ænˈteniː/",
+    "pos": "noun",
+    "kk": "мұртшалар",
+    "example": "Insect antennae."
+   },
+   {
+    "word": "adjust",
+    "ipa": "/əˈdʒʌst/",
+    "pos": "verb",
+    "kk": "бейімдеу, реттеу",
+    "example": "Adjust the volume."
+   },
+   {
+    "word": "fir",
+    "ipa": "/fɜː/",
+    "pos": "noun",
+    "kk": "самырсын",
+    "example": "Fir trees."
+   },
+   {
+    "word": "branches",
+    "ipa": "/ˈbrɑːntʃɪz/",
+    "pos": "noun",
+    "kk": "бұтақтар",
+    "example": "Tree branches."
+   },
+   {
+    "word": "caterpillars",
+    "ipa": "/ˈkætəpɪləz/",
+    "pos": "noun",
+    "kk": "жұлдызқұрттар",
+    "example": "Green caterpillars."
+   },
+   {
+    "word": "migratory",
+    "ipa": "/maɪˈɡreɪtəri/",
+    "pos": "adjective",
+    "kk": "қоныс аударатын",
+    "example": "Migratory birds."
+   },
+   {
+    "word": "conservation",
+    "ipa": "/ˌkɒnsəˈveɪʃn/",
+    "pos": "noun",
+    "kk": "табиғатты қорғау",
+    "example": "Wildlife conservation."
+   },
+   {
+    "word": "reserve",
+    "ipa": "/rɪˈzɜːv/",
+    "pos": "noun",
+    "kk": "қорық",
+    "example": "A nature reserve."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on monarch butterfly migration and IUCN reports"
+  }
+ },
+ {
+  "id": "b1-r-218",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "The Rubik's Cube: a puzzle that took over the world",
+  "minutes": 8,
+  "text": [
+   "In 1974, a young Hungarian architecture teacher named Ernő Rubik wanted to help his students understand how objects move in three dimensions. Using wood, paper and rubber bands, he made a small cube divided into smaller cubes that could turn in different directions. He painted each side a different colour, turned it a few times and then realised that he could not get it back to the beginning. It took him about a month to solve his own puzzle.",
+   "Rubik had not planned to create a toy, but he soon understood that he had made something special. The cube went on sale in Hungary in 1977 under the name 'Magic Cube'. In 1980, an American toy company began selling it around the world and renamed it the Rubik's Cube. It became a huge success: by the end of 1982, more than one hundred million had been sold.",
+   "The puzzle looks simple, but it is extremely difficult. A standard cube has more than forty-three quintillion possible positions, that is, 43 followed by eighteen zeros. If you tried one position every second, it would take many times longer than the age of the universe to try them all. Yet mathematicians proved in 2010 that any position can be solved in twenty moves or fewer. This number is sometimes called 'God's number'.",
+   "Some people solve the cube incredibly fast. 'Speedcubers' learn special sequences of moves, called algorithms, and practise for hours to improve their finger speed. The world record for solving a standard cube is now just over three seconds. People also solve cubes with one hand, with their feet and even blindfolded, after studying the cube for a few seconds.",
+   "Teachers sometimes use the Rubik's Cube in the classroom. Solving it helps students develop memory, patience and problem-solving skills, and it can be used to explain mathematical ideas such as permutations and groups. Some studies also suggest that cubing can improve concentration.",
+   "Rubik himself is a modest person who never expected to become famous. He has said that the cube is not only a puzzle but also a symbol of the way order and chaos are connected in life. Today, it remains one of the best-selling toys of all time."
+  ],
+  "questions": [
+   {
+    "prompt": "Why did Ernő Rubik make the first cube?",
+    "options": [
+     "To sell as a toy",
+     "For a competition",
+     "To help students understand movement in three dimensions",
+     "As a gift for his son"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "to help his students understand how objects move in three dimensions",
+    "explain_kk": "Үш өлшемді қозғалысты түсіндіру."
+   },
+   {
+    "prompt": "Rubik solved his cube immediately.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір айдай уақыт кетті.",
+    "evidence": "It took him about a month to solve his own puzzle"
+   },
+   {
+    "prompt": "The cube was first sold in Hungary as the 'Magic Cube'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "The cube went on sale in Hungary in 1977 under the name 'Magic Cube'"
+   },
+   {
+    "prompt": "How many cubes had been sold by the end of 1982?",
+    "options": [
+     "Ten million",
+     "More than one hundred million",
+     "One million",
+     "Fifty thousand"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "more than one hundred million had been sold",
+    "explain_kk": "Жүз миллионнан астам."
+   },
+   {
+    "prompt": "What does the example of trying one position every second show?",
+    "options": [
+     "The number of positions is enormous",
+     "The cube is easy",
+     "The universe is young",
+     "The cube has few colours"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "it would take many times longer than the age of the universe",
+    "explain_kk": "Позициялар саны орасан көп."
+   },
+   {
+    "prompt": "What is 'God's number'?",
+    "options": [
+     "The number of colours",
+     "The world record time",
+     "The number of positions",
+     "The maximum number of moves needed to solve any position"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "any position can be solved in twenty moves or fewer",
+    "explain_kk": "Кез келген позицияны шешуге жететін ең көп жүріс."
+   },
+   {
+    "prompt": "What are 'algorithms' for speedcubers?",
+    "options": [
+     "Computer programs",
+     "Types of cubes",
+     "Special sequences of moves",
+     "Competition rules"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "special sequences of moves, called algorithms",
+    "explain_kk": "Жүрістер тізбегі."
+   },
+   {
+    "prompt": "The world record for a standard cube is over ten seconds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Үш секундтан сәл артық.",
+    "evidence": "just over three seconds"
+   },
+   {
+    "prompt": "What skills can solving the cube develop, according to the text?",
+    "options": [
+     "Drawing",
+     "Memory, patience and problem-solving",
+     "Public speaking",
+     "Running speed"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "memory, patience and problem-solving skills",
+    "explain_kk": "Есте сақтау, шыдамдылық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some people solve the cube while ___, after studying it for a few seconds. (1 word)",
+    "accept": [
+     "blindfolded"
+    ],
+    "focus": "vocab",
+    "evidence": "even blindfolded",
+    "explain_kk": "blindfolded – көзі байланған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Rubik says the cube symbolises how order and ___ are connected. (1 word)",
+    "accept": [
+     "chaos"
+    ],
+    "focus": "vocab",
+    "evidence": "order and chaos are connected",
+    "explain_kk": "chaos – бейберекеттік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "architecture",
+    "ipa": "/ˈɑːkɪtektʃə/",
+    "pos": "noun",
+    "kk": "сәулет",
+    "example": "Modern architecture."
+   },
+   {
+    "word": "dimensions",
+    "ipa": "/daɪˈmenʃnz/",
+    "pos": "noun",
+    "kk": "өлшемдер",
+    "example": "Three dimensions."
+   },
+   {
+    "word": "cube",
+    "ipa": "/kjuːb/",
+    "pos": "noun",
+    "kk": "текше",
+    "example": "An ice cube."
+   },
+   {
+    "word": "realised",
+    "ipa": "/ˈriːəlaɪzd/",
+    "pos": "verb",
+    "kk": "түсінді",
+    "example": "She realised her mistake."
+   },
+   {
+    "word": "renamed",
+    "ipa": "/ˌriːˈneɪmd/",
+    "pos": "verb",
+    "kk": "атын өзгертті",
+    "example": "The street was renamed."
+   },
+   {
+    "word": "sequences",
+    "ipa": "/ˈsiːkwənsɪz/",
+    "pos": "noun",
+    "kk": "тізбектер",
+    "example": "Number sequences."
+   },
+   {
+    "word": "practise",
+    "ipa": "/ˈpræktɪs/",
+    "pos": "verb",
+    "kk": "жаттығу",
+    "example": "Practise every day."
+   },
+   {
+    "word": "patience",
+    "ipa": "/ˈpeɪʃns/",
+    "pos": "noun",
+    "kk": "шыдамдылық",
+    "example": "Have patience."
+   },
+   {
+    "word": "concentration",
+    "ipa": "/ˌkɒnsnˈtreɪʃn/",
+    "pos": "noun",
+    "kk": "зейін қою",
+    "example": "Poor concentration."
+   },
+   {
+    "word": "modest",
+    "ipa": "/ˈmɒdɪst/",
+    "pos": "adjective",
+    "kk": "қарапайым",
+    "example": "A modest man."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the Rubik's Cube"
+  }
+ },
+ {
+  "id": "b1-r-219",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Do we really need 10,000 steps a day?",
+  "minutes": 8,
+  "text": [
+   "Many fitness watches and phone apps tell us to walk ten thousand steps a day. The number has become so famous that many people think it is a scientific recommendation. In fact, its origin has more to do with advertising than with science.",
+   "In 1965, before the Olympic Games in Tokyo, a Japanese company started selling one of the first step counters. It was called 'manpo-kei', which means 'ten-thousand-steps meter'. The name was chosen partly because the Japanese character for ten thousand looks a little like a person walking. The number was easy to remember, and it became popular around the world.",
+   "Since then, scientists have studied how many steps people actually need for good health. A large study published in 2019 by Dr I-Min Lee of Harvard Medical School followed about seventeen thousand older women. It found that women who walked about four thousand four hundred steps a day had a lower risk of dying during the study than women who walked about two thousand seven hundred. The benefits increased with more steps, but they stopped growing at around seven thousand five hundred steps a day.",
+   "Other studies have found similar results. A review of studies in 2022 suggested that for adults over sixty, the greatest benefits come at around six thousand to eight thousand steps a day, while for younger adults the benefits continue up to around eight thousand to ten thousand. Researchers also found that the speed of walking may matter: walking quickly seems to give extra benefits for the heart.",
+   "So is ten thousand steps a bad goal? Not at all. For many people, it is a good target, and walking more is almost always better than walking less. But the main message from scientists is that you do not need to reach exactly ten thousand to improve your health. For people who are not very active, even adding a thousand or two thousand steps a day can make a real difference.",
+   "There are simple ways to walk more: taking the stairs instead of the lift, getting off the bus one stop early, or walking while talking on the phone. As one researcher put it, the best number of steps is simply a few more than you are taking now."
+  ],
+  "questions": [
+   {
+    "prompt": "Where does the 10,000-step goal come from?",
+    "options": [
+     "An advertising name for a Japanese step counter",
+     "A medical study",
+     "The Olympic Committee",
+     "The World Health Organization"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "its origin has more to do with advertising than with science",
+    "explain_kk": "Жарнамадан шыққан."
+   },
+   {
+    "prompt": "The first step counter was sold before the Tokyo Olympic Games.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "before the Olympic Games in Tokyo"
+   },
+   {
+    "prompt": "Why was the name 'manpo-kei' chosen?",
+    "options": [
+     "It was the inventor's name",
+     "It means 'healthy life'",
+     "It was short",
+     "The character for ten thousand looks a bit like a walking person"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the Japanese character for ten thousand looks a little like a person walking",
+    "explain_kk": "Иероглиф жаяу адамға ұқсайды."
+   },
+   {
+    "prompt": "Who took part in the 2019 Harvard study?",
+    "options": [
+     "Young athletes",
+     "Children",
+     "About seventeen thousand older women",
+     "Office workers"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "followed about seventeen thousand older women",
+    "explain_kk": "17 мыңдай егде әйел."
+   },
+   {
+    "prompt": "What did the 2019 study find about benefits above 7,500 steps?",
+    "options": [
+     "They doubled",
+     "They stopped growing",
+     "They became negative",
+     "They were not measured"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they stopped growing at around seven thousand five hundred steps a day",
+    "explain_kk": "Өсуі тоқтады."
+   },
+   {
+    "prompt": "For adults over sixty, the greatest benefits appear at 15,000 steps.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "6–8 мың.",
+    "evidence": "at around six thousand to eight thousand steps a day"
+   },
+   {
+    "prompt": "Walking speed may also be important for health.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the speed of walking may matter"
+   },
+   {
+    "prompt": "What is the writer's view of the 10,000-step goal?",
+    "options": [
+     "It is a good target but not necessary for health benefits",
+     "It is dangerous",
+     "It is too low",
+     "It should be banned"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "For many people, it is a good target",
+    "explain_kk": "Жақсы мақсат, бірақ міндетті емес."
+   },
+   {
+    "prompt": "What is the main message for inactive people?",
+    "options": [
+     "They must reach 10,000 steps",
+     "They should only run",
+     "Walking does not help them",
+     "Even a small increase in steps can help"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "even adding a thousand or two thousand steps a day can make a real difference",
+    "explain_kk": "Аздап көбейту де пайдалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "One way to walk more is to take the ___ instead of the lift. (1 word)",
+    "accept": [
+     "stairs"
+    ],
+    "focus": "vocab",
+    "evidence": "taking the stairs instead of the lift",
+    "explain_kk": "stairs – баспалдақ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "You can get off the bus one ___ early. (1 word)",
+    "accept": [
+     "stop"
+    ],
+    "focus": "vocab",
+    "evidence": "getting off the bus one stop early",
+    "explain_kk": "stop – аялдама."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fitness",
+    "ipa": "/ˈfɪtnəs/",
+    "pos": "noun",
+    "kk": "денсаулық, дене шынықтыру",
+    "example": "Fitness training."
+   },
+   {
+    "word": "recommendation",
+    "ipa": "/ˌrekəmenˈdeɪʃn/",
+    "pos": "noun",
+    "kk": "ұсыныс",
+    "example": "A doctor's recommendation."
+   },
+   {
+    "word": "origin",
+    "ipa": "/ˈɒrɪdʒɪn/",
+    "pos": "noun",
+    "kk": "шығу тегі",
+    "example": "The origin of the word."
+   },
+   {
+    "word": "advertising",
+    "ipa": "/ˈædvətaɪzɪŋ/",
+    "pos": "noun",
+    "kk": "жарнама",
+    "example": "Advertising costs."
+   },
+   {
+    "word": "character",
+    "ipa": "/ˈkærəktə/",
+    "pos": "noun",
+    "kk": "иероглиф, таңба",
+    "example": "A Chinese character."
+   },
+   {
+    "word": "risk",
+    "ipa": "/rɪsk/",
+    "pos": "noun",
+    "kk": "қауіп",
+    "example": "A high risk."
+   },
+   {
+    "word": "benefits",
+    "ipa": "/ˈbenɪfɪts/",
+    "pos": "noun",
+    "kk": "пайда",
+    "example": "Health benefits."
+   },
+   {
+    "word": "review",
+    "ipa": "/rɪˈvjuː/",
+    "pos": "noun",
+    "kk": "шолу",
+    "example": "A review of studies."
+   },
+   {
+    "word": "target",
+    "ipa": "/ˈtɑːɡɪt/",
+    "pos": "noun",
+    "kk": "мақсат",
+    "example": "Reach a target."
+   },
+   {
+    "word": "active",
+    "ipa": "/ˈæktɪv/",
+    "pos": "adjective",
+    "kk": "белсенді",
+    "example": "An active life."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research by I-M. Lee et al. (2019) and Paluch et al. (2022)"
+  }
+ },
+ {
+  "id": "b1-r-220",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The science of gratitude",
+  "minutes": 8,
+  "text": [
+   "'Say thank you!' Parents teach this to children from a very young age. But researchers have discovered that gratitude is much more than good manners. Feeling and expressing thanks may actually make us happier and healthier.",
+   "One of the best-known studies was carried out in 2003 by the American psychologists Robert Emmons and Michael McCullough. They divided several hundred volunteers into three groups. Every week for ten weeks, the first group wrote down five things they were grateful for. The second group wrote about five things that had annoyed them, and the third group simply wrote about events of the week. At the end, the gratitude group felt more positive about their lives, reported fewer health problems and even spent more time exercising than the people who wrote about problems.",
+   "Another famous experiment was led by Martin Seligman, one of the founders of 'positive psychology'. He asked participants to write a letter of thanks to someone who had been kind to them but whom they had never properly thanked, and then to deliver it in person. The participants felt happier immediately, and the effect lasted for about a month.",
+   "Why does gratitude help? Psychologists believe it changes what we pay attention to. Our brains naturally notice problems and dangers more than good things, a tendency called the 'negativity bias'. Thinking about what we are grateful for helps balance this. Gratitude may also strengthen relationships, because people who feel appreciated are more likely to help others in return.",
+   "However, scientists also warn against exaggeration. Some later studies have found smaller effects than the early ones, and gratitude exercises do not work for everyone. People who are suffering from serious depression need professional help, not just a gratitude diary. Forcing someone to feel grateful in a difficult situation can also make them feel worse.",
+   "If you want to try it, the method is simple. Before going to bed, write down three good things that happened during the day, however small, and why they happened. Many people find that after a few weeks, they start to notice more good things during the day itself."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the first paragraph?",
+    "options": [
+     "Children are not polite",
+     "Parents are too strict",
+     "Gratitude may improve happiness and health",
+     "Saying thank you is old-fashioned"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Feeling and expressing thanks may actually make us happier and healthier",
+    "explain_kk": "Алғыс бақыт пен денсаулыққа пайдалы."
+   },
+   {
+    "prompt": "What did the first group in the 2003 study do?",
+    "options": [
+     "Wrote about annoying things",
+     "Wrote five things they were grateful for",
+     "Wrote about the week's events",
+     "Did exercise"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the first group wrote down five things they were grateful for",
+    "explain_kk": "Алғыс білдіретін 5 нәрсе."
+   },
+   {
+    "prompt": "The study lasted for ten weeks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Every week for ten weeks"
+   },
+   {
+    "prompt": "The gratitude group exercised less than the other groups.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбірек жаттықты.",
+    "evidence": "even spent more time exercising"
+   },
+   {
+    "prompt": "What did Seligman ask participants to do?",
+    "options": [
+     "Write and deliver a thank-you letter",
+     "Write a diary",
+     "Call their parents",
+     "Help a stranger"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "write a letter of thanks to someone",
+    "explain_kk": "Алғыс хат жазып, тапсыру."
+   },
+   {
+    "prompt": "The effect of Seligman's letter lasted about a year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір айдай.",
+    "evidence": "the effect lasted for about a month"
+   },
+   {
+    "prompt": "What is the 'negativity bias'?",
+    "options": [
+     "Being rude to others",
+     "Forgetting bad events",
+     "Feeling grateful all the time",
+     "Noticing problems more than good things"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Our brains naturally notice problems and dangers more than good things",
+    "explain_kk": "Жаманды көбірек байқау."
+   },
+   {
+    "prompt": "Why might gratitude strengthen relationships?",
+    "options": [
+     "It makes people richer",
+     "It stops arguments completely",
+     "People who feel appreciated help others in return",
+     "It is required by law"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "people who feel appreciated are more likely to help others in return",
+    "explain_kk": "Бағаланған адам көмектеседі."
+   },
+   {
+    "prompt": "What warning do scientists give?",
+    "options": [
+     "Gratitude is dangerous",
+     "Gratitude exercises do not work for everyone",
+     "Gratitude causes depression",
+     "Only children benefit"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "gratitude exercises do not work for everyone",
+    "explain_kk": "Барлығына әсер етпейді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "People with serious depression need professional ___. (1 word)",
+    "accept": [
+     "help"
+    ],
+    "focus": "vocab",
+    "evidence": "need professional help",
+    "explain_kk": "help – көмек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The suggested method is to write down three good things before going to ___. (1 word)",
+    "accept": [
+     "bed"
+    ],
+    "focus": "vocab",
+    "evidence": "Before going to bed",
+    "explain_kk": "bed – төсек."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "gratitude",
+    "ipa": "/ˈɡrætɪtjuːd/",
+    "pos": "noun",
+    "kk": "алғыс сезімі",
+    "example": "Show gratitude."
+   },
+   {
+    "word": "manners",
+    "ipa": "/ˈmænəz/",
+    "pos": "noun",
+    "kk": "әдеп",
+    "example": "Good manners."
+   },
+   {
+    "word": "volunteers",
+    "ipa": "/ˌvɒlənˈtɪəz/",
+    "pos": "noun",
+    "kk": "еріктілер",
+    "example": "Many volunteers."
+   },
+   {
+    "word": "annoyed",
+    "ipa": "/əˈnɔɪd/",
+    "pos": "verb",
+    "kk": "ашуландырды",
+    "example": "The noise annoyed me."
+   },
+   {
+    "word": "founders",
+    "ipa": "/ˈfaʊndəz/",
+    "pos": "noun",
+    "kk": "негізін қалаушылар",
+    "example": "The company's founders."
+   },
+   {
+    "word": "deliver",
+    "ipa": "/dɪˈlɪvə/",
+    "pos": "verb",
+    "kk": "жеткізу",
+    "example": "Deliver a letter."
+   },
+   {
+    "word": "tendency",
+    "ipa": "/ˈtendənsi/",
+    "pos": "noun",
+    "kk": "бейімділік",
+    "example": "A tendency to worry."
+   },
+   {
+    "word": "appreciated",
+    "ipa": "/əˈpriːʃieɪtɪd/",
+    "pos": "adjective",
+    "kk": "бағаланған",
+    "example": "Feel appreciated."
+   },
+   {
+    "word": "exaggeration",
+    "ipa": "/ɪɡˌzædʒəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "асыра сілтеу",
+    "example": "A huge exaggeration."
+   },
+   {
+    "word": "depression",
+    "ipa": "/dɪˈpreʃn/",
+    "pos": "noun",
+    "kk": "депрессия",
+    "example": "Suffer from depression."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research by R. Emmons & M. McCullough (2003) and M. Seligman et al. (2005)"
+  }
+ }
+]

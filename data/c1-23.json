@@ -1,0 +1,1353 @@
+[
+ {
+  "id": "c1-r-211",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Silent Spring: the book that launched a movement",
+  "minutes": 13,
+  "text": [
+   "In September 1962, a marine biologist named Rachel Carson published a book that would change how the world thought about the environment. 'Silent Spring' opened with a short fable about an imaginary American town where, one spring, no birds sang. The cause, Carson revealed, was not a mysterious curse but chemicals that people had applied themselves. The book sold hundreds of thousands of copies within months and is widely credited with inspiring the modern environmental movement.",
+   "Carson's main target was the widespread use of synthetic pesticides, above all DDT. Developed as an insecticide during the Second World War, DDT had been enormously successful in controlling the mosquitoes that spread malaria and the lice that spread typhus. After the war, it was sprayed in vast quantities over farmland, forests and suburbs, often from aircraft, to kill agricultural pests. Many regarded it as a miracle of modern science.",
+   "Carson, drawing on years of research and correspondence with scientists, argued that this enthusiasm ignored serious dangers. DDT, she explained, does not break down quickly. It persists in soil and water and accumulates in the fatty tissues of animals. As it passes up the food chain, from insects to fish to birds of prey, its concentration increases, a process now called biomagnification. She documented deaths of birds and fish after spraying campaigns and warned of possible risks to human health. Above all, she questioned the arrogance of trying to 'control' nature with powerful chemicals whose long-term effects were unknown.",
+   "The chemical industry reacted furiously. Companies threatened legal action, and critics attacked Carson personally, portraying her as an emotional, unqualified woman and even suggesting that she was a communist. Carson, who was secretly being treated for breast cancer, defended her work calmly, including in testimony before the US Congress in 1963. She died in 1964, aged fifty-six.",
+   "Her arguments proved influential. A presidential science committee largely supported her conclusions, and in 1972 the newly created Environmental Protection Agency banned most uses of DDT in the United States. Later research confirmed that DDT had caused the eggshells of birds such as bald eagles and peregrine falcons to become dangerously thin, and populations of these species recovered after the ban.",
+   "Carson's legacy has also been contested. Some critics argue that restrictions on DDT, influenced by her book, contributed to deaths from malaria in poor countries. Historians generally respond that Carson never called for a ban on DDT for disease control, that the WHO continued to permit its use against malaria, and that mosquitoes' growing resistance to DDT, caused partly by its overuse in agriculture, was a major factor. Today, under the Stockholm Convention, DDT remains permitted only for limited public-health use.",
+   "More broadly, 'Silent Spring' established a principle that remains central to environmental policy: that the burden of proof should not fall only on those who warn of harm, and that technologies whose effects spread through entire ecosystems demand caution."
+  ],
+  "questions": [
+   {
+    "prompt": "How does 'Silent Spring' begin?",
+    "options": [
+     "With statistics about DDT",
+     "With a fable about a town where no birds sang",
+     "With Carson's biography",
+     "With a scientific experiment"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "opened with a short fable about an imaginary American town where, one spring, no birds sang",
+    "explain_kk": "Құстар сайрамаған қала туралы аңыз."
+   },
+   {
+    "prompt": "Why was DDT initially seen as a 'miracle'?",
+    "options": [
+     "It was very effective at controlling disease-carrying insects",
+     "It was cheap to produce",
+     "It improved soil",
+     "It was natural"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "DDT had been enormously successful in controlling the mosquitoes that spread malaria",
+    "explain_kk": "Ауру тасымалдайтын жәндіктерге қарсы тиімді."
+   },
+   {
+    "prompt": "DDT breaks down quickly in the environment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тез ыдырамайды.",
+    "evidence": "DDT, she explained, does not break down quickly"
+   },
+   {
+    "prompt": "What is biomagnification?",
+    "options": [
+     "The growth of birds",
+     "The spread of insects",
+     "A method of spraying",
+     "The increase of a chemical's concentration up the food chain"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "its concentration increases, a process now called biomagnification",
+    "explain_kk": "Қоректік тізбекте концентрацияның артуы."
+   },
+   {
+    "prompt": "What was Carson's deepest criticism?",
+    "options": [
+     "Pesticides were too expensive",
+     "Farmers were lazy",
+     "The arrogance of trying to control nature with poorly understood chemicals",
+     "Birds were overpopulated"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "she questioned the arrogance of trying to 'control' nature",
+    "explain_kk": "Табиғатты бақылаймын деген менмендік."
+   },
+   {
+    "prompt": "How did the chemical industry respond?",
+    "options": [
+     "It thanked Carson",
+     "It attacked her personally and threatened legal action",
+     "It stopped producing DDT",
+     "It ignored the book"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Companies threatened legal action, and critics attacked Carson personally",
+    "explain_kk": "Жеке басына шабуыл."
+   },
+   {
+    "prompt": "Carson's illness was publicly known when she testified.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жасырын емделген.",
+    "evidence": "who was secretly being treated for breast cancer"
+   },
+   {
+    "prompt": "What happened in 1972?",
+    "options": [
+     "The EPA banned most uses of DDT in the US",
+     "Carson died",
+     "DDT was invented",
+     "The Stockholm Convention was signed"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "in 1972 the newly created Environmental Protection Agency banned most uses of DDT",
+    "explain_kk": "Көп қолдануға тыйым."
+   },
+   {
+    "prompt": "What effect did DDT have on bald eagles?",
+    "options": [
+     "It made them larger",
+     "It killed their prey",
+     "It changed their colour",
+     "It thinned their eggshells"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "DDT had caused the eggshells of birds such as bald eagles and peregrine falcons to become dangerously thin",
+    "explain_kk": "Жұмыртқа қабығы жұқарды."
+   },
+   {
+    "prompt": "How do historians respond to the malaria criticism?",
+    "options": [
+     "They agree completely",
+     "They say malaria was not dangerous",
+     "Carson never called for a ban on DDT for disease control",
+     "They blame the WHO"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "Carson never called for a ban on DDT for disease control",
+    "explain_kk": "Ауруға қарсы тыйымды талап етпеген."
+   },
+   {
+    "prompt": "What principle did the book establish, according to the writer?",
+    "options": [
+     "Chemicals should never be used",
+     "The burden of proof should not fall only on those who warn of harm",
+     "Scientists should avoid politics",
+     "Only governments can protect nature"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the burden of proof should not fall only on those who warn of harm",
+    "explain_kk": "Дәлелдеу міндеті тек ескертушіге жүктелмеуі керек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mosquitoes developed growing ___ to DDT. (1 word)",
+    "accept": [
+     "resistance"
+    ],
+    "focus": "vocab",
+    "evidence": "mosquitoes' growing resistance to DDT",
+    "explain_kk": "resistance – төзімділік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Today DDT is regulated under the Stockholm ___. (1 word)",
+    "accept": [
+     "Convention"
+    ],
+    "focus": "vocab",
+    "evidence": "under the Stockholm Convention",
+    "explain_kk": "convention – конвенция."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fable",
+    "ipa": "/ˈfeɪbl/",
+    "pos": "noun",
+    "kk": "мысал, аңыз",
+    "example": "An old fable."
+   },
+   {
+    "word": "credited",
+    "ipa": "/ˈkredɪtɪd/",
+    "pos": "verb",
+    "kk": "еңбегі мойындалды",
+    "example": "Credited with the idea."
+   },
+   {
+    "word": "synthetic",
+    "ipa": "/sɪnˈθetɪk/",
+    "pos": "adjective",
+    "kk": "синтетикалық",
+    "example": "Synthetic materials."
+   },
+   {
+    "word": "pesticides",
+    "ipa": "/ˈpestɪsaɪdz/",
+    "pos": "noun",
+    "kk": "пестицидтер",
+    "example": "Chemical pesticides."
+   },
+   {
+    "word": "lice",
+    "ipa": "/laɪs/",
+    "pos": "noun",
+    "kk": "биттер",
+    "example": "Head lice."
+   },
+   {
+    "word": "correspondence",
+    "ipa": "/ˌkɒrəˈspɒndəns/",
+    "pos": "noun",
+    "kk": "хат алмасу",
+    "example": "Private correspondence."
+   },
+   {
+    "word": "persists",
+    "ipa": "/pəˈsɪsts/",
+    "pos": "verb",
+    "kk": "сақталады",
+    "example": "The problem persists."
+   },
+   {
+    "word": "accumulates",
+    "ipa": "/əˈkjuːmjəleɪts/",
+    "pos": "verb",
+    "kk": "жиналады",
+    "example": "Dust accumulates."
+   },
+   {
+    "word": "arrogance",
+    "ipa": "/ˈærəɡəns/",
+    "pos": "noun",
+    "kk": "менмендік",
+    "example": "Pure arrogance."
+   },
+   {
+    "word": "testimony",
+    "ipa": "/ˈtestɪməni/",
+    "pos": "noun",
+    "kk": "куәлік, айғақ",
+    "example": "Testimony in court."
+   },
+   {
+    "word": "contested",
+    "ipa": "/kənˈtestɪd/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "A contested decision."
+   },
+   {
+    "word": "ecosystems",
+    "ipa": "/ˈiːkəʊsɪstəmz/",
+    "pos": "noun",
+    "kk": "экожүйелер",
+    "example": "Fragile ecosystems."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-212",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Chaos theory and the butterfly effect",
+  "minutes": 13,
+  "text": [
+   "In the winter of 1961, the American meteorologist Edward Lorenz was running a simple computer model of the weather at the Massachusetts Institute of Technology. Wanting to examine one sequence again, he restarted the simulation from the middle, typing in a number from an earlier printout. He then left to get a coffee. When he returned, he found that the new run had diverged completely from the old one. The cause was tiny: the computer stored numbers to six decimal places, but the printout showed only three. Lorenz had entered 0.506 instead of 0.506127.",
+   "This small difference, Lorenz realised, was not a mistake to be ignored but a profound discovery. In certain systems, tiny differences in starting conditions grow exponentially over time, so that predictions eventually become impossible. This property is called sensitive dependence on initial conditions. In a 1972 lecture titled 'Does the flap of a butterfly's wings in Brazil set off a tornado in Texas?', Lorenz gave it the memorable name by which it is now popularly known: the butterfly effect.",
+   "It is important to understand what chaos does and does not mean. Chaotic systems are not random. They obey precise, deterministic laws: if one knew the starting conditions exactly, the future would be completely determined. The problem is that we can never measure starting conditions with perfect precision, and in chaotic systems even the smallest errors eventually overwhelm any forecast. Chaos is therefore a limit on prediction, not an absence of order.",
+   "Indeed, chaotic systems often display striking patterns. When Lorenz plotted the behaviour of his equations, they traced a shape resembling a pair of butterfly wings, now called the Lorenz attractor. The system never repeats itself exactly, yet it remains confined within this structure. Mathematicians later found similar 'strange attractors' in many systems, and the related geometry of fractals, shapes that show similar patterns at every scale, described natural forms such as coastlines, clouds and ferns.",
+   "Chaos has been found in an astonishing range of phenomena: the flow of fluids, the beating of the heart, the populations of animals, the orbits of some asteroids and the fluctuations of financial markets. Its most practical consequence concerns weather forecasting. Because the atmosphere is chaotic, detailed forecasts lose their reliability after roughly ten days, regardless of how powerful computers become. Meteorologists now run 'ensemble forecasts', repeating a simulation many times with slightly different starting conditions to estimate the range of possible outcomes and their probabilities.",
+   "The butterfly effect is often misunderstood as a claim that a single butterfly literally causes tornadoes, or that small actions always have large consequences. Lorenz's point was subtler: in a chaotic system, we cannot trace or predict how small differences will propagate. Chaos theory thus overturned a long-standing assumption in science, associated with the eighteenth-century mathematician Pierre-Simon Laplace, that a sufficiently powerful intellect, knowing the present state of the universe, could predict the future in every detail."
+  ],
+  "questions": [
+   {
+    "prompt": "What caused the difference between Lorenz's two runs?",
+    "options": [
+     "Entering a number rounded to three decimal places",
+     "A computer failure",
+     "A power cut",
+     "A different program"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Lorenz had entered 0.506 instead of 0.506127",
+    "explain_kk": "Үтірден кейінгі үш таңба."
+   },
+   {
+    "prompt": "How did Lorenz interpret the difference?",
+    "options": [
+     "As an error to ignore",
+     "As a coffee machine problem",
+     "As proof that weather is random",
+     "As a profound discovery"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "was not a mistake to be ignored but a profound discovery",
+    "explain_kk": "Терең жаңалық."
+   },
+   {
+    "prompt": "What is 'sensitive dependence on initial conditions'?",
+    "options": [
+     "Systems never change",
+     "Starting conditions do not matter",
+     "Small differences in starting conditions grow over time",
+     "Computers are sensitive"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "tiny differences in starting conditions grow exponentially over time",
+    "explain_kk": "Бастапқы айырмашылықтардың өсуі."
+   },
+   {
+    "prompt": "Chaotic systems are random.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кездейсоқ емес.",
+    "evidence": "Chaotic systems are not random"
+   },
+   {
+    "prompt": "Why are chaotic systems impossible to predict in the long run?",
+    "options": [
+     "They have no laws",
+     "We can never measure starting conditions with perfect precision",
+     "Computers are too slow",
+     "They change their laws"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "we can never measure starting conditions with perfect precision",
+    "explain_kk": "Бастапқы шарттарды мінсіз өлшеу мүмкін емес."
+   },
+   {
+    "prompt": "What is the Lorenz attractor?",
+    "options": [
+     "A shape traced by the system resembling butterfly wings",
+     "A type of butterfly",
+     "A weather station",
+     "A computer"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they traced a shape resembling a pair of butterfly wings",
+    "explain_kk": "Көбелек қанатына ұқсас пішін."
+   },
+   {
+    "prompt": "What are fractals?",
+    "options": [
+     "Random shapes",
+     "Weather models",
+     "Types of clouds only",
+     "Shapes that show similar patterns at every scale"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "shapes that show similar patterns at every scale",
+    "explain_kk": "Әр масштабта ұқсас үлгі."
+   },
+   {
+    "prompt": "More powerful computers will make detailed forecasts reliable for months.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Компьютер күшіне қарамастан ~10 күн.",
+    "evidence": "regardless of how powerful computers become"
+   },
+   {
+    "prompt": "What are ensemble forecasts?",
+    "options": [
+     "Forecasts made by several countries",
+     "Forecasts for music festivals",
+     "Simulations repeated with slightly different starting conditions",
+     "Long-term climate predictions"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "repeating a simulation many times with slightly different starting conditions",
+    "explain_kk": "Сәл өзгеше шарттармен қайталау."
+   },
+   {
+    "prompt": "What does the writer say is a common misunderstanding?",
+    "options": [
+     "That chaos is mathematical",
+     "That a butterfly literally causes tornadoes",
+     "That weather is chaotic",
+     "That Lorenz was a meteorologist"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "often misunderstood as a claim that a single butterfly literally causes tornadoes",
+    "explain_kk": "Көбелек торнадо тудырады деп ойлау."
+   },
+   {
+    "prompt": "Which assumption did chaos theory overturn?",
+    "options": [
+     "That a powerful intellect could predict the future in every detail",
+     "That the Earth is round",
+     "That weather exists",
+     "That mathematics is useful"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "could predict the future in every detail",
+    "explain_kk": "Лаплас детерминизмі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Lorenz's 1972 lecture popularised the term 'the ___ effect'. (1 word)",
+    "accept": [
+     "butterfly"
+    ],
+    "focus": "vocab",
+    "evidence": "the butterfly effect",
+    "explain_kk": "butterfly – көбелек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Chaotic systems obey precise, ___ laws. (1 word)",
+    "accept": [
+     "deterministic"
+    ],
+    "focus": "vocab",
+    "evidence": "precise, deterministic laws",
+    "explain_kk": "deterministic – детерминистік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "diverged",
+    "ipa": "/daɪˈvɜːdʒd/",
+    "pos": "verb",
+    "kk": "алшақтады",
+    "example": "The paths diverged."
+   },
+   {
+    "word": "profound",
+    "ipa": "/prəˈfaʊnd/",
+    "pos": "adjective",
+    "kk": "терең",
+    "example": "A profound change."
+   },
+   {
+    "word": "exponentially",
+    "ipa": "/ˌekspəˈnenʃəli/",
+    "pos": "adverb",
+    "kk": "экспоненциалды түрде",
+    "example": "Growing exponentially."
+   },
+   {
+    "word": "deterministic",
+    "ipa": "/dɪˌtɜːmɪˈnɪstɪk/",
+    "pos": "adjective",
+    "kk": "детерминистік",
+    "example": "A deterministic model."
+   },
+   {
+    "word": "overwhelm",
+    "ipa": "/ˌəʊvəˈwelm/",
+    "pos": "verb",
+    "kk": "басып кету",
+    "example": "Errors overwhelm forecasts."
+   },
+   {
+    "word": "confined",
+    "ipa": "/kənˈfaɪnd/",
+    "pos": "adjective",
+    "kk": "шектелген",
+    "example": "Confined to a small area."
+   },
+   {
+    "word": "ferns",
+    "ipa": "/fɜːnz/",
+    "pos": "noun",
+    "kk": "қырықжапырақтар",
+    "example": "Green ferns."
+   },
+   {
+    "word": "phenomena",
+    "ipa": "/fəˈnɒmɪnə/",
+    "pos": "noun",
+    "kk": "құбылыстар",
+    "example": "Natural phenomena."
+   },
+   {
+    "word": "fluctuations",
+    "ipa": "/ˌflʌktʃuˈeɪʃnz/",
+    "pos": "noun",
+    "kk": "ауытқулар",
+    "example": "Price fluctuations."
+   },
+   {
+    "word": "ensemble",
+    "ipa": "/ɒnˈsɒmbl/",
+    "pos": "noun",
+    "kk": "жиынтық",
+    "example": "An ensemble forecast."
+   },
+   {
+    "word": "propagate",
+    "ipa": "/ˈprɒpəɡeɪt/",
+    "pos": "verb",
+    "kk": "таралу",
+    "example": "Errors propagate."
+   },
+   {
+    "word": "intellect",
+    "ipa": "/ˈɪntəlekt/",
+    "pos": "noun",
+    "kk": "ақыл-ой",
+    "example": "A powerful intellect."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-213",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Gödel and the limits of mathematical proof",
+  "minutes": 13,
+  "text": [
+   "At the beginning of the twentieth century, many mathematicians shared a grand ambition. Led by the German mathematician David Hilbert, they hoped to place all of mathematics on a completely secure foundation: a finite set of axioms, basic assumptions, from which every true mathematical statement could be proved, and which could be shown never to produce a contradiction. In 1930 Hilbert declared confidently, 'We must know. We will know.'",
+   "The very next year, a twenty-five-year-old Austrian logician named Kurt Gödel published a paper that showed this dream could not be fully achieved. His first incompleteness theorem states that in any consistent formal system powerful enough to describe basic arithmetic, there will be true statements that cannot be proved within that system. His second theorem showed that such a system cannot prove its own consistency.",
+   "Gödel's method was ingenious. He devised a way of assigning a unique number, now called a Gödel number, to every symbol, formula and proof in a formal system. This allowed statements about the system to be expressed as statements about numbers within the system itself. He then constructed a statement that, in effect, says: 'This statement cannot be proved.' If the system could prove this statement, it would be proving something false, and the system would be inconsistent. If the system is consistent, then the statement cannot be proved, which means that what it says is true. Thus, there is a true statement that the system cannot prove.",
+   "The construction echoes ancient paradoxes such as the liar's paradox, 'This sentence is false', but with a crucial difference. Gödel's statement is not paradoxical; it is simply true but unprovable. And the problem cannot be solved by adding the statement as a new axiom, because the enlarged system will have its own unprovable truths.",
+   "The implications were profound. Mathematical truth, it turned out, is larger than mathematical proof in any single system. Hilbert's programme, in its original form, was impossible. Gödel's work also influenced the development of computer science: in 1936, Alan Turing used related ideas to show that there is no general method that can decide, for every program, whether it will eventually stop running, a result known as the halting problem.",
+   "Gödel's theorems are frequently misused. They are sometimes cited as proving that human minds are superior to computers, that all knowledge is uncertain, or that some religious or political claim is true. Most logicians reject such extensions, since the theorems apply specifically to formal systems with particular properties. They do not show that mathematics is unreliable; ordinary mathematical proofs remain as valid as ever.",
+   "Gödel himself had a tragic end. Increasingly fearful of being poisoned, he would eat only food prepared by his wife. When she was hospitalised in 1977, he stopped eating and died in early 1978, weighing about thirty kilograms."
+  ],
+  "questions": [
+   {
+    "prompt": "What was Hilbert's ambition?",
+    "options": [
+     "To build computers",
+     "To disprove arithmetic",
+     "To write a history of mathematics",
+     "To place all mathematics on a secure, complete and consistent foundation"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "to place all of mathematics on a completely secure foundation",
+    "explain_kk": "Математиканы толық әрі сенімді негізге қою."
+   },
+   {
+    "prompt": "What are axioms?",
+    "options": [
+     "Proven theorems",
+     "Types of numbers",
+     "Basic assumptions",
+     "Contradictions"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "axioms, basic assumptions",
+    "explain_kk": "Негізгі болжамдар."
+   },
+   {
+    "prompt": "What does Gödel's first incompleteness theorem state?",
+    "options": [
+     "All true statements can be proved",
+     "Some true statements cannot be proved within a consistent system",
+     "Arithmetic is inconsistent",
+     "Mathematics is useless"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "there will be true statements that cannot be proved within that system",
+    "explain_kk": "Дәлелденбейтін ақиқат пікірлер бар."
+   },
+   {
+    "prompt": "According to the second theorem, such a system can prove its own consistency.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлелдей алмайды.",
+    "evidence": "such a system cannot prove its own consistency"
+   },
+   {
+    "prompt": "What was the purpose of Gödel numbers?",
+    "options": [
+     "To let statements about the system be expressed as statements about numbers",
+     "To count proofs",
+     "To replace axioms",
+     "To calculate faster"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "allowed statements about the system to be expressed as statements about numbers within the system itself",
+    "explain_kk": "Жүйе туралы пікірді сандар арқылы өрнектеу."
+   },
+   {
+    "prompt": "If the system is consistent, what follows about Gödel's statement?",
+    "options": [
+     "It is false",
+     "It can be proved",
+     "It is meaningless",
+     "It cannot be proved, so it is true"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "then the statement cannot be proved, which means that what it says is true",
+    "explain_kk": "Дәлелденбейді, демек ақиқат."
+   },
+   {
+    "prompt": "Gödel's statement is a paradox like 'This sentence is false'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Парадокс емес.",
+    "evidence": "Gödel's statement is not paradoxical"
+   },
+   {
+    "prompt": "Why can't the problem be solved by adding the statement as a new axiom?",
+    "options": [
+     "It would be too long",
+     "Axioms cannot be added",
+     "The enlarged system would have its own unprovable truths",
+     "Hilbert forbade it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the enlarged system will have its own unprovable truths",
+    "explain_kk": "Жаңа жүйеде де дәлелденбейтін ақиқат болады."
+   },
+   {
+    "prompt": "What is the halting problem?",
+    "options": [
+     "A computer that stops working",
+     "The impossibility of a general method to decide if any program will stop",
+     "A problem with Gödel's health",
+     "A paradox about time"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "there is no general method that can decide, for every program, whether it will eventually stop running",
+    "explain_kk": "Бағдарлама тоқтай ма – жалпы әдіс жоқ."
+   },
+   {
+    "prompt": "What do most logicians think about wider uses of Gödel's theorems?",
+    "options": [
+     "They reject such extensions",
+     "They support them",
+     "They have no opinion",
+     "They say Gödel intended them"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "Most logicians reject such extensions",
+    "explain_kk": "Қабылдамайды."
+   },
+   {
+    "prompt": "Gödel's theorems show that ordinary mathematical proofs are unreliable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көрсетпейді.",
+    "evidence": "They do not show that mathematics is unreliable"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hilbert declared: 'We must know. We will ___.' (1 word)",
+    "accept": [
+     "know"
+    ],
+    "focus": "vocab",
+    "evidence": "'We must know. We will know.'",
+    "explain_kk": "know – білу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Gödel feared being ___, so he ate only food his wife prepared. (1 word)",
+    "accept": [
+     "poisoned"
+    ],
+    "focus": "vocab",
+    "evidence": "Increasingly fearful of being poisoned",
+    "explain_kk": "poisoned – уланған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ambition",
+    "ipa": "/æmˈbɪʃn/",
+    "pos": "noun",
+    "kk": "мақсат, асқақ арман",
+    "example": "A grand ambition."
+   },
+   {
+    "word": "axioms",
+    "ipa": "/ˈæksiəmz/",
+    "pos": "noun",
+    "kk": "аксиомалар",
+    "example": "Basic axioms."
+   },
+   {
+    "word": "logician",
+    "ipa": "/ləˈdʒɪʃn/",
+    "pos": "noun",
+    "kk": "логик",
+    "example": "A famous logician."
+   },
+   {
+    "word": "consistent",
+    "ipa": "/kənˈsɪstənt/",
+    "pos": "adjective",
+    "kk": "қайшылықсыз",
+    "example": "A consistent system."
+   },
+   {
+    "word": "arithmetic",
+    "ipa": "/əˈrɪθmətɪk/",
+    "pos": "noun",
+    "kk": "арифметика",
+    "example": "Basic arithmetic."
+   },
+   {
+    "word": "ingenious",
+    "ipa": "/ɪnˈdʒiːniəs/",
+    "pos": "adjective",
+    "kk": "тапқыр",
+    "example": "An ingenious solution."
+   },
+   {
+    "word": "constructed",
+    "ipa": "/kənˈstrʌktɪd/",
+    "pos": "verb",
+    "kk": "құрастырды",
+    "example": "He constructed a proof."
+   },
+   {
+    "word": "echoes",
+    "ipa": "/ˈekəʊz/",
+    "pos": "verb",
+    "kk": "үндеседі",
+    "example": "The story echoes the past."
+   },
+   {
+    "word": "enlarged",
+    "ipa": "/ɪnˈlɑːdʒd/",
+    "pos": "adjective",
+    "kk": "кеңейтілген",
+    "example": "An enlarged version."
+   },
+   {
+    "word": "implications",
+    "ipa": "/ˌɪmplɪˈkeɪʃnz/",
+    "pos": "noun",
+    "kk": "салдарлар",
+    "example": "Serious implications."
+   },
+   {
+    "word": "extensions",
+    "ipa": "/ɪkˈstenʃnz/",
+    "pos": "noun",
+    "kk": "кеңейтулер",
+    "example": "Extensions of the theory."
+   },
+   {
+    "word": "hospitalised",
+    "ipa": "/ˈhɒspɪtəlaɪzd/",
+    "pos": "verb",
+    "kk": "ауруханаға жатқызылды",
+    "example": "She was hospitalised."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-214",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Alash Orda: the first Kazakh national government",
+  "minutes": 13,
+  "text": [
+   "In December 1917, as the Russian Empire collapsed into revolution and civil war, delegates from across the Kazakh steppe gathered in Orenburg for the Second All-Kazakh Congress. There they proclaimed the creation of an autonomous Kazakh state, Alash, governed by a provisional national council known as Alash Orda. Its chairman was Alikhan Bukeikhanov, a scholar and politician who had spent years campaigning for Kazakh rights. For about two years, Alash Orda represented the first modern attempt to create a Kazakh national government.",
+   "The movement had deep roots. By the early twentieth century, the Kazakh steppe had been under Russian control for decades, and the colonial administration had seized large areas of pasture for Slavic settlers, undermining the nomadic economy. A new generation of Kazakh intellectuals, many educated in Russian universities, sought to defend their people through education, journalism and politics. In 1913 Akhmet Baitursynov, Mirzhakyp Dulatov and Bukeikhanov founded the newspaper 'Qazaq', which became an influential forum for debates about land, education and national identity.",
+   "These intellectuals were not radical revolutionaries. Most were liberal reformers who hoped for autonomy within a democratic Russian federation rather than full independence. Their programme included the protection of Kazakh land rights, education in the Kazakh language, an elected government and equal rights for citizens. Baitursynov made a lasting contribution by reforming the Kazakh writing system, then based on Arabic script, to fit the sounds of the language more accurately, and by writing some of the first Kazakh grammars and textbooks.",
+   "Alash Orda's position during the civil war was extremely difficult. It had little military force of its own and was caught between the White armies, which opposed national autonomy, and the Bolsheviks, who rejected its liberal programme. At various times it cooperated with anti-Bolshevik forces, hoping to secure recognition of autonomy. By 1919–1920, as the Red Army gained control of the region, Alash leaders negotiated with the Soviet authorities and the government was dissolved. In 1920, the Kirghiz (Kazakh) Autonomous Soviet Socialist Republic was created within Soviet Russia.",
+   "Many Alash figures initially continued to work in Soviet institutions, particularly in education and culture. But from the late 1920s they faced growing persecution. During the Stalinist repressions of 1937–1938, most of the movement's leaders, including Bukeikhanov, Baitursynov and Dulatov, were arrested and executed or died in prison camps. For decades their names were removed from public life, and their works were banned.",
+   "Only in the late 1980s were the Alash leaders officially rehabilitated. Since independence in 1991, Kazakhstan has honoured them as founders of modern Kazakh political thought, naming streets, schools and universities after them. Historians continue to debate the movement's choices, but its emphasis on education, language and constitutional government remains a significant part of the country's intellectual heritage."
+  ],
+  "questions": [
+   {
+    "prompt": "When and where was the Alash autonomy proclaimed?",
+    "options": [
+     "In Almaty in 1991",
+     "In Moscow in 1920",
+     "In Semey in 1913",
+     "In Orenburg in December 1917"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "in Orenburg for the Second All-Kazakh Congress",
+    "explain_kk": "1917 ж. желтоқсан, Орынбор."
+   },
+   {
+    "prompt": "Alikhan Bukeikhanov chaired Alash Orda.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Its chairman was Alikhan Bukeikhanov"
+   },
+   {
+    "prompt": "What problem did the colonial administration create for Kazakhs?",
+    "options": [
+     "It built too many schools",
+     "It banned newspapers",
+     "It seized pasture for settlers, undermining nomadic life",
+     "It reduced taxes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "seized large areas of pasture for Slavic settlers, undermining the nomadic economy",
+    "explain_kk": "Жайылымдарды тартып алды."
+   },
+   {
+    "prompt": "What was the newspaper 'Qazaq'?",
+    "options": [
+     "A government bulletin",
+     "An influential forum for debates about land, education and identity",
+     "A religious magazine",
+     "A Russian newspaper"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "became an influential forum for debates about land, education and national identity",
+    "explain_kk": "Пікір алаңы."
+   },
+   {
+    "prompt": "What did most Alash intellectuals want?",
+    "options": [
+     "Autonomy within a democratic Russian federation",
+     "Immediate full independence",
+     "A return to the khanate",
+     "A communist revolution"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "hoped for autonomy within a democratic Russian federation",
+    "explain_kk": "Демократиялық федерация ішіндегі автономия."
+   },
+   {
+    "prompt": "What was Baitursynov's lasting contribution?",
+    "options": [
+     "Leading the army",
+     "Founding Almaty",
+     "Negotiating with the Whites",
+     "Reforming the Kazakh writing system and writing grammars"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "reforming the Kazakh writing system",
+    "explain_kk": "Жазуды реформалау."
+   },
+   {
+    "prompt": "Why was Alash Orda's position during the civil war so difficult?",
+    "options": [
+     "It had a large army",
+     "It was very rich",
+     "It was caught between forces that rejected its goals",
+     "It had no enemies"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "caught between the White armies, which opposed national autonomy, and the Bolsheviks, who rejected its liberal programme",
+    "explain_kk": "Екі оттың ортасында."
+   },
+   {
+    "prompt": "Alash leaders refused all contact with the Soviet authorities.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Келіссөз жүргізді.",
+    "evidence": "Alash leaders negotiated with the Soviet authorities"
+   },
+   {
+    "prompt": "What happened to most Alash leaders in 1937–1938?",
+    "options": [
+     "They emigrated",
+     "They were arrested and executed or died in camps",
+     "They became ministers",
+     "They were rehabilitated"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "were arrested and executed or died in prison camps",
+    "explain_kk": "Қуғын-сүргін."
+   },
+   {
+    "prompt": "The word 'rehabilitated' in the last paragraph is closest in meaning to",
+    "options": [
+     "officially cleared of guilt",
+     "punished again",
+     "forgotten",
+     "exiled"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "were the Alash leaders officially rehabilitated",
+    "explain_kk": "rehabilitate – ақтау."
+   },
+   {
+    "prompt": "What does the writer conclude about the Alash movement's legacy?",
+    "options": [
+     "It has been forgotten",
+     "It was mainly military",
+     "It failed completely",
+     "Its emphasis on education, language and constitutional government remains significant"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "remains a significant part of the country's intellectual heritage",
+    "explain_kk": "Маңызды мұра."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Before the reform, the Kazakh writing system was based on ___ script. (1 word)",
+    "accept": [
+     "Arabic"
+    ],
+    "focus": "vocab",
+    "evidence": "then based on Arabic script",
+    "explain_kk": "Arabic – араб."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Alash Orda was governed by a ___ national council. (1 word)",
+    "accept": [
+     "provisional"
+    ],
+    "focus": "vocab",
+    "evidence": "a provisional national council",
+    "explain_kk": "provisional – уақытша."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "proclaimed",
+    "ipa": "/prəˈkleɪmd/",
+    "pos": "verb",
+    "kk": "жариялады",
+    "example": "They proclaimed independence."
+   },
+   {
+    "word": "autonomous",
+    "ipa": "/ɔːˈtɒnəməs/",
+    "pos": "adjective",
+    "kk": "автономды",
+    "example": "An autonomous region."
+   },
+   {
+    "word": "provisional",
+    "ipa": "/prəˈvɪʒənl/",
+    "pos": "adjective",
+    "kk": "уақытша",
+    "example": "A provisional government."
+   },
+   {
+    "word": "colonial",
+    "ipa": "/kəˈləʊniəl/",
+    "pos": "adjective",
+    "kk": "отаршыл",
+    "example": "Colonial rule."
+   },
+   {
+    "word": "pasture",
+    "ipa": "/ˈpɑːstʃə/",
+    "pos": "noun",
+    "kk": "жайылым",
+    "example": "Summer pasture."
+   },
+   {
+    "word": "undermining",
+    "ipa": "/ˌʌndəˈmaɪnɪŋ/",
+    "pos": "verb",
+    "kk": "әлсірету",
+    "example": "Undermining trust."
+   },
+   {
+    "word": "intellectuals",
+    "ipa": "/ˌɪntəˈlektʃuəlz/",
+    "pos": "noun",
+    "kk": "зиялы қауым",
+    "example": "Young intellectuals."
+   },
+   {
+    "word": "forum",
+    "ipa": "/ˈfɔːrəm/",
+    "pos": "noun",
+    "kk": "алаң, форум",
+    "example": "A public forum."
+   },
+   {
+    "word": "dissolved",
+    "ipa": "/dɪˈzɒlvd/",
+    "pos": "verb",
+    "kk": "таратылды",
+    "example": "Parliament was dissolved."
+   },
+   {
+    "word": "persecution",
+    "ipa": "/ˌpɜːsɪˈkjuːʃn/",
+    "pos": "noun",
+    "kk": "қуғын",
+    "example": "Religious persecution."
+   },
+   {
+    "word": "rehabilitated",
+    "ipa": "/ˌriːəˈbɪlɪteɪtɪd/",
+    "pos": "verb",
+    "kk": "ақталды",
+    "example": "He was rehabilitated."
+   },
+   {
+    "word": "heritage",
+    "ipa": "/ˈherɪtɪdʒ/",
+    "pos": "noun",
+    "kk": "мұра",
+    "example": "Cultural heritage."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-215",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Max Weber and the spirit of capitalism",
+  "minutes": 13,
+  "text": [
+   "Why did modern capitalism, with its systematic pursuit of profit, rational accounting and disciplined labour, first develop in north-western Europe? In 1905, the German sociologist Max Weber proposed one of the most famous and controversial answers in the social sciences. In 'The Protestant Ethic and the Spirit of Capitalism', he argued that religious ideas, specifically those of certain Protestant groups, had played a crucial role.",
+   "Weber began with an observation from statistics of his time: in Germany, Protestants appeared to be overrepresented among business owners and skilled workers compared with Catholics. He did not believe this was simply because Protestants were wealthier to start with. Instead, he looked for a cultural explanation, an attitude towards work and money that he called 'the spirit of capitalism'. As an illustration, he quoted the American writer Benjamin Franklin: 'Remember that time is money.' What struck Weber was that, for Franklin, earning money was not merely useful but a moral duty, pursued for its own sake rather than for enjoyment.",
+   "Weber traced this attitude to Calvinism, the branch of Protestantism founded by John Calvin. Calvinists believed in predestination: God had already decided, before birth, who would be saved and who damned, and nothing a person did could change this. This doctrine, Weber argued, created intense anxiety. Believers could not know whether they were among the chosen. Over time, success in a worldly 'calling', a person's occupation seen as a task given by God, came to be regarded as a sign of being saved. At the same time, Puritan teaching condemned luxury and idle pleasure. The result was a powerful combination: people worked hard, earned money, and reinvested it instead of spending it, exactly the behaviour that allows capital to accumulate.",
+   "Crucially, Weber did not claim that Calvinists intended to create capitalism, nor that religion was the only cause. His point was about unintended consequences: religious ideas, pursued for spiritual reasons, helped produce an economic ethic that later continued without its religious foundation. In the book's famous final pages, he described modern people as trapped in an 'iron cage' of rational economic organisation, compelled to work within a system that no longer needs any spiritual justification.",
+   "The thesis has faced extensive criticism. Historians have pointed out that capitalist practices flourished earlier in Catholic regions such as the Italian city-states and Flanders. Some economic studies have suggested that Protestant regions prospered mainly because Protestantism encouraged literacy, so that people could read the Bible, rather than because of a distinctive work ethic. Others note that later capitalist success in East Asia had no connection with Calvinism.",
+   "Even so, Weber's essay remains one of the most widely read works in sociology. Its lasting contribution lies less in its specific historical claims than in its method: the insistence that ideas, beliefs and values, not only material interests, can shape economic and social change."
+  ],
+  "questions": [
+   {
+    "prompt": "What question did Weber try to answer?",
+    "options": [
+     "Why religion declined",
+     "Why Germany lost the war",
+     "Why modern capitalism first developed in north-western Europe",
+     "Why Catholics were richer"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "first develop in north-western Europe",
+    "explain_kk": "Капитализм неге солтүстік-батыс Еуропада пайда болды?"
+   },
+   {
+    "prompt": "Weber believed Protestants were overrepresented in business simply because they were wealthier.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек байлықпен түсіндірмеді.",
+    "evidence": "He did not believe this was simply because Protestants were wealthier"
+   },
+   {
+    "prompt": "Why does Weber quote Benjamin Franklin?",
+    "options": [
+     "To praise American democracy",
+     "To illustrate the attitude of earning money as a moral duty",
+     "To criticise Franklin",
+     "To explain electricity"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "earning money was not merely useful but a moral duty",
+    "explain_kk": "Ақша табу – моральдық парыз."
+   },
+   {
+    "prompt": "What is predestination?",
+    "options": [
+     "The belief that God has already decided who will be saved",
+     "The belief that hard work guarantees salvation",
+     "A type of business plan",
+     "A Catholic ritual"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "God had already decided, before birth, who would be saved",
+    "explain_kk": "Тағдыр алдын ала шешілген."
+   },
+   {
+    "prompt": "Why did predestination create anxiety?",
+    "options": [
+     "They had to pay taxes",
+     "They could not work",
+     "They were forced to travel",
+     "Believers could not know whether they were saved"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Believers could not know whether they were among the chosen",
+    "explain_kk": "Құтқарылатынын білмеді."
+   },
+   {
+    "prompt": "What came to be seen as a sign of being saved?",
+    "options": [
+     "Poverty",
+     "Travelling",
+     "Success in one's calling",
+     "Political power"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "came to be regarded as a sign of being saved",
+    "explain_kk": "Кәсіптегі табыс."
+   },
+   {
+    "prompt": "Why did Puritan teaching help capital accumulate?",
+    "options": [
+     "It encouraged spending",
+     "It condemned luxury, so money was reinvested",
+     "It banned trade",
+     "It encouraged borrowing"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "reinvested it instead of spending it",
+    "explain_kk": "Сән-салтанатты айыптады, ақша қайта салынды."
+   },
+   {
+    "prompt": "Weber claimed that Calvinists deliberately set out to create capitalism.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әдейі емес.",
+    "evidence": "Weber did not claim that Calvinists intended to create capitalism"
+   },
+   {
+    "prompt": "What does Weber's 'iron cage' refer to?",
+    "options": [
+     "A system of rational economic organisation that traps modern people",
+     "A prison",
+     "A church",
+     "A factory machine"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "trapped in an 'iron cage' of rational economic organisation",
+    "explain_kk": "Рационалды экономикалық жүйе торы."
+   },
+   {
+    "prompt": "What alternative explanation do some economic studies offer?",
+    "options": [
+     "Catholics were lazy",
+     "Climate was better",
+     "Kings supported trade",
+     "Protestantism encouraged literacy"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "because Protestantism encouraged literacy",
+    "explain_kk": "Сауаттылық."
+   },
+   {
+    "prompt": "What does the writer see as Weber's lasting contribution?",
+    "options": [
+     "His precise statistics",
+     "His support for Calvinism",
+     "His method of showing that ideas can shape economic change",
+     "His history of Italy"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "ideas, beliefs and values, not only material interests, can shape economic and social change",
+    "explain_kk": "Идеялардың ықпалын көрсету әдісі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Weber's argument is about ___ consequences of religious ideas. (1 word)",
+    "accept": [
+     "unintended"
+    ],
+    "focus": "vocab",
+    "evidence": "His point was about unintended consequences",
+    "explain_kk": "unintended – күтпеген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Franklin wrote: 'Remember that time is ___.' (1 word)",
+    "accept": [
+     "money"
+    ],
+    "focus": "vocab",
+    "evidence": "'Remember that time is money.'",
+    "explain_kk": "money – ақша."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pursuit",
+    "ipa": "/pəˈsjuːt/",
+    "pos": "noun",
+    "kk": "ұмтылу, қуу",
+    "example": "The pursuit of profit."
+   },
+   {
+    "word": "disciplined",
+    "ipa": "/ˈdɪsəplɪnd/",
+    "pos": "adjective",
+    "kk": "тәртіпті",
+    "example": "Disciplined workers."
+   },
+   {
+    "word": "overrepresented",
+    "ipa": "/ˌəʊvəˌreprɪˈzentɪd/",
+    "pos": "adjective",
+    "kk": "шамадан тыс көп ұсынылған",
+    "example": "Overrepresented in politics."
+   },
+   {
+    "word": "predestination",
+    "ipa": "/ˌpriːdestɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "тағдыр алдын ала белгіленуі",
+    "example": "Belief in predestination."
+   },
+   {
+    "word": "damned",
+    "ipa": "/dæmd/",
+    "pos": "adjective",
+    "kk": "қарғыс атқан",
+    "example": "The damned souls."
+   },
+   {
+    "word": "doctrine",
+    "ipa": "/ˈdɒktrɪn/",
+    "pos": "noun",
+    "kk": "ілім, доктрина",
+    "example": "Religious doctrine."
+   },
+   {
+    "word": "condemned",
+    "ipa": "/kənˈdemd/",
+    "pos": "verb",
+    "kk": "айыптады",
+    "example": "They condemned violence."
+   },
+   {
+    "word": "accumulate",
+    "ipa": "/əˈkjuːmjəleɪt/",
+    "pos": "verb",
+    "kk": "жинақталу",
+    "example": "Wealth accumulates."
+   },
+   {
+    "word": "compelled",
+    "ipa": "/kəmˈpeld/",
+    "pos": "verb",
+    "kk": "мәжбүр болды",
+    "example": "Compelled to leave."
+   },
+   {
+    "word": "thesis",
+    "ipa": "/ˈθiːsɪs/",
+    "pos": "noun",
+    "kk": "тезис",
+    "example": "A bold thesis."
+   },
+   {
+    "word": "prospered",
+    "ipa": "/ˈprɒspəd/",
+    "pos": "verb",
+    "kk": "гүлденді",
+    "example": "The town prospered."
+   },
+   {
+    "word": "distinctive",
+    "ipa": "/dɪˈstɪŋktɪv/",
+    "pos": "adjective",
+    "kk": "ерекше",
+    "example": "A distinctive style."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,1338 @@
+[
+ {
+  "id": "c1-r-131",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Entropy and the arrow of time",
+  "minutes": 13,
+  "text": [
+   "Drop a glass on a stone floor and it shatters. Film the event and play the recording backwards, and everyone immediately recognises that something is wrong: fragments do not leap from the floor and assemble themselves into a glass. Yet, remarkably, the fundamental laws that govern the motion of individual particles work equally well in both directions of time. If the microscopic laws do not distinguish past from future, why does the everyday world so clearly do so?",
+   "The standard answer involves entropy, a concept developed in nineteenth-century thermodynamics. Informally, entropy is often described as disorder, though a more precise idea is the number of microscopic arrangements that correspond to the same overall state. The second law of thermodynamics states that in an isolated system, entropy tends to increase over time. Heat flows from hot objects to cold ones, perfume spreads through a room, and ordered structures tend to break down.",
+   "The Austrian physicist Ludwig Boltzmann gave this law a statistical interpretation. Consider a box divided in two, with all the gas molecules initially on one side. When the partition is removed, the molecules spread out. Nothing forbids them from all returning to one side; it is simply overwhelmingly improbable, because there are vastly more arrangements in which the gas is spread out than arrangements in which it is concentrated. Systems move towards higher entropy not because a law pushes them, but because high-entropy states are enormously more numerous.",
+   "This explanation, however, raises a further puzzle. Statistical reasoning on its own is symmetrical: if we found a half-melted ice cube in a glass of water and knew nothing else, the same logic would suggest it is more likely to have been fully melted a moment earlier, which is absurd. To recover the familiar direction of time, physicists must add an assumption about the past: that the universe began in a state of extraordinarily low entropy. This assumption, sometimes called the 'past hypothesis', is thought to describe the early universe shortly after the Big Bang. Why the universe started in such a special state remains one of the deepest unanswered questions in cosmology.",
+   "The arrow of time defined by entropy may also underlie other asymmetries we take for granted. We remember the past but not the future; causes precede their effects; we can influence what will happen but not what has already happened. Many physicists and philosophers argue that these psychological and causal arrows ultimately derive from the thermodynamic one: forming a memory, for example, is a physical process that increases entropy in the brain and its surroundings.",
+   "Not everyone is satisfied with this account, and some researchers propose that time's direction has more fundamental origins. Still, the entropy explanation remains the most widely accepted. It suggests that the difference between yesterday and tomorrow, which seems the most basic feature of experience, is not built into the laws of motion at all, but is a consequence of the particular history of our universe."
+  ],
+  "questions": [
+   {
+    "prompt": "What puzzle does the first paragraph raise?",
+    "options": [
+     "Why glasses break easily",
+     "Why the world shows a direction of time though basic laws do not",
+     "How films are made",
+     "Why particles move"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "If the microscopic laws do not distinguish past from future, why does the everyday world so clearly do so?",
+    "explain_kk": "Заңдар симметриялы, әлем – жоқ."
+   },
+   {
+    "prompt": "The fundamental laws of particle motion work equally in both time directions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Екі бағытта да бірдей.",
+    "evidence": "work equally well in both directions of time"
+   },
+   {
+    "prompt": "What is a more precise definition of entropy than 'disorder'?",
+    "options": [
+     "The number of microscopic arrangements matching the same overall state",
+     "The temperature of a system",
+     "The speed of particles",
+     "The amount of energy lost"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "the number of microscopic arrangements that correspond to the same overall state",
+    "explain_kk": "Бір күйге сай микро-орналасулар саны."
+   },
+   {
+    "prompt": "The second law says entropy tends to decrease in isolated systems.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өседі.",
+    "evidence": "entropy tends to increase over time"
+   },
+   {
+    "prompt": "According to Boltzmann, why don't gas molecules return to one side?",
+    "options": [
+     "A law forbids it",
+     "The box is too small",
+     "Molecules are attracted to walls",
+     "It is overwhelmingly improbable"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "it is simply overwhelmingly improbable",
+    "explain_kk": "Ықтималдығы өте аз."
+   },
+   {
+    "prompt": "Why do systems move towards higher entropy, in Boltzmann's view?",
+    "options": [
+     "A force pushes them",
+     "Energy is destroyed",
+     "High-entropy states are far more numerous",
+     "Temperature falls"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "because high-entropy states are enormously more numerous",
+    "explain_kk": "Мұндай күйлер әлдеқайда көп."
+   },
+   {
+    "prompt": "What does the ice cube example show?",
+    "options": [
+     "Ice melts slowly",
+     "Statistical reasoning alone does not give a direction of time",
+     "Water has low entropy",
+     "Glasses keep drinks cold"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Statistical reasoning on its own is symmetrical",
+    "explain_kk": "Статистика өзі симметриялы."
+   },
+   {
+    "prompt": "What is the 'past hypothesis'?",
+    "options": [
+     "The universe began in a very low-entropy state",
+     "History repeats itself",
+     "Time travel is possible",
+     "The past cannot be known"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "the universe began in a state of extraordinarily low entropy",
+    "explain_kk": "Ғалам өте төмен энтропиядан басталған."
+   },
+   {
+    "prompt": "Physicists fully understand why the universe began in a low-entropy state.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жауапсыз сұрақ.",
+    "evidence": "remains one of the deepest unanswered questions in cosmology"
+   },
+   {
+    "prompt": "Which asymmetry is NOT mentioned?",
+    "options": [
+     "We remember the past, not the future",
+     "Causes come before effects",
+     "We can influence the future, not the past",
+     "Light travels faster than sound"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "causes precede their effects",
+    "explain_kk": "Жарық жылдамдығы аталмаған."
+   },
+   {
+    "prompt": "Forming a memory is described as a process that increases entropy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Энтропияны арттырады.",
+    "evidence": "forming a memory, for example, is a physical process that increases entropy"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Heat flows from hot objects to cold ones, according to ___. (1 word)",
+    "accept": [
+     "thermodynamics"
+    ],
+    "focus": "vocab",
+    "evidence": "nineteenth-century thermodynamics",
+    "explain_kk": "thermodynamics – термодинамика."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Causes ___ their effects, meaning they come before them. (1 word)",
+    "accept": [
+     "precede"
+    ],
+    "focus": "vocab",
+    "evidence": "causes precede their effects",
+    "explain_kk": "precede – алдында келу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "shatters",
+    "ipa": "/ˈʃætəz/",
+    "pos": "verb",
+    "kk": "быт-шыт болады",
+    "example": "The glass shatters on the floor."
+   },
+   {
+    "word": "fundamental",
+    "ipa": "/ˌfʌndəˈmentl/",
+    "pos": "adjective",
+    "kk": "іргелі",
+    "example": "This is a fundamental law."
+   },
+   {
+    "word": "microscopic",
+    "ipa": "/ˌmaɪkrəˈskɒpɪk/",
+    "pos": "adjective",
+    "kk": "микроскопиялық",
+    "example": "Microscopic organisms live in water."
+   },
+   {
+    "word": "entropy",
+    "ipa": "/ˈentrəpi/",
+    "pos": "noun",
+    "kk": "энтропия",
+    "example": "Entropy always increases."
+   },
+   {
+    "word": "isolated",
+    "ipa": "/ˈaɪsəleɪtɪd/",
+    "pos": "adjective",
+    "kk": "оқшауланған",
+    "example": "It is an isolated system."
+   },
+   {
+    "word": "partition",
+    "ipa": "/pɑːˈtɪʃn/",
+    "pos": "noun",
+    "kk": "қалқа",
+    "example": "A partition divides the room."
+   },
+   {
+    "word": "improbable",
+    "ipa": "/ɪmˈprɒbəbl/",
+    "pos": "adjective",
+    "kk": "ықтималдығы аз",
+    "example": "It is highly improbable."
+   },
+   {
+    "word": "symmetrical",
+    "ipa": "/sɪˈmetrɪkl/",
+    "pos": "adjective",
+    "kk": "симметриялы",
+    "example": "A butterfly is symmetrical."
+   },
+   {
+    "word": "cosmology",
+    "ipa": "/kɒzˈmɒlədʒi/",
+    "pos": "noun",
+    "kk": "космология",
+    "example": "Cosmology studies the universe."
+   },
+   {
+    "word": "asymmetries",
+    "ipa": "/eɪˈsɪmətriz/",
+    "pos": "noun",
+    "kk": "асимметриялар",
+    "example": "There are asymmetries in nature."
+   },
+   {
+    "word": "precede",
+    "ipa": "/prɪˈsiːd/",
+    "pos": "verb",
+    "kk": "алдында келу",
+    "example": "Lightning precedes thunder."
+   },
+   {
+    "word": "derive",
+    "ipa": "/dɪˈraɪv/",
+    "pos": "verb",
+    "kk": "туындау",
+    "example": "Many words derive from Latin."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-132",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Why conspiracy theories spread",
+  "minutes": 13,
+  "text": [
+   "Belief in conspiracy theories is often treated as a sign of ignorance or eccentricity, the preoccupation of a small fringe. Surveys suggest otherwise. In many countries, a substantial share of the population endorses at least one conspiracy theory, whether about historical events, public health or politics. Understanding why such beliefs are attractive is therefore not merely an academic exercise; it is essential for public communication in a democracy.",
+   "Psychologists have identified several cognitive tendencies that make conspiratorial explanations appealing. One is proportionality bias: the intuition that big events must have big causes. The idea that a world-changing event resulted from chance, error or the actions of a lone individual can feel unsatisfying, while a vast secret plot seems to match the scale of the outcome. Another is a tendency to detect agency and intention, to see deliberate design behind events that may be random. This tendency may have served our ancestors well, since mistaking the wind for a predator was less costly than the reverse.",
+   "Motivational factors also matter. Research suggests that people are more drawn to conspiracy theories when they feel anxious, powerless or excluded. A conspiracy explanation, paradoxically, can offer a sense of control: the world may be threatening, but at least someone is in charge, and the believer has seen through the deception. Such theories can also satisfy a desire to feel unique, possessing knowledge that others lack, and they can strengthen a sense of belonging within a group of fellow believers.",
+   "Social media has altered the environment in which these beliefs circulate. Content that provokes strong emotions such as outrage or fear tends to be shared more widely, and recommendation systems can lead users towards increasingly extreme material. Yet researchers caution against blaming technology alone: conspiracy theories flourished long before the internet, and the people most likely to share them are often those already inclined to believe.",
+   "Correcting conspiracy beliefs after they have formed is notoriously difficult. Direct contradiction can backfire, being interpreted as further evidence of a cover-up. A promising alternative is 'prebunking', or psychological inoculation. Just as a vaccine exposes the body to a weakened form of a virus, prebunking exposes people to weakened examples of manipulative techniques, such as false dichotomies or the use of fake experts, before they encounter the real thing. Researchers at the University of Cambridge developed online games in which players take the role of a fake-news producer; studies found that playing them improved participants' ability to recognise manipulation, although the effects can fade over time.",
+   "None of this implies that all suspicion of the powerful is irrational. Real conspiracies have occurred, and healthy scepticism is a democratic virtue. The challenge is to distinguish between scepticism that follows evidence and belief that is immune to it."
+  ],
+  "questions": [
+   {
+    "prompt": "Surveys show that only a tiny fringe believes conspiracy theories.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Едәуір бөлігі сенеді.",
+    "evidence": "In many countries, a substantial share of the population endorses at least one conspiracy theory"
+   },
+   {
+    "prompt": "What is 'proportionality bias'?",
+    "options": [
+     "Believing small events have small causes",
+     "Preferring balanced arguments",
+     "The intuition that big events must have big causes",
+     "Fear of large crowds"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the intuition that big events must have big causes",
+    "explain_kk": "Үлкен оқиғаға үлкен себеп."
+   },
+   {
+    "prompt": "Why might detecting agency have helped our ancestors?",
+    "options": [
+     "It made them better hunters of plants",
+     "Mistaking wind for a predator was less costly than the opposite",
+     "It helped them sleep",
+     "It improved their memory"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "mistaking the wind for a predator was less costly than the reverse",
+    "explain_kk": "Қателескен арзанырақ."
+   },
+   {
+    "prompt": "How can conspiracy theories offer a sense of control?",
+    "options": [
+     "They suggest someone is in charge and the believer has seen through it",
+     "They solve real problems",
+     "They reduce taxes",
+     "They make people more powerful"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "at least someone is in charge, and the believer has seen through the deception",
+    "explain_kk": "Біреу басқарып тұр деген сезім."
+   },
+   {
+    "prompt": "People who feel anxious or powerless may be more drawn to conspiracy theories.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Мазасыз, дәрменсіз сезінгенде.",
+    "evidence": "when they feel anxious, powerless or excluded"
+   },
+   {
+    "prompt": "What does the text say about social media?",
+    "options": [
+     "It is the only cause of conspiracy theories",
+     "It has no effect",
+     "It prevents conspiracy theories",
+     "It spreads emotional content widely, but is not the only cause"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "researchers caution against blaming technology alone",
+    "explain_kk": "Жалғыз себеп емес."
+   },
+   {
+    "prompt": "Conspiracy theories existed before the internet.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Интернетке дейін де болған.",
+    "evidence": "conspiracy theories flourished long before the internet"
+   },
+   {
+    "prompt": "Why can direct contradiction backfire?",
+    "options": [
+     "It is too polite",
+     "It is always too long",
+     "It may be seen as further evidence of a cover-up",
+     "People do not read it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "being interpreted as further evidence of a cover-up",
+    "explain_kk": "Жасыру дәлелі деп қабылданады."
+   },
+   {
+    "prompt": "How is prebunking compared to a vaccine?",
+    "options": [
+     "Both are injections",
+     "Both expose people to weakened forms of a threat in advance",
+     "Both are expensive",
+     "Both are invented in Cambridge"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Just as a vaccine exposes the body to a weakened form of a virus",
+    "explain_kk": "Әлсіз нұсқасымен алдын ала таныстыру."
+   },
+   {
+    "prompt": "The effects of the Cambridge games are permanent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Уақыт өте әлсірейді.",
+    "evidence": "the effects can fade over time"
+   },
+   {
+    "prompt": "What is the writer's final point?",
+    "options": [
+     "Scepticism should follow evidence, unlike beliefs immune to it",
+     "All suspicion is irrational",
+     "Governments never lie",
+     "Conspiracies never happen"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "distinguish between scepticism that follows evidence and belief that is immune to it",
+    "explain_kk": "Дәлелге сүйенетін күмәнді ажырату."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Psychological ___ is another name for prebunking. (1 word)",
+    "accept": [
+     "inoculation"
+    ],
+    "focus": "vocab",
+    "evidence": "psychological inoculation",
+    "explain_kk": "inoculation – егу, иммунизация."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Healthy scepticism is a democratic ___. (1 word)",
+    "accept": [
+     "virtue"
+    ],
+    "focus": "vocab",
+    "evidence": "a democratic virtue",
+    "explain_kk": "virtue – ізгі қасиет."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "eccentricity",
+    "ipa": "/ˌeksenˈtrɪsəti/",
+    "pos": "noun",
+    "kk": "оғаштық",
+    "example": "His eccentricity amused everyone."
+   },
+   {
+    "word": "fringe",
+    "ipa": "/frɪndʒ/",
+    "pos": "noun",
+    "kk": "шеткі топ",
+    "example": "Only the political fringe supports it."
+   },
+   {
+    "word": "endorses",
+    "ipa": "/ɪnˈdɔːsɪz/",
+    "pos": "verb",
+    "kk": "қолдайды",
+    "example": "The doctor endorses this diet."
+   },
+   {
+    "word": "intuition",
+    "ipa": "/ˌɪntjuˈɪʃn/",
+    "pos": "noun",
+    "kk": "түйсік",
+    "example": "Trust your intuition."
+   },
+   {
+    "word": "agency",
+    "ipa": "/ˈeɪdʒənsi/",
+    "pos": "noun",
+    "kk": "әрекет етуші күш, ниет",
+    "example": "Children quickly see agency in toys."
+   },
+   {
+    "word": "paradoxically",
+    "ipa": "/ˌpærəˈdɒksɪkli/",
+    "pos": "adverb",
+    "kk": "парадоксалды түрде",
+    "example": "Paradoxically, more choice made people unhappy."
+   },
+   {
+    "word": "deception",
+    "ipa": "/dɪˈsepʃn/",
+    "pos": "noun",
+    "kk": "алдау",
+    "example": "The plan was based on deception."
+   },
+   {
+    "word": "outrage",
+    "ipa": "/ˈaʊtreɪdʒ/",
+    "pos": "noun",
+    "kk": "ашу-ыза",
+    "example": "The decision caused outrage."
+   },
+   {
+    "word": "notoriously",
+    "ipa": "/nəʊˈtɔːriəsli/",
+    "pos": "adverb",
+    "kk": "белгілі болғандай (жаман мағынада)",
+    "example": "The weather is notoriously unpredictable."
+   },
+   {
+    "word": "backfire",
+    "ipa": "/ˌbækˈfaɪə/",
+    "pos": "verb",
+    "kk": "кері әсер ету",
+    "example": "The plan could backfire."
+   },
+   {
+    "word": "dichotomies",
+    "ipa": "/daɪˈkɒtəmiz/",
+    "pos": "noun",
+    "kk": "екіге бөлу, дихотомия",
+    "example": "False dichotomies hide other options."
+   },
+   {
+    "word": "immune",
+    "ipa": "/ɪˈmjuːn/",
+    "pos": "adjective",
+    "kk": "иммунды, әсер етпейтін",
+    "example": "He seems immune to criticism."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-133",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "The resource curse",
+  "minutes": 13,
+  "text": [
+   "At first glance, discovering vast reserves of oil, gas or minerals should be the best news a country could receive. Natural wealth can fund schools, hospitals and infrastructure, and lift millions out of poverty. Yet economists have long observed a troubling pattern: many resource-rich countries have grown more slowly, suffered more conflict and developed weaker institutions than countries with few natural resources. This paradox is known as the resource curse.",
+   "One mechanism is economic. When a country begins exporting large quantities of a valuable resource, foreign currency flows in and the national currency tends to strengthen. This makes the country's other exports, such as manufactured goods or agricultural products, more expensive abroad, while imports become cheaper. Domestic industries struggle to compete and may shrink. The phenomenon was named 'Dutch disease' in 1977 by The Economist magazine, after the decline of Dutch manufacturing that followed large natural gas discoveries in the Netherlands.",
+   "A second problem is volatility. Commodity prices can rise and fall dramatically, and a budget that depends heavily on oil revenues may swing from surplus to crisis within a year or two. Governments often spend freely during booms, launching ambitious projects and expanding public payrolls, only to face painful cuts when prices collapse.",
+   "The most serious consequences may be political. When governments receive most of their income from resource revenues rather than from taxing citizens, some political scientists argue, they become less accountable. Rulers have less need to bargain with the population, and control of resource wealth can become a prize worth fighting over, encouraging corruption or even civil conflict.",
+   "The curse, however, is not destiny. Norway, which discovered major oil reserves in the late 1960s, is often cited as a success. It established a sovereign wealth fund that invests oil revenues abroad, limits how much can be spent each year and is governed by transparent rules. Botswana, rich in diamonds, used its revenues to achieve decades of strong growth. Researchers emphasise that the quality of institutions at the time resources are discovered strongly influences the outcome.",
+   "Kazakhstan, one of the world's significant oil producers, created its National Fund in 2000 to save part of its resource revenues and to stabilise the budget during price downturns. The fund has helped cushion the economy during periods of low oil prices, though analysts have debated how much it has been drawn upon and whether the economy has diversified enough beyond extractive industries. The broader lesson of the resource curse is that wealth from the ground is not automatically wealth for a nation; what matters is how it is managed, shared and invested for the future."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the 'resource curse'?",
+    "options": [
+     "A shortage of natural resources",
+     "A tax on oil",
+     "A type of pollution",
+     "The tendency of resource-rich countries to perform worse in some ways"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "many resource-rich countries have grown more slowly",
+    "explain_kk": "Ресурсқа бай елдердің артта қалуы."
+   },
+   {
+    "prompt": "Why do other exports become more expensive under 'Dutch disease'?",
+    "options": [
+     "Workers demand higher wages",
+     "Taxes rise",
+     "The national currency strengthens",
+     "Transport costs increase"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the national currency tends to strengthen",
+    "explain_kk": "Ұлттық валюта нығаяды."
+   },
+   {
+    "prompt": "The term 'Dutch disease' was created by a Dutch economist.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Economist журналы.",
+    "evidence": "named 'Dutch disease' in 1977 by The Economist magazine"
+   },
+   {
+    "prompt": "Commodity prices are usually stable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Құбылмалы.",
+    "evidence": "Commodity prices can rise and fall dramatically"
+   },
+   {
+    "prompt": "What do governments often do during booms?",
+    "options": [
+     "Save everything",
+     "Spend freely",
+     "Cut payrolls",
+     "Raise taxes sharply"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Governments often spend freely during booms",
+    "explain_kk": "Еркін жұмсайды."
+   },
+   {
+    "prompt": "Why may governments dependent on resource revenues become less accountable?",
+    "options": [
+     "They rely less on taxing citizens",
+     "They have more elections",
+     "They hire more journalists",
+     "They have fewer resources"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "rather than from taxing citizens",
+    "explain_kk": "Азаматтарға салыққа тәуелді емес."
+   },
+   {
+    "prompt": "The writer believes the resource curse is unavoidable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тағдыр емес.",
+    "evidence": "The curse, however, is not destiny."
+   },
+   {
+    "prompt": "Which feature of Norway's fund is mentioned?",
+    "options": [
+     "It invests only at home",
+     "It is secret",
+     "It was created in 2000",
+     "It limits annual spending and follows transparent rules"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "limits how much can be spent each year and is governed by transparent rules",
+    "explain_kk": "Шектеу және ашық ережелер."
+   },
+   {
+    "prompt": "Botswana's wealth comes mainly from diamonds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Алмаз.",
+    "evidence": "Botswana, rich in diamonds"
+   },
+   {
+    "prompt": "According to researchers, what strongly influences outcomes?",
+    "options": [
+     "The type of resource",
+     "The country's size",
+     "The quality of institutions when resources are discovered",
+     "The climate"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the quality of institutions at the time resources are discovered strongly influences the outcome",
+    "explain_kk": "Институттар сапасы."
+   },
+   {
+    "prompt": "Kazakhstan's National Fund was created in 2000.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2000 ж.",
+    "evidence": "created its National Fund in 2000"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Analysts debate whether the economy has ___ enough beyond extractive industries. (1 word)",
+    "accept": [
+     "diversified"
+    ],
+    "focus": "vocab",
+    "evidence": "whether the economy has diversified enough",
+    "explain_kk": "diversify – әртараптандыру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Oil revenues create budget ___, meaning sharp ups and downs. (1 word)",
+    "accept": [
+     "volatility"
+    ],
+    "focus": "vocab",
+    "evidence": "A second problem is volatility",
+    "explain_kk": "volatility – құбылмалылық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "reserves",
+    "ipa": "/rɪˈzɜːvz/",
+    "pos": "noun",
+    "kk": "қорлар",
+    "example": "The country has large gas reserves."
+   },
+   {
+    "word": "institutions",
+    "ipa": "/ˌɪnstɪˈtjuːʃnz/",
+    "pos": "noun",
+    "kk": "институттар",
+    "example": "Strong institutions fight corruption."
+   },
+   {
+    "word": "domestic",
+    "ipa": "/dəˈmestɪk/",
+    "pos": "adjective",
+    "kk": "ішкі, отандық",
+    "example": "Domestic flights are cheaper."
+   },
+   {
+    "word": "volatility",
+    "ipa": "/ˌvɒləˈtɪləti/",
+    "pos": "noun",
+    "kk": "құбылмалылық",
+    "example": "Market volatility worries investors."
+   },
+   {
+    "word": "commodity",
+    "ipa": "/kəˈmɒdəti/",
+    "pos": "noun",
+    "kk": "тауар, шикізат",
+    "example": "Oil is a key commodity."
+   },
+   {
+    "word": "surplus",
+    "ipa": "/ˈsɜːpləs/",
+    "pos": "noun",
+    "kk": "профицит, артық",
+    "example": "The budget showed a surplus."
+   },
+   {
+    "word": "payrolls",
+    "ipa": "/ˈpeɪrəʊlz/",
+    "pos": "noun",
+    "kk": "жалақы тізімдері",
+    "example": "The company cut its payrolls."
+   },
+   {
+    "word": "corruption",
+    "ipa": "/kəˈrʌpʃn/",
+    "pos": "noun",
+    "kk": "жемқорлық",
+    "example": "Corruption harms the economy."
+   },
+   {
+    "word": "destiny",
+    "ipa": "/ˈdestəni/",
+    "pos": "noun",
+    "kk": "тағдыр",
+    "example": "He believed in destiny."
+   },
+   {
+    "word": "sovereign",
+    "ipa": "/ˈsɒvrɪn/",
+    "pos": "adjective",
+    "kk": "егеменді, мемлекеттік",
+    "example": "It is a sovereign state."
+   },
+   {
+    "word": "cushion",
+    "ipa": "/ˈkʊʃn/",
+    "pos": "verb",
+    "kk": "жұмсарту",
+    "example": "Savings cushion the effect of job loss."
+   },
+   {
+    "word": "diversified",
+    "ipa": "/daɪˈvɜːsɪfaɪd/",
+    "pos": "verb",
+    "kk": "әртараптандырылды",
+    "example": "The company diversified its products."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-134",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Mongol relay that tied an empire together",
+  "minutes": 13,
+  "text": [
+   "At its height in the thirteenth century, the Mongol Empire stretched from Korea to Eastern Europe, the largest contiguous land empire in history. Governing such an immense territory, crossed by deserts, mountains and steppe, posed an extraordinary problem of communication. Orders from the khan had to reach distant commanders, and news of rebellions or invasions had to travel back quickly. The Mongols' solution was a system of relay stations known as the yam, or örtöö.",
+   "The principle was simple. Along major routes, stations were established at regular intervals, often reported to be around twenty-five to forty kilometres apart, roughly the distance a horse could travel at speed before tiring. Each station kept fresh horses, food and supplies. A messenger arriving with urgent dispatches could exchange his exhausted horse for a fresh one, or hand the message to a new rider, allowing information to move across the steppe far faster than any single traveller could manage.",
+   "Accounts of the system's speed are impressive, though some may be exaggerated. Marco Polo, who described the network in detail, claimed that urgent messengers could cover hundreds of kilometres in a day, riding through the night with bells attached to their belts to warn the next station of their approach. Modern historians treat such figures with caution, but there is little doubt that the yam was remarkably fast by the standards of the time.",
+   "Authorised travellers carried a paiza, a tablet of wood, silver or gold inscribed with the khan's authority. Holders could demand horses, lodging and provisions at the stations. The system served not only couriers but also officials, foreign envoys and, at times, merchants. Its maintenance, however, placed a heavy burden on local populations, who were required to supply horses, food and labour, and abuses of the privilege were a recurring complaint.",
+   "The yam's significance extended beyond military command. By making long-distance travel safer and more predictable, it facilitated trade and the movement of people, goods and ideas across Eurasia during the period sometimes called the Pax Mongolica. Diplomats, missionaries, scholars and craftsmen travelled routes that had previously been fragmented among rival states.",
+   "Elements of the system survived long after the empire fragmented. Successor states, including the Golden Horde, which ruled much of the territory of present-day Kazakhstan, continued to maintain relay stations, and the Russian postal system later adopted similar principles; the Russian word 'yamshchik', a coach driver, is thought to derive from the same root. The yam is a reminder that empires depend not only on armies, but also on the infrastructure that carries information."
+  ],
+  "questions": [
+   {
+    "prompt": "What problem did the yam system solve?",
+    "options": [
+     "Lack of food",
+     "Communication across a vast empire",
+     "Shortage of soldiers",
+     "Bad weather"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "posed an extraordinary problem of communication",
+    "explain_kk": "Байланыс мәселесі."
+   },
+   {
+    "prompt": "The Mongol Empire was the largest contiguous land empire in history.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ең үлкен тұтас құрлық империясы.",
+    "evidence": "the largest contiguous land empire in history"
+   },
+   {
+    "prompt": "Why were stations placed at roughly regular distances?",
+    "options": [
+     "About the distance a horse could run fast before tiring",
+     "To mark borders",
+     "To collect taxes",
+     "To house soldiers"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "roughly the distance a horse could travel at speed before tiring",
+    "explain_kk": "Ат шаршамай шабатын қашықтық."
+   },
+   {
+    "prompt": "How did messengers move quickly?",
+    "options": [
+     "By using camels only",
+     "By sailing rivers",
+     "By resting every night",
+     "By changing horses or passing messages to new riders"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "could exchange his exhausted horse for a fresh one, or hand the message to a new rider",
+    "explain_kk": "Ат ауыстырып, хабарды тапсырған."
+   },
+   {
+    "prompt": "Modern historians accept Marco Polo's speed figures without question.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сақтықпен қарайды.",
+    "evidence": "Modern historians treat such figures with caution"
+   },
+   {
+    "prompt": "Why did messengers wear bells?",
+    "options": [
+     "For decoration",
+     "To scare wolves",
+     "To warn the next station of their approach",
+     "To signal danger"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "to warn the next station of their approach",
+    "explain_kk": "Келе жатқанын ескерту."
+   },
+   {
+    "prompt": "What was a paiza?",
+    "options": [
+     "A type of horse",
+     "A tablet showing the khan's authority",
+     "A coin",
+     "A map"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a tablet of wood, silver or gold inscribed with the khan's authority",
+    "explain_kk": "Хан билігін көрсететін тақтайша."
+   },
+   {
+    "prompt": "The system placed no burden on local people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ауыр жүк болған.",
+    "evidence": "placed a heavy burden on local populations"
+   },
+   {
+    "prompt": "How did the yam contribute to the Pax Mongolica?",
+    "options": [
+     "By making long-distance travel safer and more predictable",
+     "By closing borders",
+     "By banning merchants",
+     "By building walls"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "By making long-distance travel safer and more predictable",
+    "explain_kk": "Сапарды қауіпсіз етті."
+   },
+   {
+    "prompt": "The Golden Horde continued to maintain relay stations.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Алтын Орда жалғастырған.",
+    "evidence": "including the Golden Horde"
+   },
+   {
+    "prompt": "The Mongols invented the first written alphabet.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The yam ___ trade and the movement of ideas across Eurasia. (1 word)",
+    "accept": [
+     "facilitated"
+    ],
+    "focus": "vocab",
+    "evidence": "it facilitated trade",
+    "explain_kk": "facilitate – жеңілдету."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Holders of a paiza could demand horses, lodging and ___. (1 word)",
+    "accept": [
+     "provisions"
+    ],
+    "focus": "vocab",
+    "evidence": "horses, lodging and provisions",
+    "explain_kk": "provisions – азық-түлік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "contiguous",
+    "ipa": "/kənˈtɪɡjuəs/",
+    "pos": "adjective",
+    "kk": "шектес, тұтас",
+    "example": "The 48 contiguous states of the USA."
+   },
+   {
+    "word": "immense",
+    "ipa": "/ɪˈmens/",
+    "pos": "adjective",
+    "kk": "орасан зор",
+    "example": "An immense crowd gathered."
+   },
+   {
+    "word": "rebellions",
+    "ipa": "/rɪˈbeljənz/",
+    "pos": "noun",
+    "kk": "көтерілістер",
+    "example": "Several rebellions broke out."
+   },
+   {
+    "word": "relay",
+    "ipa": "/ˈriːleɪ/",
+    "pos": "noun",
+    "kk": "эстафета, ауыстыру жүйесі",
+    "example": "They organised a relay race."
+   },
+   {
+    "word": "dispatches",
+    "ipa": "/dɪˈspætʃɪz/",
+    "pos": "noun",
+    "kk": "жеделхаттар, хабарлар",
+    "example": "The general sent urgent dispatches."
+   },
+   {
+    "word": "exaggerated",
+    "ipa": "/ɪɡˈzædʒəreɪtɪd/",
+    "pos": "adjective",
+    "kk": "асыра айтылған",
+    "example": "The story was exaggerated."
+   },
+   {
+    "word": "envoys",
+    "ipa": "/ˈenvɔɪz/",
+    "pos": "noun",
+    "kk": "елшілер",
+    "example": "Envoys arrived from the west."
+   },
+   {
+    "word": "provisions",
+    "ipa": "/prəˈvɪʒnz/",
+    "pos": "noun",
+    "kk": "азық-түлік",
+    "example": "They packed provisions for the trip."
+   },
+   {
+    "word": "burden",
+    "ipa": "/ˈbɜːdn/",
+    "pos": "noun",
+    "kk": "ауыртпалық",
+    "example": "Taxes were a heavy burden."
+   },
+   {
+    "word": "facilitated",
+    "ipa": "/fəˈsɪlɪteɪtɪd/",
+    "pos": "verb",
+    "kk": "жеңілдетті",
+    "example": "The internet facilitated trade."
+   },
+   {
+    "word": "fragmented",
+    "ipa": "/fræɡˈmentɪd/",
+    "pos": "adjective",
+    "kk": "бытыраңқы",
+    "example": "The country was fragmented."
+   },
+   {
+    "word": "infrastructure",
+    "ipa": "/ˈɪnfrəstrʌktʃə/",
+    "pos": "noun",
+    "kk": "инфрақұрылым",
+    "example": "Roads are part of infrastructure."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-135",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "art",
+  "title": "What is wrong with a perfect forgery?",
+  "minutes": 13,
+  "text": [
+   "In 1945, shortly after the liberation of the Netherlands, a Dutch painter named Han van Meegeren was arrested on a charge of treason. Investigators had discovered that a painting attributed to Johannes Vermeer, one of the most revered Dutch masters, had been sold to the Nazi leader Hermann Göring. Selling a national treasure to the enemy was a grave crime. Van Meegeren's defence was astonishing: the painting was not a Vermeer at all. He had painted it himself.",
+   "At first, few believed him. Van Meegeren's 'Vermeers' had been authenticated by leading experts and purchased by major museums. To prove his claim, he painted a new work in the style of Vermeer under supervision. The forger who had fooled the art world was transformed, in public opinion, into something close to a folk hero who had tricked Göring. He was eventually convicted of forgery rather than treason, but died before serving his sentence.",
+   "The case raises a philosophical puzzle that has troubled art critics ever since. If a forgery is so skilful that experts cannot distinguish it from an original, and viewers once found it deeply moving, why should its value collapse the moment its true origin is revealed? The canvas has not changed; only our knowledge about it has. Is our reaction simply snobbery, a fixation on famous names and market prices?",
+   "Philosophers have offered several answers. One focuses on achievement. The philosopher Denis Dutton argued that we appreciate artworks partly as performances: we admire what an artist accomplished in a particular historical context. Vermeer invented a way of representing light that no one had achieved before; van Meegeren merely imitated a style that already existed, three centuries later. Even if the results look similar, the achievements are fundamentally different.",
+   "A second answer concerns deception. A forgery is not just a copy; it is a copy presented as something it is not. The wrong lies in the lie. Many museums openly display copies for educational purposes, and nobody objects, because no one is misled. A third answer appeals to history: an original painting is a physical link to a specific person, place and moment, and that link carries a significance that a later reproduction cannot share, however perfect.",
+   "Ironically, with time, van Meegeren's forgeries now seem obviously different from genuine Vermeers to many viewers. The faces resemble the style of the 1930s, when they were painted. Our perception, it appears, is shaped by what we expect to see, and the experts of his day saw what they hoped to find. The forgeries have themselves become historical documents, studied for what they reveal about the period that believed in them."
+  ],
+  "questions": [
+   {
+    "prompt": "Van Meegeren was first arrested for forgery.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Опасыздық айыбымен.",
+    "evidence": "arrested on a charge of treason"
+   },
+   {
+    "prompt": "Why was selling the painting to Göring considered a serious crime?",
+    "options": [
+     "It was stolen from a museum",
+     "Göring did not pay",
+     "It was a fake",
+     "It meant selling a national treasure to the enemy"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Selling a national treasure to the enemy was a grave crime",
+    "explain_kk": "Ұлттық құндылықты жауға сату."
+   },
+   {
+    "prompt": "How did van Meegeren prove his claim?",
+    "options": [
+     "By showing receipts",
+     "By finding witnesses",
+     "By painting a new work in Vermeer's style under supervision",
+     "By destroying the painting"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "he painted a new work in the style of Vermeer under supervision",
+    "explain_kk": "Бақылау астында жаңа сурет салған."
+   },
+   {
+    "prompt": "Van Meegeren served a long prison sentence.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жазасын өтемей қайтыс болған.",
+    "evidence": "died before serving his sentence"
+   },
+   {
+    "prompt": "What puzzle does the case raise?",
+    "options": [
+     "How to paint like Vermeer",
+     "Why a forgery's value collapses though the canvas is unchanged",
+     "Who bought the painting",
+     "How old the canvas was"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "why should its value collapse the moment its true origin is revealed",
+    "explain_kk": "Неге құны түседі."
+   },
+   {
+    "prompt": "What is Dutton's argument based on?",
+    "options": [
+     "Artistic achievement in historical context",
+     "Price",
+     "Size of the painting",
+     "The artist's nationality"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "we admire what an artist accomplished in a particular historical context",
+    "explain_kk": "Тарихи контекстегі жетістік."
+   },
+   {
+    "prompt": "Why is a museum copy for education not considered wrong?",
+    "options": [
+     "It is cheaper",
+     "It is painted by famous artists",
+     "It is kept in storage",
+     "No one is misled"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "because no one is misled",
+    "explain_kk": "Ешкім алданбайды."
+   },
+   {
+    "prompt": "What does the 'history' argument emphasise?",
+    "options": [
+     "The price history",
+     "The history of museums",
+     "The original's physical link to a specific person, place and moment",
+     "The age of the paint"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a physical link to a specific person, place and moment",
+    "explain_kk": "Нақты адам мен уақытпен байланыс."
+   },
+   {
+    "prompt": "Today many viewers think van Meegeren's forgeries look like the 1930s.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1930 жылдар стилі.",
+    "evidence": "The faces resemble the style of the 1930s"
+   },
+   {
+    "prompt": "What does the final paragraph suggest about perception?",
+    "options": [
+     "It is always accurate",
+     "It is shaped by expectations",
+     "It improves with age",
+     "It depends on lighting"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Our perception, it appears, is shaped by what we expect to see",
+    "explain_kk": "Күтуге байланысты."
+   },
+   {
+    "prompt": "Van Meegeren also forged paintings by Rembrandt.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Van Meegeren's paintings had been ___ by leading experts, who confirmed they were genuine. (1 word)",
+    "accept": [
+     "authenticated"
+    ],
+    "focus": "vocab",
+    "evidence": "had been authenticated by leading experts",
+    "explain_kk": "authenticate – түпнұсқалығын растау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Is our reaction simply ___, a fixation on famous names? (1 word)",
+    "accept": [
+     "snobbery"
+    ],
+    "focus": "vocab",
+    "evidence": "simply snobbery",
+    "explain_kk": "snobbery – менмендік, сноббизм."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "liberation",
+    "ipa": "/ˌlɪbəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "азат ету",
+    "example": "They celebrated the liberation of the city."
+   },
+   {
+    "word": "treason",
+    "ipa": "/ˈtriːzn/",
+    "pos": "noun",
+    "kk": "опасыздық, сатқындық",
+    "example": "He was accused of treason."
+   },
+   {
+    "word": "revered",
+    "ipa": "/rɪˈvɪəd/",
+    "pos": "adjective",
+    "kk": "қастерлі",
+    "example": "Abai is a revered poet."
+   },
+   {
+    "word": "grave",
+    "ipa": "/ɡreɪv/",
+    "pos": "adjective",
+    "kk": "ауыр, елеулі",
+    "example": "It was a grave mistake."
+   },
+   {
+    "word": "authenticated",
+    "ipa": "/ɔːˈθentɪkeɪtɪd/",
+    "pos": "verb",
+    "kk": "түпнұсқалығы расталды",
+    "example": "The letter was authenticated."
+   },
+   {
+    "word": "convicted",
+    "ipa": "/kənˈvɪktɪd/",
+    "pos": "verb",
+    "kk": "кінәлі деп танылды",
+    "example": "He was convicted of theft."
+   },
+   {
+    "word": "snobbery",
+    "ipa": "/ˈsnɒbəri/",
+    "pos": "noun",
+    "kk": "сноббизм, менмендік",
+    "example": "Snobbery about music is common."
+   },
+   {
+    "word": "fixation",
+    "ipa": "/fɪkˈseɪʃn/",
+    "pos": "noun",
+    "kk": "әуестік, бір нәрсеге байланып қалу",
+    "example": "She has a fixation on brands."
+   },
+   {
+    "word": "accomplished",
+    "ipa": "/əˈkʌmplɪʃt/",
+    "pos": "verb",
+    "kk": "жүзеге асырды",
+    "example": "They accomplished a lot."
+   },
+   {
+    "word": "misled",
+    "ipa": "/ˌmɪsˈled/",
+    "pos": "verb",
+    "kk": "адастырылды",
+    "example": "Customers were misled by the advert."
+   },
+   {
+    "word": "reproduction",
+    "ipa": "/ˌriːprəˈdʌkʃn/",
+    "pos": "noun",
+    "kk": "көшірме",
+    "example": "This is a reproduction, not the original."
+   },
+   {
+    "word": "perception",
+    "ipa": "/pəˈsepʃn/",
+    "pos": "noun",
+    "kk": "қабылдау",
+    "example": "Colour perception varies."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

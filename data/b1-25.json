@@ -1,0 +1,1150 @@
+[
+ {
+  "id": "b1-r-226",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The truth about chameleons",
+  "minutes": 8,
+  "text": [
+   "Most people believe that chameleons change colour to hide. If a chameleon sits on a green leaf, the story goes, it turns green so that birds and snakes cannot see it. This idea is so popular that the word 'chameleon' is used for a person who changes their opinions to fit in. Scientists, however, say that the real reasons are more interesting.",
+   "Many chameleons already have colours that match their natural surroundings. They change colour mainly for two other reasons. The first is communication. When a male wants to impress a female or frighten another male, he can quickly turn bright red, yellow or blue. A calm chameleon is usually dull in colour, while an angry or excited one becomes much brighter. The second reason is temperature. On a cold morning, a chameleon may become darker, because dark colours absorb more heat from the sun.",
+   "For a long time, nobody knew exactly how the colour change worked. In 2015, a team of scientists in Switzerland found the answer. Under the outer layer of a chameleon's skin there are special cells that contain tiny crystals. When the animal is relaxed, the crystals are close together and reflect blue light, which mixes with yellow pigment to look green. When the chameleon becomes excited, the skin stretches, the crystals move further apart, and they reflect other colours, such as yellow and red.",
+   "Chameleons have other surprising abilities. Their eyes can move separately, so one eye can look forward while the other looks behind. This gives them an almost complete view of the world around them. When they see an insect, both eyes focus on it, and the chameleon shoots out its sticky tongue. In some species, the tongue can be about twice as long as the animal's body, and it reaches its target in a fraction of a second.",
+   "There are around two hundred species of chameleon, and about half of them live on the island of Madagascar. Some are as long as a cat, while the smallest could sit on the tip of your finger. Sadly, many species are in danger because their forests are being cut down. So next time you hear that someone is 'a chameleon', remember that the real animal is not just hiding. It is talking, warming up and watching in every direction at once."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Chameleons change colour only to hide",
+     "Chameleons change colour mainly to communicate and control temperature",
+     "Chameleons live only in Madagascar",
+     "Chameleons cannot see well"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "They change colour mainly for two other reasons",
+    "explain_kk": "Негізгі себептер: байланыс және температура."
+   },
+   {
+    "prompt": "Scientists agree that hiding is the main reason chameleons change colour.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқа себептер маңыздырақ.",
+    "evidence": "Scientists, however, say that the real reasons are more interesting"
+   },
+   {
+    "prompt": "What happens when a male chameleon wants to frighten another male?",
+    "options": [
+     "He turns bright colours",
+     "He becomes dull",
+     "He hides under a leaf",
+     "He closes his eyes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "he can quickly turn bright red, yellow or blue",
+    "explain_kk": "Ашық түске енеді."
+   },
+   {
+    "prompt": "Why might a chameleon become darker on a cold morning?",
+    "options": [
+     "To sleep better",
+     "To find food",
+     "To look calm",
+     "Dark colours absorb more heat"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "dark colours absorb more heat from the sun",
+    "explain_kk": "Қараңғы түс жылуды көп сіңіреді."
+   },
+   {
+    "prompt": "A calm chameleon is usually brightly coloured.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күңгірт болады.",
+    "evidence": "A calm chameleon is usually dull in colour"
+   },
+   {
+    "prompt": "What did the Swiss scientists discover?",
+    "options": [
+     "Chameleons have special paint",
+     "Chameleons eat coloured insects",
+     "Tiny crystals in skin cells reflect different colours",
+     "The sun changes their colour"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "special cells that contain tiny crystals",
+    "explain_kk": "Кристалдар түрлі түсті шағылыстырады."
+   },
+   {
+    "prompt": "The word 'separately' in paragraph 4 is closest in meaning to",
+    "options": [
+     "together",
+     "independently, one at a time",
+     "slowly",
+     "never"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Their eyes can move separately",
+    "explain_kk": "separately – бөлек."
+   },
+   {
+    "prompt": "A chameleon's tongue can be longer than its body.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә, екі есе.",
+    "evidence": "the tongue can be about twice as long as the animal's body"
+   },
+   {
+    "prompt": "Chameleons are popular pets in Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "About half of all chameleon species live on the island of ___. (1 word)",
+    "accept": [
+     "Madagascar"
+    ],
+    "focus": "vocab",
+    "evidence": "live on the island of Madagascar",
+    "explain_kk": "Мадагаскар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Many species are in danger because their ___ are being cut down. (1 word)",
+    "accept": [
+     "forests"
+    ],
+    "focus": "vocab",
+    "evidence": "their forests are being cut down",
+    "explain_kk": "forest – орман."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "surroundings",
+    "ipa": "/səˈraʊndɪŋz/",
+    "pos": "noun",
+    "kk": "қоршаған орта",
+    "example": "New surroundings."
+   },
+   {
+    "word": "impress",
+    "ipa": "/ɪmˈpres/",
+    "pos": "verb",
+    "kk": "әсер қалдыру",
+    "example": "Impress your friends."
+   },
+   {
+    "word": "frighten",
+    "ipa": "/ˈfraɪtn/",
+    "pos": "verb",
+    "kk": "қорқыту",
+    "example": "Don't frighten the cat."
+   },
+   {
+    "word": "dull",
+    "ipa": "/dʌl/",
+    "pos": "adjective",
+    "kk": "күңгірт",
+    "example": "A dull colour."
+   },
+   {
+    "word": "absorb",
+    "ipa": "/əbˈzɔːb/",
+    "pos": "verb",
+    "kk": "сіңіру",
+    "example": "Plants absorb water."
+   },
+   {
+    "word": "crystals",
+    "ipa": "/ˈkrɪstlz/",
+    "pos": "noun",
+    "kk": "кристалдар",
+    "example": "Salt crystals."
+   },
+   {
+    "word": "reflect",
+    "ipa": "/rɪˈflekt/",
+    "pos": "verb",
+    "kk": "шағылыстыру",
+    "example": "Mirrors reflect light."
+   },
+   {
+    "word": "pigment",
+    "ipa": "/ˈpɪɡmənt/",
+    "pos": "noun",
+    "kk": "пигмент, бояу заты",
+    "example": "Natural pigment."
+   },
+   {
+    "word": "sticky",
+    "ipa": "/ˈstɪki/",
+    "pos": "adjective",
+    "kk": "жабысқақ",
+    "example": "Sticky fingers."
+   },
+   {
+    "word": "species",
+    "ipa": "/ˈspiːʃiːz/",
+    "pos": "noun",
+    "kk": "түр",
+    "example": "Rare species."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Teyssier et al. (2015) and natural history sources"
+  }
+ },
+ {
+  "id": "b1-r-227",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "How do fireflies make light?",
+  "minutes": 8,
+  "text": [
+   "On warm summer nights in many parts of the world, small lights flash on and off above fields and gardens. These are fireflies, and despite their name, they are not flies at all. They are beetles, and there are around two thousand different species.",
+   "The light that fireflies produce is called bioluminescence, which means 'living light'. It is made by a chemical reaction inside a special part of the insect's body near the end of its abdomen. A substance called luciferin reacts with oxygen, helped by an enzyme called luciferase. The result is light. What makes this light special is that it produces almost no heat. An old light bulb wastes most of its energy as heat, but a firefly turns its chemical energy into light very efficiently. For this reason, firefly light is sometimes called 'cold light'.",
+   "Why do fireflies glow? Mainly to find a partner. In many species, males fly around flashing a particular pattern, and females waiting on the ground or in plants answer with their own flashes. Each species has its own code: the number of flashes, their length and the time between them. In this way, fireflies can recognise members of their own species in the dark.",
+   "Some fireflies use this system in a clever and rather cruel way. Females of one group of species can copy the flash patterns of other species. When a male of another species comes to visit, expecting to meet a partner, the female catches him and eats him. Scientists sometimes call these fireflies 'femmes fatales'.",
+   "In a few places, such as the Great Smoky Mountains in the United States and parts of South-East Asia, thousands of fireflies flash at the same time, so that a whole forest seems to switch on and off together. These events attract many visitors.",
+   "Fireflies are also useful to science. The enzyme luciferase is used in laboratories to study how cells and genes work, and to test for bacteria. Unfortunately, firefly numbers are falling in many areas. Scientists believe that the main reasons are the loss of their habitats, the use of pesticides and light pollution. Bright artificial lights at night make it harder for fireflies to see each other's signals, so they cannot find partners. Turning off unnecessary outdoor lights is one simple way to help them."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How and why fireflies produce light",
+     "How to catch fireflies",
+     "The history of light bulbs",
+     "Insects in Kazakhstan"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "The light that fireflies produce is called bioluminescence",
+    "explain_kk": "Жарық қалай және неге шығады."
+   },
+   {
+    "prompt": "Fireflies are a type of fly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Олар қоңыздар.",
+    "evidence": "they are not flies at all. They are beetles"
+   },
+   {
+    "prompt": "What does 'bioluminescence' mean?",
+    "options": [
+     "Cold weather",
+     "Fast flying",
+     "Bright colours",
+     "Living light"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "which means 'living light'",
+    "explain_kk": "Тірі жарық."
+   },
+   {
+    "prompt": "Why is firefly light called 'cold light'?",
+    "options": [
+     "It only appears in winter",
+     "It is blue",
+     "It produces almost no heat",
+     "It needs ice"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "it produces almost no heat",
+    "explain_kk": "Жылу шығармайды."
+   },
+   {
+    "prompt": "What is the main reason fireflies glow?",
+    "options": [
+     "To scare birds",
+     "To find a partner",
+     "To keep warm",
+     "To see food"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Mainly to find a partner",
+    "explain_kk": "Жұп табу үшін."
+   },
+   {
+    "prompt": "All firefly species use the same flash pattern.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әр түрдің өз коды бар.",
+    "evidence": "Each species has its own code"
+   },
+   {
+    "prompt": "What do some 'femme fatale' fireflies do?",
+    "options": [
+     "Copy other species' signals to catch and eat males",
+     "Help other species",
+     "Stop flashing",
+     "Fly to the mountains"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the female catches him and eats him",
+    "explain_kk": "Еліктеп, аулайды."
+   },
+   {
+    "prompt": "The word 'efficiently' in paragraph 2 is closest in meaning to",
+    "options": [
+     "slowly",
+     "loudly",
+     "dangerously",
+     "without wasting much energy"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "very efficiently",
+    "explain_kk": "efficiently – тиімді."
+   },
+   {
+    "prompt": "Firefly numbers are increasing everywhere.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Азайып жатыр.",
+    "evidence": "firefly numbers are falling in many areas"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Light pollution makes it harder for fireflies to see each other's ___. (1 word)",
+    "accept": [
+     "signals"
+    ],
+    "focus": "vocab",
+    "evidence": "see each other's signals",
+    "explain_kk": "signal – белгі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The enzyme ___ is used in laboratories. (1 word)",
+    "accept": [
+     "luciferase"
+    ],
+    "focus": "vocab",
+    "evidence": "The enzyme luciferase is used in laboratories",
+    "explain_kk": "люцифераза."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "flash",
+    "ipa": "/flæʃ/",
+    "pos": "verb",
+    "kk": "жарқ ету",
+    "example": "Lights flash."
+   },
+   {
+    "word": "beetles",
+    "ipa": "/ˈbiːtlz/",
+    "pos": "noun",
+    "kk": "қоңыздар",
+    "example": "Black beetles."
+   },
+   {
+    "word": "abdomen",
+    "ipa": "/ˈæbdəmən/",
+    "pos": "noun",
+    "kk": "құрсақ (жәндік)",
+    "example": "The insect's abdomen."
+   },
+   {
+    "word": "enzyme",
+    "ipa": "/ˈenzaɪm/",
+    "pos": "noun",
+    "kk": "фермент",
+    "example": "A digestive enzyme."
+   },
+   {
+    "word": "efficiently",
+    "ipa": "/ɪˈfɪʃntli/",
+    "pos": "adverb",
+    "kk": "тиімді",
+    "example": "Work efficiently."
+   },
+   {
+    "word": "glow",
+    "ipa": "/ɡləʊ/",
+    "pos": "verb",
+    "kk": "жарқырау",
+    "example": "The fire glowed."
+   },
+   {
+    "word": "recognise",
+    "ipa": "/ˈrekəɡnaɪz/",
+    "pos": "verb",
+    "kk": "тану",
+    "example": "I recognise her."
+   },
+   {
+    "word": "cruel",
+    "ipa": "/ˈkruːəl/",
+    "pos": "adjective",
+    "kk": "қатыгез",
+    "example": "A cruel trick."
+   },
+   {
+    "word": "habitats",
+    "ipa": "/ˈhæbɪtæts/",
+    "pos": "noun",
+    "kk": "мекендеу орындары",
+    "example": "Natural habitats."
+   },
+   {
+    "word": "pesticides",
+    "ipa": "/ˈpestɪsaɪdz/",
+    "pos": "noun",
+    "kk": "пестицидтер",
+    "example": "Harmful pesticides."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on entomology research on firefly bioluminescence"
+  }
+ },
+ {
+  "id": "b1-r-228",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The axolotl: the animal that never grows up",
+  "minutes": 8,
+  "text": [
+   "With its wide smile, tiny eyes and pink feathery gills, the axolotl looks like a cartoon character. This small amphibian, usually around twenty to thirty centimetres long, has become popular around the world as a pet and even appears in video games. But scientists are interested in it for a much more serious reason: it can rebuild parts of its body.",
+   "Axolotls come from just one place in the wild: a system of lakes and canals near Mexico City. Their name comes from the language of the Aztecs, and it is linked to Xolotl, an Aztec god. The Aztecs ate axolotls, and they are still part of local culture today.",
+   "The axolotl is a type of salamander, but it is unusual. Most salamanders, like frogs, change as they grow. They start life in water, breathing through gills, and later develop lungs and move onto land. Axolotls usually never make this change. They keep their young form for their whole lives, living in water and keeping their gills, but they can still become adults and have babies. Scientists call this 'neoteny'.",
+   "The axolotl's most famous ability is regeneration. If it loses a leg, it can grow a completely new one, with bones, muscles and nerves, in a few weeks. It can also repair damage to its tail, its spinal cord, its heart and even parts of its brain, usually without leaving scars. Humans can repair some tissues, such as skin and the liver, but we cannot grow back a lost arm. Researchers hope that by understanding how axolotls do it, they might one day find new ways to help people heal after injuries.",
+   "There is a sad irony in the axolotl's story. Millions of axolotls live in laboratories and home aquariums around the world, but in the wild the animal is critically endangered. Its lakes near Mexico City have been polluted and reduced by the growth of the city, and fish that were introduced into the water eat young axolotls. Local scientists and farmers are working to protect the remaining canals and create safe areas where axolotls can live. Their aim is to make sure that this remarkable animal survives not only in tanks, but also in its natural home."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to keep pets",
+     "The history of the Aztecs",
+     "The axolotl's unusual life and abilities",
+     "Fish in Mexico"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "it can rebuild parts of its body",
+    "explain_kk": "Аксолотль ерекшеліктері."
+   },
+   {
+    "prompt": "Axolotls live naturally in many countries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бір жерде.",
+    "evidence": "Axolotls come from just one place in the wild"
+   },
+   {
+    "prompt": "Where does the name 'axolotl' come from?",
+    "options": [
+     "Spanish",
+     "The language of the Aztecs",
+     "Latin",
+     "English"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Their name comes from the language of the Aztecs",
+    "explain_kk": "Ацтек тілі."
+   },
+   {
+    "prompt": "How are axolotls different from most salamanders?",
+    "options": [
+     "They keep their young form and gills all their lives",
+     "They live on land",
+     "They cannot have babies",
+     "They are much larger"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "They keep their young form for their whole lives",
+    "explain_kk": "Жас пішінін сақтайды."
+   },
+   {
+    "prompt": "What is 'neoteny'?",
+    "options": [
+     "Growing new legs",
+     "Changing colour",
+     "Living in trees",
+     "Keeping a young form as an adult"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Scientists call this 'neoteny'",
+    "explain_kk": "Жас күйін сақтау."
+   },
+   {
+    "prompt": "An axolotl can grow a new leg.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it can grow a completely new one"
+   },
+   {
+    "prompt": "The word 'scars' in paragraph 4 is closest in meaning to",
+    "options": [
+     "new bones",
+     "colours",
+     "marks left on the skin after an injury heals",
+     "teeth"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "usually without leaving scars",
+    "explain_kk": "scar – тыртық."
+   },
+   {
+    "prompt": "Why are researchers interested in axolotls?",
+    "options": [
+     "They are tasty",
+     "They might help find new ways to heal people",
+     "They are easy to train",
+     "They live a long time"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they might one day find new ways to help people heal",
+    "explain_kk": "Адамдарды емдеуге көмек."
+   },
+   {
+    "prompt": "What is the 'sad irony' in paragraph 5?",
+    "options": [
+     "Axolotls are common in tanks but almost gone in the wild",
+     "Axolotls are too expensive",
+     "Scientists dislike them",
+     "They live too long"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Millions of axolotls live in laboratories",
+    "explain_kk": "Аквариумда көп, табиғатта аз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Fish that were ___ into the water eat young axolotls. (1 word)",
+    "accept": [
+     "introduced"
+    ],
+    "focus": "vocab",
+    "evidence": "fish that were introduced into the water",
+    "explain_kk": "introduce – әкеліп жіберу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In the wild the axolotl is critically ___. (1 word)",
+    "accept": [
+     "endangered"
+    ],
+    "focus": "vocab",
+    "evidence": "the animal is critically endangered",
+    "explain_kk": "endangered – жойылу қаупінде."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "feathery",
+    "ipa": "/ˈfeðəri/",
+    "pos": "adjective",
+    "kk": "қауырсын тәрізді",
+    "example": "Feathery leaves."
+   },
+   {
+    "word": "gills",
+    "ipa": "/ɡɪlz/",
+    "pos": "noun",
+    "kk": "желбезектер",
+    "example": "Fish breathe through gills."
+   },
+   {
+    "word": "amphibian",
+    "ipa": "/æmˈfɪbiən/",
+    "pos": "noun",
+    "kk": "қосмекенді",
+    "example": "A frog is an amphibian."
+   },
+   {
+    "word": "canals",
+    "ipa": "/kəˈnælz/",
+    "pos": "noun",
+    "kk": "каналдар",
+    "example": "The canals of Venice."
+   },
+   {
+    "word": "lungs",
+    "ipa": "/lʌŋz/",
+    "pos": "noun",
+    "kk": "өкпе",
+    "example": "Healthy lungs."
+   },
+   {
+    "word": "regeneration",
+    "ipa": "/rɪˌdʒenəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "регенерация, қалпына келу",
+    "example": "Cell regeneration."
+   },
+   {
+    "word": "nerves",
+    "ipa": "/nɜːvz/",
+    "pos": "noun",
+    "kk": "жүйкелер",
+    "example": "Nerves in the hand."
+   },
+   {
+    "word": "scars",
+    "ipa": "/skɑːz/",
+    "pos": "noun",
+    "kk": "тыртықтар",
+    "example": "Old scars."
+   },
+   {
+    "word": "irony",
+    "ipa": "/ˈaɪrəni/",
+    "pos": "noun",
+    "kk": "тағдыр мазағы",
+    "example": "A sad irony."
+   },
+   {
+    "word": "endangered",
+    "ipa": "/ɪnˈdeɪndʒəd/",
+    "pos": "adjective",
+    "kk": "жойылу қаупіндегі",
+    "example": "Endangered animals."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on biological research on axolotl regeneration and conservation reports"
+  }
+ },
+ {
+  "id": "b1-r-229",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why do we cry?",
+  "minutes": 8,
+  "text": [
+   "Every day, without noticing, your eyes produce tears. These are called basal tears, and they keep the surface of your eyes wet, clean and protected. When dust, smoke or the gas from a cut onion gets into your eyes, you produce a second type, reflex tears, which wash the irritation away. But there is a third type of tear that is much more mysterious: the tears we cry when we feel sad, happy, moved or overwhelmed.",
+   "Many animals produce tears to protect their eyes, but humans appear to be the only animals that cry for emotional reasons. Even Charles Darwin, who studied emotions in humans and animals, found it hard to explain why emotional crying exists, and he thought it might have no purpose at all.",
+   "Today, many researchers believe that crying is mainly a social signal. Babies cry from the moment they are born, because it is their only way to tell adults that they need food, comfort or help. As we grow older, we cry less often, but tears still send a strong message to the people around us. Studies show that people who see tears on someone's face are more likely to feel sympathy and offer support. Tears are also a very honest signal, because they are difficult to produce on purpose.",
+   "Is it true that 'a good cry' makes you feel better? The answer is more complicated than the popular saying suggests. In one experiment, people watched a sad film. Those who cried felt worse immediately afterwards than those who did not, but after about an hour and a half, their mood was better than before the film. Other studies suggest that crying helps most when other people respond kindly, and less when we feel ashamed or are criticised for crying.",
+   "How often people cry varies between individuals and cultures. Surveys in many countries have found that, on average, women report crying more often than men, although the reasons are still debated and are likely to include social expectations as well as biology. In some cultures, crying in public is accepted; in others, people are taught to hide their tears.",
+   "Whatever the reasons, crying is a normal part of being human. Psychologists say that it is usually a healthy way of expressing feelings, and that there is no need to be embarrassed about it. However, if someone feels like crying very often over a long period, it may be a sign that they need support from friends, family or a professional."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "How to stop crying",
+     "Eye diseases",
+     "Darwin's life",
+     "The types of tears and the reasons for emotional crying"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "the tears we cry when we feel sad, happy, moved or overwhelmed",
+    "explain_kk": "Көз жасы түрлері және себептері."
+   },
+   {
+    "prompt": "What are basal tears for?",
+    "options": [
+     "Showing emotion",
+     "Washing away onion gas",
+     "Keeping the eyes wet, clean and protected",
+     "Calling for help"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "they keep the surface of your eyes wet, clean and protected",
+    "explain_kk": "Көзді ылғалдап, қорғау."
+   },
+   {
+    "prompt": "When do we produce reflex tears?",
+    "options": [
+     "When we are happy",
+     "When something irritates the eyes",
+     "When we sleep",
+     "When we are hungry"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "wash the irritation away",
+    "explain_kk": "Тітіркенгенде."
+   },
+   {
+    "prompt": "Many animals cry for emotional reasons.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек адамдар.",
+    "evidence": "humans appear to be the only animals that cry for emotional reasons"
+   },
+   {
+    "prompt": "What did Darwin think about emotional crying?",
+    "options": [
+     "It might have no purpose",
+     "It was very useful",
+     "It was only for children",
+     "It protected the eyes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "he thought it might have no purpose at all",
+    "explain_kk": "Мақсаты жоқ шығар деп ойлаған."
+   },
+   {
+    "prompt": "Why are tears described as an 'honest' signal?",
+    "options": [
+     "They are always sad",
+     "They are clear",
+     "They happen at night",
+     "They are hard to produce on purpose"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they are difficult to produce on purpose",
+    "explain_kk": "Әдейі шығару қиын."
+   },
+   {
+    "prompt": "In the film experiment, people who cried felt better immediately.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірден нашарлаған.",
+    "evidence": "felt worse immediately afterwards"
+   },
+   {
+    "prompt": "The word 'sympathy' in paragraph 3 is closest in meaning to",
+    "options": [
+     "anger",
+     "fear",
+     "understanding and care for someone's feelings",
+     "boredom"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "more likely to feel sympathy",
+    "explain_kk": "sympathy – жанашырлық."
+   },
+   {
+    "prompt": "Crying in public is accepted in every culture.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбір мәдениетте жасырады.",
+    "evidence": "in others, people are taught to hide their tears"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Crying helps most when other people respond ___. (1 word)",
+    "accept": [
+     "kindly"
+    ],
+    "focus": "vocab",
+    "evidence": "when other people respond kindly",
+    "explain_kk": "kindly – мейірімді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Psychologists say there is no need to be ___ about crying. (1 word)",
+    "accept": [
+     "embarrassed"
+    ],
+    "focus": "vocab",
+    "evidence": "no need to be embarrassed about it",
+    "explain_kk": "embarrassed – ұялған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "noticing",
+    "ipa": "/ˈnəʊtɪsɪŋ/",
+    "pos": "verb",
+    "kk": "байқау",
+    "example": "Without noticing."
+   },
+   {
+    "word": "irritation",
+    "ipa": "/ˌɪrɪˈteɪʃn/",
+    "pos": "noun",
+    "kk": "тітіркену",
+    "example": "Skin irritation."
+   },
+   {
+    "word": "mysterious",
+    "ipa": "/mɪˈstɪəriəs/",
+    "pos": "adjective",
+    "kk": "жұмбақ",
+    "example": "A mysterious man."
+   },
+   {
+    "word": "overwhelmed",
+    "ipa": "/ˌəʊvəˈwelmd/",
+    "pos": "adjective",
+    "kk": "сезімге булыққан",
+    "example": "Overwhelmed with joy."
+   },
+   {
+    "word": "signal",
+    "ipa": "/ˈsɪɡnəl/",
+    "pos": "noun",
+    "kk": "белгі",
+    "example": "A warning signal."
+   },
+   {
+    "word": "sympathy",
+    "ipa": "/ˈsɪmpəθi/",
+    "pos": "noun",
+    "kk": "жанашырлық",
+    "example": "Show sympathy."
+   },
+   {
+    "word": "ashamed",
+    "ipa": "/əˈʃeɪmd/",
+    "pos": "adjective",
+    "kk": "ұялған",
+    "example": "I felt ashamed."
+   },
+   {
+    "word": "criticised",
+    "ipa": "/ˈkrɪtɪsaɪzd/",
+    "pos": "verb",
+    "kk": "сынға алынды",
+    "example": "He was criticised."
+   },
+   {
+    "word": "expectations",
+    "ipa": "/ˌekspekˈteɪʃnz/",
+    "pos": "noun",
+    "kk": "күтулер",
+    "example": "High expectations."
+   },
+   {
+    "word": "embarrassed",
+    "ipa": "/ɪmˈbærəst/",
+    "pos": "adjective",
+    "kk": "ұялған, қысылған",
+    "example": "Don't be embarrassed."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on psychological research on crying, including Gračanin et al. (2015)"
+  }
+ },
+ {
+  "id": "b1-r-230",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Fungi: the hidden kingdom",
+  "minutes": 8,
+  "text": [
+   "When you see a mushroom in a forest, you are only seeing a small part of a much larger living thing. A mushroom is like the fruit of an apple tree: it is the part that produces spores, the tiny cells that help fungi spread. The main body of the fungus is usually hidden underground or inside wood. It is a huge network of thin threads called mycelium.",
+   "For a long time, people thought fungi were a kind of plant. But fungi cannot make their own food from sunlight, as plants do. Instead, they feed by breaking down other materials, such as dead leaves and wood, and absorbing the nutrients. Scientists now place fungi in their own kingdom, separate from plants and animals. Surprisingly, studies of DNA show that fungi are more closely related to animals than to plants.",
+   "Fungi are some of the most important organisms on Earth. Without them, forests would be buried under dead trees and leaves, because fungi are among the main recyclers of nature. They also help living plants. Around ninety per cent of plant species form partnerships with fungi in their roots. The fungi help the plants take water and minerals from the soil, and in return the plants give the fungi sugars.",
+   "Some fungi are enormous. In the Blue Mountains of the US state of Oregon, a single honey fungus spreads underground across an area of nearly ten square kilometres. Scientists believe it may be thousands of years old, which makes it one of the largest and oldest living organisms in the world.",
+   "Humans have used fungi for thousands of years. Yeast, a tiny fungus, makes bread rise and turns sugar into alcohol. Some cheeses get their flavour from moulds. In 1928, the Scottish scientist Alexander Fleming noticed that a mould growing in his laboratory killed bacteria. This discovery led to penicillin, the first widely used antibiotic, which has saved millions of lives.",
+   "Not all fungi are friendly, of course. Some mushrooms are extremely poisonous, and certain fungi cause diseases in plants, animals and humans. This is why experts warn people never to eat wild mushrooms unless they are completely sure what they are.",
+   "Scientists believe there may be several million species of fungi, but only about one hundred and fifty thousand have been described so far. This hidden kingdom, it seems, still has many secrets waiting to be discovered."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Mushrooms are dangerous",
+     "Fungi are a large, important and little-known group of organisms",
+     "Fungi are a type of plant",
+     "Bread is made from mushrooms"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "This hidden kingdom, it seems, still has many secrets",
+    "explain_kk": "Саңырауқұлақтардың маңызы."
+   },
+   {
+    "prompt": "What is a mushroom, according to the text?",
+    "options": [
+     "The part that produces spores",
+     "The whole fungus",
+     "A type of root",
+     "A plant"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it is the part that produces spores",
+    "explain_kk": "Спора шығаратын бөлік."
+   },
+   {
+    "prompt": "What is mycelium?",
+    "options": [
+     "A type of mushroom",
+     "A disease",
+     "A kind of leaf",
+     "A network of thin threads forming the main body"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a huge network of thin threads called mycelium",
+    "explain_kk": "Жіпшелер желісі."
+   },
+   {
+    "prompt": "Fungi make their food from sunlight like plants.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күн арқылы жасай алмайды.",
+    "evidence": "fungi cannot make their own food from sunlight"
+   },
+   {
+    "prompt": "DNA studies show fungi are closer to animals than to plants.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "fungi are more closely related to animals than to plants"
+   },
+   {
+    "prompt": "How do fungi help forests?",
+    "options": [
+     "By making leaves green",
+     "By eating insects",
+     "By breaking down dead material",
+     "By making rain"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "fungi are among the main recyclers of nature",
+    "explain_kk": "Өлі заттарды ыдыратады."
+   },
+   {
+    "prompt": "What do plants give fungi in return for water and minerals?",
+    "options": [
+     "Spores",
+     "Sugars",
+     "Water",
+     "Light"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the plants give the fungi sugars",
+    "explain_kk": "Қант."
+   },
+   {
+    "prompt": "The word 'enormous' in paragraph 4 is closest in meaning to",
+    "options": [
+     "very large",
+     "very old",
+     "dangerous",
+     "colourful"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Some fungi are enormous",
+    "explain_kk": "enormous – орасан зор."
+   },
+   {
+    "prompt": "Fleming discovered penicillin from a mould.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a mould growing in his laboratory killed bacteria"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Yeast makes ___ rise. (1 word)",
+    "accept": [
+     "bread"
+    ],
+    "focus": "vocab",
+    "evidence": "makes bread rise",
+    "explain_kk": "bread – нан."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Only about one hundred and fifty ___ species of fungi have been described. (1 word)",
+    "accept": [
+     "thousand"
+    ],
+    "focus": "vocab",
+    "evidence": "about one hundred and fifty thousand have been described",
+    "explain_kk": "thousand – мың."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "spores",
+    "ipa": "/spɔːz/",
+    "pos": "noun",
+    "kk": "споралар",
+    "example": "Fungal spores."
+   },
+   {
+    "word": "network",
+    "ipa": "/ˈnetwɜːk/",
+    "pos": "noun",
+    "kk": "желі",
+    "example": "A road network."
+   },
+   {
+    "word": "threads",
+    "ipa": "/θredz/",
+    "pos": "noun",
+    "kk": "жіптер",
+    "example": "Cotton threads."
+   },
+   {
+    "word": "nutrients",
+    "ipa": "/ˈnjuːtriənts/",
+    "pos": "noun",
+    "kk": "қоректік заттар",
+    "example": "Plant nutrients."
+   },
+   {
+    "word": "kingdom",
+    "ipa": "/ˈkɪŋdəm/",
+    "pos": "noun",
+    "kk": "дүние (биология)",
+    "example": "The animal kingdom."
+   },
+   {
+    "word": "organisms",
+    "ipa": "/ˈɔːɡənɪzəmz/",
+    "pos": "noun",
+    "kk": "ағзалар",
+    "example": "Living organisms."
+   },
+   {
+    "word": "buried",
+    "ipa": "/ˈberid/",
+    "pos": "verb",
+    "kk": "көмілген",
+    "example": "Buried treasure."
+   },
+   {
+    "word": "enormous",
+    "ipa": "/ɪˈnɔːməs/",
+    "pos": "adjective",
+    "kk": "орасан зор",
+    "example": "An enormous house."
+   },
+   {
+    "word": "moulds",
+    "ipa": "/məʊldz/",
+    "pos": "noun",
+    "kk": "зеңдер",
+    "example": "Blue moulds."
+   },
+   {
+    "word": "poisonous",
+    "ipa": "/ˈpɔɪzənəs/",
+    "pos": "adjective",
+    "kk": "улы",
+    "example": "Poisonous mushrooms."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on mycology sources and the history of penicillin"
+  }
+ }
+]

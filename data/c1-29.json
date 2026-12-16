@@ -1,0 +1,1347 @@
+[
+ {
+  "id": "c1-r-241",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Why can't we remember being babies?",
+  "minutes": 13,
+  "text": [
+   "The first few years of life are a period of astonishing learning. Babies learn to recognise faces, understand words, walk and eventually talk. Yet almost none of us can recall a single moment from this time. Most adults' earliest memories date from around the age of three, and memories from before about seven tend to be patchy. This puzzling gap is known as infantile or childhood amnesia.",
+   "Sigmund Freud, who popularised the term, believed that early memories were actively pushed out of awareness because of their emotional content. Few researchers accept this explanation today. Instead, scientists have proposed several more down-to-earth theories, which are not mutually exclusive.",
+   "One focuses on the developing brain. The hippocampus, a region crucial for forming memories of specific events, continues to mature for years after birth. Research on mice by Paul Frankland and Sheena Josselyn suggests a further twist: young brains produce new neurons in the hippocampus at a rapid rate, and this intense growth may reorganise existing circuits, effectively overwriting older memories. When the researchers slowed this process in young mice, the animals forgot less.",
+   "Language may also play a part. In one study, psychologists taught young children to use a 'magic shrinking machine' and returned months later to ask what they remembered. The children could describe the event only with words they had known at the time of the experience, not with words learned afterwards. Memories formed before we have words to label them may be stored in a form that is hard to retrieve later.",
+   "A sense of self may matter too. Children typically begin to recognise themselves in a mirror at around eighteen months to two years, and some researchers argue that memories about 'me' require this concept to be in place.",
+   "Culture adds another layer. Studies by Qi Wang and others have found that adults' earliest memories tend to come from slightly later ages in some East Asian cultures than in North America. One possible reason is the way families talk about the past: parents who reminisce with children in rich, detailed conversations may help those memories to last.",
+   "Interestingly, recent evidence suggests that babies do form memories. A 2025 study at Yale University scanned the brains of infants while they looked at pictures and found that, from around their first birthday, activity in the hippocampus predicted which images they would later recognise. If so, the problem may lie less in storing early memories than in finding them again.",
+   "Finally, it is worth being sceptical about our own 'earliest memories'. A large survey found that a substantial proportion of people claim to remember events from before the age of two, but researchers believe many of these are likely to be fictional, assembled from photographs, family stories and imagination."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main focus of the text?",
+    "options": [
+     "How babies learn to walk",
+     "Explanations for why we cannot remember early childhood",
+     "Freud's theory of dreams",
+     "How to improve memory"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "This puzzling gap is known as infantile or childhood amnesia",
+    "explain_kk": "Ерте балалық шақты неге есте сақтамаймыз."
+   },
+   {
+    "prompt": "Most researchers today accept Freud's explanation.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көпшілігі қабылдамайды.",
+    "evidence": "Few researchers accept this explanation today"
+   },
+   {
+    "prompt": "The phrase 'not mutually exclusive' in paragraph 2 means the theories",
+    "options": [
+     "could all be partly true at the same time",
+     "contradict each other",
+     "have all been proved",
+     "are only about mice"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "which are not mutually exclusive",
+    "explain_kk": "Бірін-бірі жоққа шығармайды."
+   },
+   {
+    "prompt": "What did Frankland and Josselyn's research suggest?",
+    "options": [
+     "Mice cannot form memories",
+     "Language causes forgetting",
+     "The hippocampus stops growing at birth",
+     "Rapid growth of new neurons may overwrite older memories"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "this intense growth may reorganise existing circuits, effectively overwriting older memories",
+    "explain_kk": "Жаңа нейрондар ескі естеліктерді өшіреді."
+   },
+   {
+    "prompt": "What happened when the growth of new neurons was slowed in young mice?",
+    "options": [
+     "They forgot more",
+     "They stopped learning",
+     "They forgot less",
+     "Nothing changed"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the animals forgot less",
+    "explain_kk": "Азырақ ұмытты."
+   },
+   {
+    "prompt": "What did the 'magic shrinking machine' study show?",
+    "options": [
+     "Children remember everything",
+     "Children described events only with words known at the time",
+     "Children invented new words",
+     "Machines improve memory"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "only with words they had known at the time of the experience",
+    "explain_kk": "Сол кездегі сөздермен ғана сипаттады."
+   },
+   {
+    "prompt": "Children usually recognise themselves in a mirror at around eighteen months to two years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "recognise themselves in a mirror at around eighteen months to two years"
+   },
+   {
+    "prompt": "According to the text, what may help early memories to last?",
+    "options": [
+     "Detailed conversations about the past with parents",
+     "Watching television",
+     "Learning foreign languages",
+     "Sleeping more"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "parents who reminisce with children in rich, detailed conversations",
+    "explain_kk": "Ата-аналардың өткен туралы әңгімесі."
+   },
+   {
+    "prompt": "What does the 2025 Yale study suggest?",
+    "options": [
+     "Babies cannot form memories",
+     "The hippocampus is inactive in infants",
+     "Babies remember everything forever",
+     "The main problem may be retrieving rather than storing memories"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "the problem may lie less in storing early memories than in finding them again",
+    "explain_kk": "Мәселе – еске түсіруде."
+   },
+   {
+    "prompt": "What is the writer's attitude towards people's 'earliest memories'?",
+    "options": [
+     "Fully trusting",
+     "Angry",
+     "Sceptical",
+     "Indifferent"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "it is worth being sceptical about our own 'earliest memories'",
+    "explain_kk": "Күмәнмен қарау керек."
+   },
+   {
+    "prompt": "Infantile amnesia does not occur in mice.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Memories from before about seven tend to be ___. (1 word)",
+    "accept": [
+     "patchy"
+    ],
+    "focus": "vocab",
+    "evidence": "tend to be patchy",
+    "explain_kk": "patchy – үзік-үзік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Many 'memories' from before age two may be assembled from photographs, family stories and ___. (1 word)",
+    "accept": [
+     "imagination"
+    ],
+    "focus": "vocab",
+    "evidence": "family stories and imagination",
+    "explain_kk": "imagination – қиял."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "astonishing",
+    "ipa": "/əˈstɒnɪʃɪŋ/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "An astonishing result."
+   },
+   {
+    "word": "patchy",
+    "ipa": "/ˈpætʃi/",
+    "pos": "adjective",
+    "kk": "үзік-үзік",
+    "example": "Patchy knowledge."
+   },
+   {
+    "word": "popularised",
+    "ipa": "/ˈpɒpjələraɪzd/",
+    "pos": "verb",
+    "kk": "кеңінен таратты",
+    "example": "He popularised the idea."
+   },
+   {
+    "word": "down-to-earth",
+    "ipa": "/ˌdaʊn tu ˈɜːθ/",
+    "pos": "adjective",
+    "kk": "қарапайым, шынайы",
+    "example": "A down-to-earth approach."
+   },
+   {
+    "word": "mutually exclusive",
+    "ipa": "/ˈmjuːtʃuəli ɪkˈskluːsɪv/",
+    "pos": "adjective",
+    "kk": "бірін-бірі жоққа шығаратын",
+    "example": "Mutually exclusive options."
+   },
+   {
+    "word": "mature",
+    "ipa": "/məˈtʃʊə/",
+    "pos": "verb",
+    "kk": "жетілу",
+    "example": "Children mature quickly."
+   },
+   {
+    "word": "overwriting",
+    "ipa": "/ˌəʊvəˈraɪtɪŋ/",
+    "pos": "verb",
+    "kk": "үстінен жазу",
+    "example": "Overwriting a file."
+   },
+   {
+    "word": "retrieve",
+    "ipa": "/rɪˈtriːv/",
+    "pos": "verb",
+    "kk": "қайта алу, еске түсіру",
+    "example": "Retrieve data."
+   },
+   {
+    "word": "reminisce",
+    "ipa": "/ˌremɪˈnɪs/",
+    "pos": "verb",
+    "kk": "өткенді еске алу",
+    "example": "They reminisce about school."
+   },
+   {
+    "word": "sceptical",
+    "ipa": "/ˈskeptɪkl/",
+    "pos": "adjective",
+    "kk": "күмәншіл",
+    "example": "Sceptical of the claims."
+   },
+   {
+    "word": "substantial",
+    "ipa": "/səbˈstænʃl/",
+    "pos": "adjective",
+    "kk": "едәуір",
+    "example": "A substantial amount."
+   },
+   {
+    "word": "assembled",
+    "ipa": "/əˈsembld/",
+    "pos": "verb",
+    "kk": "құрастырылған",
+    "example": "Assembled from parts."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-242",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Puppet masters: the parasites that control their hosts",
+  "minutes": 13,
+  "text": [
+   "In the tropical forests of Thailand and Brazil, an infected carpenter ant behaves in a disturbing way. It abandons its colony, wanders away from the usual ant trails and climbs a plant to a height of roughly twenty-five centimetres. There, usually around midday, it clamps its jaws onto the underside of a leaf in a final 'death grip'. Within days, a stalk grows from the back of the dead ant's head and rains spores onto the forest floor below, where new ants will pass.",
+   "The organism responsible is a fungus called Ophiocordyceps unilateralis, and its manipulation is remarkably precise. The height and position of the dead ant provide the temperature and humidity that the fungus needs to grow. Fossil leaves about 48 million years old bear the same distinctive bite marks, suggesting that this grim partnership is extremely ancient. Surprisingly, research using detailed microscope images has shown that the fungus spreads throughout the ant's muscles while seemingly leaving its brain intact, raising intriguing questions about how the behaviour is controlled.",
+   "The ant is far from the only victim of such 'puppet masters'. Crickets infected by hairworms, which must reproduce in water, become strangely attracted to ponds and streams and often jump in, allowing the worm to escape from the drowning insect's body. Certain wasps lay their eggs inside caterpillars and turn the host into a living bodyguard that defends the wasp's developing young.",
+   "Perhaps the most famous case involves a single-celled parasite called Toxoplasma gondii. It can infect almost any warm-blooded animal, but it can complete its sexual life cycle only inside cats. Rodents normally avoid the smell of cat urine instinctively. However, in experiments, infected rats appeared to lose this fear and in some cases seemed drawn to the smell, behaviour that would make them more likely to be eaten and so carry the parasite into its next host.",
+   "Toxoplasma also infects humans, often through undercooked meat or contact with cat faeces, and a large proportion of the world's population may carry it, usually without symptoms. Some studies have linked infection to differences in risk-taking or reaction times, and a study of wolves in Yellowstone National Park found that infected animals were more likely to become pack leaders. These findings are intriguing, but researchers stress that correlations in humans are weak and difficult to interpret.",
+   "Fans of zombie fiction may wonder whether a fungus like Ophiocordyceps could ever take over people. Biologists are reassuring: such fungi are highly specialised, typically for a single host species, and human body temperature is too high for most of them. The real lesson of these parasites is subtler: behaviour that seems to belong to an animal may sometimes serve the interests of another organism entirely."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "How to protect ants from disease",
+     "Parasites that manipulate the behaviour of their hosts",
+     "The life cycle of cats",
+     "Zombie films"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "such 'puppet masters'",
+    "explain_kk": "Иесін басқаратын паразиттер."
+   },
+   {
+    "prompt": "Why does the infected ant climb to a particular height?",
+    "options": [
+     "It provides conditions the fungus needs",
+     "To escape other ants",
+     "To find food",
+     "To reach sunlight for itself"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "provide the temperature and humidity that the fungus needs",
+    "explain_kk": "Саңырауқұлаққа қолайлы жағдай."
+   },
+   {
+    "prompt": "Fossil evidence suggests this fungus-ant relationship is very old.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Fossil leaves about 48 million years old bear the same distinctive bite marks"
+   },
+   {
+    "prompt": "What surprising finding did microscope images reveal?",
+    "options": [
+     "The fungus destroys the brain first",
+     "The ant recovers",
+     "The fungus cannot enter muscles",
+     "The fungus spreads through muscles while seemingly leaving the brain intact"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "while seemingly leaving its brain intact",
+    "explain_kk": "Миды бүтін қалдырады."
+   },
+   {
+    "prompt": "The word 'grim' in paragraph 2 is closest in meaning to",
+    "options": [
+     "cheerful",
+     "recent",
+     "unpleasant and depressing",
+     "useful"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "this grim partnership",
+    "explain_kk": "grim – сұмдық, түнерген."
+   },
+   {
+    "prompt": "Why do crickets infected by hairworms jump into water?",
+    "options": [
+     "To cool down",
+     "Because the worm needs water to reproduce",
+     "To escape predators",
+     "To find mates"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "which must reproduce in water",
+    "explain_kk": "Құрт суда көбейеді."
+   },
+   {
+    "prompt": "Toxoplasma can complete its sexual life cycle in any warm-blooded animal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек мысықта.",
+    "evidence": "it can complete its sexual life cycle only inside cats"
+   },
+   {
+    "prompt": "How did infected rats behave in experiments?",
+    "options": [
+     "They lost their fear of cat urine",
+     "They became afraid of all smells",
+     "They stopped eating",
+     "They became more aggressive towards cats"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "infected rats appeared to lose this fear",
+    "explain_kk": "Қорқынышын жоғалтты."
+   },
+   {
+    "prompt": "Why would this change in rat behaviour benefit the parasite?",
+    "options": [
+     "Rats live longer",
+     "Rats have more babies",
+     "Rats travel further",
+     "Rats are more likely to be eaten by cats"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "more likely to be eaten and so carry the parasite into its next host",
+    "explain_kk": "Мысыққа жем болады."
+   },
+   {
+    "prompt": "How does the writer present findings about Toxoplasma in humans?",
+    "options": [
+     "As proven and strong",
+     "As completely false",
+     "As intriguing but weak and hard to interpret",
+     "As irrelevant"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "correlations in humans are weak and difficult to interpret",
+    "explain_kk": "Қызық, бірақ әлсіз."
+   },
+   {
+    "prompt": "Ophiocordyceps has been found infecting humans in Brazil.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Infected wolves were more likely to become pack ___. (1 word)",
+    "accept": [
+     "leaders"
+    ],
+    "focus": "vocab",
+    "evidence": "more likely to become pack leaders",
+    "explain_kk": "leaders – көшбасшылар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Most of these fungi cannot infect people because human body ___ is too high. (1 word)",
+    "accept": [
+     "temperature"
+    ],
+    "focus": "vocab",
+    "evidence": "human body temperature is too high",
+    "explain_kk": "temperature – температура."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "abandons",
+    "ipa": "/əˈbændənz/",
+    "pos": "verb",
+    "kk": "тастап кетеді",
+    "example": "He abandons his car."
+   },
+   {
+    "word": "clamps",
+    "ipa": "/klæmps/",
+    "pos": "verb",
+    "kk": "қысып ұстайды",
+    "example": "She clamps her teeth."
+   },
+   {
+    "word": "spores",
+    "ipa": "/spɔːz/",
+    "pos": "noun",
+    "kk": "споралар",
+    "example": "Fungi spread by spores."
+   },
+   {
+    "word": "manipulation",
+    "ipa": "/məˌnɪpjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "басқару, айла-шарғы",
+    "example": "Emotional manipulation."
+   },
+   {
+    "word": "humidity",
+    "ipa": "/hjuːˈmɪdəti/",
+    "pos": "noun",
+    "kk": "ылғалдылық",
+    "example": "High humidity."
+   },
+   {
+    "word": "grim",
+    "ipa": "/ɡrɪm/",
+    "pos": "adjective",
+    "kk": "сұмдық, қатал",
+    "example": "Grim news."
+   },
+   {
+    "word": "intact",
+    "ipa": "/ɪnˈtækt/",
+    "pos": "adjective",
+    "kk": "бүтін",
+    "example": "The vase was intact."
+   },
+   {
+    "word": "caterpillars",
+    "ipa": "/ˈkætəpɪləz/",
+    "pos": "noun",
+    "kk": "жұлдызқұрттар",
+    "example": "Caterpillars become butterflies."
+   },
+   {
+    "word": "instinctively",
+    "ipa": "/ɪnˈstɪŋktɪvli/",
+    "pos": "adverb",
+    "kk": "инстинктпен",
+    "example": "She instinctively ducked."
+   },
+   {
+    "word": "undercooked",
+    "ipa": "/ˌʌndəˈkʊkt/",
+    "pos": "adjective",
+    "kk": "шала піскен",
+    "example": "Undercooked chicken."
+   },
+   {
+    "word": "correlations",
+    "ipa": "/ˌkɒrəˈleɪʃnz/",
+    "pos": "noun",
+    "kk": "корреляциялар, байланыстар",
+    "example": "Statistical correlations."
+   },
+   {
+    "word": "subtler",
+    "ipa": "/ˈsʌtlə/",
+    "pos": "adjective",
+    "kk": "нәзігірек, астарлырақ",
+    "example": "A subtler approach."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-243",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Lasers in the jungle: finding lost cities from the air",
+  "minutes": 13,
+  "text": [
+   "For centuries, the dense rainforests of Central America have hidden the remains of the ancient Maya civilisation. Explorers and archaeologists could spend years hacking through vegetation to map a single site, and much of the landscape remained unknown. In the last fifteen years, however, a technology called lidar has transformed the search, revealing in weeks what would once have taken generations.",
+   "Lidar, short for 'light detection and ranging', works by firing hundreds of thousands of laser pulses per second from an aircraft towards the ground. Most pulses bounce off leaves and branches, but a small proportion slip through gaps in the canopy, reach the forest floor and return. By measuring how long each pulse takes to come back, computers build a detailed three-dimensional model. Software can then digitally strip away the trees, exposing the shape of the ground beneath: platforms, pyramids, walls, roads and fields.",
+   "The results have been startling. In 2018, a project in northern Guatemala surveyed more than 2,000 square kilometres and identified over 60,000 previously unknown structures, including houses, defensive walls, reservoirs and raised causeways linking cities. The scans suggested that the Maya lowlands had been far more densely populated and intensively farmed than many scholars had assumed, with estimates of the population at its peak rising to several million people.",
+   "Sometimes discoveries come from unexpected places. In 2024, a doctoral student named Luke Auld-Thomas was browsing lidar data that had originally been collected in Mexico for an environmental study of forests. Within it he spotted an entire ancient city, with pyramids, plazas and thousands of structures, which was later named Valeriana after a nearby lagoon. The city lay only a short distance from a main road, yet no archaeologist had recorded it.",
+   "Lidar has also reshaped our understanding of other regions. Surveys around Angkor in Cambodia revealed vast networks of urban settlement surrounding the famous temples, and in the Upano Valley of Ecuador, researchers announced in 2024 a network of settlements in the Amazon roughly 2,500 years old, challenging the old belief that the rainforest could not have supported large, complex societies.",
+   "Yet the technology is not magic. Lidar shows shapes, not dates or meanings, so archaeologists must still visit sites to excavate, confirm and interpret what the images suggest, a process known as ground-truthing. There are also ethical concerns: publishing precise maps could help looters find and damage unprotected sites.",
+   "Nevertheless, lidar has fundamentally changed how we picture the past. The 'empty' jungles of popular imagination were, it turns out, once landscapes filled with farms, roads and cities, shaped by millions of people."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Lidar is a dangerous technology",
+     "Lidar has transformed the discovery of ancient sites hidden by forests",
+     "The Maya disappeared suddenly",
+     "Archaeologists no longer need to dig"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "a technology called lidar has transformed the search",
+    "explain_kk": "Лидар археологияны өзгертті."
+   },
+   {
+    "prompt": "How does lidar reveal the ground beneath trees?",
+    "options": [
+     "Some laser pulses pass through gaps, and software removes the trees",
+     "By cutting down the trees",
+     "By using X-rays",
+     "By listening to echoes of sound"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "slip through gaps in the canopy",
+    "explain_kk": "Кейбір импульстар саңылаудан өтеді."
+   },
+   {
+    "prompt": "The word 'startling' in paragraph 3 is closest in meaning to",
+    "options": [
+     "disappointing",
+     "expected",
+     "confusing",
+     "very surprising"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "The results have been startling",
+    "explain_kk": "startling – таңғаларлық."
+   },
+   {
+    "prompt": "The 2018 Guatemala survey found over 60,000 previously unknown structures.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "identified over 60,000 previously unknown structures"
+   },
+   {
+    "prompt": "What did the Guatemala scans suggest about the Maya lowlands?",
+    "options": [
+     "They were almost empty",
+     "They were never farmed",
+     "They were more densely populated than many had assumed",
+     "They were built recently"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "far more densely populated and intensively farmed than many scholars had assumed",
+    "explain_kk": "Халқы тығыз болған."
+   },
+   {
+    "prompt": "How was Valeriana discovered?",
+    "options": [
+     "By a farmer digging a well",
+     "In lidar data collected for an environmental study",
+     "By satellite photographs of the sea",
+     "By explorers in the 19th century"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "originally been collected in Mexico for an environmental study of forests",
+    "explain_kk": "Экологиялық зерттеу деректерінен."
+   },
+   {
+    "prompt": "What is surprising about Valeriana's location?",
+    "options": [
+     "It lay only a short distance from a main road",
+     "It was under a lake",
+     "It was in the desert",
+     "It was on a mountain top"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The city lay only a short distance from a main road",
+    "explain_kk": "Басты жолдың жанында."
+   },
+   {
+    "prompt": "The Upano Valley settlements challenge the belief that the rainforest could not support complex societies.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "challenging the old belief that the rainforest could not have supported large, complex societies"
+   },
+   {
+    "prompt": "What is ground-truthing?",
+    "options": [
+     "Measuring the height of trees",
+     "Flying aircraft at low height",
+     "Publishing maps online",
+     "Visiting sites to excavate and confirm what images suggest"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "archaeologists must still visit sites to excavate, confirm and interpret",
+    "explain_kk": "Жерде тексеру."
+   },
+   {
+    "prompt": "What ethical concern does the writer mention?",
+    "options": [
+     "Lasers harm animals",
+     "Aircraft pollute forests",
+     "Precise maps could help looters",
+     "Local people lose their land"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "publishing precise maps could help looters",
+    "explain_kk": "Тонаушыларға көмектесуі мүмкін."
+   },
+   {
+    "prompt": "Lidar can tell archaeologists exactly how old a building is.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жасын көрсетпейді.",
+    "evidence": "Lidar shows shapes, not dates or meanings"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Lidar stands for 'light detection and ___'. (1 word)",
+    "accept": [
+     "ranging"
+    ],
+    "focus": "vocab",
+    "evidence": "'light detection and ranging'",
+    "explain_kk": "ranging – қашықтықты өлшеу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Valeriana was named after a nearby ___. (1 word)",
+    "accept": [
+     "lagoon"
+    ],
+    "focus": "vocab",
+    "evidence": "named Valeriana after a nearby lagoon",
+    "explain_kk": "lagoon – лагуна."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "hacking",
+    "ipa": "/ˈhækɪŋ/",
+    "pos": "verb",
+    "kk": "шауып, кесіп өту",
+    "example": "Hacking through the jungle."
+   },
+   {
+    "word": "vegetation",
+    "ipa": "/ˌvedʒəˈteɪʃn/",
+    "pos": "noun",
+    "kk": "өсімдік жамылғысы",
+    "example": "Thick vegetation."
+   },
+   {
+    "word": "canopy",
+    "ipa": "/ˈkænəpi/",
+    "pos": "noun",
+    "kk": "орман күмбезі",
+    "example": "The forest canopy."
+   },
+   {
+    "word": "strip",
+    "ipa": "/strɪp/",
+    "pos": "verb",
+    "kk": "сыдырып алу",
+    "example": "Strip the paint."
+   },
+   {
+    "word": "startling",
+    "ipa": "/ˈstɑːtlɪŋ/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "A startling discovery."
+   },
+   {
+    "word": "reservoirs",
+    "ipa": "/ˈrezəvwɑːz/",
+    "pos": "noun",
+    "kk": "су қоймалары",
+    "example": "Water reservoirs."
+   },
+   {
+    "word": "causeways",
+    "ipa": "/ˈkɔːzweɪz/",
+    "pos": "noun",
+    "kk": "бөгет-жолдар",
+    "example": "Raised causeways."
+   },
+   {
+    "word": "browsing",
+    "ipa": "/ˈbraʊzɪŋ/",
+    "pos": "verb",
+    "kk": "қарап шығу",
+    "example": "Browsing the internet."
+   },
+   {
+    "word": "excavate",
+    "ipa": "/ˈekskəveɪt/",
+    "pos": "verb",
+    "kk": "қазба жұмысын жүргізу",
+    "example": "Excavate a tomb."
+   },
+   {
+    "word": "looters",
+    "ipa": "/ˈluːtəz/",
+    "pos": "noun",
+    "kk": "тонаушылар",
+    "example": "Looters stole the statues."
+   },
+   {
+    "word": "fundamentally",
+    "ipa": "/ˌfʌndəˈmentəli/",
+    "pos": "adverb",
+    "kk": "түбегейлі",
+    "example": "Fundamentally different."
+   },
+   {
+    "word": "settlement",
+    "ipa": "/ˈsetlmənt/",
+    "pos": "noun",
+    "kk": "қоныс",
+    "example": "An ancient settlement."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-244",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Phantom limbs: feeling what is no longer there",
+  "minutes": 13,
+  "text": [
+   "After losing an arm or a leg, the great majority of people continue to feel that the missing limb is still present. They may sense its position, feel it itch or tingle, or even try to step onto a leg that is no longer there. For many, the experience includes pain, sometimes severe: a hand that feels permanently clenched, or burning sensations in toes that were removed years earlier.",
+   "The phenomenon has been described for centuries, but it was the American doctor Silas Weir Mitchell who coined the term 'phantom limb' in the nineteenth century, after treating many soldiers who had lost limbs in the American Civil War. For a long time, patients who reported such sensations were sometimes dismissed, as if the problem were merely in their imagination.",
+   "Modern neuroscience offers a more satisfying explanation. The brain contains a kind of map of the body, in a region called the somatosensory cortex, where each body part is represented by a particular area. When a limb is lost, its area on the map does not simply fall silent. Neighbouring areas can begin to invade it.",
+   "The neuroscientist V. S. Ramachandran demonstrated this vividly in the 1990s. On the brain's body map, the area for the face lies next to the area for the hand. When he gently touched the cheek of a man who had lost his arm, the patient reported feeling the touch on his missing hand as well, with specific points on his face corresponding to specific fingers. The brain, it seemed, had rewired itself.",
+   "Ramachandran also developed an ingeniously simple treatment: the mirror box. The patient places their remaining arm on one side of a mirror, so that its reflection appears exactly where the missing arm should be. When they move their real hand, the brain receives visual information suggesting that the phantom is moving too. Some patients have reported that a painful, clenched phantom hand 'unclenched' for the first time in years. Evidence from clinical trials is mixed, but mirror therapy and newer approaches using virtual reality are now used in some hospitals.",
+   "Phantom sensations are not limited to arms and legs. People can experience phantom teeth, phantom eyes after surgery, and other body parts. Even more puzzling are reports from some people born without a limb who nonetheless experience a phantom one, which has led some researchers to suggest that parts of the body map may be present from birth, although this remains debated.",
+   "Phantom limbs reveal something profound about ordinary experience. The body we feel is not simply the body we have; it is a model constructed by the brain, and that model can persist even when reality has changed."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to perform amputations",
+     "The experience of phantom limbs and what it reveals about the brain",
+     "The American Civil War",
+     "Virtual reality games"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "the missing limb is still present",
+    "explain_kk": "Фантомдық аяқ-қол және ми."
+   },
+   {
+    "prompt": "Only a small minority of people feel a missing limb after losing it.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басым көпшілігі сезеді.",
+    "evidence": "the great majority of people continue to feel that the missing limb is still present"
+   },
+   {
+    "prompt": "Who coined the term 'phantom limb'?",
+    "options": [
+     "Silas Weir Mitchell",
+     "V. S. Ramachandran",
+     "A Civil War soldier",
+     "Sigmund Freud"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Silas Weir Mitchell who coined the term",
+    "explain_kk": "Сайлас Уир Митчелл."
+   },
+   {
+    "prompt": "How were patients with phantom sensations sometimes treated in the past?",
+    "options": [
+     "They received mirror therapy",
+     "They were given new limbs",
+     "They were studied with brain scans",
+     "Their reports were dismissed"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "patients who reported such sensations were sometimes dismissed",
+    "explain_kk": "Елемеген."
+   },
+   {
+    "prompt": "What happens to a lost limb's area on the brain's body map?",
+    "options": [
+     "It disappears immediately",
+     "It grows larger",
+     "Neighbouring areas can invade it",
+     "It controls the face"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Neighbouring areas can begin to invade it",
+    "explain_kk": "Көрші аймақтар басып алады."
+   },
+   {
+    "prompt": "Why did touching a patient's cheek produce a sensation in the missing hand?",
+    "options": [
+     "The nerves in the face were damaged",
+     "The hand and face areas are next to each other on the brain map",
+     "The patient was imagining it",
+     "The cheek contains hand muscles"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the area for the face lies next to the area for the hand",
+    "explain_kk": "Ми картасында көрші."
+   },
+   {
+    "prompt": "The word 'ingeniously' in paragraph 5 is closest in meaning to",
+    "options": [
+     "cleverly and originally",
+     "expensively",
+     "dangerously",
+     "slowly"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "an ingeniously simple treatment",
+    "explain_kk": "ingeniously – тапқырлықпен."
+   },
+   {
+    "prompt": "How does the mirror box work?",
+    "options": [
+     "It hides the missing limb",
+     "It stimulates nerves with electricity",
+     "It numbs the pain with cold",
+     "The reflection makes the brain see the phantom moving"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the brain receives visual information suggesting that the phantom is moving too",
+    "explain_kk": "Ми фантом қозғалып жатыр деп көреді."
+   },
+   {
+    "prompt": "How does the writer describe the evidence for mirror therapy?",
+    "options": [
+     "Conclusive",
+     "Non-existent",
+     "Mixed",
+     "Entirely negative"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "Evidence from clinical trials is mixed",
+    "explain_kk": "Аралас."
+   },
+   {
+    "prompt": "Phantom sensations can occur in body parts other than arms and legs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "People can experience phantom teeth, phantom eyes"
+   },
+   {
+    "prompt": "Mirror therapy works better for legs than for arms.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The brain's map of the body is in a region called the somatosensory ___. (1 word)",
+    "accept": [
+     "cortex"
+    ],
+    "focus": "vocab",
+    "evidence": "the somatosensory cortex",
+    "explain_kk": "cortex – қыртыс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Reports from people born without a limb suggest parts of the body map may be present from ___. (1 word)",
+    "accept": [
+     "birth"
+    ],
+    "focus": "vocab",
+    "evidence": "may be present from birth",
+    "explain_kk": "birth – туу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "limb",
+    "ipa": "/lɪm/",
+    "pos": "noun",
+    "kk": "аяқ-қол",
+    "example": "An artificial limb."
+   },
+   {
+    "word": "tingle",
+    "ipa": "/ˈtɪŋɡl/",
+    "pos": "verb",
+    "kk": "шымырлау",
+    "example": "My fingers tingle."
+   },
+   {
+    "word": "clenched",
+    "ipa": "/klentʃt/",
+    "pos": "adjective",
+    "kk": "жұдырықталған",
+    "example": "A clenched fist."
+   },
+   {
+    "word": "coined",
+    "ipa": "/kɔɪnd/",
+    "pos": "verb",
+    "kk": "(термин) ойлап тапты",
+    "example": "He coined the phrase."
+   },
+   {
+    "word": "dismissed",
+    "ipa": "/dɪsˈmɪst/",
+    "pos": "verb",
+    "kk": "елемей тастады",
+    "example": "The idea was dismissed."
+   },
+   {
+    "word": "invade",
+    "ipa": "/ɪnˈveɪd/",
+    "pos": "verb",
+    "kk": "басып кіру",
+    "example": "Invade a country."
+   },
+   {
+    "word": "vividly",
+    "ipa": "/ˈvɪvɪdli/",
+    "pos": "adverb",
+    "kk": "айқын",
+    "example": "Vividly described."
+   },
+   {
+    "word": "rewired",
+    "ipa": "/ˌriːˈwaɪəd/",
+    "pos": "verb",
+    "kk": "қайта қосылды",
+    "example": "The house was rewired."
+   },
+   {
+    "word": "ingeniously",
+    "ipa": "/ɪnˈdʒiːniəsli/",
+    "pos": "adverb",
+    "kk": "тапқырлықпен",
+    "example": "Ingeniously designed."
+   },
+   {
+    "word": "nonetheless",
+    "ipa": "/ˌnʌnðəˈles/",
+    "pos": "adverb",
+    "kk": "соған қарамастан",
+    "example": "It was hard; nonetheless, we won."
+   },
+   {
+    "word": "profound",
+    "ipa": "/prəˈfaʊnd/",
+    "pos": "adjective",
+    "kk": "терең",
+    "example": "A profound change."
+   },
+   {
+    "word": "persist",
+    "ipa": "/pəˈsɪst/",
+    "pos": "verb",
+    "kk": "сақталу, жалғасу",
+    "example": "The pain may persist."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-245",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Tree rings: nature's hidden history books",
+  "minutes": 13,
+  "text": [
+   "Cut through the trunk of a tree and you will usually see a series of rings, like ripples in a pond. Each ring generally represents one year of growth. In spring and early summer, the tree grows quickly, producing pale, wide cells; later in the season, growth slows and the wood becomes darker and denser. The contrast between the two creates a visible line marking the end of each year.",
+   "The width of a ring is not random. In years with plenty of water and a favourable temperature, trees grow more and rings are wide; in years of drought or cold, rings are narrow. Trees growing in the same region therefore share a recognisable pattern of thick and thin rings, almost like a barcode.",
+   "The science of reading these patterns, dendrochronology, was founded in the early twentieth century by an American astronomer, Andrew Ellicott Douglass, who hoped to find links between sunspots and the Earth's climate. His great insight was that patterns could be matched between trees. By overlapping the rings of living trees with those of older dead trees and timbers from old buildings, researchers can extend a chronology back far beyond the life of any single tree. Some European chronologies now reach back more than 12,000 years.",
+   "Individual trees can also be astonishingly old. A bristlecone pine in California known as Methuselah is estimated to be more than 4,800 years old, meaning it began growing around the time the first pyramids were being planned in Egypt.",
+   "Tree rings have become an invaluable tool for dating. Historians have used them to date wooden ships, church roofs, paintings on wooden panels and even violins. In one remarkable case, scientists used a distinctive chemical signal left in tree rings by a powerful solar storm in the year 774 or 775 to identify a similar spike in wood cut by Vikings at a settlement in Newfoundland, Canada. This allowed them to show that Vikings were present in the Americas in exactly the year 1021, nearly five centuries before Columbus crossed the Atlantic.",
+   "The rings also preserve a record of climate. Studies of ancient Siberian pines in central Mongolia found that the early thirteenth century, when Genghis Khan's empire expanded rapidly, coincided with an unusually warm and wet period. Abundant grass may have fed the horses on which Mongol power depended, although climate was certainly only one factor among many. Elsewhere, tree rings have revealed severe droughts that coincided with crises in other societies.",
+   "Today, tree-ring scientists help climate researchers understand how current changes compare with natural variations over thousands of years. Quietly, year after year, trees have been keeping a diary that we have only recently learned to read."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To explain how to cut down trees",
+     "To show how tree rings record history and climate",
+     "To describe the life of Genghis Khan",
+     "To compare different types of pine"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Trees growing in the same region therefore share a recognisable pattern",
+    "explain_kk": "Ағаш сақиналары тарихты жазады."
+   },
+   {
+    "prompt": "Why are rings in drought years narrow?",
+    "options": [
+     "Trees grow less",
+     "Trees grow faster",
+     "The wood is paler",
+     "Rings form twice"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "in years of drought or cold, rings are narrow",
+    "explain_kk": "Ағаш аз өседі."
+   },
+   {
+    "prompt": "Why does the writer compare ring patterns to a barcode?",
+    "options": [
+     "They are printed on wood",
+     "They are used in shops",
+     "They are always identical",
+     "They form a recognisable pattern that can be matched"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "almost like a barcode",
+    "explain_kk": "Танылатын өрнек."
+   },
+   {
+    "prompt": "Dendrochronology was founded by an astronomer.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "founded in the early twentieth century by an American astronomer"
+   },
+   {
+    "prompt": "How can researchers extend chronologies beyond the life of one tree?",
+    "options": [
+     "By counting rings faster",
+     "By using satellites",
+     "By overlapping rings from living trees, dead trees and old timbers",
+     "By planting new trees"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "By overlapping the rings of living trees with those of older dead trees",
+    "explain_kk": "Тірі және көне ағаштарды сәйкестендіру."
+   },
+   {
+    "prompt": "Methuselah is estimated to be more than 4,800 years old.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "is estimated to be more than 4,800 years old"
+   },
+   {
+    "prompt": "The word 'invaluable' in paragraph 5 is closest in meaning to",
+    "options": [
+     "worthless",
+     "extremely useful",
+     "expensive to buy",
+     "rarely used"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "an invaluable tool for dating",
+    "explain_kk": "invaluable – баға жетпес."
+   },
+   {
+    "prompt": "How did scientists date the Viking presence in Newfoundland?",
+    "options": [
+     "Using a chemical signal from a solar storm found in the wood",
+     "Using written records",
+     "Using metal tools found nearby",
+     "Using Columbus's diary"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a distinctive chemical signal left in tree rings by a powerful solar storm",
+    "explain_kk": "Күн дауылының химиялық ізі."
+   },
+   {
+    "prompt": "The Vikings reached the Americas after Columbus.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Колумбтан бұрын.",
+    "evidence": "nearly five centuries before Columbus crossed the Atlantic"
+   },
+   {
+    "prompt": "What does the writer say about climate and the Mongol Empire?",
+    "options": [
+     "Climate was the only reason for its success",
+     "The empire collapsed because of drought",
+     "Tree rings show the Mongols cut down forests",
+     "A warm, wet period coincided with its expansion, but was only one factor"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "climate was certainly only one factor among many",
+    "explain_kk": "Тек бір фактор."
+   },
+   {
+    "prompt": "Tree rings can predict future earthquakes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The science of reading tree-ring patterns is called ___. (1 word)",
+    "accept": [
+     "dendrochronology"
+    ],
+    "focus": "vocab",
+    "evidence": "dendrochronology",
+    "explain_kk": "dendrochronology – дендрохронология."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The writer says trees have been keeping a ___ that we have only recently learned to read. (1 word)",
+    "accept": [
+     "diary"
+    ],
+    "focus": "vocab",
+    "evidence": "keeping a diary",
+    "explain_kk": "diary – күнделік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ripples",
+    "ipa": "/ˈrɪplz/",
+    "pos": "noun",
+    "kk": "толқындар, ирек",
+    "example": "Ripples on the water."
+   },
+   {
+    "word": "denser",
+    "ipa": "/ˈdensə/",
+    "pos": "adjective",
+    "kk": "тығызырақ",
+    "example": "Denser fog."
+   },
+   {
+    "word": "favourable",
+    "ipa": "/ˈfeɪvərəbl/",
+    "pos": "adjective",
+    "kk": "қолайлы",
+    "example": "Favourable conditions."
+   },
+   {
+    "word": "drought",
+    "ipa": "/draʊt/",
+    "pos": "noun",
+    "kk": "құрғақшылық",
+    "example": "A long drought."
+   },
+   {
+    "word": "insight",
+    "ipa": "/ˈɪnsaɪt/",
+    "pos": "noun",
+    "kk": "терең түсінік",
+    "example": "A valuable insight."
+   },
+   {
+    "word": "overlapping",
+    "ipa": "/ˌəʊvəˈlæpɪŋ/",
+    "pos": "verb",
+    "kk": "бір-біріне қабаттасу",
+    "example": "Overlapping circles."
+   },
+   {
+    "word": "timbers",
+    "ipa": "/ˈtɪmbəz/",
+    "pos": "noun",
+    "kk": "бөрене, ағаш материал",
+    "example": "Old ship timbers."
+   },
+   {
+    "word": "chronology",
+    "ipa": "/krəˈnɒlədʒi/",
+    "pos": "noun",
+    "kk": "хронология",
+    "example": "A chronology of events."
+   },
+   {
+    "word": "invaluable",
+    "ipa": "/ɪnˈvæljuəbl/",
+    "pos": "adjective",
+    "kk": "баға жетпес",
+    "example": "Invaluable help."
+   },
+   {
+    "word": "spike",
+    "ipa": "/spaɪk/",
+    "pos": "noun",
+    "kk": "күрт өсу",
+    "example": "A spike in prices."
+   },
+   {
+    "word": "coincided",
+    "ipa": "/ˌkəʊɪnˈsaɪdɪd/",
+    "pos": "verb",
+    "kk": "сәйкес келді",
+    "example": "Our holidays coincided."
+   },
+   {
+    "word": "abundant",
+    "ipa": "/əˈbʌndənt/",
+    "pos": "adjective",
+    "kk": "мол",
+    "example": "Abundant food."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

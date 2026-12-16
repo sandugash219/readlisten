@@ -1,0 +1,1159 @@
+[
+ {
+  "id": "b1-r-251",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why do mosquitoes bite some people more than others?",
+  "minutes": 8,
+  "text": [
+   "Have you ever spent an evening outside with friends and come home covered in mosquito bites, while your friends had almost none? You are not imagining it. Scientists have found that some people really are much more attractive to mosquitoes than others.",
+   "First, an important fact: only female mosquitoes bite. They need the protein in blood to produce their eggs. Male mosquitoes, and females when they are not making eggs, feed on plant juices such as nectar. Of the roughly 3,500 species of mosquito in the world, only a small number regularly bite humans.",
+   "Mosquitoes find us using several senses. They can detect the carbon dioxide that we breathe out from many metres away. As they come closer, they follow body heat and the smells of our skin. Our skin produces hundreds of different chemicals, mixed by the bacteria that live on it, and this mixture is a bit like a personal perfume.",
+   "In 2022, scientists at Rockefeller University in New York tested which smells mosquitoes prefer. Volunteers wore nylon stockings on their arms to collect their skin odours, and the researchers let mosquitoes choose between them. One person, nicknamed 'Subject 33', was about one hundred times more attractive to mosquitoes than the least attractive person. The 'mosquito magnets' had high levels of certain acids on their skin. Even more interesting, people stayed attractive or unattractive over three years, so it is not just about what you ate yesterday.",
+   "Other factors may also play a role. Some small studies suggest that mosquitoes are more attracted to pregnant women, who breathe out more carbon dioxide, and to people who have recently drunk beer. The popular idea that people with blood type O are bitten more has some support, but the results are mixed.",
+   "Why do bites itch? When a mosquito bites, it injects saliva that stops blood from clotting. Our immune system reacts to this saliva by releasing a chemical called histamine, which causes the red bump and the itching.",
+   "Mosquitoes are more than annoying. By spreading diseases like malaria and dengue fever, they are often called the deadliest animals on Earth. To protect yourself, experts recommend insect repellent, long sleeves and nets, especially in areas where these diseases are common."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to kill mosquitoes",
+     "Why mosquitoes prefer some people and how they find us",
+     "The life cycle of insects",
+     "Travelling in hot countries"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "some people really are much more attractive to mosquitoes than others",
+    "explain_kk": "Масалар неге кейбіреуді көбірек шағады."
+   },
+   {
+    "prompt": "Male mosquitoes bite humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек аналықтары.",
+    "evidence": "only female mosquitoes bite"
+   },
+   {
+    "prompt": "Why do female mosquitoes need blood?",
+    "options": [
+     "To produce their eggs",
+     "To stay warm",
+     "To fly faster",
+     "To build nests"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "They need the protein in blood to produce their eggs",
+    "explain_kk": "Жұмыртқа үшін."
+   },
+   {
+    "prompt": "What do mosquitoes detect from many metres away?",
+    "options": [
+     "Body heat",
+     "Blood type",
+     "Colour of clothes",
+     "Carbon dioxide"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "They can detect the carbon dioxide that we breathe out from many metres away",
+    "explain_kk": "Көмірқышқыл газы."
+   },
+   {
+    "prompt": "What is our skin's smell compared to?",
+    "options": [
+     "A flower",
+     "Fresh bread",
+     "A personal perfume",
+     "The sea"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a bit like a personal perfume",
+    "explain_kk": "Жеке иіс су."
+   },
+   {
+    "prompt": "How were skin odours collected in the 2022 study?",
+    "options": [
+     "By taking blood",
+     "With nylon stockings worn on the arms",
+     "With cameras",
+     "By asking questions"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Volunteers wore nylon stockings on their arms",
+    "explain_kk": "Нейлон шұлықтар арқылы."
+   },
+   {
+    "prompt": "People's attractiveness to mosquitoes stayed similar over three years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "people stayed attractive or unattractive over three years"
+   },
+   {
+    "prompt": "The word 'injects' in paragraph 6 is closest in meaning to",
+    "options": [
+     "puts liquid in with a sharp point",
+     "takes out",
+     "smells",
+     "sees"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "it injects saliva",
+    "explain_kk": "inject – енгізу (инемен)."
+   },
+   {
+    "prompt": "The idea that blood type O attracts more mosquitoes is fully proven.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нәтижелер аралас.",
+    "evidence": "has some support, but the results are mixed"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Our immune system releases a chemical called ___, which causes itching. (1 word)",
+    "accept": [
+     "histamine"
+    ],
+    "focus": "vocab",
+    "evidence": "a chemical called histamine",
+    "explain_kk": "histamine – гистамин."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mosquitoes spread diseases like malaria and ___ fever. (1 word)",
+    "accept": [
+     "dengue"
+    ],
+    "focus": "vocab",
+    "evidence": "malaria and dengue fever",
+    "explain_kk": "dengue – денге."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "attractive",
+    "ipa": "/əˈtræktɪv/",
+    "pos": "adjective",
+    "kk": "тартымды",
+    "example": "An attractive offer."
+   },
+   {
+    "word": "protein",
+    "ipa": "/ˈprəʊtiːn/",
+    "pos": "noun",
+    "kk": "ақуыз",
+    "example": "Meat is rich in protein."
+   },
+   {
+    "word": "nectar",
+    "ipa": "/ˈnektə/",
+    "pos": "noun",
+    "kk": "шірне",
+    "example": "Bees drink nectar."
+   },
+   {
+    "word": "detect",
+    "ipa": "/dɪˈtekt/",
+    "pos": "verb",
+    "kk": "анықтау, сезу",
+    "example": "Detect smoke."
+   },
+   {
+    "word": "odours",
+    "ipa": "/ˈəʊdəz/",
+    "pos": "noun",
+    "kk": "иістер",
+    "example": "Strange odours."
+   },
+   {
+    "word": "nicknamed",
+    "ipa": "/ˈnɪkneɪmd/",
+    "pos": "adjective",
+    "kk": "лақап аталған",
+    "example": "A boy nicknamed 'Shorty'."
+   },
+   {
+    "word": "saliva",
+    "ipa": "/səˈlaɪvə/",
+    "pos": "noun",
+    "kk": "сілекей",
+    "example": "Saliva in the mouth."
+   },
+   {
+    "word": "clotting",
+    "ipa": "/ˈklɒtɪŋ/",
+    "pos": "noun",
+    "kk": "ұю",
+    "example": "Blood clotting."
+   },
+   {
+    "word": "itching",
+    "ipa": "/ˈɪtʃɪŋ/",
+    "pos": "noun",
+    "kk": "қышу",
+    "example": "Stop the itching."
+   },
+   {
+    "word": "repellent",
+    "ipa": "/rɪˈpelənt/",
+    "pos": "noun",
+    "kk": "қорғаныс құралы (репеллент)",
+    "example": "Insect repellent."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on De Obaldia et al. (2022) in Cell and public health sources"
+  }
+ },
+ {
+  "id": "b1-r-252",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Hippos: the river giants",
+  "minutes": 8,
+  "text": [
+   "With their huge mouths, round bodies and small ears, hippos can look almost funny. Their name comes from ancient Greek and means 'river horse'. But these animals are far from funny: they are one of the largest land animals on Earth and among the most dangerous in Africa.",
+   "An adult hippo can weigh between one and a half and three tonnes. Hippos spend most of the day in rivers and lakes, sometimes up to sixteen hours, to keep cool and protect their sensitive skin from the sun. Surprisingly, hippos cannot really swim. Their bodies are too heavy to float easily, so they walk or push themselves along the bottom of the river. They can hold their breath for about five minutes, and their eyes, ears and nostrils are on the top of their heads, so they can see, hear and breathe while almost completely under water.",
+   "Hippos have a special way of protecting their skin. They produce a thick, oily liquid that looks red or orange, so people once thought hippos 'sweat blood'. In fact, it is not blood or sweat. Scientists in Japan found in 2004 that this liquid works like a natural sunscreen and may also help to protect against bacteria.",
+   "At night, hippos leave the water to feed. They walk several kilometres to eat grass, and one hippo can eat around forty kilograms in a night. Although they look slow, they can run surprisingly fast on land for short distances.",
+   "Hippos are very protective of their territory and their young. Males fight with their huge teeth, which can be about half a metre long, and they may attack boats that come too close. For this reason, hippos are often described as one of the most dangerous large animals in Africa.",
+   "Here is another surprise: the closest living relatives of hippos are whales and dolphins. They shared a common ancestor about fifty-five million years ago.",
+   "Strangely, there are also wild hippos in South America. In the 1980s, the drug criminal Pablo Escobar brought four hippos to his private zoo in Colombia. After his death, they were left behind and began to breed in the rivers. Today there are well over a hundred of them, and the Colombian government is trying to control their numbers because they may harm local wildlife and people."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to visit Africa",
+     "Animals in South America",
+     "Whales and dolphins",
+     "The life and surprising facts of hippos"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "these animals are far from funny",
+    "explain_kk": "Бегемоттың өмірі."
+   },
+   {
+    "prompt": "What does the word 'hippo' mean in ancient Greek?",
+    "options": [
+     "Big mouth",
+     "Water king",
+     "River horse",
+     "Heavy animal"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "means 'river horse'",
+    "explain_kk": "Өзен аты."
+   },
+   {
+    "prompt": "Hippos are excellent swimmers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жүзе алмайды.",
+    "evidence": "hippos cannot really swim"
+   },
+   {
+    "prompt": "Why are a hippo's eyes, ears and nostrils on top of its head?",
+    "options": [
+     "To see far away",
+     "So it can see, hear and breathe while almost under water",
+     "To scare enemies",
+     "To catch fish"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "so they can see, hear and breathe while almost completely under water",
+    "explain_kk": "Су астында тұрып дем алу үшін."
+   },
+   {
+    "prompt": "What is the red or orange liquid on hippos' skin?",
+    "options": [
+     "A natural sunscreen",
+     "Blood",
+     "Sweat",
+     "Mud"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "this liquid works like a natural sunscreen",
+    "explain_kk": "Табиғи күннен қорғаныш."
+   },
+   {
+    "prompt": "When do hippos usually feed?",
+    "options": [
+     "In the morning",
+     "At midday",
+     "Only in winter",
+     "At night"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "At night, hippos leave the water to feed",
+    "explain_kk": "Түнде."
+   },
+   {
+    "prompt": "The word 'protective' in paragraph 5 is closest in meaning to",
+    "options": [
+     "friendly",
+     "lazy",
+     "wanting to keep safe",
+     "afraid"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "very protective of their territory",
+    "explain_kk": "protective – қорғаушы."
+   },
+   {
+    "prompt": "Hippos' closest living relatives are whales and dolphins.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the closest living relatives of hippos are whales and dolphins"
+   },
+   {
+    "prompt": "How did hippos come to live in Colombia?",
+    "options": [
+     "They swam from Africa",
+     "Pablo Escobar brought them to his zoo",
+     "Scientists released them",
+     "They have always lived there"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Pablo Escobar brought four hippos to his private zoo in Colombia",
+    "explain_kk": "Эскобар әкелген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "One hippo can eat around forty kilograms of ___ in a night. (1 word)",
+    "accept": [
+     "grass"
+    ],
+    "focus": "vocab",
+    "evidence": "to eat grass",
+    "explain_kk": "grass – шөп."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A hippo's teeth can be about half a ___ long. (1 word)",
+    "accept": [
+     "metre"
+    ],
+    "focus": "vocab",
+    "evidence": "about half a metre long",
+    "explain_kk": "metre – метр."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sensitive",
+    "ipa": "/ˈsensətɪv/",
+    "pos": "adjective",
+    "kk": "сезімтал",
+    "example": "Sensitive skin."
+   },
+   {
+    "word": "float",
+    "ipa": "/fləʊt/",
+    "pos": "verb",
+    "kk": "қалқу",
+    "example": "Wood floats."
+   },
+   {
+    "word": "nostrils",
+    "ipa": "/ˈnɒstrəlz/",
+    "pos": "noun",
+    "kk": "танау",
+    "example": "Breathe through your nostrils."
+   },
+   {
+    "word": "oily",
+    "ipa": "/ˈɔɪli/",
+    "pos": "adjective",
+    "kk": "майлы",
+    "example": "Oily skin."
+   },
+   {
+    "word": "sunscreen",
+    "ipa": "/ˈsʌnskriːn/",
+    "pos": "noun",
+    "kk": "күннен қорғайтын крем",
+    "example": "Put on sunscreen."
+   },
+   {
+    "word": "territory",
+    "ipa": "/ˈterətri/",
+    "pos": "noun",
+    "kk": "аумақ",
+    "example": "Defend the territory."
+   },
+   {
+    "word": "protective",
+    "ipa": "/prəˈtektɪv/",
+    "pos": "adjective",
+    "kk": "қорғаушы",
+    "example": "A protective mother."
+   },
+   {
+    "word": "relatives",
+    "ipa": "/ˈrelətɪvz/",
+    "pos": "noun",
+    "kk": "туыстар",
+    "example": "Close relatives."
+   },
+   {
+    "word": "criminal",
+    "ipa": "/ˈkrɪmɪnl/",
+    "pos": "noun",
+    "kk": "қылмыскер",
+    "example": "A dangerous criminal."
+   },
+   {
+    "word": "breed",
+    "ipa": "/briːd/",
+    "pos": "verb",
+    "kk": "көбею",
+    "example": "Rabbits breed quickly."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on zoological sources, including Saikawa et al. (2004) in Nature"
+  }
+ },
+ {
+  "id": "b1-r-253",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Strawberries: the fruit that wears its seeds outside",
+  "minutes": 8,
+  "text": [
+   "Strawberries are one of the world's favourite fruits. They are sweet, colourful and appear in everything from jam and ice cream to cakes and smoothies. But this familiar fruit is full of surprises.",
+   "Look closely at a strawberry and you will see around two hundred tiny yellow dots on its surface. Most people call them seeds, but botanists say each one is actually a separate tiny fruit, with a seed inside. The red, juicy part we eat is a swollen part of the flower that holds them. This means that, scientifically speaking, a strawberry is not a true berry at all, while bananas and even tomatoes are.",
+   "Wild strawberries have been eaten in Europe, Asia and the Americas for thousands of years, but they are very small. The large garden strawberry we buy today is surprisingly young: it appeared in France in the eighteenth century. In 1714, a French officer and spy named Amédée-François Frézier brought plants of a large Chilean strawberry back to France. Later, these plants were grown near a North American strawberry species, and the two crossed naturally, producing a new, bigger and tastier fruit. Almost all strawberries in shops today come from this accidental mix.",
+   "Nobody is completely sure where the English name comes from. One theory is that it comes from an old word meaning 'to scatter', because the plant sends out runners, long stems that spread across the ground and grow new plants. Gardeners still use these runners to produce new strawberry plants.",
+   "Strawberries are also very healthy. They are low in calories and contain lots of vitamin C, about as much as oranges, weight for weight. They are rich in antioxidants too, substances that may help protect the body's cells.",
+   "Because they are soft and spoil quickly, strawberries are difficult to transport. They must be picked by hand when they are ripe, as they do not continue to ripen after picking. In many countries, robots are now being tested to pick strawberries gently, using cameras to decide which fruits are ready.",
+   "There are even white strawberries, sometimes called 'pineberries', which taste slightly like pineapple. Whatever their colour, strawberries show how much history and science can be hidden in one small fruit."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Surprising facts about strawberries",
+     "How to make strawberry jam",
+     "Fruit from Chile",
+     "How robots work"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "this familiar fruit is full of surprises",
+    "explain_kk": "Құлпынай туралы қызық деректер."
+   },
+   {
+    "prompt": "Botanists say each yellow dot on a strawberry is a tiny fruit.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "each one is actually a separate tiny fruit"
+   },
+   {
+    "prompt": "Scientifically, a strawberry is a true berry.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нағыз жидек емес.",
+    "evidence": "a strawberry is not a true berry at all"
+   },
+   {
+    "prompt": "When did the large garden strawberry appear?",
+    "options": [
+     "Thousands of years ago",
+     "In the twentieth century",
+     "In ancient Rome",
+     "In the eighteenth century in France"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "it appeared in France in the eighteenth century",
+    "explain_kk": "XVIII ғасыр, Франция."
+   },
+   {
+    "prompt": "Who brought Chilean strawberry plants to France?",
+    "options": [
+     "A farmer",
+     "A king",
+     "A French officer and spy",
+     "A scientist from Chile"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a French officer and spy named Amédée-François Frézier",
+    "explain_kk": "Француз офицері."
+   },
+   {
+    "prompt": "How was the modern strawberry created?",
+    "options": [
+     "In a laboratory",
+     "By an accidental cross between two species",
+     "By a king's order",
+     "From a wild European plant only"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the two crossed naturally",
+    "explain_kk": "Кездейсоқ будандастыру."
+   },
+   {
+    "prompt": "What are runners?",
+    "options": [
+     "Long stems that grow new plants",
+     "Fast animals",
+     "Strawberry seeds",
+     "Types of fruit"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "long stems that spread across the ground and grow new plants",
+    "explain_kk": "Жаңа өсімдік беретін сабақтар."
+   },
+   {
+    "prompt": "The word 'ripe' in paragraph 6 is closest in meaning to",
+    "options": [
+     "green",
+     "frozen",
+     "dry",
+     "ready to eat"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "when they are ripe",
+    "explain_kk": "ripe – піскен."
+   },
+   {
+    "prompt": "Strawberries continue to ripen after they are picked.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Пісуін жалғастырмайды.",
+    "evidence": "they do not continue to ripen after picking"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Strawberries contain about as much vitamin ___ as oranges. (1 letter)",
+    "accept": [
+     "C"
+    ],
+    "focus": "vocab",
+    "evidence": "contain lots of vitamin C",
+    "explain_kk": "C дәрумені."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "White strawberries taste slightly like ___. (1 word)",
+    "accept": [
+     "pineapple"
+    ],
+    "focus": "vocab",
+    "evidence": "taste slightly like pineapple",
+    "explain_kk": "pineapple – ананас."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "smoothies",
+    "ipa": "/ˈsmuːðiz/",
+    "pos": "noun",
+    "kk": "смузи",
+    "example": "Fruit smoothies."
+   },
+   {
+    "word": "surface",
+    "ipa": "/ˈsɜːfɪs/",
+    "pos": "noun",
+    "kk": "бет, үсті",
+    "example": "The surface of the water."
+   },
+   {
+    "word": "swollen",
+    "ipa": "/ˈswəʊlən/",
+    "pos": "adjective",
+    "kk": "ісінген",
+    "example": "A swollen finger."
+   },
+   {
+    "word": "spy",
+    "ipa": "/spaɪ/",
+    "pos": "noun",
+    "kk": "тыңшы",
+    "example": "A famous spy."
+   },
+   {
+    "word": "accidental",
+    "ipa": "/ˌæksɪˈdentl/",
+    "pos": "adjective",
+    "kk": "кездейсоқ",
+    "example": "An accidental discovery."
+   },
+   {
+    "word": "scatter",
+    "ipa": "/ˈskætə/",
+    "pos": "verb",
+    "kk": "шашу",
+    "example": "Scatter seeds."
+   },
+   {
+    "word": "calories",
+    "ipa": "/ˈkæləriz/",
+    "pos": "noun",
+    "kk": "калориялар",
+    "example": "Low in calories."
+   },
+   {
+    "word": "antioxidants",
+    "ipa": "/ˌæntiˈɒksɪdənts/",
+    "pos": "noun",
+    "kk": "антиоксиданттар",
+    "example": "Rich in antioxidants."
+   },
+   {
+    "word": "transport",
+    "ipa": "/trænˈspɔːt/",
+    "pos": "verb",
+    "kk": "тасымалдау",
+    "example": "Transport goods."
+   },
+   {
+    "word": "ripe",
+    "ipa": "/raɪp/",
+    "pos": "adjective",
+    "kk": "піскен",
+    "example": "Ripe bananas."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on botanical and horticultural history sources"
+  }
+ },
+ {
+  "id": "b1-r-254",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "How heavy is a cloud?",
+  "minutes": 8,
+  "text": [
+   "Clouds look soft, light and weightless, like cotton wool floating in the sky. So here is a surprising question: how much does a cloud weigh? According to scientists, a typical small, fluffy cloud on a summer day may weigh around five hundred tonnes, about the same as a hundred elephants. Large storm clouds can weigh millions of tonnes. So why don't they fall down?",
+   "To answer this, we need to know what a cloud is made of. When warm air rises, it cools. Cooler air cannot hold as much water vapour, the invisible gas form of water, so some of the vapour turns into tiny drops of liquid water or, if it is very cold, into ice crystals. Each droplet forms around a tiny particle in the air, such as dust, smoke or salt from the sea. Billions of these droplets together make a cloud.",
+   "The secret of floating is size. Cloud droplets are extremely small, much smaller than raindrops, and they are spread out across a huge space. They are so light that the slightest movement of rising air keeps them up, just as dust can float in a sunbeam in your room. The weight of a cloud is spread across many cubic kilometres of sky. Only when droplets join together and become big and heavy enough do they fall as rain or snow.",
+   "For most of history, people had no names for different types of clouds. In 1802, an English chemist and amateur weather watcher called Luke Howard gave a famous talk in London in which he suggested a system of Latin names. 'Cumulus' means 'heap' and describes puffy clouds; 'stratus' means 'layer' and describes flat, grey sheets; 'cirrus' means 'curl of hair' and describes thin, high wisps; and 'nimbus' means 'rain cloud'. His system was so successful that we still use it today. The German writer Goethe was such a fan that he wrote poems in Howard's honour.",
+   "At any moment, clouds cover around two-thirds of the Earth's surface. They play a huge role in the climate: they reflect sunlight back into space, cooling the planet, but they also trap heat, especially at night.",
+   "New types of clouds are still being recognised. In 2017, after many photos were sent in by members of a club for cloud lovers called the Cloud Appreciation Society, a dramatic, wave-like cloud called 'asperitas' was officially added to the International Cloud Atlas. It was the first new cloud type to be recognised in decades."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to predict rain",
+     "The life of Goethe",
+     "What clouds are made of, why they float and how they are named",
+     "How elephants are weighed"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "what a cloud is made of",
+    "explain_kk": "Бұлттардың құрамы, қалқуы және атауы."
+   },
+   {
+    "prompt": "How much may a typical small summer cloud weigh?",
+    "options": [
+     "About five kilograms",
+     "About five hundred tonnes",
+     "About one million tonnes",
+     "Nothing"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "may weigh around five hundred tonnes",
+    "explain_kk": "Шамамен 500 тонна."
+   },
+   {
+    "prompt": "What happens when warm air rises?",
+    "options": [
+     "It cools and some water vapour turns into droplets",
+     "It gets warmer",
+     "It turns into rain immediately",
+     "It becomes heavier"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "some of the vapour turns into tiny drops of liquid water",
+    "explain_kk": "Буланған су тамшыға айналады."
+   },
+   {
+    "prompt": "Cloud droplets form around tiny particles such as dust or salt.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Each droplet forms around a tiny particle in the air"
+   },
+   {
+    "prompt": "Why don't clouds fall down?",
+    "options": [
+     "They are made of gas only",
+     "Clouds are lighter than nothing",
+     "Wind pushes them sideways",
+     "The droplets are tiny and rising air keeps them up"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "They are so light that the slightest movement of rising air keeps them up",
+    "explain_kk": "Тамшылар өте ұсақ."
+   },
+   {
+    "prompt": "The word 'slightest' in paragraph 3 is closest in meaning to",
+    "options": [
+     "strongest",
+     "fastest",
+     "smallest",
+     "coldest"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the slightest movement of rising air",
+    "explain_kk": "slightest – ең азғана."
+   },
+   {
+    "prompt": "Who created the system of cloud names?",
+    "options": [
+     "Goethe",
+     "Luke Howard",
+     "A Roman scientist",
+     "The Cloud Appreciation Society"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Luke Howard gave a famous talk",
+    "explain_kk": "Люк Говард."
+   },
+   {
+    "prompt": "What does 'cirrus' mean?",
+    "options": [
+     "Curl of hair",
+     "Heap",
+     "Layer",
+     "Rain cloud"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "'cirrus' means 'curl of hair'",
+    "explain_kk": "Шаш бұйрасы."
+   },
+   {
+    "prompt": "Clouds cover around two-thirds of the Earth's surface at any moment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "clouds cover around two-thirds of the Earth's surface"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Clouds reflect sunlight but also ___ heat, especially at night. (1 word)",
+    "accept": [
+     "trap"
+    ],
+    "focus": "vocab",
+    "evidence": "they also trap heat",
+    "explain_kk": "trap – ұстап қалу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 2017, a wave-like cloud called '___' was officially added to the Atlas. (1 word)",
+    "accept": [
+     "asperitas"
+    ],
+    "focus": "vocab",
+    "evidence": "called 'asperitas'",
+    "explain_kk": "asperitas – асперитас."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "weightless",
+    "ipa": "/ˈweɪtləs/",
+    "pos": "adjective",
+    "kk": "салмақсыз",
+    "example": "Weightless in space."
+   },
+   {
+    "word": "fluffy",
+    "ipa": "/ˈflʌfi/",
+    "pos": "adjective",
+    "kk": "үлпілдек",
+    "example": "A fluffy cat."
+   },
+   {
+    "word": "vapour",
+    "ipa": "/ˈveɪpə/",
+    "pos": "noun",
+    "kk": "бу",
+    "example": "Water vapour."
+   },
+   {
+    "word": "crystals",
+    "ipa": "/ˈkrɪstlz/",
+    "pos": "noun",
+    "kk": "кристалдар",
+    "example": "Ice crystals."
+   },
+   {
+    "word": "particle",
+    "ipa": "/ˈpɑːtɪkl/",
+    "pos": "noun",
+    "kk": "бөлшек",
+    "example": "A particle of dust."
+   },
+   {
+    "word": "slightest",
+    "ipa": "/ˈslaɪtɪst/",
+    "pos": "adjective",
+    "kk": "ең азғана",
+    "example": "The slightest noise."
+   },
+   {
+    "word": "amateur",
+    "ipa": "/ˈæmətə/",
+    "pos": "adjective",
+    "kk": "әуесқой",
+    "example": "An amateur photographer."
+   },
+   {
+    "word": "heap",
+    "ipa": "/hiːp/",
+    "pos": "noun",
+    "kk": "үйінді",
+    "example": "A heap of clothes."
+   },
+   {
+    "word": "wisps",
+    "ipa": "/wɪsps/",
+    "pos": "noun",
+    "kk": "жұқа шоқтар",
+    "example": "Wisps of smoke."
+   },
+   {
+    "word": "reflect",
+    "ipa": "/rɪˈflekt/",
+    "pos": "verb",
+    "kk": "шағылыстыру",
+    "example": "Mirrors reflect light."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on meteorological sources and the history of cloud classification"
+  }
+ },
+ {
+  "id": "b1-r-255",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why do people snore?",
+  "minutes": 8,
+  "text": [
+   "Almost everyone snores sometimes, and many people snore every night. Studies suggest that around forty per cent of adult men and about a quarter of adult women snore regularly. For the snorer it may not seem like a problem, but for the person sleeping next to them, it can mean many sleepless nights.",
+   "Snoring happens when air cannot move freely through the nose and throat while we sleep. During sleep, the muscles in the throat, tongue and the soft part at the back of the roof of the mouth relax. In some people, these relaxed tissues partly block the airway. As air is pushed through the narrow space, the soft tissues vibrate, a bit like a flag flapping in the wind, and this vibration makes the snoring sound.",
+   "Many things can make snoring worse. Sleeping on your back allows the tongue to fall backwards into the throat. Alcohol relaxes the throat muscles even more. A cold or an allergy can block the nose. Being overweight can add extra tissue around the neck, and as people get older, their throat muscles naturally become weaker. Children can snore too, often because of large tonsils.",
+   "Snoring can also be surprisingly loud. According to the Guinness World Records, a Swedish man named Kåre Walkert recorded a snore of over one hundred decibels in 1993, about as loud as a motorbike or a loud nightclub.",
+   "Usually, snoring is harmless, but sometimes it is a sign of a more serious condition called sleep apnoea. In this condition, the airway becomes completely blocked for short periods, and the person stops breathing for several seconds, many times a night. They often wake briefly without remembering it, so they feel very tired the next day. Sleep apnoea increases the risk of high blood pressure and heart disease, so anyone who snores loudly and feels sleepy during the day should see a doctor.",
+   "There are many ways to reduce snoring. Sleeping on your side, avoiding alcohol before bed, losing weight and treating a blocked nose can all help. One unusual study from Switzerland, published in 2006, found that people who learned to play the didgeridoo, a long wooden wind instrument from Australia, snored less, probably because playing it strengthened the muscles in their throats.",
+   "So if your snoring keeps someone awake, there may be a solution, even if it is not a musical one."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to sleep longer",
+     "Musical instruments from Australia",
+     "World records",
+     "The causes of snoring and ways to reduce it"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Snoring happens when air cannot move freely",
+    "explain_kk": "Қорылдың себептері мен шешімдері."
+   },
+   {
+    "prompt": "More women than men snore regularly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ер адамдар көбірек.",
+    "evidence": "around forty per cent of adult men and about a quarter of adult women"
+   },
+   {
+    "prompt": "What causes the snoring sound?",
+    "options": [
+     "The heart beating",
+     "Teeth grinding",
+     "Relaxed soft tissues vibrating as air passes",
+     "Air in the stomach"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the soft tissues vibrate",
+    "explain_kk": "Жұмсақ тіндердің дірілі."
+   },
+   {
+    "prompt": "What is snoring compared to?",
+    "options": [
+     "A car engine",
+     "A flag flapping in the wind",
+     "A bird singing",
+     "Rain on a roof"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a bit like a flag flapping in the wind",
+    "explain_kk": "Желде желбіреген ту."
+   },
+   {
+    "prompt": "Why does sleeping on your back make snoring worse?",
+    "options": [
+     "The tongue can fall backwards into the throat",
+     "It is colder",
+     "The heart works harder",
+     "The nose gets bigger"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "allows the tongue to fall backwards into the throat",
+    "explain_kk": "Тіл тамаққа түседі."
+   },
+   {
+    "prompt": "Children can snore because of large tonsils.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "often because of large tonsils"
+   },
+   {
+    "prompt": "The word 'briefly' in paragraph 5 is closest in meaning to",
+    "options": [
+     "loudly",
+     "completely",
+     "often",
+     "for a short time"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "They often wake briefly",
+    "explain_kk": "briefly – қысқа уақыт."
+   },
+   {
+    "prompt": "What happens in sleep apnoea?",
+    "options": [
+     "The person sleepwalks",
+     "The person dreams more",
+     "Breathing stops for several seconds many times a night",
+     "The nose bleeds"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the person stops breathing for several seconds",
+    "explain_kk": "Тыныс бірнеше секунд тоқтайды."
+   },
+   {
+    "prompt": "Why might playing the didgeridoo reduce snoring?",
+    "options": [
+     "It makes people tired",
+     "It strengthens throat muscles",
+     "It cleans the nose",
+     "It helps people lose weight"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "playing it strengthened the muscles in their throats",
+    "explain_kk": "Тамақ бұлшықеттерін нығайтады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The loud snore in 1993 was over one hundred ___. (1 word)",
+    "accept": [
+     "decibels"
+    ],
+    "focus": "vocab",
+    "evidence": "over one hundred decibels",
+    "explain_kk": "decibels – децибел."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Anyone who snores loudly and feels sleepy during the day should see a ___. (1 word)",
+    "accept": [
+     "doctor"
+    ],
+    "focus": "vocab",
+    "evidence": "should see a doctor",
+    "explain_kk": "doctor – дәрігер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "snore",
+    "ipa": "/snɔː/",
+    "pos": "verb",
+    "kk": "қорылдау",
+    "example": "He snores loudly."
+   },
+   {
+    "word": "sleepless",
+    "ipa": "/ˈsliːpləs/",
+    "pos": "adjective",
+    "kk": "ұйқысыз",
+    "example": "A sleepless night."
+   },
+   {
+    "word": "tissues",
+    "ipa": "/ˈtɪʃuːz/",
+    "pos": "noun",
+    "kk": "тіндер",
+    "example": "Soft tissues."
+   },
+   {
+    "word": "airway",
+    "ipa": "/ˈeəweɪ/",
+    "pos": "noun",
+    "kk": "тыныс жолы",
+    "example": "A blocked airway."
+   },
+   {
+    "word": "vibrate",
+    "ipa": "/vaɪˈbreɪt/",
+    "pos": "verb",
+    "kk": "діріл",
+    "example": "The phone vibrates."
+   },
+   {
+    "word": "allergy",
+    "ipa": "/ˈælədʒi/",
+    "pos": "noun",
+    "kk": "аллергия",
+    "example": "A food allergy."
+   },
+   {
+    "word": "tonsils",
+    "ipa": "/ˈtɒnslz/",
+    "pos": "noun",
+    "kk": "бадамша бездер",
+    "example": "Swollen tonsils."
+   },
+   {
+    "word": "harmless",
+    "ipa": "/ˈhɑːmləs/",
+    "pos": "adjective",
+    "kk": "зиянсыз",
+    "example": "A harmless habit."
+   },
+   {
+    "word": "briefly",
+    "ipa": "/ˈbriːfli/",
+    "pos": "adverb",
+    "kk": "қысқа уақыт",
+    "example": "He spoke briefly."
+   },
+   {
+    "word": "strengthened",
+    "ipa": "/ˈstreŋθnd/",
+    "pos": "verb",
+    "kk": "нығайтты",
+    "example": "Exercise strengthened his legs."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on sleep medicine sources and Puhan et al. (2006) in the BMJ"
+  }
+ }
+]

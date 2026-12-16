@@ -1,0 +1,1343 @@
+[
+ {
+  "id": "c1-r-236",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The ocean's twilight zone",
+  "minutes": 13,
+  "text": [
+   "Between roughly 200 and 1,000 metres below the surface of the sea lies a vast, dimly lit layer that scientists call the mesopelagic, or, more poetically, the twilight zone. Too dark for plants to grow but not completely black, it is one of the least explored habitats on the planet, and yet it may hold some of the most abundant animals on Earth.",
+   "Its existence was revealed almost by accident. During the Second World War, naval sonar operators noticed a mysterious 'false seabed' that reflected sound waves at a depth of several hundred metres. Stranger still, this layer rose towards the surface at dusk and sank again at dawn. It was eventually identified as a dense mass of living creatures, and became known as the deep scattering layer.",
+   "What the sonar had detected was a daily journey now regarded as the largest migration on the planet. Every night, vast numbers of small fish, shrimp-like crustaceans, squid and jellyfish swim upwards, sometimes hundreds of metres, to feed in the food-rich surface waters under the cover of darkness. Before sunrise, they retreat into the gloom, where they are harder for predators to spot. For an animal a few centimetres long, the round trip is comparable to a human walking a marathon twice a day.",
+   "The numbers involved are staggering. A small, unremarkable fish called the bristlemouth is thought by many biologists to be the most numerous vertebrate on Earth, with a population estimated in the hundreds of trillions. Some estimates suggest that the total mass of fish in the twilight zone could be around ten times greater than earlier surveys assumed, because many species are skilled at avoiding nets.",
+   "Life in near-darkness has produced remarkable adaptations. A large proportion of the animals here can produce their own light. Some use it to attract prey or to communicate; others deploy a trick called counter-illumination, in which light-producing organs on the belly match the faint glow from above, erasing the animal's silhouette. Certain dragonfish go further, producing red light that most of their prey cannot see, effectively equipping themselves with a private searchlight.",
+   "The twilight zone also matters far beyond its own borders. Animals that feed near the surface and then descend release waste and eventually die at depth, carrying carbon downwards and helping to keep it out of the atmosphere for long periods. This process forms part of what scientists call the biological pump, and it plays a role in regulating the planet's climate.",
+   "That significance is precisely why researchers are uneasy about growing commercial interest in harvesting twilight-zone fish for fishmeal and fish oil. Since so much about this ecosystem remains unknown, many argue that large-scale fishing should not begin before scientists understand what removing these animals might set in motion."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To promote deep-sea fishing",
+     "To introduce the twilight zone and explain why it matters",
+     "To describe wartime sonar technology",
+     "To compare different species of jellyfish"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "one of the least explored habitats on the planet",
+    "explain_kk": "Ымырт аймағын таныстыру және маңызы."
+   },
+   {
+    "prompt": "The twilight zone receives enough light for plants to grow.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өсімдік өсуге тым қараңғы.",
+    "evidence": "Too dark for plants to grow"
+   },
+   {
+    "prompt": "How was the deep scattering layer first noticed?",
+    "options": [
+     "By sonar operators who detected a 'false seabed'",
+     "By divers exploring shipwrecks",
+     "By fishermen catching unusual fish",
+     "By satellites measuring ocean temperature"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "naval sonar operators noticed a mysterious 'false seabed'",
+    "explain_kk": "Сонар операторлары байқаған."
+   },
+   {
+    "prompt": "Why do the animals return to deeper water before sunrise?",
+    "options": [
+     "To find warmer water",
+     "To lay eggs",
+     "To escape strong currents",
+     "To avoid being seen by predators"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "where they are harder for predators to spot",
+    "explain_kk": "Жыртқыштардан жасырыну үшін."
+   },
+   {
+    "prompt": "The marathon comparison is used to emphasise",
+    "options": [
+     "how slowly the animals move",
+     "that humans could survive in the deep sea",
+     "how demanding the daily journey is relative to body size",
+     "that the migration happens once a year"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "comparable to a human walking a marathon twice a day",
+    "explain_kk": "Сапардың ауырлығын көрсету."
+   },
+   {
+    "prompt": "The bristlemouth is believed by many biologists to be the most numerous vertebrate on Earth.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "is thought by many biologists to be the most numerous vertebrate on Earth"
+   },
+   {
+    "prompt": "Why may earlier surveys have underestimated fish numbers?",
+    "options": [
+     "The fish only appear in winter",
+     "Many species are skilled at avoiding nets",
+     "Sonar cannot detect fish",
+     "Scientists counted only one species"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "many species are skilled at avoiding nets",
+    "explain_kk": "Торлардан қашады."
+   },
+   {
+    "prompt": "The word 'deploy' in paragraph 5 is closest in meaning to",
+    "options": [
+     "make use of",
+     "hide from",
+     "destroy",
+     "copy"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "others deploy a trick called counter-illumination",
+    "explain_kk": "deploy – қолдану, іске қосу."
+   },
+   {
+    "prompt": "What does counter-illumination achieve?",
+    "options": [
+     "It blinds predators",
+     "It attracts mates from far away",
+     "It warms the animal's body",
+     "It makes the animal's outline invisible from below"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "erasing the animal's silhouette",
+    "explain_kk": "Сұлбаны жасырады."
+   },
+   {
+    "prompt": "Twilight-zone animals help move carbon away from the atmosphere.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "carrying carbon downwards and helping to keep it out of the atmosphere"
+   },
+   {
+    "prompt": "Commercial fishing in the twilight zone is already banned by international law.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Certain dragonfish produce ___ light that most of their prey cannot see. (1 word)",
+    "accept": [
+     "red"
+    ],
+    "focus": "vocab",
+    "evidence": "producing red light that most of their prey cannot see",
+    "explain_kk": "red – қызыл."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The process that carries carbon to the deep sea is part of the biological ___. (1 word)",
+    "accept": [
+     "pump"
+    ],
+    "focus": "vocab",
+    "evidence": "what scientists call the biological pump",
+    "explain_kk": "pump – сорғы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "dimly",
+    "ipa": "/ˈdɪmli/",
+    "pos": "adverb",
+    "kk": "күңгірт",
+    "example": "A dimly lit room."
+   },
+   {
+    "word": "abundant",
+    "ipa": "/əˈbʌndənt/",
+    "pos": "adjective",
+    "kk": "мол, көп",
+    "example": "Abundant resources."
+   },
+   {
+    "word": "dusk",
+    "ipa": "/dʌsk/",
+    "pos": "noun",
+    "kk": "ымырт",
+    "example": "The lights came on at dusk."
+   },
+   {
+    "word": "crustaceans",
+    "ipa": "/krʌˈsteɪʃnz/",
+    "pos": "noun",
+    "kk": "шаянтәрізділер",
+    "example": "Crabs are crustaceans."
+   },
+   {
+    "word": "retreat",
+    "ipa": "/rɪˈtriːt/",
+    "pos": "verb",
+    "kk": "шегіну",
+    "example": "The army retreated."
+   },
+   {
+    "word": "gloom",
+    "ipa": "/ɡluːm/",
+    "pos": "noun",
+    "kk": "қараңғылық",
+    "example": "Out of the gloom."
+   },
+   {
+    "word": "staggering",
+    "ipa": "/ˈstæɡərɪŋ/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "A staggering amount of money."
+   },
+   {
+    "word": "vertebrate",
+    "ipa": "/ˈvɜːtɪbrət/",
+    "pos": "noun",
+    "kk": "омыртқалы жануар",
+    "example": "Fish are vertebrates."
+   },
+   {
+    "word": "deploy",
+    "ipa": "/dɪˈplɔɪ/",
+    "pos": "verb",
+    "kk": "қолдану",
+    "example": "Deploy a strategy."
+   },
+   {
+    "word": "silhouette",
+    "ipa": "/ˌsɪluˈet/",
+    "pos": "noun",
+    "kk": "сұлба",
+    "example": "A dark silhouette."
+   },
+   {
+    "word": "regulating",
+    "ipa": "/ˈreɡjuleɪtɪŋ/",
+    "pos": "verb",
+    "kk": "реттеу",
+    "example": "Regulating temperature."
+   },
+   {
+    "word": "harvesting",
+    "ipa": "/ˈhɑːvɪstɪŋ/",
+    "pos": "verb",
+    "kk": "жинау, аулау",
+    "example": "Harvesting wheat."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-237",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Déjà vu: the strange feeling of having been here before",
+  "minutes": 13,
+  "text": [
+   "You walk into a café you have never visited, and suddenly you are gripped by the unshakeable sense that you have lived this exact moment before: the same table, the same voices, the same smell of coffee. At the same time, you know perfectly well that this is impossible. This peculiar clash between a feeling of familiarity and the knowledge that it is false is what we call déjà vu, from the French for 'already seen'.",
+   "The experience is remarkably common. Surveys suggest that around two-thirds of people have had it at least once, and it appears to be most frequent among teenagers and young adults, becoming rarer as people grow older. People who travel a lot, who remember their dreams well, or who are tired or stressed also tend to report it more often.",
+   "For centuries, déjà vu attracted mystical explanations, from memories of past lives to glimpses of the future. Scientific clues came instead from neurology. Some people with a form of epilepsy that affects the temporal lobes, the regions of the brain closely involved in memory, regularly experience intense déjà vu just before a seizure. This suggested that the sensation may arise when the brain's memory systems briefly misfire, producing a signal of familiarity without any genuine memory behind it.",
+   "Psychologist Anne Cleary has explored a related idea: that déjà vu happens when a new situation resembles a past one that we cannot consciously recall. In experiments using virtual reality, participants walked through scenes that shared the same layout as ones they had seen earlier, but with different objects. They often reported déjà vu even though they could not identify the earlier scene. Intriguingly, many also felt they could predict what would come next, yet their predictions were no better than chance, suggesting that the eerie 'I knew this would happen' sensation is itself an illusion.",
+   "Research led by Akira O'Connor at the University of St Andrews pointed in yet another direction. His team triggered a laboratory version of déjà vu by reading volunteers lists of related words, such as 'bed', 'pillow' and 'dream', without ever saying the word 'sleep', and then asking whether they had heard any word beginning with 's'. When volunteers realised that 'sleep' felt familiar but could not have been on the list, brain scans showed activity mainly in frontal areas associated with decision-making rather than in memory regions.",
+   "O'Connor's interpretation is reassuring. Déjà vu, he suggests, may reflect the brain checking its own memories for errors and noticing a mismatch. Far from being a sign that something is wrong, it could indicate that our memory-monitoring system is working exactly as it should, which may also help explain why the experience becomes less common with age."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Evidence that déjà vu predicts the future",
+     "Treatments for epilepsy",
+     "Scientific attempts to explain the experience of déjà vu",
+     "The history of the French language"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "is what we call déjà vu",
+    "explain_kk": "Дежавюды ғылыми түсіндіру."
+   },
+   {
+    "prompt": "According to paragraph 1, déjà vu involves",
+    "options": [
+     "a false memory that we fully believe",
+     "a feeling of familiarity combined with the knowledge that it is false",
+     "a dream remembered during the day",
+     "a clear memory of a past event"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "clash between a feeling of familiarity and the knowledge that it is false",
+    "explain_kk": "Таныс сезім мен оның жалған екенін білу."
+   },
+   {
+    "prompt": "Déjà vu becomes more frequent as people get older.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жас ұлғайған сайын сирейді.",
+    "evidence": "becoming rarer as people grow older"
+   },
+   {
+    "prompt": "Why were patients with temporal lobe epilepsy important for research?",
+    "options": [
+     "They often had intense déjà vu before seizures, pointing to memory regions",
+     "They never experienced déjà vu",
+     "They could predict the future",
+     "They remembered all their dreams"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "regularly experience intense déjà vu just before a seizure",
+    "explain_kk": "Ұстама алдында дежавю."
+   },
+   {
+    "prompt": "The word 'misfire' in paragraph 3 is closest in meaning to",
+    "options": [
+     "become stronger",
+     "shut down permanently",
+     "grow new cells",
+     "work incorrectly"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "briefly misfire",
+    "explain_kk": "misfire – дұрыс істемеу."
+   },
+   {
+    "prompt": "In Cleary's experiments, what did the new scenes share with earlier ones?",
+    "options": [
+     "The same objects",
+     "The same colours",
+     "The same layout",
+     "The same sounds"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "shared the same layout",
+    "explain_kk": "Бірдей орналасу."
+   },
+   {
+    "prompt": "Participants in Cleary's study predicted what came next better than chance.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кездейсоқтықтан артық емес.",
+    "evidence": "their predictions were no better than chance"
+   },
+   {
+    "prompt": "What does the writer suggest about the feeling of being able to predict events?",
+    "options": [
+     "It proves déjà vu is supernatural",
+     "It is itself an illusion",
+     "It is found only in children",
+     "It is caused by tiredness"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "is itself an illusion",
+    "explain_kk": "Бұл да иллюзия."
+   },
+   {
+    "prompt": "How did O'Connor's team create déjà vu in the laboratory?",
+    "options": [
+     "By reading lists of related words that omitted a key word",
+     "By showing photos of cafés",
+     "By using virtual reality",
+     "By keeping volunteers awake all night"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "reading volunteers lists of related words",
+    "explain_kk": "Байланысты сөздер тізімі."
+   },
+   {
+    "prompt": "O'Connor's brain scans showed activity mainly in frontal areas.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "brain scans showed activity mainly in frontal areas"
+   },
+   {
+    "prompt": "What is the writer's attitude to O'Connor's interpretation?",
+    "options": [
+     "Dismissive",
+     "Alarmed",
+     "Confused",
+     "Positive, describing it as reassuring"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "O'Connor's interpretation is reassuring",
+    "explain_kk": "Көңілге демеу беретін деп сипаттайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Déjà vu comes from the French for 'already ___'. (1 word)",
+    "accept": [
+     "seen"
+    ],
+    "focus": "vocab",
+    "evidence": "from the French for 'already seen'",
+    "explain_kk": "seen – көрген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Frontal areas are associated with decision-___. (1 word)",
+    "accept": [
+     "making"
+    ],
+    "focus": "vocab",
+    "evidence": "associated with decision-making",
+    "explain_kk": "decision-making – шешім қабылдау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "gripped",
+    "ipa": "/ɡrɪpt/",
+    "pos": "verb",
+    "kk": "билеп алды",
+    "example": "Fear gripped her."
+   },
+   {
+    "word": "unshakeable",
+    "ipa": "/ʌnˈʃeɪkəbl/",
+    "pos": "adjective",
+    "kk": "мызғымас",
+    "example": "An unshakeable belief."
+   },
+   {
+    "word": "peculiar",
+    "ipa": "/pɪˈkjuːliə/",
+    "pos": "adjective",
+    "kk": "біртүрлі",
+    "example": "A peculiar smell."
+   },
+   {
+    "word": "clash",
+    "ipa": "/klæʃ/",
+    "pos": "noun",
+    "kk": "қайшылық, соқтығыс",
+    "example": "A clash of ideas."
+   },
+   {
+    "word": "mystical",
+    "ipa": "/ˈmɪstɪkl/",
+    "pos": "adjective",
+    "kk": "мистикалық",
+    "example": "A mystical experience."
+   },
+   {
+    "word": "glimpses",
+    "ipa": "/ˈɡlɪmpsɪz/",
+    "pos": "noun",
+    "kk": "сәт көріну",
+    "example": "Glimpses of the sea."
+   },
+   {
+    "word": "seizure",
+    "ipa": "/ˈsiːʒə/",
+    "pos": "noun",
+    "kk": "ұстама",
+    "example": "An epileptic seizure."
+   },
+   {
+    "word": "misfire",
+    "ipa": "/ˌmɪsˈfaɪə/",
+    "pos": "verb",
+    "kk": "қате іске қосылу",
+    "example": "The engine misfired."
+   },
+   {
+    "word": "resembles",
+    "ipa": "/rɪˈzemblz/",
+    "pos": "verb",
+    "kk": "ұқсайды",
+    "example": "She resembles her mother."
+   },
+   {
+    "word": "eerie",
+    "ipa": "/ˈɪəri/",
+    "pos": "adjective",
+    "kk": "үрейлі, жұмбақ",
+    "example": "An eerie silence."
+   },
+   {
+    "word": "reassuring",
+    "ipa": "/ˌriːəˈʃʊərɪŋ/",
+    "pos": "adjective",
+    "kk": "көңілге демеу беретін",
+    "example": "A reassuring smile."
+   },
+   {
+    "word": "mismatch",
+    "ipa": "/ˈmɪsmætʃ/",
+    "pos": "noun",
+    "kk": "сәйкессіздік",
+    "example": "A mismatch between words and actions."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-238",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "space",
+  "title": "The water in your glass is older than the Sun",
+  "minutes": 13,
+  "text": [
+   "A glass of water seems like the most ordinary thing in the world. Yet some of the molecules in it may be older than the Sun itself. This surprising conclusion comes from astronomers who have tried to answer a deceptively simple question: where did Earth's water come from?",
+   "The key evidence involves a rare, heavier form of hydrogen called deuterium. Water molecules contain hydrogen, and a small fraction of that hydrogen is deuterium. The proportion of deuterium in water acts like a chemical fingerprint, because it depends on the conditions in which the water formed. Water that formed in extremely cold environments tends to be richer in deuterium.",
+   "Before the Sun was born, about 4.6 billion years ago, the material that would become our solar system was part of a frozen cloud of gas and dust floating in space. In 2014, a team led by astronomer Ilse Cleeves used computer models to test whether the young solar system, after the Sun had formed, could have produced water with as much deuterium as we find in Earth's oceans. The answer was no. The conditions simply could not create enough deuterium-rich water. The researchers concluded that a significant share of our water, perhaps between 30 and 50 per cent of the oceans, must have been inherited from that ancient interstellar cloud, surviving as ice while the solar system took shape around it.",
+   "That still leaves the question of how the water reached our planet. Earth formed close to the Sun, where it was probably too hot for ice to survive on the growing planet. For decades, a popular theory held that comets, icy bodies from the outer solar system, delivered much of the water by crashing into the young Earth. However, when the European Space Agency's Rosetta probe measured the water of the comet it visited in 2014, it found roughly three times as much deuterium as in Earth's oceans, weakening the idea that comets like it were the main source.",
+   "Attention then shifted to asteroids, particularly a type of rocky meteorite known as carbonaceous chondrites, whose water closely matches Earth's chemical fingerprint. More recently, some researchers have argued that the rocks which originally built the Earth may have contained more hydrogen than once believed, meaning that a large part of our water could have been present from the very beginning. Most scientists now suspect that the truth involves a combination of sources.",
+   "Whatever the precise answer, the story transforms how we might see an everyday object. The water we drink has been recycled through clouds, rivers, oceans and living bodies for billions of years, and part of it was already ancient ice drifting through space before there was any Sun to warm it."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Water on Earth is unsafe to drink",
+     "Comets are the only source of water",
+     "Much of Earth's water is extremely old, and scientists debate how it arrived",
+     "The Sun created all the water in the solar system"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "some of the molecules in it may be older than the Sun itself",
+    "explain_kk": "Судың көне шығу тегі."
+   },
+   {
+    "prompt": "The word 'deceptively' in paragraph 1 suggests that the question",
+    "options": [
+     "is truly simple",
+     "seems simple but is actually difficult",
+     "has already been answered",
+     "is not scientific"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "a deceptively simple question",
+    "explain_kk": "deceptively – алдамшы түрде."
+   },
+   {
+    "prompt": "Why is deuterium useful to scientists?",
+    "options": [
+     "Its proportion reveals the conditions in which water formed",
+     "It makes water heavier to drink",
+     "It only exists in comets",
+     "It produces light"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it depends on the conditions in which the water formed",
+    "explain_kk": "Су түзілген жағдайды көрсетеді."
+   },
+   {
+    "prompt": "Water formed in very cold places tends to contain more deuterium.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Water that formed in extremely cold environments tends to be richer in deuterium"
+   },
+   {
+    "prompt": "What did Cleeves's models show?",
+    "options": [
+     "The young solar system could easily make deuterium-rich water",
+     "Earth has no deuterium",
+     "Comets formed after Earth",
+     "The young solar system could not make enough deuterium-rich water"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The conditions simply could not create enough deuterium-rich water",
+    "explain_kk": "Жеткілікті мөлшерде жасай алмаған."
+   },
+   {
+    "prompt": "According to the study, all of Earth's water came from the interstellar cloud.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір бөлігі ғана.",
+    "evidence": "perhaps between 30 and 50 per cent of the oceans"
+   },
+   {
+    "prompt": "Why is it unlikely that early Earth kept its own ice?",
+    "options": [
+     "It was too far from the Sun",
+     "It had no atmosphere",
+     "It formed close to the Sun, where it was too hot",
+     "It was hit by too many comets"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "where it was probably too hot for ice to survive",
+    "explain_kk": "Күнге жақын, ыстық."
+   },
+   {
+    "prompt": "What did the Rosetta probe find?",
+    "options": [
+     "The comet's water matched Earth's exactly",
+     "The comet's water had about three times as much deuterium",
+     "The comet contained no water",
+     "The comet was made of carbon"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "roughly three times as much deuterium as in Earth's oceans",
+    "explain_kk": "Үш есе көп дейтерий."
+   },
+   {
+    "prompt": "What effect did Rosetta's result have on the comet theory?",
+    "options": [
+     "It weakened the theory",
+     "It proved the theory",
+     "It had no effect",
+     "It replaced it with a theory about the Moon"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "weakening the idea that comets like it were the main source",
+    "explain_kk": "Теорияны әлсіретті."
+   },
+   {
+    "prompt": "Carbonaceous chondrites contain water similar to Earth's.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "whose water closely matches Earth's chemical fingerprint"
+   },
+   {
+    "prompt": "Most scientists now believe that comets delivered all of Earth's water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше көздің жиынтығы.",
+    "evidence": "the truth involves a combination of sources"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The material of the early solar system was part of a frozen cloud of gas and ___. (1 word)",
+    "accept": [
+     "dust"
+    ],
+    "focus": "vocab",
+    "evidence": "a frozen cloud of gas and dust",
+    "explain_kk": "dust – шаң."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Asteroids are linked to a type of rocky ___ called carbonaceous chondrites. (1 word)",
+    "accept": [
+     "meteorite"
+    ],
+    "focus": "vocab",
+    "evidence": "a type of rocky meteorite",
+    "explain_kk": "meteorite – метеорит."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "molecules",
+    "ipa": "/ˈmɒlɪkjuːlz/",
+    "pos": "noun",
+    "kk": "молекулалар",
+    "example": "Water molecules."
+   },
+   {
+    "word": "deceptively",
+    "ipa": "/dɪˈseptɪvli/",
+    "pos": "adverb",
+    "kk": "алдамшы түрде",
+    "example": "Deceptively easy."
+   },
+   {
+    "word": "fraction",
+    "ipa": "/ˈfrækʃn/",
+    "pos": "noun",
+    "kk": "үлес, бөлшек",
+    "example": "A small fraction."
+   },
+   {
+    "word": "fingerprint",
+    "ipa": "/ˈfɪŋɡəprɪnt/",
+    "pos": "noun",
+    "kk": "саусақ ізі; айрықша белгі",
+    "example": "A chemical fingerprint."
+   },
+   {
+    "word": "inherited",
+    "ipa": "/ɪnˈherɪtɪd/",
+    "pos": "verb",
+    "kk": "мұра болып қалды",
+    "example": "She inherited a house."
+   },
+   {
+    "word": "interstellar",
+    "ipa": "/ˌɪntəˈstelə/",
+    "pos": "adjective",
+    "kk": "жұлдызаралық",
+    "example": "Interstellar space."
+   },
+   {
+    "word": "comets",
+    "ipa": "/ˈkɒmɪts/",
+    "pos": "noun",
+    "kk": "құйрықты жұлдыздар",
+    "example": "Comets have tails."
+   },
+   {
+    "word": "probe",
+    "ipa": "/prəʊb/",
+    "pos": "noun",
+    "kk": "ғарыш зонды",
+    "example": "A space probe."
+   },
+   {
+    "word": "weakening",
+    "ipa": "/ˈwiːkənɪŋ/",
+    "pos": "verb",
+    "kk": "әлсірету",
+    "example": "Weakening the argument."
+   },
+   {
+    "word": "asteroids",
+    "ipa": "/ˈæstərɔɪdz/",
+    "pos": "noun",
+    "kk": "астероидтар",
+    "example": "Asteroids orbit the Sun."
+   },
+   {
+    "word": "precise",
+    "ipa": "/prɪˈsaɪs/",
+    "pos": "adjective",
+    "kk": "нақты",
+    "example": "A precise answer."
+   },
+   {
+    "word": "drifting",
+    "ipa": "/ˈdrɪftɪŋ/",
+    "pos": "verb",
+    "kk": "қалқып жүру",
+    "example": "A boat drifting at sea."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-239",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "The appendix: useless leftover or secret safe house?",
+  "minutes": 13,
+  "text": [
+   "For more than a century, the appendix has had a poor reputation. This small, finger-shaped pouch attached to the large intestine was long regarded as a useless remnant of our evolutionary past, notable mainly for its tendency to become inflamed. Appendicitis affects several per cent of people at some point in their lives, and removing the appendix is one of the most common emergency operations in the world. Since people seem to live perfectly normal lives without it, the conclusion that it serves no purpose seemed obvious.",
+   "Charles Darwin helped to shape this view. He suggested that the appendix was the shrunken remains of a larger digestive organ, the caecum, which our plant-eating ancestors used to break down tough leaves. As human diets changed, he reasoned, the organ lost its function and dwindled, leaving behind a vestigial structure, a term biologists use for body parts that have lost most or all of their original purpose.",
+   "In recent decades, however, this picture has been seriously challenged. One observation is that the appendix contains a large amount of lymphoid tissue, which is part of the immune system. Another came in 2007, when a team at Duke University in the United States, including William Parker and Randal Bollinger, proposed that the appendix acts as a 'safe house' for beneficial gut bacteria. According to this hypothesis, if a severe infection such as cholera flushes much of the bacterial community out of the intestines, the bacteria sheltered in the appendix can recolonise the gut and help restore a healthy balance.",
+   "Evidence for this idea remains partly indirect, but it is intriguing. Some studies have reported that people who have had their appendix removed are more likely to suffer repeated infections by a harmful bacterium that tends to take over the gut after antibiotic treatment, although not all research agrees.",
+   "Evolutionary biology offers further clues. A comparative study of mammals led by Heather Smith concluded that an appendix has evolved independently in different groups of mammals more than thirty times, and that once it appears, it is very rarely lost. If the organ were truly useless, such a pattern would be hard to explain; repeated independent evolution usually suggests that a structure provides some advantage.",
+   "None of this means that the appendix is essential. People clearly survive without one, and when it becomes dangerously inflamed, removal can save lives. Yet the changing view has practical consequences. Doctors are now more cautious about removing healthy appendixes during other operations, and for some mild cases of appendicitis, treatment with antibiotics instead of surgery is increasingly considered. The story of the appendix is a useful reminder that declaring any part of the body 'useless' may simply reveal the limits of our current knowledge."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To warn people about appendicitis",
+     "To explain how to perform surgery",
+     "To describe Darwin's life",
+     "To show how scientific views of the appendix have changed"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "this picture has been seriously challenged",
+    "explain_kk": "Соқыр ішекке көзқарастың өзгеруі."
+   },
+   {
+    "prompt": "Removing the appendix is a rare operation.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең жиі операциялардың бірі.",
+    "evidence": "one of the most common emergency operations in the world"
+   },
+   {
+    "prompt": "According to Darwin, what was the appendix originally?",
+    "options": [
+     "Part of the immune system",
+     "A storage place for fat",
+     "The shrunken remains of an organ used to digest tough leaves",
+     "An organ for filtering blood"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the shrunken remains of a larger digestive organ",
+    "explain_kk": "Жапырақ қорытатын мүшенің қалдығы."
+   },
+   {
+    "prompt": "The word 'dwindled' in paragraph 2 is closest in meaning to",
+    "options": [
+     "became infected",
+     "became gradually smaller",
+     "grew larger",
+     "moved"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "lost its function and dwindled",
+    "explain_kk": "dwindle – біртіндеп кішірею."
+   },
+   {
+    "prompt": "What does 'vestigial' refer to?",
+    "options": [
+     "A body part that has lost most or all of its original purpose",
+     "A newly evolved organ",
+     "A part of the immune system",
+     "A type of bacteria"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "body parts that have lost most or all of their original purpose",
+    "explain_kk": "Қызметін жоғалтқан мүше."
+   },
+   {
+    "prompt": "According to the 'safe house' hypothesis, the appendix",
+    "options": [
+     "destroys harmful bacteria",
+     "produces digestive juices",
+     "prevents cholera completely",
+     "stores beneficial bacteria that can repopulate the gut"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the bacteria sheltered in the appendix can recolonise the gut",
+    "explain_kk": "Пайдалы бактерияларды сақтайды."
+   },
+   {
+    "prompt": "The appendix contains tissue that belongs to the immune system.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "contains a large amount of lymphoid tissue, which is part of the immune system"
+   },
+   {
+    "prompt": "How does the writer describe the evidence for the safe-house idea?",
+    "options": [
+     "Conclusive",
+     "Completely false",
+     "Partly indirect but intriguing",
+     "Based only on animal studies"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "Evidence for this idea remains partly indirect, but it is intriguing",
+    "explain_kk": "Жанама, бірақ қызық."
+   },
+   {
+    "prompt": "Why does repeated independent evolution of the appendix matter?",
+    "options": [
+     "It proves Darwin was right",
+     "It suggests the appendix provides some advantage",
+     "It shows the appendix is dangerous",
+     "It means all mammals have one"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "repeated independent evolution usually suggests that a structure provides some advantage",
+    "explain_kk": "Пайдасы бар екенін меңзейді."
+   },
+   {
+    "prompt": "All mammals have an appendix.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "prompt": "What practical change is mentioned?",
+    "options": [
+     "Doctors are more cautious about removing healthy appendixes",
+     "Appendixes are now removed from all children",
+     "Antibiotics are banned",
+     "Appendicitis is no longer treated"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Doctors are now more cautious about removing healthy appendixes",
+    "explain_kk": "Сау соқыр ішекті алуға сақтық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Darwin linked the appendix to a larger digestive organ called the ___. (1 word)",
+    "accept": [
+     "caecum"
+    ],
+    "focus": "vocab",
+    "evidence": "the caecum",
+    "explain_kk": "caecum – тоқ ішектің басы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "For some mild cases of appendicitis, treatment with ___ instead of surgery is considered. (1 word)",
+    "accept": [
+     "antibiotics"
+    ],
+    "focus": "vocab",
+    "evidence": "treatment with antibiotics instead of surgery",
+    "explain_kk": "antibiotics – антибиотиктер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pouch",
+    "ipa": "/paʊtʃ/",
+    "pos": "noun",
+    "kk": "қапшық",
+    "example": "A kangaroo's pouch."
+   },
+   {
+    "word": "intestine",
+    "ipa": "/ɪnˈtestɪn/",
+    "pos": "noun",
+    "kk": "ішек",
+    "example": "The small intestine."
+   },
+   {
+    "word": "remnant",
+    "ipa": "/ˈremnənt/",
+    "pos": "noun",
+    "kk": "қалдық",
+    "example": "A remnant of the past."
+   },
+   {
+    "word": "inflamed",
+    "ipa": "/ɪnˈfleɪmd/",
+    "pos": "adjective",
+    "kk": "қабынған",
+    "example": "An inflamed throat."
+   },
+   {
+    "word": "shrunken",
+    "ipa": "/ˈʃrʌŋkən/",
+    "pos": "adjective",
+    "kk": "кішірейген",
+    "example": "A shrunken apple."
+   },
+   {
+    "word": "dwindled",
+    "ipa": "/ˈdwɪndld/",
+    "pos": "verb",
+    "kk": "азайды, кішірейді",
+    "example": "Supplies dwindled."
+   },
+   {
+    "word": "vestigial",
+    "ipa": "/veˈstɪdʒiəl/",
+    "pos": "adjective",
+    "kk": "рудимент, қалдық",
+    "example": "A vestigial organ."
+   },
+   {
+    "word": "beneficial",
+    "ipa": "/ˌbenɪˈfɪʃl/",
+    "pos": "adjective",
+    "kk": "пайдалы",
+    "example": "Beneficial effects."
+   },
+   {
+    "word": "hypothesis",
+    "ipa": "/haɪˈpɒθəsɪs/",
+    "pos": "noun",
+    "kk": "болжам",
+    "example": "Test a hypothesis."
+   },
+   {
+    "word": "flushes",
+    "ipa": "/ˈflʌʃɪz/",
+    "pos": "verb",
+    "kk": "шайып кетеді",
+    "example": "Rain flushes the streets."
+   },
+   {
+    "word": "recolonise",
+    "ipa": "/riːˈkɒlənaɪz/",
+    "pos": "verb",
+    "kk": "қайта қоныстану",
+    "example": "Plants recolonise the land."
+   },
+   {
+    "word": "cautious",
+    "ipa": "/ˈkɔːʃəs/",
+    "pos": "adjective",
+    "kk": "сақ",
+    "example": "A cautious driver."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-240",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Synaesthesia: when letters have colours",
+  "minutes": 13,
+  "text": [
+   "For most people, the letter A is simply a shape on a page. For others, it is unmistakably red, while the number 7 might be a dull yellow and Tuesday a pale green. People who experience the world in this way have synaesthesia, a condition in which stimulating one sense, or one kind of thinking, automatically triggers an additional experience. The name comes from Greek words meaning 'together' and 'sensation'.",
+   "There are many forms of synaesthesia. The most common is grapheme-colour synaesthesia, in which letters and numbers are perceived as having colours. Others hear music as shapes and colours, feel tastes when they hear particular words, or experience the months of the year as arranged in a fixed position in space around their bodies. Large studies suggest that around four per cent of people have at least one form, which means that many synaesthetes do not realise their experience is unusual until, often to their surprise, they mention it to someone else.",
+   "For a long time, scientists treated such reports with suspicion. Were people simply remembering associations from childhood, or speaking metaphorically, as when we describe a voice as 'warm'? One important step was to test consistency. When synaesthetes are asked to choose the exact colour of each letter and then retested months or even years later without warning, they typically pick almost identical shades. Most people asked to invent such associations and remember them perform far worse.",
+   "Brain imaging has added further support. In grapheme-colour synaesthetes, viewing black letters can activate areas of the brain involved in processing colour. One influential theory, proposed by neuroscientists V. S. Ramachandran and Edward Hubbard, points out that the brain region that recognises letters and numbers lies right next to a key colour-processing area. Unusually strong connections between neighbouring regions, perhaps because fewer connections are pruned away during childhood, could allow activity to spill over from one to the other.",
+   "Synaesthesia also runs in families, suggesting a genetic contribution. The novelist Vladimir Nabokov, who wrote vividly about his coloured alphabet, noted that his mother had similar experiences, and his son did too. Yet genes are clearly not the whole story. In one memorable study, researchers found that several American synaesthetes had letter colours that closely matched a popular set of coloured fridge magnets sold in the 1970s and 1980s, which they had probably played with as children.",
+   "Far from being a disorder, synaesthesia is usually experienced as neutral or even enjoyable, and some research suggests synaesthetes may have advantages in certain types of memory. Perhaps most importantly, it reminds us that our perception of reality is not identical from one person to the next: the world each of us inhabits is constructed, in part, by our own brains."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "A rare eye disease",
+     "How children learn the alphabet",
+     "The life of Vladimir Nabokov",
+     "The nature, evidence and possible causes of synaesthesia"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "People who experience the world in this way have synaesthesia",
+    "explain_kk": "Синестезияның табиғаты мен себептері."
+   },
+   {
+    "prompt": "What does the name 'synaesthesia' literally refer to?",
+    "options": [
+     "Seeing colours",
+     "A disease of the senses",
+     "Sensations occurring together",
+     "Musical talent"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Greek words meaning 'together' and 'sensation'",
+    "explain_kk": "«Бірге» + «сезім»."
+   },
+   {
+    "prompt": "What is the most common form of synaesthesia?",
+    "options": [
+     "Hearing music as shapes",
+     "Grapheme-colour synaesthesia",
+     "Tasting words",
+     "Seeing months in space"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The most common is grapheme-colour synaesthesia",
+    "explain_kk": "Әріп-түс синестезиясы."
+   },
+   {
+    "prompt": "Many synaesthetes discover only later that their experience is unusual.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "many synaesthetes do not realise their experience is unusual"
+   },
+   {
+    "prompt": "Why were scientists initially suspicious?",
+    "options": [
+     "Synaesthetes might be recalling childhood associations or speaking metaphorically",
+     "Synaesthetes refused to be tested",
+     "Brain scans showed nothing",
+     "Synaesthesia was illegal"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Were people simply remembering associations from childhood, or speaking metaphorically",
+    "explain_kk": "Метафора немесе естелік деп күдіктенді."
+   },
+   {
+    "prompt": "What did consistency tests show?",
+    "options": [
+     "Synaesthetes chose very different colours each time",
+     "Non-synaesthetes performed better",
+     "Colours changed with age",
+     "Synaesthetes chose almost identical colours even years later"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they typically pick almost identical shades",
+    "explain_kk": "Бірдей түстерді таңдайды."
+   },
+   {
+    "prompt": "The word 'pruned' in paragraph 4 is closest in meaning to",
+    "options": [
+     "strengthened",
+     "coloured",
+     "cut back or removed",
+     "measured"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "fewer connections are pruned away during childhood",
+    "explain_kk": "pruned – кесіліп тасталған."
+   },
+   {
+    "prompt": "What does Ramachandran and Hubbard's theory emphasise?",
+    "options": [
+     "The role of diet",
+     "The closeness of letter-recognition and colour-processing areas",
+     "The effect of music lessons",
+     "Damage to the eyes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "lies right next to a key colour-processing area",
+    "explain_kk": "Мидағы аймақтардың көршілігі."
+   },
+   {
+    "prompt": "Nabokov's mother and son also had synaesthetic experiences.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "his mother had similar experiences, and his son did too"
+   },
+   {
+    "prompt": "What does the fridge magnet study suggest?",
+    "options": [
+     "Childhood experience can influence which colours synaesthetes see",
+     "Synaesthesia is entirely genetic",
+     "Magnets cause synaesthesia",
+     "Synaesthesia only exists in America"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "closely matched a popular set of coloured fridge magnets",
+    "explain_kk": "Балалық тәжірибе де әсер етеді."
+   },
+   {
+    "prompt": "Synaesthesia can be cured with medication.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Studies suggest about ___ per cent of people have some form of synaesthesia. (1 word)",
+    "accept": [
+     "four"
+    ],
+    "focus": "vocab",
+    "evidence": "around four per cent of people",
+    "explain_kk": "four – төрт."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Synaesthesia is usually experienced as ___ or even enjoyable. (1 word)",
+    "accept": [
+     "neutral"
+    ],
+    "focus": "vocab",
+    "evidence": "usually experienced as neutral or even enjoyable",
+    "explain_kk": "neutral – бейтарап."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "unmistakably",
+    "ipa": "/ˌʌnmɪˈsteɪkəbli/",
+    "pos": "adverb",
+    "kk": "бұлжытпай, анық",
+    "example": "Unmistakably her voice."
+   },
+   {
+    "word": "stimulating",
+    "ipa": "/ˈstɪmjuleɪtɪŋ/",
+    "pos": "verb",
+    "kk": "ынталандыру",
+    "example": "Stimulating the senses."
+   },
+   {
+    "word": "perceived",
+    "ipa": "/pəˈsiːvd/",
+    "pos": "verb",
+    "kk": "қабылданды",
+    "example": "How colours are perceived."
+   },
+   {
+    "word": "suspicion",
+    "ipa": "/səˈspɪʃn/",
+    "pos": "noun",
+    "kk": "күдік",
+    "example": "Treated with suspicion."
+   },
+   {
+    "word": "metaphorically",
+    "ipa": "/ˌmetəˈfɒrɪkli/",
+    "pos": "adverb",
+    "kk": "астарлап, бейнелеп",
+    "example": "Speaking metaphorically."
+   },
+   {
+    "word": "consistency",
+    "ipa": "/kənˈsɪstənsi/",
+    "pos": "noun",
+    "kk": "тұрақтылық",
+    "example": "Consistency in results."
+   },
+   {
+    "word": "identical",
+    "ipa": "/aɪˈdentɪkl/",
+    "pos": "adjective",
+    "kk": "бірдей",
+    "example": "Identical twins."
+   },
+   {
+    "word": "influential",
+    "ipa": "/ˌɪnfluˈenʃl/",
+    "pos": "adjective",
+    "kk": "ықпалды",
+    "example": "An influential book."
+   },
+   {
+    "word": "pruned",
+    "ipa": "/pruːnd/",
+    "pos": "verb",
+    "kk": "кесіліп тасталды",
+    "example": "The trees were pruned."
+   },
+   {
+    "word": "spill",
+    "ipa": "/spɪl/",
+    "pos": "verb",
+    "kk": "төгілу, асып кету",
+    "example": "Don't spill the milk."
+   },
+   {
+    "word": "vividly",
+    "ipa": "/ˈvɪvɪdli/",
+    "pos": "adverb",
+    "kk": "айқын, жанды",
+    "example": "I vividly remember it."
+   },
+   {
+    "word": "inhabits",
+    "ipa": "/ɪnˈhæbɪts/",
+    "pos": "verb",
+    "kk": "мекендейді",
+    "example": "The world she inhabits."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

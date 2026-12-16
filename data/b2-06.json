@@ -1,0 +1,1240 @@
+[
+ {
+  "id": "b2-r-126",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "space",
+  "title": "Why Pluto stopped being a planet",
+  "minutes": 11,
+  "text": [
+   "For 76 years, schoolchildren learned that the Solar System had nine planets, the smallest and most distant of which was Pluto. Then, in August 2006, astronomers meeting in Prague voted to change the definition of a planet, and Pluto was demoted to the new category of 'dwarf planet'. The decision caused a surprising amount of public anger, and some scientists still refuse to accept it.",
+   "Pluto was discovered in 1930 by a young American astronomer, Clyde Tombaugh, who spent months comparing photographs of the night sky in search of a moving dot. At first it was thought to be roughly the size of Earth. As measurements improved, however, it kept shrinking. We now know that Pluto is smaller than our own Moon.",
+   "The real problem began in the 1990s, when astronomers started finding many other icy objects in the same distant region, known as the Kuiper Belt. In 2005, they discovered Eris, an object almost exactly the same size as Pluto and with even more mass. Scientists faced a choice: either Eris had to become the tenth planet, possibly followed by dozens of others, or the definition had to be tightened.",
+   "The International Astronomical Union chose the second option. Under its definition, a planet must orbit the Sun, be massive enough for its own gravity to pull it into a roughly round shape, and have 'cleared the neighbourhood' around its orbit, meaning it is by far the dominant object in its zone. Pluto meets the first two conditions but fails the third, because it shares its region with countless other Kuiper Belt objects.",
+   "Critics argue that the third rule is vague and was applied inconsistently. Alan Stern, who led NASA's New Horizons mission to Pluto, has pointed out that only a small fraction of the world's astronomers took part in the vote. He also argues that, by a strict reading, even Earth has not completely cleared its orbit of asteroids. Many planetary scientists prefer a definition based on an object's own physical properties, such as its roundness, rather than on its surroundings.",
+   "Ironically, Pluto became more interesting after it lost its status. When New Horizons flew past in 2015, it revealed mountains of water ice, vast plains of frozen nitrogen and a thin, hazy atmosphere. Whatever we call it, Pluto turned out to be a far more active and complex world than anyone had expected."
+  ],
+  "questions": [
+   {
+    "prompt": "Pluto was considered a planet for 76 years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "76 жыл бойы планета саналған.",
+    "evidence": "For 76 years, schoolchildren learned"
+   },
+   {
+    "prompt": "What does 'demoted' mean in the first paragraph?",
+    "options": [
+     "Destroyed",
+     "Moved to a lower category",
+     "Discovered again",
+     "Given a new name"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Pluto was demoted to the new category of 'dwarf planet'",
+    "explain_kk": "Төменгі санатқа түсірілді."
+   },
+   {
+    "prompt": "Everyone accepted the 2006 decision calmly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қоғамда ашу тудырған.",
+    "evidence": "The decision caused a surprising amount of public anger"
+   },
+   {
+    "prompt": "How did estimates of Pluto's size change over time?",
+    "options": [
+     "They became smaller",
+     "They grew larger",
+     "They stayed the same",
+     "They were never measured"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "As measurements improved, however, it kept shrinking.",
+    "explain_kk": "Өлшеген сайын кішірейе берді."
+   },
+   {
+    "prompt": "Pluto is larger than the Moon.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Айдан кіші.",
+    "evidence": "Pluto is smaller than our own Moon"
+   },
+   {
+    "prompt": "Why was the discovery of Eris important?",
+    "options": [
+     "It was a new moon of Pluto",
+     "It was larger than Earth",
+     "It proved Pluto did not exist",
+     "It forced astronomers to decide what counts as a planet"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Scientists faced a choice",
+    "explain_kk": "Анықтаманы өзгертуге мәжбүрледі."
+   },
+   {
+    "prompt": "Which condition does Pluto fail?",
+    "options": [
+     "Orbiting the Sun",
+     "Being round",
+     "Clearing its orbital neighbourhood",
+     "Having an atmosphere"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Pluto meets the first two conditions but fails the third",
+    "explain_kk": "Орбитасын тазартпаған."
+   },
+   {
+    "prompt": "Alan Stern supports the 2006 definition.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ол сыншылардың бірі.",
+    "evidence": "Critics argue that the third rule is vague"
+   },
+   {
+    "prompt": "What kind of definition do many planetary scientists prefer?",
+    "options": [
+     "One based on distance from the Sun",
+     "One based on the object's own physical properties",
+     "One decided by public vote",
+     "One based on discovery date"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "a definition based on an object's own physical properties",
+    "explain_kk": "Нысанның өз қасиетіне негізделген."
+   },
+   {
+    "prompt": "New Horizons found water-ice mountains on Pluto.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Су мұзынан таулар.",
+    "evidence": "revealed mountains of water ice"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Critics say the third rule is ___ and not clearly defined. (1 word)",
+    "accept": [
+     "vague"
+    ],
+    "focus": "vocab",
+    "evidence": "the third rule is vague",
+    "explain_kk": "vague – анық емес, бұлыңғыр."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "New Horizons revealed vast plains of frozen ___. (1 word)",
+    "accept": [
+     "nitrogen"
+    ],
+    "focus": "vocab",
+    "evidence": "vast plains of frozen nitrogen",
+    "explain_kk": "nitrogen – азот."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "demoted",
+    "ipa": "/ˌdiːˈməʊtɪd/",
+    "pos": "verb",
+    "kk": "төмендетілді",
+    "example": "He was demoted to a lower position."
+   },
+   {
+    "word": "dwarf",
+    "ipa": "/dwɔːf/",
+    "pos": "adjective",
+    "kk": "ергежейлі, кіші",
+    "example": "Ceres is a dwarf planet."
+   },
+   {
+    "word": "shrinking",
+    "ipa": "/ˈʃrɪŋkɪŋ/",
+    "pos": "verb",
+    "kk": "кішірейіп жатқан",
+    "example": "The lake is shrinking every year."
+   },
+   {
+    "word": "mass",
+    "ipa": "/mæs/",
+    "pos": "noun",
+    "kk": "масса",
+    "example": "The Sun has a huge mass."
+   },
+   {
+    "word": "orbit",
+    "ipa": "/ˈɔːbɪt/",
+    "pos": "verb",
+    "kk": "айнала қозғалу",
+    "example": "The Moon orbits the Earth."
+   },
+   {
+    "word": "dominant",
+    "ipa": "/ˈdɒmɪnənt/",
+    "pos": "adjective",
+    "kk": "басым",
+    "example": "Lions are the dominant animals here."
+   },
+   {
+    "word": "vague",
+    "ipa": "/veɪɡ/",
+    "pos": "adjective",
+    "kk": "бұлыңғыр",
+    "example": "His answer was vague."
+   },
+   {
+    "word": "inconsistently",
+    "ipa": "/ˌɪnkənˈsɪstəntli/",
+    "pos": "adverb",
+    "kk": "жүйесіз, біркелкі емес",
+    "example": "The rules were applied inconsistently."
+   },
+   {
+    "word": "fraction",
+    "ipa": "/ˈfrækʃn/",
+    "pos": "noun",
+    "kk": "бөлік, үлес",
+    "example": "Only a fraction of students came."
+   },
+   {
+    "word": "ironically",
+    "ipa": "/aɪˈrɒnɪkli/",
+    "pos": "adverb",
+    "kk": "бір қызығы",
+    "example": "Ironically, the fire station burned down."
+   },
+   {
+    "word": "hazy",
+    "ipa": "/ˈheɪzi/",
+    "pos": "adjective",
+    "kk": "бұлдыр, тұманды",
+    "example": "The sky was hazy."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-127",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "society",
+  "title": "The loneliness epidemic",
+  "minutes": 11,
+  "text": [
+   "In 2018, the United Kingdom appointed what newspapers quickly called a 'minister for loneliness'. Five years later, the Surgeon General of the United States, the country's leading public health official, issued a formal advisory warning of an 'epidemic of loneliness and isolation'. It may seem strange to treat a feeling as a public health problem, but a growing body of research suggests that loneliness affects not only how we feel but how long we live.",
+   "It is important to distinguish loneliness from being alone. Social isolation is an objective condition: having few relationships or little contact with others. Loneliness is subjective: the painful sense that one's relationships are not as close or as many as one would like. A person can live alone and feel perfectly content, while another can feel deeply lonely in a crowded office or even within a marriage.",
+   "The health effects can be serious. Large reviews combining data from hundreds of thousands of people have linked persistent loneliness and isolation with a higher risk of heart disease, stroke, depression and dementia, and with earlier death. The US advisory compared the effect on mortality to that of smoking up to fifteen cigarettes a day, a striking comparison, although researchers note that such figures are estimates and that the causes are complex. One explanation is biological: chronic loneliness keeps the body in a state of mild stress, raising levels of stress hormones and inflammation.",
+   "Why might loneliness be increasing? Researchers point to several trends: more people living alone, families scattered across cities and countries, longer working hours and a decline in participation in clubs, religious communities and local organisations. Social media is often blamed, but the evidence is mixed. Online contact can help people maintain relationships across distance, while passive scrolling through other people's highlights may make some users feel more excluded.",
+   "Surprisingly, loneliness is not only a problem of old age. Several surveys suggest that young adults report loneliness at least as often as older people, perhaps because this is a period of frequent change, when people leave home, start university or move for work.",
+   "Solutions are being tested at many levels. Some doctors now practise 'social prescribing', referring lonely patients to community groups, volunteering or gardening projects rather than only to medicine. Cities are designing public spaces that encourage people to linger and talk. On a personal level, psychologists suggest that small, regular contacts, such as chatting with a neighbour or a shop assistant, matter more than we think."
+  ],
+  "questions": [
+   {
+    "prompt": "The UK appointed a minister responsible for loneliness.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Министр тағайындалған.",
+    "evidence": "the United Kingdom appointed what newspapers quickly called a 'minister for loneliness'"
+   },
+   {
+    "prompt": "What is the difference between isolation and loneliness?",
+    "options": [
+     "Isolation is objective, loneliness is a personal feeling",
+     "They mean exactly the same",
+     "Loneliness only affects old people",
+     "Isolation is always chosen"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Social isolation is an objective condition",
+    "explain_kk": "Оқшаулану – объективті, жалғыздық – субъективті."
+   },
+   {
+    "prompt": "People who live alone always feel lonely.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жалғыз тұрып та риза болуға болады.",
+    "evidence": "A person can live alone and feel perfectly content"
+   },
+   {
+    "prompt": "Which health risk is NOT mentioned in connection with loneliness?",
+    "options": [
+     "Heart disease",
+     "Dementia",
+     "Stroke",
+     "Diabetes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "heart disease, stroke, depression and dementia",
+    "explain_kk": "Қант диабеті аталмаған."
+   },
+   {
+    "prompt": "Researchers say the comparison with smoking is an exact measurement.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бағалау ғана.",
+    "evidence": "such figures are estimates"
+   },
+   {
+    "prompt": "What is the biological explanation offered?",
+    "options": [
+     "Loneliness causes vitamin loss",
+     "Lonely people sleep too much",
+     "Chronic loneliness keeps the body under mild stress",
+     "Lonely people eat less"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "chronic loneliness keeps the body in a state of mild stress",
+    "explain_kk": "Созылмалы стресс күйі."
+   },
+   {
+    "prompt": "What does the text say about social media?",
+    "options": [
+     "It is clearly the main cause",
+     "The evidence about it is mixed",
+     "It has no effect",
+     "It always reduces loneliness"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Social media is often blamed, but the evidence is mixed",
+    "explain_kk": "Дәлелдер әртүрлі."
+   },
+   {
+    "prompt": "Young adults may report loneliness as often as older people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жастар да жиі айтады.",
+    "evidence": "young adults report loneliness at least as often as older people"
+   },
+   {
+    "prompt": "What is 'social prescribing'?",
+    "options": [
+     "Sending patients to community activities",
+     "Prescribing stronger medicine",
+     "Giving patients phones",
+     "Banning social media"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "referring lonely patients to community groups",
+    "explain_kk": "Қоғамдық топтарға жіберу."
+   },
+   {
+    "prompt": "Psychologists believe small daily contacts are unimportant.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ойлағаннан маңыздырақ.",
+    "evidence": "matter more than we think"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Cities design public spaces that encourage people to ___ and talk. (1 word)",
+    "accept": [
+     "linger"
+    ],
+    "focus": "vocab",
+    "evidence": "encourage people to linger and talk",
+    "explain_kk": "linger – аялдау, кідіру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Passive scrolling may make some users feel more ___. (1 word)",
+    "accept": [
+     "excluded"
+    ],
+    "focus": "vocab",
+    "evidence": "feel more excluded",
+    "explain_kk": "excluded – шеттетілген."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "appointed",
+    "ipa": "/əˈpɔɪntɪd/",
+    "pos": "verb",
+    "kk": "тағайындады",
+    "example": "She was appointed director."
+   },
+   {
+    "word": "advisory",
+    "ipa": "/ədˈvaɪzəri/",
+    "pos": "noun",
+    "kk": "ресми ескерту/кеңес",
+    "example": "The government issued a travel advisory."
+   },
+   {
+    "word": "isolation",
+    "ipa": "/ˌaɪsəˈleɪʃn/",
+    "pos": "noun",
+    "kk": "оқшаулану",
+    "example": "Isolation is hard for older people."
+   },
+   {
+    "word": "subjective",
+    "ipa": "/səbˈdʒektɪv/",
+    "pos": "adjective",
+    "kk": "субъективті",
+    "example": "Taste in music is subjective."
+   },
+   {
+    "word": "content",
+    "ipa": "/kənˈtent/",
+    "pos": "adjective",
+    "kk": "риза, қанағаттанған",
+    "example": "He is content with his life."
+   },
+   {
+    "word": "persistent",
+    "ipa": "/pəˈsɪstənt/",
+    "pos": "adjective",
+    "kk": "тұрақты, созылмалы",
+    "example": "She has a persistent cough."
+   },
+   {
+    "word": "mortality",
+    "ipa": "/mɔːˈtæləti/",
+    "pos": "noun",
+    "kk": "өлім-жітім",
+    "example": "Infant mortality has fallen."
+   },
+   {
+    "word": "inflammation",
+    "ipa": "/ˌɪnfləˈmeɪʃn/",
+    "pos": "noun",
+    "kk": "қабыну",
+    "example": "Ice reduces inflammation."
+   },
+   {
+    "word": "participation",
+    "ipa": "/pɑːˌtɪsɪˈpeɪʃn/",
+    "pos": "noun",
+    "kk": "қатысу",
+    "example": "Student participation is important."
+   },
+   {
+    "word": "excluded",
+    "ipa": "/ɪkˈskluːdɪd/",
+    "pos": "adjective",
+    "kk": "шеттетілген",
+    "example": "He felt excluded from the group."
+   },
+   {
+    "word": "linger",
+    "ipa": "/ˈlɪŋɡə/",
+    "pos": "verb",
+    "kk": "аялдау, кідіру",
+    "example": "We lingered in the café."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-128",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "The hidden energy cost of the internet",
+  "minutes": 11,
+  "text": [
+   "Sending an email, watching a video or asking a chatbot a question feels weightless. Nothing visible burns, and no smoke rises from our phones. Yet every online action depends on a vast physical infrastructure of cables, routers and, above all, data centres: huge buildings filled with thousands of computer servers that run day and night and must be constantly cooled.",
+   "How much energy does all this use? Estimates vary, partly because companies do not always publish detailed figures. The International Energy Agency has estimated that data centres consumed roughly one to one and a half per cent of the world's electricity in the early 2020s, with data transmission networks using a similar amount. That is comparable to the electricity use of a medium-sized industrialised country.",
+   "For much of the past two decades, these numbers grew surprisingly slowly. Although internet traffic multiplied many times over, servers and cooling systems became far more efficient, and many companies moved from small, wasteful server rooms to large, optimised facilities. This led some experts to argue that fears about the internet's energy appetite had been exaggerated.",
+   "Artificial intelligence may change that picture. Training a large AI model requires enormous amounts of computation over weeks or months, and answering millions of user requests every day adds further demand. Several technology companies have reported significant increases in their electricity use and emissions, largely because of AI, and new data centres are being planned at a scale that worries some local electricity grids.",
+   "Energy is not the only resource involved. Many data centres use large quantities of water for cooling, which can create tension in dry regions. Electronic equipment also contains metals whose mining has its own environmental and social costs, and servers are often replaced after only a few years.",
+   "There are reasons for cautious optimism. Large technology firms are among the world's biggest buyers of renewable energy, and some data centres are built in cold climates, such as Scandinavia, where outside air can be used for cooling. Waste heat from servers is increasingly used to warm nearby homes.",
+   "For individual users, the effect of a single action is tiny, and experts warn against exaggerated claims about the carbon footprint of one email. The bigger picture, however, is a useful reminder that the digital world is not separate from the physical one: the cloud, in the end, is made of concrete, metal and electricity."
+  ],
+  "questions": [
+   {
+    "prompt": "What point does the writer make in the first paragraph?",
+    "options": [
+     "The internet uses no energy",
+     "Phones produce smoke",
+     "Emails are dangerous",
+     "Online actions depend on a large physical system"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "every online action depends on a vast physical infrastructure",
+    "explain_kk": "Үлкен физикалық инфрақұрылымға тәуелді."
+   },
+   {
+    "prompt": "All companies publish detailed energy figures.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әрдайым жарияламайды.",
+    "evidence": "companies do not always publish detailed figures"
+   },
+   {
+    "prompt": "Roughly how much of the world's electricity did data centres use in the early 2020s?",
+    "options": [
+     "About 10 per cent",
+     "About 25 per cent",
+     "About 1 to 1.5 per cent",
+     "Less than 0.01 per cent"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "roughly one to one and a half per cent of the world's electricity",
+    "explain_kk": "1–1,5 пайыз."
+   },
+   {
+    "prompt": "Why did energy use grow slowly for many years?",
+    "options": [
+     "Internet traffic fell",
+     "Equipment became much more efficient",
+     "Fewer people used the internet",
+     "Data centres closed"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "servers and cooling systems became far more efficient",
+    "explain_kk": "Тиімділік артты."
+   },
+   {
+    "prompt": "Internet traffic stayed roughly the same over the past two decades.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше есе өскен.",
+    "evidence": "internet traffic multiplied many times over"
+   },
+   {
+    "prompt": "Why might AI change the picture?",
+    "options": [
+     "It requires huge amounts of computation",
+     "It uses less computation",
+     "It replaces data centres",
+     "It runs only on phones"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Training a large AI model requires enormous amounts of computation",
+    "explain_kk": "Есептеу көп қажет."
+   },
+   {
+    "prompt": "Some data centres use large amounts of water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Салқындатуға су қолданады.",
+    "evidence": "Many data centres use large quantities of water for cooling"
+   },
+   {
+    "prompt": "Why are some data centres built in Scandinavia?",
+    "options": [
+     "Land is free",
+     "There are more programmers",
+     "Electricity is not needed",
+     "Cold outside air can help with cooling"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "where outside air can be used for cooling",
+    "explain_kk": "Суық ауамен салқындату."
+   },
+   {
+    "prompt": "Heat from servers is sometimes used to warm homes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Үйлерді жылытуға қолданылады.",
+    "evidence": "Waste heat from servers is increasingly used to warm nearby homes"
+   },
+   {
+    "prompt": "The writer claims that one email has a huge carbon footprint.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Асыра айтуға қарсы.",
+    "evidence": "experts warn against exaggerated claims about the carbon footprint of one email"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Data centres are filled with thousands of computer ___. (1 word)",
+    "accept": [
+     "servers"
+    ],
+    "focus": "vocab",
+    "evidence": "thousands of computer servers",
+    "explain_kk": "servers – серверлер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some new data centres worry local electricity ___. (1 word)",
+    "accept": [
+     "grids"
+    ],
+    "focus": "vocab",
+    "evidence": "worries some local electricity grids",
+    "explain_kk": "grid – электр желісі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "weightless",
+    "ipa": "/ˈweɪtləs/",
+    "pos": "adjective",
+    "kk": "салмақсыз",
+    "example": "Astronauts feel weightless in space."
+   },
+   {
+    "word": "infrastructure",
+    "ipa": "/ˈɪnfrəstrʌktʃə/",
+    "pos": "noun",
+    "kk": "инфрақұрылым",
+    "example": "The city needs better infrastructure."
+   },
+   {
+    "word": "consumed",
+    "ipa": "/kənˈsjuːmd/",
+    "pos": "verb",
+    "kk": "тұтынды",
+    "example": "The car consumed a lot of fuel."
+   },
+   {
+    "word": "transmission",
+    "ipa": "/trænzˈmɪʃn/",
+    "pos": "noun",
+    "kk": "беру, тасымалдау",
+    "example": "Data transmission is very fast."
+   },
+   {
+    "word": "optimised",
+    "ipa": "/ˈɒptɪmaɪzd/",
+    "pos": "adjective",
+    "kk": "оңтайландырылған",
+    "example": "The website is optimised for phones."
+   },
+   {
+    "word": "appetite",
+    "ipa": "/ˈæpɪtaɪt/",
+    "pos": "noun",
+    "kk": "тәбет; сұраныс",
+    "example": "The country has a big appetite for energy."
+   },
+   {
+    "word": "emissions",
+    "ipa": "/ɪˈmɪʃnz/",
+    "pos": "noun",
+    "kk": "шығарындылар",
+    "example": "Cars produce harmful emissions."
+   },
+   {
+    "word": "grids",
+    "ipa": "/ɡrɪdz/",
+    "pos": "noun",
+    "kk": "электр желілері",
+    "example": "Power grids need investment."
+   },
+   {
+    "word": "cautious",
+    "ipa": "/ˈkɔːʃəs/",
+    "pos": "adjective",
+    "kk": "сақ",
+    "example": "She is cautious with money."
+   },
+   {
+    "word": "renewable",
+    "ipa": "/rɪˈnjuːəbl/",
+    "pos": "adjective",
+    "kk": "жаңартылатын",
+    "example": "Solar power is renewable."
+   },
+   {
+    "word": "footprint",
+    "ipa": "/ˈfʊtprɪnt/",
+    "pos": "noun",
+    "kk": "із",
+    "example": "Reduce your carbon footprint."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-129",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "The psychology of the penalty kick",
+  "minutes": 11,
+  "text": [
+   "A penalty kick looks like the simplest contest in football. The ball sits eleven metres from the goal, one player shoots, and one goalkeeper tries to stop it. Yet in a major tournament, with millions watching, it can become one of the most stressful moments in sport. Psychologists and economists have studied penalties closely, partly because they offer something rare: a clear, repeated decision under pressure, with an obvious result.",
+   "Consider the goalkeeper's problem. A well-struck penalty reaches the goal in well under half a second, which is roughly the time a keeper needs to react and dive. So keepers cannot wait to see where the ball goes; they must guess, usually committing to one side just as the kicker strikes the ball.",
+   "A frequently cited study from 2007, led by the Israeli researcher Michael Bar-Eli, analysed hundreds of penalties in top leagues. It found that goalkeepers dived left or right in about 94 per cent of cases, yet the chance of saving a penalty appeared highest when they stayed in the centre. Why, then, do they almost always dive? The researchers proposed an explanation called action bias. If a keeper stays still and the ball goes into a corner, it looks as if he did nothing. If he dives the wrong way, at least he tried. Conceding a goal feels worse when it follows inaction, so keepers choose the option that protects them from blame rather than the one that maximises their chances.",
+   "Kickers face their own psychological traps. Research on penalty shoot-outs has found that players who take very little time after the referee's whistle, rushing their kick to escape the tension, tend to score less often. Players also seem to perform worse when a miss would immediately lose the game than when a goal would win it, even though the technical task is identical. The difference lies entirely in how the situation is framed.",
+   "Teams now use this knowledge. Analysts study opponents' previous penalties, and some goalkeepers carry notes about individual kickers on their water bottles. Kickers practise routines, taking a fixed number of steps and breathing slowly, to keep control.",
+   "Still, there is a limit to what analysis can achieve. Once a pattern becomes known, the opponent can change it. In that sense, the penalty kick remains what it has always been: a battle of nerves as much as of skill."
+  ],
+  "questions": [
+   {
+    "prompt": "The ball is placed eleven metres from the goal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "11 метр.",
+    "evidence": "The ball sits eleven metres from the goal"
+   },
+   {
+    "prompt": "Why do penalties interest researchers?",
+    "options": [
+     "They are rare",
+     "They are easy to film",
+     "They show repeated decisions under pressure with clear results",
+     "Only economists watch football"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "a clear, repeated decision under pressure, with an obvious result",
+    "explain_kk": "Қысым астындағы айқын шешімдер."
+   },
+   {
+    "prompt": "Why must goalkeepers guess the direction?",
+    "options": [
+     "The rules require it",
+     "The ball arrives faster than they can react",
+     "They cannot see the ball",
+     "Coaches tell them to"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "reaches the goal in well under half a second, which is roughly the time a keeper needs to react",
+    "explain_kk": "Реакция уақыты жетпейді."
+   },
+   {
+    "prompt": "Goalkeepers stayed in the centre in most penalties.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "94%-да жанға секірген.",
+    "evidence": "goalkeepers dived left or right in about 94 per cent of cases"
+   },
+   {
+    "prompt": "According to the 2007 study, where were saves most likely?",
+    "options": [
+     "When staying in the centre",
+     "When diving left",
+     "When diving right",
+     "When running forward"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the chance of saving a penalty appeared highest when they stayed in the centre",
+    "explain_kk": "Ортада тұрғанда."
+   },
+   {
+    "prompt": "What is 'action bias'?",
+    "options": [
+     "Always staying still",
+     "Practising too much",
+     "Copying other players",
+     "Preferring to act even when it is not the best choice"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "keepers choose the option that protects them from blame rather than the one that maximises their chances",
+    "explain_kk": "Тиімсіз болса да әрекет етуді жөн көру."
+   },
+   {
+    "prompt": "Conceding a goal feels worse when the keeper did not move.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қозғалмағанда жаман сезіледі.",
+    "evidence": "Conceding a goal feels worse when it follows inaction"
+   },
+   {
+    "prompt": "Which kickers tend to score less often?",
+    "options": [
+     "Those who wait a long time",
+     "Those who use their left foot",
+     "Those who rush after the whistle",
+     "Experienced players"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "players who take very little time after the referee's whistle",
+    "explain_kk": "Асығатындар."
+   },
+   {
+    "prompt": "Players perform better when a miss would lose the game.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нашарлайды.",
+    "evidence": "Players also seem to perform worse when a miss would immediately lose the game"
+   },
+   {
+    "prompt": "Some goalkeepers keep notes about kickers on their water bottles.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Су бөтелкесінде жазба.",
+    "evidence": "some goalkeepers carry notes about individual kickers on their water bottles"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The difference lies in how the situation is ___. (1 word)",
+    "accept": [
+     "framed"
+    ],
+    "focus": "vocab",
+    "evidence": "how the situation is framed",
+    "explain_kk": "framed – қалай ұсынылғаны (фрейминг)."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kickers practise ___ such as taking a fixed number of steps. (1 word)",
+    "accept": [
+     "routines"
+    ],
+    "focus": "vocab",
+    "evidence": "Kickers practise routines",
+    "explain_kk": "routine – тұрақты әдет-тәртіп."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "contest",
+    "ipa": "/ˈkɒntest/",
+    "pos": "noun",
+    "kk": "сайыс",
+    "example": "It was a close contest."
+   },
+   {
+    "word": "tournament",
+    "ipa": "/ˈtʊənəmənt/",
+    "pos": "noun",
+    "kk": "турнир",
+    "example": "Our team won the tournament."
+   },
+   {
+    "word": "committing",
+    "ipa": "/kəˈmɪtɪŋ/",
+    "pos": "verb",
+    "kk": "шешім қабылдап, бел байлау",
+    "example": "He is committing to a plan."
+   },
+   {
+    "word": "cited",
+    "ipa": "/ˈsaɪtɪd/",
+    "pos": "adjective",
+    "kk": "сілтеме жасалған",
+    "example": "It is a widely cited article."
+   },
+   {
+    "word": "conceding",
+    "ipa": "/kənˈsiːdɪŋ/",
+    "pos": "verb",
+    "kk": "(гол) жіберу",
+    "example": "Conceding a goal early hurt the team."
+   },
+   {
+    "word": "inaction",
+    "ipa": "/ɪnˈækʃn/",
+    "pos": "noun",
+    "kk": "әрекетсіздік",
+    "example": "Inaction can be dangerous."
+   },
+   {
+    "word": "maximises",
+    "ipa": "/ˈmæksɪmaɪzɪz/",
+    "pos": "verb",
+    "kk": "барынша арттырады",
+    "example": "This plan maximises profit."
+   },
+   {
+    "word": "traps",
+    "ipa": "/træps/",
+    "pos": "noun",
+    "kk": "тұзақтар",
+    "example": "Avoid common traps in exams."
+   },
+   {
+    "word": "tension",
+    "ipa": "/ˈtenʃn/",
+    "pos": "noun",
+    "kk": "шиеленіс",
+    "example": "You could feel the tension."
+   },
+   {
+    "word": "framed",
+    "ipa": "/freɪmd/",
+    "pos": "verb",
+    "kk": "тұжырымдалған, ұсынылған",
+    "example": "The question was framed badly."
+   },
+   {
+    "word": "nerves",
+    "ipa": "/nɜːvz/",
+    "pos": "noun",
+    "kk": "жүйке, толқу",
+    "example": "She has nerves of steel."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-130",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "language",
+  "title": "Changing the alphabet: Kazakh's long journey",
+  "minutes": 11,
+  "text": [
+   "Few languages have changed their writing system as often as Kazakh. Within a single century, Kazakh has been written in three different scripts, and the country is now in the middle of a fourth transition. Each change reflected not only practical considerations but also politics and questions of identity.",
+   "For centuries, Kazakh was written mainly in a version of the Arabic script, used by educated people and religious scholars. In the early twentieth century, the linguist Akhmet Baitursynuly reformed this script to fit the sounds of Kazakh more accurately, an achievement that made him one of the founders of modern Kazakh literacy.",
+   "In 1929, as part of a broader Soviet campaign, Kazakh switched to a Latin-based alphabet. The change was presented as a way to modernise education and spread literacy. Just over a decade later, in 1940, the authorities replaced it with an alphabet based on Cyrillic, the script used for Russian, with additional letters for specific Kazakh sounds. Many historians see this second change as part of a policy that brought the languages of the Soviet Union closer to Russian.",
+   "After independence, the Cyrillic alphabet remained in use, but discussions about returning to Latin continued. In 2017, the government announced that Kazakh would gradually move to a Latin alphabet. Supporters argued that Latin would make it easier to integrate with global technology, help Kazakhs learn English and other languages, and connect the country with other Turkic nations such as Turkey and Uzbekistan.",
+   "The transition has not been simple. The first official version used apostrophes to mark special sounds, and it was widely criticised as awkward. A revised version replaced them with accents, and in 2021 a further updated alphabet was presented. The deadline for the full transition has also been extended, with officials now speaking of the early 2030s.",
+   "Critics raise practical concerns. Millions of books, documents and signs exist in Cyrillic, and older generations may find the change difficult. Some linguists worry that frequent reforms create confusion, especially for children who learn to read during the transition. Others reply that a gradual approach, with both alphabets used side by side for some years, can reduce these problems.",
+   "Whatever its outcome, the debate shows that an alphabet is never just a technical tool. It is also a statement about history, and about the direction in which a society wishes to move."
+  ],
+  "questions": [
+   {
+    "prompt": "Kazakh has used three different scripts within one century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бір ғасырда үш жазу.",
+    "evidence": "Kazakh has been written in three different scripts"
+   },
+   {
+    "prompt": "What did Akhmet Baitursynuly do?",
+    "options": [
+     "He introduced the Cyrillic alphabet",
+     "He reformed the Arabic script to suit Kazakh sounds",
+     "He wrote the first Kazakh dictionary",
+     "He opposed literacy"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "reformed this script to fit the sounds of Kazakh more accurately",
+    "explain_kk": "Араб жазуын қазақ дыбыстарына бейімдеді."
+   },
+   {
+    "prompt": "Kazakh first switched to a Latin alphabet in 1929.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1929 жылы.",
+    "evidence": "In 1929, as part of a broader Soviet campaign, Kazakh switched to a Latin-based alphabet"
+   },
+   {
+    "prompt": "The Latin alphabet was used for more than thirty years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Он жылдан сәл астам.",
+    "evidence": "Just over a decade later, in 1940, the authorities replaced it"
+   },
+   {
+    "prompt": "How do many historians interpret the 1940 change?",
+    "options": [
+     "As part of bringing Soviet languages closer to Russian",
+     "As a purely technical decision",
+     "As a request from Kazakh writers",
+     "As a mistake that was quickly reversed"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "brought the languages of the Soviet Union closer to Russian",
+    "explain_kk": "Орыс тіліне жақындату саясаты."
+   },
+   {
+    "prompt": "Which argument for the Latin alphabet is NOT mentioned?",
+    "options": [
+     "Easier integration with technology",
+     "Help with learning English",
+     "Connection with Turkic nations",
+     "Lower printing costs"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "help Kazakhs learn English and other languages",
+    "explain_kk": "Басып шығару құны айтылмаған."
+   },
+   {
+    "prompt": "The first Latin version was widely praised.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сынға ұшыраған.",
+    "evidence": "it was widely criticised as awkward"
+   },
+   {
+    "prompt": "What replaced the apostrophes in the revised version?",
+    "options": [
+     "Numbers",
+     "Cyrillic letters",
+     "Accents",
+     "Nothing"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "replaced them with accents",
+    "explain_kk": "Диакритикалық белгілер."
+   },
+   {
+    "prompt": "The final deadline for the transition has stayed the same since 2017.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мерзімі ұзартылған.",
+    "evidence": "The deadline for the full transition has also been extended"
+   },
+   {
+    "prompt": "How do some people suggest reducing problems during the transition?",
+    "options": [
+     "Stopping the reform",
+     "Using both alphabets side by side for some years",
+     "Printing no new books",
+     "Teaching only adults"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "with both alphabets used side by side for some years",
+    "explain_kk": "Екі әліпбиді қатар қолдану."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The first version was criticised as ___, meaning clumsy and inconvenient. (1 word)",
+    "accept": [
+     "awkward"
+    ],
+    "focus": "vocab",
+    "evidence": "widely criticised as awkward",
+    "explain_kk": "awkward – ыңғайсыз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Each change reflected politics and questions of ___. (1 word)",
+    "accept": [
+     "identity"
+    ],
+    "focus": "vocab",
+    "evidence": "questions of identity",
+    "explain_kk": "identity – бірегейлік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "script",
+    "ipa": "/skrɪpt/",
+    "pos": "noun",
+    "kk": "жазу, әліпби",
+    "example": "Arabic script is written right to left."
+   },
+   {
+    "word": "transition",
+    "ipa": "/trænˈzɪʃn/",
+    "pos": "noun",
+    "kk": "көшу, өту",
+    "example": "The transition took ten years."
+   },
+   {
+    "word": "considerations",
+    "ipa": "/kənˌsɪdəˈreɪʃnz/",
+    "pos": "noun",
+    "kk": "ескерілетін жайттар",
+    "example": "Cost is one of many considerations."
+   },
+   {
+    "word": "linguist",
+    "ipa": "/ˈlɪŋɡwɪst/",
+    "pos": "noun",
+    "kk": "тіл маманы",
+    "example": "The linguist studied old texts."
+   },
+   {
+    "word": "reformed",
+    "ipa": "/rɪˈfɔːmd/",
+    "pos": "verb",
+    "kk": "реформалады",
+    "example": "They reformed the school system."
+   },
+   {
+    "word": "campaign",
+    "ipa": "/kæmˈpeɪn/",
+    "pos": "noun",
+    "kk": "науқан",
+    "example": "The campaign against illiteracy began."
+   },
+   {
+    "word": "integrate",
+    "ipa": "/ˈɪntɪɡreɪt/",
+    "pos": "verb",
+    "kk": "біріктіру, кіріктіру",
+    "example": "We need to integrate new students."
+   },
+   {
+    "word": "awkward",
+    "ipa": "/ˈɔːkwəd/",
+    "pos": "adjective",
+    "kk": "ыңғайсыз",
+    "example": "The design is awkward to use."
+   },
+   {
+    "word": "accents",
+    "ipa": "/ˈæksənts/",
+    "pos": "noun",
+    "kk": "диакритикалық белгілер; акцент",
+    "example": "French uses accents on letters."
+   },
+   {
+    "word": "deadline",
+    "ipa": "/ˈdedlaɪn/",
+    "pos": "noun",
+    "kk": "соңғы мерзім",
+    "example": "The deadline is Friday."
+   },
+   {
+    "word": "confusion",
+    "ipa": "/kənˈfjuːʒn/",
+    "pos": "noun",
+    "kk": "шатасу",
+    "example": "The new rules caused confusion."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text; dates of the current reform may change."
+  }
+ }
+]

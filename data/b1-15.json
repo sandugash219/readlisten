@@ -1,0 +1,1151 @@
+[
+ {
+  "id": "b1-r-176",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "How does a rainbow form?",
+  "minutes": 8,
+  "text": [
+   "A rainbow is one of the most beautiful sights in nature, but it is also a good lesson in physics. To see one, you need two things at the same time: sunlight and drops of water in the air. That is why rainbows often appear just after a shower, when the sun comes out again while it is still raining somewhere else.",
+   "Sunlight looks white, but it is really a mixture of many colours. When a ray of light enters a raindrop, it slows down and bends. This bending is called refraction. Each colour bends by a slightly different amount, so the white light begins to separate into its colours. The light then reflects off the back of the drop and bends again as it leaves. The result is a band of colours, from red on the outside to violet on the inside.",
+   "There is an important rule: the sun must always be behind you. The light comes back towards you at an angle of about 42 degrees from the point directly opposite the sun. For this reason, rainbows are most common in the morning or late afternoon, when the sun is low in the sky. At midday in summer, the sun is usually too high for a rainbow to appear above the ground.",
+   "Sometimes you can see a second, weaker rainbow above the first. This happens when light reflects twice inside the drops. In a double rainbow, the colours of the second bow are in the opposite order, and the sky between the two bows looks darker than the rest.",
+   "Here is a surprising fact: no two people see exactly the same rainbow. Each person sees light from a different set of raindrops, so every rainbow is personal. And from an aeroplane, a rainbow can appear as a full circle, because the ground does not block the lower half.",
+   "Isaac Newton was the first to describe seven colours in the rainbow. Many scientists believe he chose seven partly because he wanted to match the seven notes of a musical scale."
+  ],
+  "questions": [
+   {
+    "prompt": "What two things are needed to see a rainbow?",
+    "options": [
+     "Clouds and wind",
+     "Sunlight and drops of water",
+     "Snow and moonlight",
+     "Heat and dust"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "sunlight and drops of water in the air",
+    "explain_kk": "Күн сәулесі мен су тамшылары."
+   },
+   {
+    "prompt": "What is refraction?",
+    "options": [
+     "The bending of light",
+     "The colour of rain",
+     "A type of cloud",
+     "The speed of wind"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "This bending is called refraction",
+    "explain_kk": "Жарықтың сынуы."
+   },
+   {
+    "prompt": "All colours of light bend by exactly the same amount.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әр түс әртүрлі сынады.",
+    "evidence": "Each colour bends by a slightly different amount"
+   },
+   {
+    "prompt": "In a rainbow, red is on the outside.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қызыл – сыртта.",
+    "evidence": "from red on the outside to violet on the inside"
+   },
+   {
+    "prompt": "Where must the sun be when you see a rainbow?",
+    "options": [
+     "In front of you",
+     "Directly above you",
+     "Below the horizon",
+     "Behind you"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the sun must always be behind you",
+    "explain_kk": "Артыңда."
+   },
+   {
+    "prompt": "Why are rainbows rare at midday in summer?",
+    "options": [
+     "It rarely rains at midday",
+     "The air is too dry",
+     "The sun is too high",
+     "The light is too weak"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the sun is usually too high for a rainbow to appear",
+    "explain_kk": "Күн тым биік."
+   },
+   {
+    "prompt": "What causes a second rainbow?",
+    "options": [
+     "Two suns",
+     "Light reflecting twice inside the drops",
+     "Strong wind",
+     "Very large drops"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "light reflects twice inside the drops",
+    "explain_kk": "Екі рет шағылысу."
+   },
+   {
+    "prompt": "The colours of the second bow are in the same order as the first.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кері ретпен.",
+    "evidence": "the colours of the second bow are in the opposite order"
+   },
+   {
+    "prompt": "Why is every rainbow 'personal'?",
+    "options": [
+     "Each person sees light from different raindrops",
+     "People see colours differently",
+     "Rainbows move very fast",
+     "Only one person can see a rainbow"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Each person sees light from a different set of raindrops",
+    "explain_kk": "Әркім басқа тамшыларды көреді."
+   },
+   {
+    "prompt": "Newton saw a full circle rainbow from a mountain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "From an aeroplane, a rainbow can appear as a full ___. (1 word)",
+    "accept": [
+     "circle"
+    ],
+    "focus": "vocab",
+    "evidence": "a rainbow can appear as a full circle",
+    "explain_kk": "circle – шеңбер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "shower",
+    "ipa": "/ˈʃaʊə/",
+    "pos": "noun",
+    "kk": "нөсер, қысқа жаңбыр",
+    "example": "A short shower."
+   },
+   {
+    "word": "mixture",
+    "ipa": "/ˈmɪkstʃə/",
+    "pos": "noun",
+    "kk": "қоспа",
+    "example": "A mixture of colours."
+   },
+   {
+    "word": "ray",
+    "ipa": "/reɪ/",
+    "pos": "noun",
+    "kk": "сәуле",
+    "example": "A ray of light."
+   },
+   {
+    "word": "bends",
+    "ipa": "/bendz/",
+    "pos": "verb",
+    "kk": "иіледі, сынады",
+    "example": "Light bends in water."
+   },
+   {
+    "word": "separate",
+    "ipa": "/ˈsepəreɪt/",
+    "pos": "verb",
+    "kk": "бөліну",
+    "example": "Separate into colours."
+   },
+   {
+    "word": "reflects",
+    "ipa": "/rɪˈflekts/",
+    "pos": "verb",
+    "kk": "шағылысады",
+    "example": "A mirror reflects light."
+   },
+   {
+    "word": "angle",
+    "ipa": "/ˈæŋɡl/",
+    "pos": "noun",
+    "kk": "бұрыш",
+    "example": "An angle of 42 degrees."
+   },
+   {
+    "word": "opposite",
+    "ipa": "/ˈɒpəzɪt/",
+    "pos": "adjective",
+    "kk": "қарама-қарсы",
+    "example": "The opposite order."
+   },
+   {
+    "word": "block",
+    "ipa": "/blɒk/",
+    "pos": "verb",
+    "kk": "бөгеу",
+    "example": "Block the view."
+   },
+   {
+    "word": "scale",
+    "ipa": "/skeɪl/",
+    "pos": "noun",
+    "kk": "гамма (музыкада)",
+    "example": "A musical scale."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on basic optics"
+  }
+ },
+ {
+  "id": "b1-r-177",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The race to the South Pole",
+  "minutes": 8,
+  "text": [
+   "In 1910, two expeditions sailed towards Antarctica with the same goal: to be the first people to reach the South Pole. One was led by the British naval officer Robert Falcon Scott. The other was led by the Norwegian explorer Roald Amundsen. Their race became one of the most famous and tragic stories of exploration.",
+   "Amundsen had originally planned to go to the North Pole. When he heard that others claimed to have reached it, he secretly changed his plans. Only after his ship had left Norway did he send Scott a short telegram saying that he was going south too.",
+   "The two teams chose very different methods. Amundsen had spent time in the Arctic and had learned from the Inuit how to travel in extreme cold. His team used dogs to pull their sledges, wore warm fur clothing and were excellent skiers. Scott relied on a mix of motor sledges, ponies and dogs, but the motor sledges broke down and the ponies suffered badly in the cold. In the end, his men had to pull their heavy sledges themselves, which was exhausting.",
+   "Amundsen and four companions reached the Pole on 14 December 1911. They put up a small tent, left a Norwegian flag and a letter, and returned safely to their base. Scott's group of five arrived more than a month later, on 17 January 1912. When they saw the Norwegian flag, they knew they had lost. Scott wrote in his diary: 'The worst has happened.'",
+   "The journey back was a disaster. The weather was terrible, and the men were hungry, injured and weak. One of them, Lawrence Oates, walked out of the tent into a storm, hoping to give his friends a better chance. All five men died. Their bodies were found eight months later.",
+   "Today, historians still discuss why one team succeeded and the other failed. Preparation, experience and the right equipment seem to have made the biggest difference."
+  ],
+  "questions": [
+   {
+    "prompt": "Scott and Amundsen came from the same country.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Британ және Норвегия.",
+    "evidence": "led by the British naval officer Robert Falcon Scott. The other was led by the Norwegian explorer"
+   },
+   {
+    "prompt": "Where had Amundsen first planned to go?",
+    "options": [
+     "The South Pole",
+     "Greenland",
+     "Iceland",
+     "The North Pole"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Amundsen had originally planned to go to the North Pole",
+    "explain_kk": "Солтүстік полюс."
+   },
+   {
+    "prompt": "How did Scott learn about Amundsen's new plan?",
+    "options": [
+     "From a newspaper",
+     "From the Inuit",
+     "From a telegram",
+     "He met Amundsen"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "did he send Scott a short telegram",
+    "explain_kk": "Жеделхат."
+   },
+   {
+    "prompt": "Who taught Amundsen how to travel in extreme cold?",
+    "options": [
+     "British sailors",
+     "The Inuit",
+     "Scott",
+     "Russian scientists"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "had learned from the Inuit",
+    "explain_kk": "Инуиттер."
+   },
+   {
+    "prompt": "Scott's motor sledges worked well throughout the journey.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұзылды.",
+    "evidence": "the motor sledges broke down"
+   },
+   {
+    "prompt": "Why was pulling the sledges themselves a problem for Scott's men?",
+    "options": [
+     "It was exhausting",
+     "It was illegal",
+     "It was too slow for dogs",
+     "It damaged the snow"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "which was exhausting",
+    "explain_kk": "Қатты шаршатты."
+   },
+   {
+    "prompt": "Amundsen's team reached the Pole in December 1911.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1911 жылғы 14 желтоқсан.",
+    "evidence": "reached the Pole on 14 December 1911"
+   },
+   {
+    "prompt": "How did Scott's group know they had lost?",
+    "options": [
+     "They received a message",
+     "They met Amundsen",
+     "They found dog tracks only",
+     "They saw the Norwegian flag"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "When they saw the Norwegian flag, they knew they had lost",
+    "explain_kk": "Норвег туын көрді."
+   },
+   {
+    "prompt": "Why did Oates walk out into the storm?",
+    "options": [
+     "To look for help",
+     "To find food",
+     "To give his friends a better chance",
+     "He was lost"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "hoping to give his friends a better chance",
+    "explain_kk": "Достарына мүмкіндік беру үшін."
+   },
+   {
+    "prompt": "Scott's diary was published in Norway first.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Amundsen's team members were excellent ___. (1 word)",
+    "accept": [
+     "skiers"
+    ],
+    "focus": "vocab",
+    "evidence": "were excellent skiers",
+    "explain_kk": "skier – шаңғышы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "expeditions",
+    "ipa": "/ˌekspəˈdɪʃnz/",
+    "pos": "noun",
+    "kk": "экспедициялар",
+    "example": "Two expeditions."
+   },
+   {
+    "word": "naval",
+    "ipa": "/ˈneɪvl/",
+    "pos": "adjective",
+    "kk": "әскери-теңіз",
+    "example": "A naval officer."
+   },
+   {
+    "word": "tragic",
+    "ipa": "/ˈtrædʒɪk/",
+    "pos": "adjective",
+    "kk": "қайғылы",
+    "example": "A tragic story."
+   },
+   {
+    "word": "telegram",
+    "ipa": "/ˈtelɪɡræm/",
+    "pos": "noun",
+    "kk": "жеделхат",
+    "example": "Send a telegram."
+   },
+   {
+    "word": "sledges",
+    "ipa": "/ˈsledʒɪz/",
+    "pos": "noun",
+    "kk": "шаналар",
+    "example": "Dogs pulled the sledges."
+   },
+   {
+    "word": "relied",
+    "ipa": "/rɪˈlaɪd/",
+    "pos": "verb",
+    "kk": "сүйенді",
+    "example": "He relied on ponies."
+   },
+   {
+    "word": "exhausting",
+    "ipa": "/ɪɡˈzɔːstɪŋ/",
+    "pos": "adjective",
+    "kk": "қатты шаршататын",
+    "example": "Exhausting work."
+   },
+   {
+    "word": "companions",
+    "ipa": "/kəmˈpænjənz/",
+    "pos": "noun",
+    "kk": "серіктер",
+    "example": "Four companions."
+   },
+   {
+    "word": "injured",
+    "ipa": "/ˈɪndʒəd/",
+    "pos": "adjective",
+    "kk": "жарақаттанған",
+    "example": "Injured men."
+   },
+   {
+    "word": "equipment",
+    "ipa": "/ɪˈkwɪpmənt/",
+    "pos": "noun",
+    "kk": "жабдық",
+    "example": "The right equipment."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Antarctic exploration"
+  }
+ },
+ {
+  "id": "b1-r-178",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "travel",
+  "title": "Kolsay: the pearls of the Northern Tien Shan",
+  "minutes": 8,
+  "text": [
+   "About 300 kilometres east of Almaty, high in the mountains near the border with Kyrgyzstan, lies a chain of three lakes surrounded by dark forests of spruce trees. These are the Kolsay Lakes, often called the 'pearls of the Northern Tien Shan'. In 2007, the area became a national park to protect its nature.",
+   "The three lakes sit at different heights. The lower lake, at about 1,800 metres above sea level, is the easiest to reach. There is a road to its shore, and in summer you can see families having picnics, renting small boats or riding horses. The water is clear and cold, and its colour changes from blue to green depending on the light.",
+   "The middle lake lies higher, at around 2,250 metres. To reach it, visitors walk or ride for several hours along a forest path. Many people think it is the most beautiful of the three, with its quiet water and steep green slopes. The upper lake, at about 2,650 metres, is even more remote. From there, a path continues over a mountain pass towards Lake Issyk-Kul in Kyrgyzstan, but this route requires good fitness and a guide.",
+   "Not far from Kolsay is another famous lake, Kaindy. It was formed after a strong earthquake in 1911 caused a landslide that blocked a mountain valley. Water filled the valley and covered a forest. Today the tops of dead spruce trees still stand above the surface, which makes the lake look magical and a little strange.",
+   "The park is home to many animals, including deer, wild boar and lynx, and more rarely the snow leopard. Visitors are asked to stay on the paths, take their rubbish home and not light fires outside special areas.",
+   "The best time to visit is from June to September. In winter, the lakes freeze and the paths are covered in deep snow, although some brave travellers still come to enjoy the silence."
+  ],
+  "questions": [
+   {
+    "prompt": "Where are the Kolsay Lakes?",
+    "options": [
+     "West of Almaty near the Caspian",
+     "East of Almaty near the border with Kyrgyzstan",
+     "In the north of Kazakhstan",
+     "In Uzbekistan"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "About 300 kilometres east of Almaty",
+    "explain_kk": "Алматыдан шығысқа қарай."
+   },
+   {
+    "prompt": "The Kolsay area became a national park in 2007.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2007 жылы.",
+    "evidence": "In 2007, the area became a national park"
+   },
+   {
+    "prompt": "Why do most visitors go to the lower lake?",
+    "options": [
+     "It is the easiest to reach",
+     "It is the warmest",
+     "It has hotels",
+     "It is the largest"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "is the easiest to reach",
+    "explain_kk": "Жетуге оңай."
+   },
+   {
+    "prompt": "The colour of the lower lake is always the same.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Түсі өзгереді.",
+    "evidence": "its colour changes from blue to green depending on the light"
+   },
+   {
+    "prompt": "How do visitors reach the middle lake?",
+    "options": [
+     "By car",
+     "By boat",
+     "By helicopter",
+     "By walking or riding along a forest path"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "visitors walk or ride for several hours along a forest path",
+    "explain_kk": "Жаяу не атпен."
+   },
+   {
+    "prompt": "What is needed to cross the pass to Issyk-Kul?",
+    "options": [
+     "A car",
+     "A boat",
+     "Good fitness and a guide",
+     "A special visa only"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "this route requires good fitness and a guide",
+    "explain_kk": "Дайындық пен гид."
+   },
+   {
+    "prompt": "How was Lake Kaindy formed?",
+    "options": [
+     "By melting glaciers",
+     "By a landslide after an earthquake",
+     "By people building a dam",
+     "By heavy rain"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "caused a landslide that blocked a mountain valley",
+    "explain_kk": "Жер сілкінісінен кейінгі көшкін."
+   },
+   {
+    "prompt": "Why does Kaindy look 'magical'?",
+    "options": [
+     "Tops of dead trees stand above the water",
+     "It glows at night",
+     "It is pink",
+     "It never freezes"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "the tops of dead spruce trees still stand above the surface",
+    "explain_kk": "Су бетінен ағаштар көрінеді."
+   },
+   {
+    "prompt": "Snow leopards are often seen by visitors in the park.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек кездеседі.",
+    "evidence": "more rarely the snow leopard"
+   },
+   {
+    "prompt": "The park charges a high entrance fee in summer.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The lakes are surrounded by forests of ___ trees. (1 word)",
+    "accept": [
+     "spruce"
+    ],
+    "focus": "vocab",
+    "evidence": "dark forests of spruce trees",
+    "explain_kk": "spruce – шырша."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "chain",
+    "ipa": "/tʃeɪn/",
+    "pos": "noun",
+    "kk": "тізбек",
+    "example": "A chain of lakes."
+   },
+   {
+    "word": "surrounded",
+    "ipa": "/səˈraʊndɪd/",
+    "pos": "adjective",
+    "kk": "қоршалған",
+    "example": "Surrounded by forests."
+   },
+   {
+    "word": "shore",
+    "ipa": "/ʃɔː/",
+    "pos": "noun",
+    "kk": "жаға",
+    "example": "The shore of the lake."
+   },
+   {
+    "word": "steep",
+    "ipa": "/stiːp/",
+    "pos": "adjective",
+    "kk": "тік",
+    "example": "Steep slopes."
+   },
+   {
+    "word": "slopes",
+    "ipa": "/sləʊps/",
+    "pos": "noun",
+    "kk": "беткейлер",
+    "example": "Green slopes."
+   },
+   {
+    "word": "remote",
+    "ipa": "/rɪˈməʊt/",
+    "pos": "adjective",
+    "kk": "алыс, шалғай",
+    "example": "A remote place."
+   },
+   {
+    "word": "pass",
+    "ipa": "/pɑːs/",
+    "pos": "noun",
+    "kk": "асу",
+    "example": "A mountain pass."
+   },
+   {
+    "word": "landslide",
+    "ipa": "/ˈlændslaɪd/",
+    "pos": "noun",
+    "kk": "көшкін",
+    "example": "A huge landslide."
+   },
+   {
+    "word": "rubbish",
+    "ipa": "/ˈrʌbɪʃ/",
+    "pos": "noun",
+    "kk": "қоқыс",
+    "example": "Take your rubbish home."
+   },
+   {
+    "word": "brave",
+    "ipa": "/breɪv/",
+    "pos": "adjective",
+    "kk": "батыл",
+    "example": "Brave travellers."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on public information about Kolsay Lakes National Park"
+  }
+ },
+ {
+  "id": "b1-r-179",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Why do we procrastinate?",
+  "minutes": 8,
+  "text": [
+   "You have an important essay to write. You sit down at your desk, open your laptop and then, somehow, an hour later you have checked your phone twenty times, tidied your room and watched three videos. The essay is still not started. This habit of delaying tasks we know we should do is called procrastination, and almost everyone does it sometimes.",
+   "Many people think procrastination is simply laziness, but psychologists disagree. A lazy person does not want to do anything. A procrastinator often works hard on other things, while avoiding one particular task. Researchers such as Tim Pychyl in Canada argue that procrastination is mainly a problem of managing emotions, not time. We delay tasks that make us feel bored, anxious or unsure of ourselves. Putting the task off gives us a quick feeling of relief, so the brain learns to repeat it.",
+   "Another reason is that our brains value the present much more than the future. The pleasure of a video is immediate, while the reward for finishing the essay is far away. Scientists call this 'present bias'. In a way, we treat our future selves like strangers, happy to give them all the hard work.",
+   "So what can help? First, break a big task into small, clear steps. 'Write the essay' feels heavy, but 'write the first paragraph' is easier to begin. Second, try the 'five-minute rule': promise yourself to work for just five minutes. Often, once you start, you continue. Third, remove distractions, for example by putting your phone in another room.",
+   "Surprisingly, being kind to yourself also helps. In one study, students who forgave themselves for procrastinating before an exam procrastinated less before the next one. Feeling guilty, it seems, only adds to the negative emotions that made us delay in the first place.",
+   "Procrastination is not a sign that you are a bad person. It is a very human habit, and with small changes it can be controlled."
+  ],
+  "questions": [
+   {
+    "prompt": "What is procrastination?",
+    "options": [
+     "Working too hard",
+     "Forgetting tasks",
+     "Doing two tasks at once",
+     "Delaying tasks we know we should do"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "This habit of delaying tasks we know we should do",
+    "explain_kk": "Істі кейінге қалдыру."
+   },
+   {
+    "prompt": "Psychologists agree that procrastination is just laziness.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Келіспейді.",
+    "evidence": "Many people think procrastination is simply laziness, but psychologists disagree"
+   },
+   {
+    "prompt": "How is a procrastinator different from a lazy person?",
+    "options": [
+     "A procrastinator does nothing",
+     "A procrastinator sleeps more",
+     "A procrastinator often works on other things while avoiding one task",
+     "There is no difference"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "A procrastinator often works hard on other things",
+    "explain_kk": "Басқа іспен айналысады."
+   },
+   {
+    "prompt": "According to Tim Pychyl, procrastination is mainly a problem of…",
+    "options": [
+     "managing time",
+     "managing emotions",
+     "intelligence",
+     "money"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "procrastination is mainly a problem of managing emotions, not time",
+    "explain_kk": "Эмоцияны басқару."
+   },
+   {
+    "prompt": "Why does the brain learn to repeat putting tasks off?",
+    "options": [
+     "It gives a quick feeling of relief",
+     "It saves energy for sport",
+     "Teachers reward it",
+     "It improves memory"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Putting the task off gives us a quick feeling of relief",
+    "explain_kk": "Жеңілдік сезімі."
+   },
+   {
+    "prompt": "What does 'present bias' mean?",
+    "options": [
+     "Preferring gifts",
+     "Being late",
+     "Liking new things",
+     "Valuing the present more than the future"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "our brains value the present much more than the future",
+    "explain_kk": "Қазіргіні артық бағалау."
+   },
+   {
+    "prompt": "What does the writer mean by treating our future selves 'like strangers'?",
+    "options": [
+     "We forget our names",
+     "We plan everything carefully",
+     "We leave the hard work for our future selves without caring",
+     "We do not recognise ourselves"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "happy to give them all the hard work",
+    "explain_kk": "Ауыр жұмысты болашаққа қалдырамыз."
+   },
+   {
+    "prompt": "The 'five-minute rule' means working for exactly five minutes and then stopping.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жиі жалғасады.",
+    "evidence": "Often, once you start, you continue"
+   },
+   {
+    "prompt": "Students who forgave themselves procrastinated less before the next exam.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Аз кейінге қалдырды.",
+    "evidence": "students who forgave themselves for procrastinating before an exam procrastinated less"
+   },
+   {
+    "prompt": "Tim Pychyl wrote a famous novel about procrastination.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Feeling ___ only adds to the negative emotions. (1 word)",
+    "accept": [
+     "guilty"
+    ],
+    "focus": "vocab",
+    "evidence": "Feeling guilty, it seems, only adds",
+    "explain_kk": "guilty – кінәлі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tidied",
+    "ipa": "/ˈtaɪdid/",
+    "pos": "verb",
+    "kk": "жинастырды",
+    "example": "I tidied my room."
+   },
+   {
+    "word": "delaying",
+    "ipa": "/dɪˈleɪɪŋ/",
+    "pos": "noun",
+    "kk": "кешіктіру",
+    "example": "Delaying the work."
+   },
+   {
+    "word": "particular",
+    "ipa": "/pəˈtɪkjələ/",
+    "pos": "adjective",
+    "kk": "белгілі бір",
+    "example": "One particular task."
+   },
+   {
+    "word": "anxious",
+    "ipa": "/ˈæŋkʃəs/",
+    "pos": "adjective",
+    "kk": "мазасыз",
+    "example": "Anxious about the exam."
+   },
+   {
+    "word": "relief",
+    "ipa": "/rɪˈliːf/",
+    "pos": "noun",
+    "kk": "жеңілдену",
+    "example": "A feeling of relief."
+   },
+   {
+    "word": "immediate",
+    "ipa": "/ɪˈmiːdiət/",
+    "pos": "adjective",
+    "kk": "дереу, лезде",
+    "example": "An immediate reward."
+   },
+   {
+    "word": "distractions",
+    "ipa": "/dɪˈstrækʃnz/",
+    "pos": "noun",
+    "kk": "алаңдататын нәрселер",
+    "example": "Remove distractions."
+   },
+   {
+    "word": "forgave",
+    "ipa": "/fəˈɡeɪv/",
+    "pos": "verb",
+    "kk": "кешірді",
+    "example": "She forgave him."
+   },
+   {
+    "word": "guilty",
+    "ipa": "/ˈɡɪlti/",
+    "pos": "adjective",
+    "kk": "кінәлі",
+    "example": "Feeling guilty."
+   },
+   {
+    "word": "habit",
+    "ipa": "/ˈhæbɪt/",
+    "pos": "noun",
+    "kk": "әдет",
+    "example": "A bad habit."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published psychology research"
+  }
+ },
+ {
+  "id": "b1-r-180",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "From bitter drink to chocolate bar",
+  "minutes": 8,
+  "text": [
+   "Today chocolate is a sweet treat that you can buy in any shop. But for most of its history, it was not sweet at all, and it was not eaten. It was drunk.",
+   "Chocolate comes from the seeds of the cacao tree, which grows in hot, wet forests. Scientists believe the tree was first used in South America, and later it became very important in Central America and Mexico. The Maya and Aztecs roasted and crushed cacao beans and mixed them with water, chilli and spices. The result was a bitter, foamy drink, often taken at special ceremonies. Cacao was so valuable that the Aztecs even used the beans as money.",
+   "In the sixteenth century, Spanish travellers brought cacao to Europe. Europeans did not like the bitter taste at first, so they added sugar, cinnamon and vanilla. Hot chocolate became a fashionable drink for rich people, served in elegant cups in palaces and cafés.",
+   "The big changes came with new machines. In 1828, a Dutch chemist, Coenraad van Houten, invented a press that removed much of the fat from the beans and made cocoa powder. This made chocolate cheaper and easier to use. In 1847, a British company made what is often called the first modern chocolate bar. Then, in 1875, in Switzerland, Daniel Peter created milk chocolate by using condensed milk developed by his neighbour Henri Nestlé.",
+   "Today most cacao is no longer grown in the Americas. About 60 per cent of the world's supply comes from just two countries in West Africa: Côte d'Ivoire and Ghana. Millions of small farmers grow it, but many of them earn very little, and child labour remains a serious problem on some farms.",
+   "The scientific name of the cacao tree is Theobroma, which means 'food of the gods' in Greek. When you next eat a piece of chocolate, remember its long journey from the ancient forests to your hand."
+  ],
+  "questions": [
+   {
+    "prompt": "For most of its history, chocolate was eaten as a sweet bar.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ішілген.",
+    "evidence": "for most of its history, it was not sweet at all, and it was not eaten. It was drunk"
+   },
+   {
+    "prompt": "What is chocolate made from?",
+    "options": [
+     "Sugar cane",
+     "Seeds of the cacao tree",
+     "Coffee beans",
+     "Milk"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Chocolate comes from the seeds of the cacao tree",
+    "explain_kk": "Какао дәндері."
+   },
+   {
+    "prompt": "What did the Maya and Aztecs mix with crushed cacao?",
+    "options": [
+     "Water, chilli and spices",
+     "Milk and sugar",
+     "Honey and flour",
+     "Tea"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "mixed them with water, chilli and spices",
+    "explain_kk": "Су, бұрыш, дәмдеуіштер."
+   },
+   {
+    "prompt": "What shows that cacao was very valuable to the Aztecs?",
+    "options": [
+     "They grew it in palaces",
+     "They exported it",
+     "They gave it to children",
+     "They used it as money"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the Aztecs even used the beans as money",
+    "explain_kk": "Ақша ретінде."
+   },
+   {
+    "prompt": "Why did Europeans add sugar to chocolate?",
+    "options": [
+     "To make it cheaper",
+     "To keep it fresh",
+     "They did not like the bitter taste",
+     "Doctors told them to"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Europeans did not like the bitter taste at first",
+    "explain_kk": "Ащы дәм ұнамады."
+   },
+   {
+    "prompt": "At first, hot chocolate in Europe was popular mainly with rich people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Байлар арасында.",
+    "evidence": "Hot chocolate became a fashionable drink for rich people"
+   },
+   {
+    "prompt": "What did van Houten's invention do?",
+    "options": [
+     "Created milk chocolate",
+     "Removed fat from the beans and made cocoa powder",
+     "Grew cacao in Europe",
+     "Made the first bar"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "removed much of the fat from the beans and made cocoa powder",
+    "explain_kk": "Какао ұнтағы."
+   },
+   {
+    "prompt": "Milk chocolate was created in Belgium.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Швейцарияда.",
+    "evidence": "in 1875, in Switzerland, Daniel Peter created milk chocolate"
+   },
+   {
+    "prompt": "Most cacao today is grown in West Africa.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Батыс Африка.",
+    "evidence": "About 60 per cent of the world's supply comes from just two countries in West Africa"
+   },
+   {
+    "prompt": "Ghana produces more cacao than Côte d'Ivoire.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The scientific name Theobroma means 'food of the ___'. (1 word)",
+    "accept": [
+     "gods"
+    ],
+    "focus": "vocab",
+    "evidence": "which means 'food of the gods'",
+    "explain_kk": "gods – құдайлар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "treat",
+    "ipa": "/triːt/",
+    "pos": "noun",
+    "kk": "тәттілік, сый",
+    "example": "A sweet treat."
+   },
+   {
+    "word": "roasted",
+    "ipa": "/ˈrəʊstɪd/",
+    "pos": "verb",
+    "kk": "қуырды",
+    "example": "They roasted the beans."
+   },
+   {
+    "word": "crushed",
+    "ipa": "/krʌʃt/",
+    "pos": "verb",
+    "kk": "ұсақтады",
+    "example": "Crushed beans."
+   },
+   {
+    "word": "bitter",
+    "ipa": "/ˈbɪtə/",
+    "pos": "adjective",
+    "kk": "ащы",
+    "example": "A bitter taste."
+   },
+   {
+    "word": "ceremonies",
+    "ipa": "/ˈserəməniz/",
+    "pos": "noun",
+    "kk": "рәсімдер",
+    "example": "Special ceremonies."
+   },
+   {
+    "word": "valuable",
+    "ipa": "/ˈvæljuəbl/",
+    "pos": "adjective",
+    "kk": "құнды",
+    "example": "Very valuable."
+   },
+   {
+    "word": "fashionable",
+    "ipa": "/ˈfæʃnəbl/",
+    "pos": "adjective",
+    "kk": "сәнді",
+    "example": "A fashionable drink."
+   },
+   {
+    "word": "elegant",
+    "ipa": "/ˈelɪɡənt/",
+    "pos": "adjective",
+    "kk": "әсем",
+    "example": "Elegant cups."
+   },
+   {
+    "word": "condensed",
+    "ipa": "/kənˈdenst/",
+    "pos": "adjective",
+    "kk": "қоюлатылған",
+    "example": "Condensed milk."
+   },
+   {
+    "word": "supply",
+    "ipa": "/səˈplaɪ/",
+    "pos": "noun",
+    "kk": "жеткізілім, қор",
+    "example": "The world's supply."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of chocolate"
+  }
+ }
+]

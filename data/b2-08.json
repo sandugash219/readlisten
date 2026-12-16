@@ -1,0 +1,1255 @@
+[
+ {
+  "id": "b2-r-136",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why do we age?",
+  "minutes": 11,
+  "text": [
+   "Every living thing changes over time, but humans, like most animals, eventually experience a gradual decline: wrinkles appear, muscles weaken, wounds heal more slowly and the risk of many diseases rises. Ageing is so familiar that we rarely ask why it happens at all. Yet biologists still debate the answer, and the question has become one of the most active areas of medical research.",
+   "One important clue was discovered in 1961 by the American biologist Leonard Hayflick. Until then, scientists generally believed that human cells grown in the laboratory could divide forever. Hayflick showed that normal cells stop dividing after roughly fifty divisions. This boundary became known as the Hayflick limit.",
+   "Part of the explanation lies in telomeres, protective caps at the ends of chromosomes, often compared to the plastic tips on shoelaces. Each time a cell divides, its telomeres become slightly shorter. When they become too short, the cell either stops dividing or dies. Some cells, including stem cells and many cancer cells, produce an enzyme called telomerase that rebuilds telomeres, which helps explain why cancer cells can multiply without limit.",
+   "Telomeres are only one piece of the puzzle. Over a lifetime, cells accumulate damage to their DNA and proteins from normal chemical processes. Some cells enter a state called senescence: they stop dividing but do not die, and they release substances that cause inflammation and harm neighbouring tissue. Experiments in mice have shown that removing senescent cells can delay some age-related problems, and drugs designed to do this are now being tested in humans.",
+   "Evolutionary biologists offer a different kind of explanation. Natural selection, they point out, acts most strongly on traits that affect survival and reproduction in early life. Genes that are useful in youth may be favoured even if they cause harm later, because by then most individuals in the wild would already have died from predators, disease or accidents. From this perspective, ageing is not a programme designed by nature but a side effect of its priorities.",
+   "Some animals seem to challenge the rules. The naked mole rat, a small burrowing rodent from East Africa, can live for more than thirty years, far longer than other rodents of similar size, and shows remarkably few signs of ageing. Certain tortoises, whales and sharks also live extraordinarily long lives. Studying them may reveal mechanisms that could one day be applied to human health.",
+   "For now, the most reliable ways to age well remain familiar: regular exercise, a balanced diet, enough sleep, social connection and avoiding smoking. The goal of most researchers is not immortality but a longer 'healthspan', the period of life spent in good health."
+  ],
+  "questions": [
+   {
+    "prompt": "Most people regularly ask why ageing happens.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек сұраймыз.",
+    "evidence": "we rarely ask why it happens at all"
+   },
+   {
+    "prompt": "What did scientists believe before Hayflick's discovery?",
+    "options": [
+     "Cells never divide",
+     "Cells could divide forever in the laboratory",
+     "Only cancer cells divide",
+     "Cells divide only once"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "human cells grown in the laboratory could divide forever",
+    "explain_kk": "Шексіз бөлінеді деп ойлаған."
+   },
+   {
+    "prompt": "The Hayflick limit is about fifty divisions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шамамен 50.",
+    "evidence": "stop dividing after roughly fifty divisions"
+   },
+   {
+    "prompt": "Why are telomeres compared to shoelace tips?",
+    "options": [
+     "They protect the ends of chromosomes",
+     "They are made of plastic",
+     "They help cells move",
+     "They are colourful"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "protective caps at the ends of chromosomes",
+    "explain_kk": "Хромосома ұшын қорғайды."
+   },
+   {
+    "prompt": "Why can cancer cells multiply without limit?",
+    "options": [
+     "They have no DNA",
+     "They are very small",
+     "They avoid oxygen",
+     "They produce telomerase to rebuild telomeres"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "produce an enzyme called telomerase that rebuilds telomeres",
+    "explain_kk": "Теломераза."
+   },
+   {
+    "prompt": "What happens to senescent cells?",
+    "options": [
+     "They divide rapidly",
+     "They turn into stem cells",
+     "They stop dividing but do not die and cause inflammation",
+     "They disappear immediately"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "they stop dividing but do not die, and they release substances that cause inflammation",
+    "explain_kk": "Бөлінбейді, бірақ өлмейді."
+   },
+   {
+    "prompt": "Removing senescent cells in mice delayed some age-related problems.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Кейбір мәселелерді кешіктірген.",
+    "evidence": "removing senescent cells can delay some age-related problems"
+   },
+   {
+    "prompt": "According to evolutionary biologists, why might harmful genes survive?",
+    "options": [
+     "They are rare",
+     "They are useful in youth, and harm comes later",
+     "They protect against predators",
+     "They are removed by natural selection"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Genes that are useful in youth may be favoured even if they cause harm later",
+    "explain_kk": "Жастықта пайдалы, кейін зиянды."
+   },
+   {
+    "prompt": "Evolutionary biologists see ageing as a programme designed by nature.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бағдарлама емес.",
+    "evidence": "ageing is not a programme designed by nature"
+   },
+   {
+    "prompt": "The naked mole rat lives much longer than similar rodents.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Әлдеқайда ұзақ.",
+    "evidence": "far longer than other rodents of similar size"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Researchers aim for a longer ___, the period of life spent in good health. (1 word)",
+    "accept": [
+     "healthspan"
+    ],
+    "focus": "vocab",
+    "evidence": "a longer 'healthspan'",
+    "explain_kk": "healthspan – дені сау өмір кезеңі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The goal of most researchers is not ___, or living forever. (1 word)",
+    "accept": [
+     "immortality"
+    ],
+    "focus": "vocab",
+    "evidence": "not immortality",
+    "explain_kk": "immortality – өлместік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "decline",
+    "ipa": "/dɪˈklaɪn/",
+    "pos": "noun",
+    "kk": "құлдырау",
+    "example": "There was a decline in sales."
+   },
+   {
+    "word": "wrinkles",
+    "ipa": "/ˈrɪŋklz/",
+    "pos": "noun",
+    "kk": "әжімдер",
+    "example": "Grandma has many wrinkles."
+   },
+   {
+    "word": "chromosomes",
+    "ipa": "/ˈkrəʊməsəʊmz/",
+    "pos": "noun",
+    "kk": "хромосомалар",
+    "example": "Humans have 46 chromosomes."
+   },
+   {
+    "word": "multiply",
+    "ipa": "/ˈmʌltɪplaɪ/",
+    "pos": "verb",
+    "kk": "көбею",
+    "example": "Bacteria multiply quickly."
+   },
+   {
+    "word": "accumulate",
+    "ipa": "/əˈkjuːmjəleɪt/",
+    "pos": "verb",
+    "kk": "жинақталу",
+    "example": "Dust can accumulate quickly."
+   },
+   {
+    "word": "senescence",
+    "ipa": "/sɪˈnesns/",
+    "pos": "noun",
+    "kk": "жасушалық қартаю",
+    "example": "Cell senescence is studied by biologists."
+   },
+   {
+    "word": "inflammation",
+    "ipa": "/ˌɪnfləˈmeɪʃn/",
+    "pos": "noun",
+    "kk": "қабыну",
+    "example": "The cream reduces inflammation."
+   },
+   {
+    "word": "reproduction",
+    "ipa": "/ˌriːprəˈdʌkʃn/",
+    "pos": "noun",
+    "kk": "көбею, ұрпақ беру",
+    "example": "Reproduction ensures survival of a species."
+   },
+   {
+    "word": "priorities",
+    "ipa": "/praɪˈɒrətiz/",
+    "pos": "noun",
+    "kk": "басымдықтар",
+    "example": "Health is one of my priorities."
+   },
+   {
+    "word": "burrowing",
+    "ipa": "/ˈbʌrəʊɪŋ/",
+    "pos": "adjective",
+    "kk": "ін қазатын",
+    "example": "Moles are burrowing animals."
+   },
+   {
+    "word": "immortality",
+    "ipa": "/ˌɪmɔːˈtæləti/",
+    "pos": "noun",
+    "kk": "өлместік",
+    "example": "Many myths are about immortality."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-137",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "The box that changed the world",
+  "minutes": 11,
+  "text": [
+   "Look around you, and almost everything you can see, from your phone to your shoes, has probably spent part of its life inside a large steel box. The standard shipping container is one of the least glamorous inventions of the twentieth century, yet economists often rank it alongside the internet as a driver of globalisation.",
+   "Before containers, loading a ship was slow, expensive and labour-intensive. Goods arrived at ports in sacks, barrels, crates and bundles of every shape and size. Gangs of dockworkers carried them on board piece by piece and packed them carefully into the hold. A ship could spend as long in port being loaded and unloaded as it spent at sea, and theft and damage were common.",
+   "The breakthrough is usually credited to Malcom McLean, an American trucking businessman. In 1956 he sent a converted tanker ship, the Ideal X, from New Jersey to Houston carrying fifty-eight metal truck containers. His insight was that the box itself, rather than the goods inside it, should be the unit of transport, moving seamlessly between ships, trains and lorries without being opened.",
+   "For the idea to work globally, containers had to be standardised. During the 1960s, international agreements established standard sizes and fittings, so that any container could be lifted by any crane and fixed to any ship or truck. Ports invested in huge cranes and container terminals; old docks that could not adapt declined, and with them, entire communities of dockworkers.",
+   "The effects were dramatic. The cost of loading goods fell enormously, and ships spent far less time in port. It became economical to manufacture products in one country, assemble them in another and sell them on a third continent. Modern supply chains, in which components travel thousands of kilometres before reaching a factory, would be almost unthinkable without the container.",
+   "That efficiency also creates vulnerability. In March 2021, the giant container ship Ever Given became stuck in the Suez Canal for six days, blocking one of the world's busiest trade routes and delaying hundreds of ships. The incident showed how dependent the global economy has become on a small number of routes, ports and very large vessels.",
+   "The container is a reminder that technological revolutions do not always come from complex machines. Sometimes the most powerful innovation is a simple standard that everyone agrees to use."
+  ],
+  "questions": [
+   {
+    "prompt": "How do economists often rank the shipping container?",
+    "options": [
+     "Alongside the internet as a driver of globalisation",
+     "As a minor invention",
+     "As a cause of pollution only",
+     "As an old-fashioned idea"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "rank it alongside the internet as a driver of globalisation",
+    "explain_kk": "Интернетпен қатар."
+   },
+   {
+    "prompt": "What was a problem before containers?",
+    "options": [
+     "Ships were too fast",
+     "There were no ports",
+     "Goods were all the same size",
+     "Loading was slow, costly and labour-intensive"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "loading a ship was slow, expensive and labour-intensive",
+    "explain_kk": "Баяу, қымбат, көп еңбек."
+   },
+   {
+    "prompt": "Theft was rare before containers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ұрлық жиі болған.",
+    "evidence": "theft and damage were common"
+   },
+   {
+    "prompt": "What was McLean's key insight?",
+    "options": [
+     "Ships should be bigger",
+     "Goods should be carried by air",
+     "The box should be the unit of transport",
+     "Dockworkers should work faster"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the box itself, rather than the goods inside it, should be the unit of transport",
+    "explain_kk": "Жәшік – тасымал бірлігі."
+   },
+   {
+    "prompt": "The Ideal X carried fifty-eight containers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "58 контейнер.",
+    "evidence": "carrying fifty-eight metal truck containers"
+   },
+   {
+    "prompt": "Why was standardisation important?",
+    "options": [
+     "It made containers colourful",
+     "Any container could fit any crane, ship or truck",
+     "It reduced the number of ships",
+     "It increased taxes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "any container could be lifted by any crane and fixed to any ship or truck",
+    "explain_kk": "Кез келген кранға, кемеге сай."
+   },
+   {
+    "prompt": "All old docks successfully adapted to containers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі құлдыраған.",
+    "evidence": "old docks that could not adapt declined"
+   },
+   {
+    "prompt": "What became economical because of containers?",
+    "options": [
+     "Manufacturing and assembling in different countries",
+     "Producing everything locally",
+     "Travelling by ship",
+     "Building small ports"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "manufacture products in one country, assemble them in another",
+    "explain_kk": "Әр елде өндіру, құрастыру."
+   },
+   {
+    "prompt": "The Ever Given blocked the Suez Canal for six days.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Алты күн.",
+    "evidence": "became stuck in the Suez Canal for six days"
+   },
+   {
+    "prompt": "What did the Ever Given incident reveal?",
+    "options": [
+     "Containers are unsafe",
+     "Ships are too small",
+     "Canals should be closed",
+     "The global economy depends on a few key routes"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "how dependent the global economy has become on a small number of routes",
+    "explain_kk": "Аз ғана маршрутқа тәуелділік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Efficiency also creates ___, a weakness to sudden problems. (1 word)",
+    "accept": [
+     "vulnerability"
+    ],
+    "focus": "vocab",
+    "evidence": "That efficiency also creates vulnerability",
+    "explain_kk": "vulnerability – осалдық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Sometimes the most powerful innovation is a simple ___ that everyone agrees to use. (1 word)",
+    "accept": [
+     "standard"
+    ],
+    "focus": "vocab",
+    "evidence": "a simple standard that everyone agrees to use",
+    "explain_kk": "standard – стандарт."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "glamorous",
+    "ipa": "/ˈɡlæmərəs/",
+    "pos": "adjective",
+    "kk": "сәнді, тартымды",
+    "example": "Acting looks like a glamorous job."
+   },
+   {
+    "word": "globalisation",
+    "ipa": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "жаһандану",
+    "example": "Globalisation connects economies."
+   },
+   {
+    "word": "labour-intensive",
+    "ipa": "/ˌleɪbər ɪnˈtensɪv/",
+    "pos": "adjective",
+    "kk": "көп еңбекті қажет ететін",
+    "example": "Farming is labour-intensive."
+   },
+   {
+    "word": "crates",
+    "ipa": "/kreɪts/",
+    "pos": "noun",
+    "kk": "жәшіктер",
+    "example": "The fruit came in wooden crates."
+   },
+   {
+    "word": "dockworkers",
+    "ipa": "/ˈdɒkwɜːkəz/",
+    "pos": "noun",
+    "kk": "порт жұмысшылары",
+    "example": "Dockworkers unloaded the ship."
+   },
+   {
+    "word": "converted",
+    "ipa": "/kənˈvɜːtɪd/",
+    "pos": "adjective",
+    "kk": "қайта жабдықталған",
+    "example": "They live in a converted barn."
+   },
+   {
+    "word": "seamlessly",
+    "ipa": "/ˈsiːmləsli/",
+    "pos": "adverb",
+    "kk": "үздіксіз, кедергісіз",
+    "example": "The apps work together seamlessly."
+   },
+   {
+    "word": "standardised",
+    "ipa": "/ˈstændədaɪzd/",
+    "pos": "verb",
+    "kk": "стандарттанды",
+    "example": "The tests were standardised."
+   },
+   {
+    "word": "assemble",
+    "ipa": "/əˈsembl/",
+    "pos": "verb",
+    "kk": "құрастыру",
+    "example": "They assemble cars in this factory."
+   },
+   {
+    "word": "vulnerability",
+    "ipa": "/ˌvʌlnərəˈbɪləti/",
+    "pos": "noun",
+    "kk": "осалдық",
+    "example": "The attack showed the system's vulnerability."
+   },
+   {
+    "word": "vessels",
+    "ipa": "/ˈveslz/",
+    "pos": "noun",
+    "kk": "кемелер",
+    "example": "Large vessels cannot enter the port."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-138",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Do bystanders really do nothing?",
+  "minutes": 11,
+  "text": [
+   "In March 1964, a young woman named Kitty Genovese was murdered outside her apartment in New York. Two weeks later, The New York Times published a story claiming that thirty-eight respectable neighbours had watched the attack and done nothing. The story shocked the nation and became a symbol of urban indifference. It also inspired one of the most famous lines of research in social psychology.",
+   "The psychologists John Darley and Bibb Latané wondered whether the witnesses' inaction reflected something more general about groups. In a series of experiments in the late 1960s, they placed participants in situations that seemed to be emergencies. In one, participants heard over an intercom what sounded like another student having a seizure. When participants believed they were the only person who could hear, most went to help quickly. When they believed several others could also hear, they were much slower to act, and some did not act at all.",
+   "Darley and Latané called this the bystander effect and proposed two main explanations. The first is diffusion of responsibility: when many people are present, each feels less personally obliged to act. The second is pluralistic ignorance: in an ambiguous situation, people look to others for cues, and if everyone remains calm, each concludes that nothing serious is happening.",
+   "Later investigations, however, revealed that the original Genovese story was seriously inaccurate. Far fewer people had witnessed the attack than reported, most had not seen it clearly, and at least two neighbours had in fact called the police or gone to help. The newspaper's dramatic version had shaped how a generation understood human behaviour.",
+   "More recent research also complicates the bystander effect itself. In 2019, an international team analysed hundreds of real public conflicts recorded by security cameras in Amsterdam, Lancaster and Cape Town. In about nine out of ten cases, at least one bystander intervened, and the more bystanders were present, the more likely it was that someone would help. While each individual may be less likely to act in a crowd, a large group usually contains someone who does.",
+   "These findings do not mean the classic experiments were wrong; diffusion of responsibility is real. But they suggest that the popular message, that people in groups will simply stand and watch, is too pessimistic. Psychologists now emphasise practical lessons: if you need help in public, point to a specific person and ask them directly, and if you are a bystander, do not assume that someone else has already acted."
+  ],
+  "questions": [
+   {
+    "prompt": "The New York Times reported that 38 neighbours did nothing.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "38 көрші.",
+    "evidence": "thirty-eight respectable neighbours had watched the attack and done nothing"
+   },
+   {
+    "prompt": "What did the intercom experiment show?",
+    "options": [
+     "People always help immediately",
+     "Nobody ever helped",
+     "People were slower to help when they believed others could hear",
+     "Students enjoyed the experiment"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "When they believed several others could also hear, they were much slower to act",
+    "explain_kk": "Басқалар бар деп ойласа, баяу әрекет етеді."
+   },
+   {
+    "prompt": "What is 'diffusion of responsibility'?",
+    "options": [
+     "Spreading information quickly",
+     "Each person feels less obliged to act when many are present",
+     "A legal rule",
+     "Calling the police"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "each feels less personally obliged to act",
+    "explain_kk": "Жауапкершіліктің бөлінуі."
+   },
+   {
+    "prompt": "What is 'pluralistic ignorance'?",
+    "options": [
+     "Concluding nothing is wrong because others seem calm",
+     "Not knowing many languages",
+     "Ignoring the police",
+     "A lack of education"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "if everyone remains calm, each concludes that nothing serious is happening",
+    "explain_kk": "Басқалар тыныш болса, ештеңе жоқ деп ойлау."
+   },
+   {
+    "prompt": "Later investigations confirmed the original Genovese story in every detail.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәл емес болған.",
+    "evidence": "the original Genovese story was seriously inaccurate"
+   },
+   {
+    "prompt": "Some neighbours called the police or tried to help.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Кем дегенде екеуі көмектескен.",
+    "evidence": "at least two neighbours had in fact called the police or gone to help"
+   },
+   {
+    "prompt": "What did the 2019 study use as data?",
+    "options": [
+     "Interviews",
+     "Laboratory experiments",
+     "Newspaper reports",
+     "Security camera recordings of real conflicts"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "recorded by security cameras",
+    "explain_kk": "Бейнебақылау жазбалары."
+   },
+   {
+    "prompt": "What did the 2019 study find about larger groups?",
+    "options": [
+     "Nobody helped",
+     "Fights became worse",
+     "Someone was more likely to help",
+     "Police arrived faster"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the more bystanders were present, the more likely it was that someone would help",
+    "explain_kk": "Біреудің көмектесу ықтималдығы артады."
+   },
+   {
+    "prompt": "The writer claims the classic experiments were completely wrong.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қате емес.",
+    "evidence": "These findings do not mean the classic experiments were wrong"
+   },
+   {
+    "prompt": "What practical advice do psychologists give if you need help?",
+    "options": [
+     "Shout to the whole crowd",
+     "Point to a specific person and ask them directly",
+     "Wait quietly",
+     "Leave immediately"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "point to a specific person and ask them directly",
+    "explain_kk": "Нақты адамға жүгіну."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The story became a symbol of urban ___, meaning lack of concern. (1 word)",
+    "accept": [
+     "indifference"
+    ],
+    "focus": "vocab",
+    "evidence": "a symbol of urban indifference",
+    "explain_kk": "indifference – немқұрайдылық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The writer says the popular message is too ___. (1 word)",
+    "accept": [
+     "pessimistic"
+    ],
+    "focus": "vocab",
+    "evidence": "is too pessimistic",
+    "explain_kk": "pessimistic – пессимистік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "respectable",
+    "ipa": "/rɪˈspektəbl/",
+    "pos": "adjective",
+    "kk": "құрметті, абыройлы",
+    "example": "They live in a respectable area."
+   },
+   {
+    "word": "indifference",
+    "ipa": "/ɪnˈdɪfrəns/",
+    "pos": "noun",
+    "kk": "немқұрайдылық",
+    "example": "His indifference hurt her."
+   },
+   {
+    "word": "inaction",
+    "ipa": "/ɪnˈækʃn/",
+    "pos": "noun",
+    "kk": "әрекетсіздік",
+    "example": "The government's inaction was criticised."
+   },
+   {
+    "word": "intercom",
+    "ipa": "/ˈɪntəkɒm/",
+    "pos": "noun",
+    "kk": "интерком, ішкі байланыс",
+    "example": "He spoke through the intercom."
+   },
+   {
+    "word": "seizure",
+    "ipa": "/ˈsiːʒə/",
+    "pos": "noun",
+    "kk": "талма, ұстама",
+    "example": "She had a seizure at school."
+   },
+   {
+    "word": "diffusion",
+    "ipa": "/dɪˈfjuːʒn/",
+    "pos": "noun",
+    "kk": "таралу, бөліну",
+    "example": "The diffusion of ideas is fast online."
+   },
+   {
+    "word": "obliged",
+    "ipa": "/əˈblaɪdʒd/",
+    "pos": "adjective",
+    "kk": "міндетті",
+    "example": "I felt obliged to help."
+   },
+   {
+    "word": "ambiguous",
+    "ipa": "/æmˈbɪɡjuəs/",
+    "pos": "adjective",
+    "kk": "екіұшты",
+    "example": "His answer was ambiguous."
+   },
+   {
+    "word": "cues",
+    "ipa": "/kjuːz/",
+    "pos": "noun",
+    "kk": "белгілер, ишаралар",
+    "example": "Children learn social cues."
+   },
+   {
+    "word": "intervened",
+    "ipa": "/ˌɪntəˈviːnd/",
+    "pos": "verb",
+    "kk": "араласты",
+    "example": "A teacher intervened in the fight."
+   },
+   {
+    "word": "pessimistic",
+    "ipa": "/ˌpesɪˈmɪstɪk/",
+    "pos": "adjective",
+    "kk": "пессимистік",
+    "example": "Don't be so pessimistic."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-139",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The shrinking Caspian",
+  "minutes": 11,
+  "text": [
+   "The Caspian Sea is the largest enclosed body of water on Earth. Bordered by Kazakhstan, Russia, Azerbaijan, Iran and Turkmenistan, it covers an area larger than Germany. Despite its name, it is technically a lake, with no natural connection to the ocean. And in recent years, scientists and coastal communities have watched with growing concern as its water level has fallen.",
+   "Because the Caspian has no outlet, its level depends on a simple balance: water coming in from rivers and rain, and water lost through evaporation. The Volga River, flowing south through Russia, supplies the great majority of the inflow. When the Volga's flow decreases, or when hotter summers increase evaporation, the level drops.",
+   "The level has always fluctuated. During the twentieth century it fell sharply until the late 1970s, then rose again by more than two metres, flooding coastal areas. Since the mid-1990s, however, the trend has generally been downward, and in the early 2020s the level reached some of the lowest points in modern records. Many scientists link the recent decline to rising temperatures, which increase evaporation from the sea's surface, as well as to changes in rainfall and the use of river water upstream for farming, industry and reservoirs.",
+   "The effects are most visible in the shallow northern part of the sea, much of which lies off the coast of Kazakhstan. There, even a small drop in level can expose large areas of the seabed. Fishermen report that boats must travel further to reach open water, and ports such as Aktau face increasing costs to dredge shipping channels. The northern Caspian is also the main feeding and breeding area for the sea's famous sturgeon and for the Caspian seal, an endangered species found nowhere else in the world. Seals give birth on winter ice in the north, and both shrinking water and warmer winters with less ice threaten their survival.",
+   "Projections for the future are uncertain, but several studies suggest that, if warming continues, the level could fall by many metres by the end of this century. Such a drop would transform the coastline and could cause the northern shallows to largely disappear.",
+   "Responding to the problem is complicated by geography and politics. The main cause, the balance between river inflow and evaporation, depends on decisions taken far upstream and on global climate. Researchers argue that cooperation among the five coastal states, better monitoring and careful management of the Volga basin will all be necessary. The fate of the Aral Sea, only a few hundred kilometres to the east, offers a stark reminder of how quickly a great body of water can be lost."
+  ],
+  "questions": [
+   {
+    "prompt": "The Caspian Sea is technically a lake.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Техникалық тұрғыдан көл.",
+    "evidence": "it is technically a lake"
+   },
+   {
+    "prompt": "What determines the Caspian's water level?",
+    "options": [
+     "The balance between inflow and evaporation",
+     "Ocean tides",
+     "Underground volcanoes",
+     "The number of ships"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "water coming in from rivers and rain, and water lost through evaporation",
+    "explain_kk": "Келетін су мен буланудың теңгерімі."
+   },
+   {
+    "prompt": "The Ural River supplies most of the Caspian's water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Еділ өзені.",
+    "evidence": "The Volga River"
+   },
+   {
+    "prompt": "The Caspian's level rose for part of the twentieth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Екі метрден астам көтерілген.",
+    "evidence": "then rose again by more than two metres"
+   },
+   {
+    "prompt": "Which is NOT mentioned as a possible cause of the recent decline?",
+    "options": [
+     "Rising temperatures",
+     "Changes in rainfall",
+     "Use of river water upstream",
+     "Earthquakes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "rising temperatures, which increase evaporation",
+    "explain_kk": "Жер сілкінісі аталмаған."
+   },
+   {
+    "prompt": "Why are the effects most visible in the north?",
+    "options": [
+     "The water is deeper there",
+     "It is colder",
+     "The northern part is shallow",
+     "There are more ships"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the shallow northern part of the sea",
+    "explain_kk": "Таяз бөлігі."
+   },
+   {
+    "prompt": "What problem do ports like Aktau face?",
+    "options": [
+     "Too much water",
+     "Rising costs to dredge channels",
+     "No fish",
+     "Too many tourists"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "increasing costs to dredge shipping channels",
+    "explain_kk": "Арналарды тереңдету шығыны."
+   },
+   {
+    "prompt": "The Caspian seal lives in many seas around the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек Каспийде.",
+    "evidence": "found nowhere else in the world"
+   },
+   {
+    "prompt": "Why do warmer winters threaten Caspian seals?",
+    "options": [
+     "There is less ice for giving birth",
+     "They overheat",
+     "Fish disappear",
+     "Ships come closer"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Seals give birth on winter ice",
+    "explain_kk": "Мұз азаяды."
+   },
+   {
+    "prompt": "Scientists are certain how much the level will fall by 2100.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгісіз.",
+    "evidence": "Projections for the future are uncertain"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Aral Sea offers a ___ reminder of how quickly water can be lost. (1 word)",
+    "accept": [
+     "stark"
+    ],
+    "focus": "vocab",
+    "evidence": "a stark reminder",
+    "explain_kk": "stark – айқын, қатал."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Caspian's level has always ___, rising and falling. (1 word)",
+    "accept": [
+     "fluctuated"
+    ],
+    "focus": "vocab",
+    "evidence": "The level has always fluctuated",
+    "explain_kk": "fluctuate – ауытқу, құбылу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "enclosed",
+    "ipa": "/ɪnˈkləʊzd/",
+    "pos": "adjective",
+    "kk": "тұйық, қоршалған",
+    "example": "It is an enclosed garden."
+   },
+   {
+    "word": "outlet",
+    "ipa": "/ˈaʊtlet/",
+    "pos": "noun",
+    "kk": "ағып шығатын жер",
+    "example": "The lake has no outlet."
+   },
+   {
+    "word": "evaporation",
+    "ipa": "/ɪˌvæpəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "булану",
+    "example": "Evaporation is faster in summer."
+   },
+   {
+    "word": "inflow",
+    "ipa": "/ˈɪnfləʊ/",
+    "pos": "noun",
+    "kk": "келетін ағын",
+    "example": "The inflow of water decreased."
+   },
+   {
+    "word": "fluctuated",
+    "ipa": "/ˈflʌktʃueɪtɪd/",
+    "pos": "verb",
+    "kk": "ауытқыды",
+    "example": "Prices fluctuated all year."
+   },
+   {
+    "word": "reservoirs",
+    "ipa": "/ˈrezəvwɑːz/",
+    "pos": "noun",
+    "kk": "су қоймалары",
+    "example": "The city gets water from reservoirs."
+   },
+   {
+    "word": "seabed",
+    "ipa": "/ˈsiːbed/",
+    "pos": "noun",
+    "kk": "теңіз түбі",
+    "example": "The ship sank to the seabed."
+   },
+   {
+    "word": "dredge",
+    "ipa": "/dredʒ/",
+    "pos": "verb",
+    "kk": "түбін тереңдету",
+    "example": "They dredge the river every year."
+   },
+   {
+    "word": "sturgeon",
+    "ipa": "/ˈstɜːdʒən/",
+    "pos": "noun",
+    "kk": "бекіре",
+    "example": "Caspian sturgeon produce caviar."
+   },
+   {
+    "word": "projections",
+    "ipa": "/prəˈdʒekʃnz/",
+    "pos": "noun",
+    "kk": "болжамдар",
+    "example": "Population projections are uncertain."
+   },
+   {
+    "word": "stark",
+    "ipa": "/stɑːk/",
+    "pos": "adjective",
+    "kk": "айқын, қатал",
+    "example": "There is a stark difference."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-140",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "What do we owe to people not yet born?",
+  "minutes": 11,
+  "text": [
+   "Most moral rules concern people who exist: our families, our neighbours, strangers we might help or harm. Yet many of today's most important decisions, about climate, debt, nuclear waste or the use of new technologies, will mainly affect people who have not yet been born. What, if anything, do we owe them?",
+   "At first the answer may seem obvious. If we would be wrong to poison a lake that our neighbours drink from, it seems equally wrong to poison one that people will drink from in a hundred years. Distance in time, many philosophers argue, should matter no more than distance in space. A child born in 2100 will feel pain and joy as vividly as one born today.",
+   "Economists, however, approach the question through a tool called discounting. Because money invested today can grow, a benefit received in the future is usually considered worth less than the same benefit received now. Applying a discount rate makes sense for ordinary business decisions. But when applied over centuries, even a small rate makes the welfare of distant generations count for almost nothing. This is why debates over climate policy have often turned on technical-sounding arguments about the appropriate discount rate. The British Stern Review of 2006, which used a very low rate, recommended strong and immediate action, while some other economists, using higher rates, favoured a more gradual approach.",
+   "Philosophers have also identified deeper puzzles. The British philosopher Derek Parfit pointed out that our choices determine not only how well future people live, but which people will exist at all. A different energy policy would change patterns of travel and meeting, and therefore which couples have children and when. This 'non-identity problem' makes it difficult to say that a particular future person has been harmed by our choices, since without those choices that person would never have existed. Most philosophers nevertheless believe we can act wrongly towards future generations, even if explaining exactly why is harder than it looks.",
+   "Many cultures offer their own answers. A principle widely attributed to the Haudenosaunee, or Iroquois, peoples of North America urges decision-makers to consider the effects of their actions on the seventh generation to come. Kazakh tradition places great value on knowing one's ancestors to the seventh generation, a reminder that each person stands within a long chain linking past and future.",
+   "In recent years, some thinkers have gone further, arguing that because the future may contain vastly more people than the present, protecting humanity's long-term prospects should be a key moral priority. Critics worry that such reasoning can justify neglecting urgent present needs in favour of speculative future benefits. The debate is far from settled, but it raises a question that every generation must answer: what kind of world do we want to leave behind?"
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main question of the text?",
+    "options": [
+     "How to save money",
+     "How to reduce debt",
+     "Which energy is cheapest",
+     "What we owe to future generations"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "What, if anything, do we owe them?",
+    "explain_kk": "Болашақ ұрпаққа не қарыздармыз."
+   },
+   {
+    "prompt": "Many philosophers argue that distance in time matters more than distance in space.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кеңістіктегі қашықтықтан артық маңызды емес.",
+    "evidence": "Distance in time, many philosophers argue, should matter no more than distance in space"
+   },
+   {
+    "prompt": "What does 'discounting' mean in economics?",
+    "options": [
+     "Selling goods cheaply",
+     "Ignoring costs",
+     "Treating future benefits as worth less than present ones",
+     "Reducing taxes"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "a benefit received in the future is usually considered worth less",
+    "explain_kk": "Болашақ пайданы кемірек бағалау."
+   },
+   {
+    "prompt": "Why is discounting controversial over centuries?",
+    "options": [
+     "It is too complicated",
+     "Even a small rate makes distant generations count for almost nothing",
+     "It increases future benefits",
+     "Economists never use it"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "even a small rate makes the welfare of distant generations count for almost nothing",
+    "explain_kk": "Алыс ұрпақ ескерілмейді."
+   },
+   {
+    "prompt": "The Stern Review used a high discount rate.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өте төмен.",
+    "evidence": "which used a very low rate"
+   },
+   {
+    "prompt": "What did the Stern Review recommend?",
+    "options": [
+     "Strong and immediate action",
+     "Waiting for better technology",
+     "No action",
+     "Higher discount rates"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "recommended strong and immediate action",
+    "explain_kk": "Тез әрі батыл әрекет."
+   },
+   {
+    "prompt": "What is the 'non-identity problem'?",
+    "options": [
+     "Future people have no identity documents",
+     "People forget their ancestors",
+     "Philosophers disagree on names",
+     "Our choices determine which people will exist"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "our choices determine not only how well future people live, but which people will exist at all",
+    "explain_kk": "Кім өмірге келетінін анықтаймыз."
+   },
+   {
+    "prompt": "Most philosophers conclude that we cannot wrong future generations.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қиянат жасай аламыз деп санайды.",
+    "evidence": "Most philosophers nevertheless believe we can act wrongly towards future generations"
+   },
+   {
+    "prompt": "What does the seventh-generation principle ask?",
+    "options": [
+     "To honour seven ancestors",
+     "To have seven children",
+     "To consider effects on the seventh generation to come",
+     "To wait seven years"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "consider the effects of their actions on the seventh generation to come",
+    "explain_kk": "Жетінші ұрпаққа әсерін ойлау."
+   },
+   {
+    "prompt": "What concern do critics raise about long-term thinking?",
+    "options": [
+     "It is too cheap",
+     "It may justify neglecting urgent present needs",
+     "It ignores the future",
+     "It is not philosophical"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "can justify neglecting urgent present needs",
+    "explain_kk": "Қазіргі мұқтаждықты елемеу."
+   },
+   {
+    "prompt": "Kazakh tradition values knowing ancestors to the seventh generation.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жеті ата.",
+    "evidence": "knowing one's ancestors to the seventh generation"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some argue future benefits are only ___, meaning uncertain and based on guesses. (1 word)",
+    "accept": [
+     "speculative"
+    ],
+    "focus": "vocab",
+    "evidence": "speculative future benefits",
+    "explain_kk": "speculative – болжамды, күмәнді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A child born in 2100 will feel pain and joy as ___ as one born today. (1 word)",
+    "accept": [
+     "vividly"
+    ],
+    "focus": "vocab",
+    "evidence": "as vividly as one born today",
+    "explain_kk": "vividly – айқын, қатты."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "debt",
+    "ipa": "/det/",
+    "pos": "noun",
+    "kk": "қарыз",
+    "example": "The country has a large debt."
+   },
+   {
+    "word": "vividly",
+    "ipa": "/ˈvɪvɪdli/",
+    "pos": "adverb",
+    "kk": "айқын, жанды",
+    "example": "I remember it vividly."
+   },
+   {
+    "word": "discounting",
+    "ipa": "/dɪsˈkaʊntɪŋ/",
+    "pos": "noun",
+    "kk": "дисконттау",
+    "example": "Discounting is used in finance."
+   },
+   {
+    "word": "welfare",
+    "ipa": "/ˈwelfeə/",
+    "pos": "noun",
+    "kk": "әл-ауқат",
+    "example": "Child welfare is important."
+   },
+   {
+    "word": "appropriate",
+    "ipa": "/əˈprəʊpriət/",
+    "pos": "adjective",
+    "kk": "лайықты, орынды",
+    "example": "Wear appropriate clothes."
+   },
+   {
+    "word": "gradual",
+    "ipa": "/ˈɡrædʒuəl/",
+    "pos": "adjective",
+    "kk": "біртіндеп",
+    "example": "There was a gradual change."
+   },
+   {
+    "word": "determine",
+    "ipa": "/dɪˈtɜːmɪn/",
+    "pos": "verb",
+    "kk": "анықтау",
+    "example": "Genes determine eye colour."
+   },
+   {
+    "word": "attributed",
+    "ipa": "/əˈtrɪbjuːtɪd/",
+    "pos": "verb",
+    "kk": "телінген",
+    "example": "The quote is attributed to Abai."
+   },
+   {
+    "word": "prospects",
+    "ipa": "/ˈprɒspekts/",
+    "pos": "noun",
+    "kk": "болашақ мүмкіндіктер",
+    "example": "Job prospects are good."
+   },
+   {
+    "word": "neglecting",
+    "ipa": "/nɪˈɡlektɪŋ/",
+    "pos": "verb",
+    "kk": "елемеу",
+    "example": "He is neglecting his studies."
+   },
+   {
+    "word": "speculative",
+    "ipa": "/ˈspekjələtɪv/",
+    "pos": "adjective",
+    "kk": "болжамды",
+    "example": "The report is speculative."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

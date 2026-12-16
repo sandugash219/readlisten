@@ -1,0 +1,1311 @@
+[
+ {
+  "id": "b2-r-261",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Spider silk: nature's super-material",
+  "minutes": 11,
+  "text": [
+   "Few people enjoy walking into a spider's web, but engineers and scientists have long admired the material it is made of. Weight for weight, some types of spider silk are as strong as high-quality steel, and they can stretch much further before breaking. A strand of silk thick enough to stop a moving aircraft is an idea from comic books, but the comparison shows why researchers are so interested in it.",
+   "Spiders do not make just one kind of silk. A single spider can produce up to seven different types from special glands in its body, each with its own purpose. Some silk is strong and stiff, used for the frame of a web or for the 'safety line' that a spider trails behind it when it moves. Other silk is stretchy and covered in glue, designed to catch insects. Spiders also use silk to wrap their prey, protect their eggs and even to travel: young spiders can release long threads and be carried by the wind for hundreds of kilometres.",
+   "The record holder is Darwin's bark spider, discovered in Madagascar in 2009. Its silk is one of the toughest biological materials known, meaning that it can absorb a great deal of energy before it breaks. This allows the spider to build enormous webs across rivers, with some lines stretching up to twenty-five metres.",
+   "If spider silk is so impressive, why don't we use it everywhere? The main problem is production. Silkworms can be farmed in large numbers, which is how ordinary silk for clothing has been made for thousands of years. Spiders, however, are territorial and often eat each other when kept together. An extraordinary cape made from the golden silk of more than a million wild spiders in Madagascar, displayed in London in 2012, took several years to produce.",
+   "Scientists have tried creative solutions. Researchers have inserted spider silk genes into bacteria, yeast, silkworms and even goats, whose milk then contained silk proteins that could be extracted and spun into fibres. Producing artificial silk that matches the real thing, however, has proved surprisingly difficult, because spiders control the way the proteins are arranged as the thread leaves their bodies.",
+   "Despite these challenges, progress continues. Spider-inspired materials are being tested for strong, lightweight clothing, sports equipment and medical uses, such as stitches and frameworks to help damaged nerves or tissues grow back. The humble spider, it seems, may still have much to teach engineers."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to avoid spiders",
+     "The remarkable properties of spider silk and efforts to produce it",
+     "The history of silk clothing",
+     "Spiders in Madagascar"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "why researchers are so interested in it",
+    "explain_kk": "Өрмекші жібінің қасиеттері."
+   },
+   {
+    "prompt": "Some spider silk is as strong as steel of the same weight.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Weight for weight, some types of spider silk are as strong as high-quality steel"
+   },
+   {
+    "prompt": "How many types of silk can a single spider produce?",
+    "options": [
+     "Up to seven",
+     "One",
+     "Up to three",
+     "More than twenty"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "up to seven different types",
+    "explain_kk": "Жетіге дейін."
+   },
+   {
+    "prompt": "What is sticky silk used for?",
+    "options": [
+     "Building the frame of a web",
+     "Travelling on the wind",
+     "Protecting eggs",
+     "Catching insects"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "covered in glue, designed to catch insects",
+    "explain_kk": "Жәндік ұстау."
+   },
+   {
+    "prompt": "Young spiders can travel long distances using silk.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "be carried by the wind for hundreds of kilometres"
+   },
+   {
+    "prompt": "What is special about Darwin's bark spider?",
+    "options": [
+     "It is the largest spider",
+     "It lives in deserts",
+     "Its silk is one of the toughest biological materials known",
+     "It does not make webs"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Its silk is one of the toughest biological materials known",
+    "explain_kk": "Ең берік жіп."
+   },
+   {
+    "prompt": "Why is it hard to farm spiders?",
+    "options": [
+     "They are too small",
+     "They often eat each other when kept together",
+     "They need special food",
+     "They sleep all winter"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "often eat each other when kept together",
+    "explain_kk": "Бірін-бірі жейді."
+   },
+   {
+    "prompt": "The word 'territorial' in paragraph 4 is closest in meaning to",
+    "options": [
+     "defending their own space",
+     "friendly",
+     "very fast",
+     "colourful"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Spiders, however, are territorial",
+    "explain_kk": "territorial – аумағын қорғайтын."
+   },
+   {
+    "prompt": "The golden cape was made in a few weeks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше жыл.",
+    "evidence": "took several years to produce"
+   },
+   {
+    "prompt": "Why is artificial spider silk difficult to make?",
+    "options": [
+     "The genes cannot be found",
+     "Goats refuse to produce milk",
+     "It is illegal",
+     "Spiders control how proteins are arranged as the thread forms"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "spiders control the way the proteins are arranged",
+    "explain_kk": "Ақуыздардың орналасуы."
+   },
+   {
+    "prompt": "Spider silk is already used in most hospitals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Spiders produce silk from special ___ in their bodies. (1 word)",
+    "accept": [
+     "glands"
+    ],
+    "focus": "vocab",
+    "evidence": "from special glands in its body",
+    "explain_kk": "gland – без."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Spider-inspired materials may be used for medical ___. (1 word)",
+    "accept": [
+     "stitches"
+    ],
+    "focus": "vocab",
+    "evidence": "such as stitches and frameworks",
+    "explain_kk": "stitches – жара тігісі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "strand",
+    "ipa": "/strænd/",
+    "pos": "noun",
+    "kk": "тал, жіп",
+    "example": "A strand of hair."
+   },
+   {
+    "word": "glands",
+    "ipa": "/ɡlændz/",
+    "pos": "noun",
+    "kk": "бездер",
+    "example": "Sweat glands."
+   },
+   {
+    "word": "stiff",
+    "ipa": "/stɪf/",
+    "pos": "adjective",
+    "kk": "қатты, икемсіз",
+    "example": "Stiff paper."
+   },
+   {
+    "word": "trails",
+    "ipa": "/treɪlz/",
+    "pos": "verb",
+    "kk": "артынан сүйретеді",
+    "example": "The dog trails behind."
+   },
+   {
+    "word": "prey",
+    "ipa": "/preɪ/",
+    "pos": "noun",
+    "kk": "олжа, жем",
+    "example": "Birds of prey."
+   },
+   {
+    "word": "toughest",
+    "ipa": "/ˈtʌfɪst/",
+    "pos": "adjective",
+    "kk": "ең берік",
+    "example": "The toughest material."
+   },
+   {
+    "word": "territorial",
+    "ipa": "/ˌterəˈtɔːriəl/",
+    "pos": "adjective",
+    "kk": "аумағын қорғайтын",
+    "example": "Territorial animals."
+   },
+   {
+    "word": "cape",
+    "ipa": "/keɪp/",
+    "pos": "noun",
+    "kk": "жамылғы",
+    "example": "A red cape."
+   },
+   {
+    "word": "inserted",
+    "ipa": "/ɪnˈsɜːtɪd/",
+    "pos": "verb",
+    "kk": "енгізді",
+    "example": "Insert a coin."
+   },
+   {
+    "word": "extracted",
+    "ipa": "/ɪkˈstræktɪd/",
+    "pos": "verb",
+    "kk": "бөліп алынды",
+    "example": "Oil was extracted."
+   },
+   {
+    "word": "humble",
+    "ipa": "/ˈhʌmbl/",
+    "pos": "adjective",
+    "kk": "қарапайым",
+    "example": "A humble home."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on materials science research on spider silk"
+  }
+ },
+ {
+  "id": "b2-r-262",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Why do cats land on their feet?",
+  "minutes": 11,
+  "text": [
+   "Cats have a famous talent: if they fall, they usually twist in the air and land on their feet. This ability, called the righting reflex, has fascinated people for centuries, and it puzzled scientists for longer than you might expect.",
+   "In 1894, the French scientist Étienne-Jules Marey used an early camera to film a cat being dropped from a height, upside down, onto a soft cushion. His photographs, taken at a rate of twelve images per second, showed the cat turning over in the air before landing. Some members of the French Academy of Sciences were confused. They believed that a falling object could not turn itself around without pushing against something. How could the cat rotate with nothing to push against?",
+   "The answer lies in the cat's remarkably flexible body. A cat's spine is very bendy, and it has no rigid collarbone connecting its front legs to the rest of its skeleton. When it falls, it first bends in the middle, then turns the front half of its body while keeping its back legs tucked in, and then turns the back half. By changing the shape of its body in this way, like an ice skater pulling in their arms to spin faster, the cat can rotate without pushing against anything. It uses its balance organs in the inner ear and its eyes to work out which way is up.",
+   "Kittens begin to develop this reflex when they are about three to four weeks old, and they usually perfect it by about seven weeks.",
+   "Cats also have another advantage. Because they are small and light, and because they spread out their legs like a parachute once they have turned over, they fall relatively slowly. Their maximum falling speed is much lower than that of a human. A well-known study of cats brought to a veterinary hospital in New York after falling from tall buildings found that about ninety per cent survived. Surprisingly, cats that fell from very high floors did not always have worse injuries than those that fell from lower ones. One explanation is that after reaching their maximum speed, they relax and spread out, which spreads the force of the impact.",
+   "However, scientists warn that this result should be treated with caution. Cats that died immediately after a fall were probably never taken to the hospital, so they were not included in the study. Falls remain dangerous, and vets recommend putting safety nets or screens on windows and balconies. The righting reflex is impressive, but it does not make cats indestructible."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to train cats",
+     "The history of cameras",
+     "How and why cats usually land on their feet",
+     "Veterinary hospitals in New York"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "they usually twist in the air and land on their feet",
+    "explain_kk": "Мысықтың аяғымен түсуі."
+   },
+   {
+    "prompt": "What did Marey's photographs show?",
+    "options": [
+     "Cats cannot turn in the air",
+     "A cat turning over before landing",
+     "A cat falling on its back",
+     "Cats jumping upwards"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "showed the cat turning over in the air before landing",
+    "explain_kk": "Ауада аударылды."
+   },
+   {
+    "prompt": "Why were some scientists confused?",
+    "options": [
+     "They thought objects could not rotate without pushing against something",
+     "They had never seen a cat",
+     "The cat was injured",
+     "The photographs were unclear"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a falling object could not turn itself around without pushing against something",
+    "explain_kk": "Ештеңеге итерілмей айнала алмайды деп ойлаған."
+   },
+   {
+    "prompt": "Cats have a rigid collarbone like humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жоқ.",
+    "evidence": "it has no rigid collarbone"
+   },
+   {
+    "prompt": "What does the ice skater comparison explain?",
+    "options": [
+     "Why cats like cold places",
+     "How cats jump",
+     "Why cats are light",
+     "How cats change body shape to rotate"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "like an ice skater pulling in their arms to spin faster",
+    "explain_kk": "Дене пішінін өзгерту арқылы айналу."
+   },
+   {
+    "prompt": "What helps a cat know which way is up?",
+    "options": [
+     "Its tail only",
+     "Its whiskers only",
+     "Balance organs in the inner ear and its eyes",
+     "The wind"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "balance organs in the inner ear and its eyes",
+    "explain_kk": "Ішкі құлақ пен көз."
+   },
+   {
+    "prompt": "Kittens are born with a perfect righting reflex.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейін дамиды.",
+    "evidence": "Kittens begin to develop this reflex when they are about three to four weeks old"
+   },
+   {
+    "prompt": "Why do cats fall relatively slowly?",
+    "options": [
+     "They are heavy",
+     "They are small, light and spread their legs like a parachute",
+     "They can fly",
+     "They hold their breath"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "spread out their legs like a parachute",
+    "explain_kk": "Жеңіл, аяқтарын жаяды."
+   },
+   {
+    "prompt": "The word 'indestructible' in the last paragraph is closest in meaning to",
+    "options": [
+     "impossible to harm",
+     "very small",
+     "very fast",
+     "easy to train"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "it does not make cats indestructible",
+    "explain_kk": "indestructible – бұзылмайтын, зақымданбайтын."
+   },
+   {
+    "prompt": "Why should the New York study be treated with caution?",
+    "options": [
+     "It used too few cats",
+     "It was done in winter",
+     "The vets were not trained",
+     "Cats that died immediately were probably not included"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Cats that died immediately after a fall were probably never taken to the hospital",
+    "explain_kk": "Өлгендері есепке кірмеген."
+   },
+   {
+    "prompt": "Vets recommend putting screens on windows.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "vets recommend putting safety nets or screens on windows"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The ability of cats to turn and land on their feet is called the righting ___. (1 word)",
+    "accept": [
+     "reflex"
+    ],
+    "focus": "vocab",
+    "evidence": "called the righting reflex",
+    "explain_kk": "reflex – рефлекс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A cat's ___ is very bendy. (1 word)",
+    "accept": [
+     "spine"
+    ],
+    "focus": "vocab",
+    "evidence": "A cat's spine is very bendy",
+    "explain_kk": "spine – омыртқа."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "twist",
+    "ipa": "/twɪst/",
+    "pos": "verb",
+    "kk": "бұрылу",
+    "example": "Twist the lid."
+   },
+   {
+    "word": "puzzled",
+    "ipa": "/ˈpʌzld/",
+    "pos": "verb",
+    "kk": "таңырқатты",
+    "example": "It puzzled me."
+   },
+   {
+    "word": "cushion",
+    "ipa": "/ˈkʊʃn/",
+    "pos": "noun",
+    "kk": "жастық",
+    "example": "A soft cushion."
+   },
+   {
+    "word": "rotate",
+    "ipa": "/rəʊˈteɪt/",
+    "pos": "verb",
+    "kk": "айналу",
+    "example": "The Earth rotates."
+   },
+   {
+    "word": "flexible",
+    "ipa": "/ˈfleksəbl/",
+    "pos": "adjective",
+    "kk": "иілгіш",
+    "example": "A flexible body."
+   },
+   {
+    "word": "rigid",
+    "ipa": "/ˈrɪdʒɪd/",
+    "pos": "adjective",
+    "kk": "қатты, қатаң",
+    "example": "A rigid frame."
+   },
+   {
+    "word": "tucked",
+    "ipa": "/tʌkt/",
+    "pos": "verb",
+    "kk": "жиып алған",
+    "example": "Legs tucked in."
+   },
+   {
+    "word": "parachute",
+    "ipa": "/ˈpærəʃuːt/",
+    "pos": "noun",
+    "kk": "парашют",
+    "example": "Open the parachute."
+   },
+   {
+    "word": "veterinary",
+    "ipa": "/ˈvetrənri/",
+    "pos": "adjective",
+    "kk": "ветеринарлық",
+    "example": "A veterinary clinic."
+   },
+   {
+    "word": "impact",
+    "ipa": "/ˈɪmpækt/",
+    "pos": "noun",
+    "kk": "соққы",
+    "example": "The force of impact."
+   },
+   {
+    "word": "indestructible",
+    "ipa": "/ˌɪndɪˈstrʌktəbl/",
+    "pos": "adjective",
+    "kk": "бұзылмайтын",
+    "example": "An indestructible toy."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Marey (1894) and Whitney and Mehlhaff (1987)"
+  }
+ },
+ {
+  "id": "b2-r-263",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "The underrated sense of smell",
+  "minutes": 11,
+  "text": [
+   "Ask people which sense they would be most willing to lose, and many will choose smell. Compared with sight and hearing, it seems less important, and humans are often said to have a poor sense of smell compared with animals such as dogs. Scientists, however, are increasingly challenging this view.",
+   "It is true that dogs are extraordinary smellers. They have many more smell receptors in their noses than we do, and they can be trained to detect drugs, explosives and even some diseases. But humans are better than their reputation suggests. In some experiments, people have been able to follow a scent trail across a field, crawling on their hands and knees like dogs, and they improved with practice. According to one neuroscientist, the belief that human smell is weak can be traced back partly to a nineteenth-century French scientist, Paul Broca, who noticed that the part of the brain dealing with smell is relatively small in humans and assumed that smell must therefore be unimportant.",
+   "How many different smells can humans tell apart? Older textbooks often gave a figure of around ten thousand. In 2014, one study claimed that the true number might be more than a trillion. Other scientists strongly criticised the calculation, and the exact figure is still debated, but most researchers agree that our ability is far greater than once believed. We have around four hundred different types of smell receptors, and each smell activates a particular combination of them, a bit like playing a chord on a piano.",
+   "Smell is also closely connected to memory and emotion. Signals from the nose travel to areas of the brain involved in emotion and memory more directly than signals from the other senses. This may explain why a particular smell, such as a grandmother's cooking or a school corridor, can suddenly bring back a vivid memory from many years ago. Writers have described this experience for centuries.",
+   "The importance of smell became clear to many people during the COVID-19 pandemic, when millions temporarily lost their sense of smell. Many described how food lost its flavour, because much of what we call taste actually comes from smell. Some felt cut off from the world, and they found it harder to notice dangers such as smoke or spoiled food. For some, recovery took months, and doctors developed 'smell training', in which patients sniff a set of strong scents every day to help their noses and brains recover.",
+   "So the next time you smell freshly baked bread or rain on dry ground, remember that your nose is doing remarkably complex work. Smell may be the quietest of our senses, but it is far from the weakest."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the writer's main point?",
+    "options": [
+     "Dogs are better than humans at everything",
+     "Smell is the least useful sense",
+     "The human sense of smell is more powerful and important than often believed",
+     "COVID-19 destroyed everyone's sense of smell"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Scientists, however, are increasingly challenging this view",
+    "explain_kk": "Иіс сезу маңыздырақ."
+   },
+   {
+    "prompt": "Dogs have more smell receptors than humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "They have many more smell receptors in their noses than we do"
+   },
+   {
+    "prompt": "What did experiments with scent trails show?",
+    "options": [
+     "Humans cannot follow scents",
+     "Humans could follow a scent trail and improved with practice",
+     "Only children could do it",
+     "Dogs refused to take part"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "people have been able to follow a scent trail across a field",
+    "explain_kk": "Адамдар да ізге түсе алды."
+   },
+   {
+    "prompt": "Why did Paul Broca think smell was unimportant in humans?",
+    "options": [
+     "The smell area of the human brain is relatively small",
+     "He had no sense of smell",
+     "Dogs told him",
+     "He studied only birds"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the part of the brain dealing with smell is relatively small in humans",
+    "explain_kk": "Ми бөлігі кішкентай."
+   },
+   {
+    "prompt": "Scientists all agree that humans can detect a trillion smells.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Талас бар.",
+    "evidence": "Other scientists strongly criticised the calculation"
+   },
+   {
+    "prompt": "What does the piano chord comparison explain?",
+    "options": [
+     "How music affects smell",
+     "Why smells are loud",
+     "How memory works",
+     "How each smell activates a combination of receptors"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "each smell activates a particular combination of them, a bit like playing a chord",
+    "explain_kk": "Рецепторлар үйлесімі."
+   },
+   {
+    "prompt": "Why can smells bring back strong memories?",
+    "options": [
+     "Smells last for years",
+     "Memories are stored in the nose",
+     "Smell signals go fairly directly to emotion and memory areas",
+     "Smell is stronger than sight"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "travel to areas of the brain involved in emotion and memory more directly",
+    "explain_kk": "Эмоция мен жадқа тікелей барады."
+   },
+   {
+    "prompt": "The word 'vivid' in paragraph 4 is closest in meaning to",
+    "options": [
+     "weak",
+     "clear and strong",
+     "sad",
+     "false"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "a vivid memory",
+    "explain_kk": "vivid – айқын."
+   },
+   {
+    "prompt": "Why did food lose its flavour for people with COVID-19?",
+    "options": [
+     "Much of what we call taste comes from smell",
+     "Their tongues were damaged",
+     "Food was prepared badly",
+     "They stopped eating"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "much of what we call taste actually comes from smell",
+    "explain_kk": "Дәмнің көбі – иіс."
+   },
+   {
+    "prompt": "Everyone recovered their sense of smell within a few days.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбіреуі айлап.",
+    "evidence": "For some, recovery took months"
+   },
+   {
+    "prompt": "What is 'smell training'?",
+    "options": [
+     "Training dogs",
+     "Cooking lessons",
+     "Breathing exercises",
+     "Sniffing strong scents every day to help recovery"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "patients sniff a set of strong scents every day",
+    "explain_kk": "Күнде иіскеп жаттығу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Humans have around four hundred types of smell ___. (1 word)",
+    "accept": [
+     "receptors"
+    ],
+    "focus": "vocab",
+    "evidence": "around four hundred different types of smell receptors",
+    "explain_kk": "receptor – рецептор."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Smell may be the ___ of our senses, but it is far from the weakest. (1 word)",
+    "accept": [
+     "quietest"
+    ],
+    "focus": "vocab",
+    "evidence": "Smell may be the quietest of our senses",
+    "explain_kk": "quietest – ең тыныш."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "temporarily",
+    "ipa": "/ˈtemprərəli/",
+    "pos": "adverb",
+    "kk": "уақытша",
+    "example": "Temporarily closed."
+   },
+   {
+    "word": "receptors",
+    "ipa": "/rɪˈseptəz/",
+    "pos": "noun",
+    "kk": "рецепторлар",
+    "example": "Taste receptors."
+   },
+   {
+    "word": "detect",
+    "ipa": "/dɪˈtekt/",
+    "pos": "verb",
+    "kk": "анықтау",
+    "example": "Detect a smell."
+   },
+   {
+    "word": "explosives",
+    "ipa": "/ɪkˈspləʊsɪvz/",
+    "pos": "noun",
+    "kk": "жарылғыш заттар",
+    "example": "Dogs find explosives."
+   },
+   {
+    "word": "reputation",
+    "ipa": "/ˌrepjuˈteɪʃn/",
+    "pos": "noun",
+    "kk": "бедел, атақ",
+    "example": "A good reputation."
+   },
+   {
+    "word": "scent",
+    "ipa": "/sent/",
+    "pos": "noun",
+    "kk": "иіс",
+    "example": "The scent of roses."
+   },
+   {
+    "word": "crawling",
+    "ipa": "/ˈkrɔːlɪŋ/",
+    "pos": "verb",
+    "kk": "еңбектеу",
+    "example": "A crawling baby."
+   },
+   {
+    "word": "activates",
+    "ipa": "/ˈæktɪveɪts/",
+    "pos": "verb",
+    "kk": "іске қосады",
+    "example": "Light activates the sensor."
+   },
+   {
+    "word": "vivid",
+    "ipa": "/ˈvɪvɪd/",
+    "pos": "adjective",
+    "kk": "айқын, жарқын",
+    "example": "Vivid colours."
+   },
+   {
+    "word": "spoiled",
+    "ipa": "/spɔɪld/",
+    "pos": "adjective",
+    "kk": "бұзылған",
+    "example": "Spoiled milk."
+   },
+   {
+    "word": "sniff",
+    "ipa": "/snɪf/",
+    "pos": "verb",
+    "kk": "иіскеу",
+    "example": "Sniff the flowers."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on human olfaction, including McGann (2017) and Bushdid et al. (2014)"
+  }
+ },
+ {
+  "id": "b2-r-264",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "How animals sleep",
+  "minutes": 11,
+  "text": [
+   "Sleep is so familiar to us that we rarely think about how strange it is. For hours every night, we lie still, unaware of our surroundings and unable to react quickly to danger. For a wild animal, that could be extremely risky. Yet almost every animal that scientists have studied sleeps in some form, which suggests that sleep must be extremely important. Different species, however, have found remarkable ways of doing it.",
+   "Some animals sleep with only half of their brain at a time. Dolphins, for example, must stay partly awake to come up to the surface to breathe. While one half of the brain rests, the other remains alert, and the eye controlled by the awake half often stays open. Many birds can do the same, which allows them to watch for predators while resting.",
+   "Perhaps the most surprising example comes from frigatebirds, large seabirds that can stay in the air for weeks without landing. Scientists attached small devices to frigatebirds to record their brain activity during long flights over the ocean. They discovered that the birds did sleep while flying, sometimes with one half of the brain and sometimes with both, but only in very short bursts of a few seconds. In total, they slept for less than an hour a day in the air, compared with more than twelve hours a day on land.",
+   "The amount of sleep animals need varies enormously. Some bats sleep around twenty hours a day. Wild elephants, by contrast, were found in one study to sleep only about two hours a day, mostly standing up, and they sometimes went without sleep for nearly two days while moving long distances. Giraffes also sleep very little, often in short naps.",
+   "Sleep may also be much older than brains. In 2017, researchers studied an upside-down jellyfish, a simple animal with no brain at all, only a network of nerve cells. At night, the jellyfish pulsed more slowly, reacted less to food and to being disturbed, and if they were kept awake, they were less active the next day. These are the typical signs of sleep, suggesting that sleep may have appeared very early in the history of animal life.",
+   "Why sleep is so universal is still one of biology's great questions. Scientists believe it helps the body repair itself, saves energy, clears waste from the brain and strengthens memories. Whatever its full purpose, the variety of animal sleep shows that nature treats rest not as a luxury, but as a necessity."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "Why humans need eight hours of sleep",
+     "How to help animals sleep",
+     "The different ways animals sleep and why sleep matters",
+     "Dangerous predators"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Different species, however, have found remarkable ways of doing it",
+    "explain_kk": "Жануарлардың ұйқысы."
+   },
+   {
+    "prompt": "Why is sleep risky for wild animals?",
+    "options": [
+     "They may dream",
+     "They cannot react quickly to danger",
+     "They lose weight",
+     "They become cold"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "unable to react quickly to danger",
+    "explain_kk": "Қауіпке тез жауап бере алмайды."
+   },
+   {
+    "prompt": "Why do dolphins sleep with half their brain?",
+    "options": [
+     "They must stay partly awake to breathe",
+     "They have small brains",
+     "They sleep only in winter",
+     "They are always hunting"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "must stay partly awake to come up to the surface to breathe",
+    "explain_kk": "Тыныс алу үшін."
+   },
+   {
+    "prompt": "Some birds can sleep with one half of the brain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Many birds can do the same"
+   },
+   {
+    "prompt": "What did scientists discover about frigatebirds?",
+    "options": [
+     "They never sleep",
+     "They land every night",
+     "They sleep twelve hours in the air",
+     "They sleep in short bursts while flying"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "only in very short bursts of a few seconds",
+    "explain_kk": "Ұшып жүріп қысқа ұйықтайды."
+   },
+   {
+    "prompt": "Frigatebirds sleep more in the air than on land.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Құрлықта көбірек.",
+    "evidence": "less than an hour a day in the air, compared with more than twelve hours a day on land"
+   },
+   {
+    "prompt": "Which animal sleeps around twenty hours a day?",
+    "options": [
+     "Elephants",
+     "Giraffes",
+     "Some bats",
+     "Dolphins"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Some bats sleep around twenty hours a day",
+    "explain_kk": "Кейбір жарқанаттар."
+   },
+   {
+    "prompt": "The phrase 'by contrast' in paragraph 4 introduces",
+    "options": [
+     "a similar example",
+     "an opposite example",
+     "a conclusion",
+     "a definition"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Wild elephants, by contrast",
+    "explain_kk": "by contrast – керісінше."
+   },
+   {
+    "prompt": "Why is the jellyfish study important?",
+    "options": [
+     "It shows sleep may be older than brains",
+     "Jellyfish have large brains",
+     "It proves jellyfish dream",
+     "Jellyfish never rest"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Sleep may also be much older than brains",
+    "explain_kk": "Ұйқы мидан да ежелгі."
+   },
+   {
+    "prompt": "The jellyfish kept awake were more active the next day.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белсенділігі азайды.",
+    "evidence": "they were less active the next day"
+   },
+   {
+    "prompt": "Elephants in zoos sleep longer than wild elephants.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Sleep may help clear ___ from the brain. (1 word)",
+    "accept": [
+     "waste"
+    ],
+    "focus": "vocab",
+    "evidence": "clears waste from the brain",
+    "explain_kk": "waste – қалдық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Nature treats rest not as a luxury, but as a ___. (1 word)",
+    "accept": [
+     "necessity"
+    ],
+    "focus": "vocab",
+    "evidence": "but as a necessity",
+    "explain_kk": "necessity – қажеттілік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "unaware",
+    "ipa": "/ˌʌnəˈweə/",
+    "pos": "adjective",
+    "kk": "бейхабар",
+    "example": "Unaware of the danger."
+   },
+   {
+    "word": "alert",
+    "ipa": "/əˈlɜːt/",
+    "pos": "adjective",
+    "kk": "сергек",
+    "example": "Stay alert."
+   },
+   {
+    "word": "predators",
+    "ipa": "/ˈpredətəz/",
+    "pos": "noun",
+    "kk": "жыртқыштар",
+    "example": "Avoid predators."
+   },
+   {
+    "word": "devices",
+    "ipa": "/dɪˈvaɪsɪz/",
+    "pos": "noun",
+    "kk": "құрылғылар",
+    "example": "Electronic devices."
+   },
+   {
+    "word": "bursts",
+    "ipa": "/bɜːsts/",
+    "pos": "noun",
+    "kk": "қысқа кезеңдер",
+    "example": "Short bursts of energy."
+   },
+   {
+    "word": "varies",
+    "ipa": "/ˈveəriz/",
+    "pos": "verb",
+    "kk": "әртүрлі болады",
+    "example": "The price varies."
+   },
+   {
+    "word": "naps",
+    "ipa": "/næps/",
+    "pos": "noun",
+    "kk": "қысқа ұйқы",
+    "example": "Afternoon naps."
+   },
+   {
+    "word": "pulsed",
+    "ipa": "/pʌlst/",
+    "pos": "verb",
+    "kk": "жиырылды, соқты",
+    "example": "The light pulsed."
+   },
+   {
+    "word": "disturbed",
+    "ipa": "/dɪˈstɜːbd/",
+    "pos": "verb",
+    "kk": "мазаланды",
+    "example": "Do not be disturbed."
+   },
+   {
+    "word": "universal",
+    "ipa": "/ˌjuːnɪˈvɜːsl/",
+    "pos": "adjective",
+    "kk": "жалпыға ортақ",
+    "example": "A universal language."
+   },
+   {
+    "word": "necessity",
+    "ipa": "/nəˈsesəti/",
+    "pos": "noun",
+    "kk": "қажеттілік",
+    "example": "Water is a necessity."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on animal sleep, including Rattenborg et al. (2016) and Nath et al. (2017)"
+  }
+ },
+ {
+  "id": "b2-r-265",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Why does time seem to fly as we get older?",
+  "minutes": 11,
+  "text": [
+   "When you were a child, the summer holidays seemed to last for ever. As adults, many people feel that years pass in a flash: one moment it is January, and suddenly it is December again. This feeling is extremely common, and psychologists have proposed several explanations for it.",
+   "One popular idea is mathematical. For a five-year-old child, one year is a fifth of their entire life. For a fifty-year-old, it is only a fiftieth. According to this theory, we judge the length of time by comparing it with the time we have already lived, so each year feels shorter than the one before. The idea is simple and attractive, but many researchers think it is only part of the story.",
+   "Another explanation focuses on memory and novelty. When we are young, much of what we experience is new: the first day at school, the first trip to the sea, the first time we ride a bicycle. New experiences create rich, detailed memories. As adults, our lives often become more routine. We follow the same route to work, do similar tasks and see the same places. Because these days are so similar, the brain stores fewer distinct memories of them. When we look back on a routine year, it seems to contain little, so it feels as if it passed quickly.",
+   "This helps to explain a strange effect that one writer called the 'holiday paradox'. During an exciting holiday full of new experiences, time seems to fly. When we return home and remember it, however, the holiday feels long, because it produced so many new memories. A boring week, in contrast, may drag while we are living it, but it almost disappears from memory afterwards.",
+   "Our sense of time is also affected by emotions and attention. Time seems to slow down when we are frightened or waiting for something, and to speed up when we are busy or enjoying ourselves.",
+   "If the novelty explanation is correct, there is some good news. We may be able to make our years feel longer by filling them with new experiences. Visiting a new place, learning a skill, taking a different route home or meeting new people can all create fresh memories. Even small changes to daily routine may help. As one psychologist put it, we cannot stop time, but we can make sure there is more in it to remember."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "How clocks measure time",
+     "The history of holidays",
+     "How to sleep better",
+     "Explanations of why time seems to pass faster as we age"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "psychologists have proposed several explanations for it",
+    "explain_kk": "Уақыт неге жылдам өтеді."
+   },
+   {
+    "prompt": "According to the mathematical idea, why does a year feel shorter to an adult?",
+    "options": [
+     "Adults work harder",
+     "Adults sleep more",
+     "A year is a smaller part of their whole life",
+     "Days are shorter in winter"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "For a fifty-year-old, it is only a fiftieth",
+    "explain_kk": "Өмірінің кішірек бөлігі."
+   },
+   {
+    "prompt": "Most researchers believe the mathematical idea explains everything.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бір бөлігі.",
+    "evidence": "many researchers think it is only part of the story"
+   },
+   {
+    "prompt": "Why do childhood experiences create rich memories?",
+    "options": [
+     "Children have better brains",
+     "Many experiences are new",
+     "Children write diaries",
+     "Parents remind them"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "much of what we experience is new",
+    "explain_kk": "Жаңа тәжірибе."
+   },
+   {
+    "prompt": "Why does a routine year seem to pass quickly?",
+    "options": [
+     "It contains fewer distinct memories",
+     "It has fewer days",
+     "People are tired",
+     "Clocks run faster"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the brain stores fewer distinct memories of them",
+    "explain_kk": "Айқын естеліктер аз."
+   },
+   {
+    "prompt": "What is the 'holiday paradox'?",
+    "options": [
+     "Holidays are always boring",
+     "Holidays make us older",
+     "We forget holidays quickly",
+     "A holiday passes quickly but feels long when remembered"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "time seems to fly. When we return home and remember it, however, the holiday feels long",
+    "explain_kk": "Өткенде жылдам, еске алғанда ұзақ."
+   },
+   {
+    "prompt": "The word 'drag' in paragraph 4 is closest in meaning to",
+    "options": [
+     "end suddenly",
+     "become exciting",
+     "pass very slowly",
+     "be forgotten"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "may drag while we are living it",
+    "explain_kk": "drag – созылу."
+   },
+   {
+    "prompt": "Time seems to slow down when we are frightened.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Time seems to slow down when we are frightened"
+   },
+   {
+    "prompt": "What does the writer suggest to make years feel longer?",
+    "options": [
+     "Sleep more",
+     "Fill them with new experiences",
+     "Work longer hours",
+     "Avoid holidays"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "by filling them with new experiences",
+    "explain_kk": "Жаңа тәжірибе."
+   },
+   {
+    "prompt": "The writer says only big changes, such as moving country, can help.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кішкентай өзгерістер де.",
+    "evidence": "Even small changes to daily routine may help"
+   },
+   {
+    "prompt": "Children remember time more accurately than adults.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "As adults, our lives often become more ___. (1 word)",
+    "accept": [
+     "routine"
+    ],
+    "focus": "vocab",
+    "evidence": "our lives often become more routine",
+    "explain_kk": "routine – күнделікті, бір қалыпты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "We cannot stop time, but we can make sure there is more in it to ___. (1 word)",
+    "accept": [
+     "remember"
+    ],
+    "focus": "vocab",
+    "evidence": "more in it to remember",
+    "explain_kk": "remember – есте сақтау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "flash",
+    "ipa": "/flæʃ/",
+    "pos": "noun",
+    "kk": "сәт, жылт",
+    "example": "In a flash."
+   },
+   {
+    "word": "proposed",
+    "ipa": "/prəˈpəʊzd/",
+    "pos": "verb",
+    "kk": "ұсынды",
+    "example": "They proposed a plan."
+   },
+   {
+    "word": "entire",
+    "ipa": "/ɪnˈtaɪə/",
+    "pos": "adjective",
+    "kk": "бүкіл",
+    "example": "The entire day."
+   },
+   {
+    "word": "attractive",
+    "ipa": "/əˈtræktɪv/",
+    "pos": "adjective",
+    "kk": "тартымды",
+    "example": "An attractive idea."
+   },
+   {
+    "word": "novelty",
+    "ipa": "/ˈnɒvlti/",
+    "pos": "noun",
+    "kk": "жаңалық",
+    "example": "The novelty wore off."
+   },
+   {
+    "word": "routine",
+    "ipa": "/ruːˈtiːn/",
+    "pos": "adjective",
+    "kk": "күнделікті, бір қалыпты",
+    "example": "Routine tasks."
+   },
+   {
+    "word": "distinct",
+    "ipa": "/dɪˈstɪŋkt/",
+    "pos": "adjective",
+    "kk": "айқын, бөлек",
+    "example": "Distinct memories."
+   },
+   {
+    "word": "paradox",
+    "ipa": "/ˈpærədɒks/",
+    "pos": "noun",
+    "kk": "парадокс",
+    "example": "A strange paradox."
+   },
+   {
+    "word": "drag",
+    "ipa": "/dræɡ/",
+    "pos": "verb",
+    "kk": "созылу",
+    "example": "The lesson dragged."
+   },
+   {
+    "word": "frightened",
+    "ipa": "/ˈfraɪtnd/",
+    "pos": "adjective",
+    "kk": "қорыққан",
+    "example": "A frightened child."
+   },
+   {
+    "word": "fresh",
+    "ipa": "/freʃ/",
+    "pos": "adjective",
+    "kk": "жаңа, балғын",
+    "example": "Fresh ideas."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on psychological research on time perception, including work by Claudia Hammond"
+  }
+ }
+]

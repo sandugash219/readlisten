@@ -1,0 +1,1250 @@
+[
+ {
+  "id": "b2-r-201",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Chernobyl: the night a reactor exploded",
+  "minutes": 11,
+  "text": [
+   "In the early hours of 26 April 1986, reactor number four at the Chernobyl nuclear power plant, in what was then Soviet Ukraine, exploded. It remains the worst accident in the history of nuclear power. Ironically, the disaster began with a safety test.",
+   "The engineers wanted to find out whether, during a power cut, the slowly stopping turbines could produce enough electricity to keep the cooling pumps running until the emergency generators started. The test had been delayed by several hours, so it was carried out by a night shift that was not fully prepared. To run it, operators reduced the reactor's power to a very low level and switched off several safety systems.",
+   "The reactor, of a type known as RBMK, had a dangerous design feature: at low power it could become unstable, so that a small increase in heat could quickly lead to a much larger one. When the operators finally tried to shut it down by inserting control rods, a further flaw in the rods' design briefly increased the power instead of reducing it. Within seconds, the heat turned the cooling water into steam, and two explosions blew the heavy lid off the reactor. Radioactive material was thrown high into the air, and a fire burned in the graphite core for about ten days.",
+   "Two workers died on the night of the explosion. Within a few months, twenty-eight more, mainly firefighters and plant staff, had died from acute radiation sickness. The nearby city of Pripyat, home to about fifty thousand people, was not evacuated until the following afternoon, and residents were told they would be away for only three days. They never returned.",
+   "The Soviet government at first said almost nothing. The world learned that something serious had happened only when workers at a nuclear plant in Sweden, more than a thousand kilometres away, detected radiation on their own clothes on 28 April. Clouds carried radioactive particles across much of Europe.",
+   "The long-term health effects remain debated. Thousands of cases of thyroid cancer among people who were children at the time have been linked to contaminated milk; most were successfully treated. Estimates of the total number of deaths that the accident will eventually cause vary widely, from a few thousand to far higher figures.",
+   "Today an area of around 2,600 square kilometres, known as the Exclusion Zone, is still largely closed to residents. Surprisingly, wildlife such as wolves, elk and wild horses has flourished there in the absence of humans. In 2016, a giant steel arch was slid over the damaged reactor to contain it for the next century."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the writer find ironic about the disaster?",
+    "options": [
+     "It happened at night",
+     "It began with a safety test",
+     "It happened in Ukraine",
+     "It was quickly reported"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Ironically, the disaster began with a safety test",
+    "explain_kk": "Қауіпсіздік сынағынан басталды."
+   },
+   {
+    "prompt": "What was the purpose of the test?",
+    "options": [
+     "To check if turbines could power cooling pumps during a power cut",
+     "To increase the reactor's maximum power",
+     "To test new control rods",
+     "To train the night shift"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "could produce enough electricity to keep the cooling pumps running",
+    "explain_kk": "Электр сөнгенде сорғыларды жұмыс істету."
+   },
+   {
+    "prompt": "The test was carried out at the originally planned time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше сағатқа кешіктірілді.",
+    "evidence": "The test had been delayed by several hours"
+   },
+   {
+    "prompt": "Operators turned off some safety systems before the test.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "switched off several safety systems"
+   },
+   {
+    "prompt": "What was dangerous about the RBMK reactor at low power?",
+    "options": [
+     "It produced no electricity",
+     "It used too much water",
+     "It could not be shut down manually",
+     "It could become unstable"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "at low power it could become unstable",
+    "explain_kk": "Тұрақсыз болуы мүмкін."
+   },
+   {
+    "prompt": "What happened when the control rods were first inserted?",
+    "options": [
+     "The power immediately fell",
+     "The reactor cooled down",
+     "The power briefly rose",
+     "The fire went out"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "briefly increased the power instead of reducing it",
+    "explain_kk": "Қуат қысқа уақытқа артты."
+   },
+   {
+    "prompt": "Pripyat was evacuated on the night of the explosion.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Келесі күні түстен кейін.",
+    "evidence": "was not evacuated until the following afternoon"
+   },
+   {
+    "prompt": "How did the outside world first learn of the accident?",
+    "options": [
+     "From a Soviet announcement",
+     "From radiation detected in Sweden",
+     "From satellite photographs",
+     "From Pripyat residents"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "workers at a nuclear plant in Sweden",
+    "explain_kk": "Швецияда радиация анықталды."
+   },
+   {
+    "prompt": "Most of the thyroid cancer cases were treated successfully.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "most were successfully treated"
+   },
+   {
+    "prompt": "The word 'flourished' in the last paragraph is closest in meaning to",
+    "options": [
+     "grown in number and health",
+     "disappeared",
+     "become dangerous",
+     "moved away"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "has flourished there in the absence of humans",
+    "explain_kk": "flourish – гүлдену, өркендеу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The closed area around the plant is called the Exclusion ___. (1 word)",
+    "accept": [
+     "Zone"
+    ],
+    "focus": "vocab",
+    "evidence": "known as the Exclusion Zone",
+    "explain_kk": "Zone – аймақ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 2016, a giant steel ___ was placed over the reactor. (1 word)",
+    "accept": [
+     "arch"
+    ],
+    "focus": "vocab",
+    "evidence": "a giant steel arch was slid over the damaged reactor",
+    "explain_kk": "arch – арка, күмбез."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ironically",
+    "ipa": "/aɪˈrɒnɪkli/",
+    "pos": "adverb",
+    "kk": "бір қызығы, кекесінмен",
+    "example": "Ironically, it rained."
+   },
+   {
+    "word": "turbines",
+    "ipa": "/ˈtɜːbaɪnz/",
+    "pos": "noun",
+    "kk": "турбиналар",
+    "example": "Wind turbines."
+   },
+   {
+    "word": "emergency",
+    "ipa": "/ɪˈmɜːdʒənsi/",
+    "pos": "noun",
+    "kk": "төтенше жағдай",
+    "example": "In an emergency."
+   },
+   {
+    "word": "unstable",
+    "ipa": "/ʌnˈsteɪbl/",
+    "pos": "adjective",
+    "kk": "тұрақсыз",
+    "example": "An unstable chair."
+   },
+   {
+    "word": "inserting",
+    "ipa": "/ɪnˈsɜːtɪŋ/",
+    "pos": "verb",
+    "kk": "енгізу, салу",
+    "example": "Inserting a coin."
+   },
+   {
+    "word": "flaw",
+    "ipa": "/flɔː/",
+    "pos": "noun",
+    "kk": "кемшілік",
+    "example": "A serious flaw."
+   },
+   {
+    "word": "acute",
+    "ipa": "/əˈkjuːt/",
+    "pos": "adjective",
+    "kk": "жедел, өткір",
+    "example": "Acute pain."
+   },
+   {
+    "word": "evacuated",
+    "ipa": "/ɪˈvækjueɪtɪd/",
+    "pos": "verb",
+    "kk": "эвакуацияланды",
+    "example": "The town was evacuated."
+   },
+   {
+    "word": "detected",
+    "ipa": "/dɪˈtektɪd/",
+    "pos": "verb",
+    "kk": "анықтады",
+    "example": "They detected a leak."
+   },
+   {
+    "word": "contaminated",
+    "ipa": "/kənˈtæmɪneɪtɪd/",
+    "pos": "adjective",
+    "kk": "ластанған",
+    "example": "Contaminated water."
+   },
+   {
+    "word": "flourished",
+    "ipa": "/ˈflʌrɪʃt/",
+    "pos": "verb",
+    "kk": "өркендеді",
+    "example": "Trade flourished."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on IAEA and WHO reports on the Chernobyl accident"
+  }
+ },
+ {
+  "id": "b2-r-202",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Ada Lovelace: the first programmer?",
+  "minutes": 11,
+  "text": [
+   "Ada Lovelace is often described as the world's first computer programmer, even though she died in 1852, almost a century before the first electronic computers were built. Her story combines mathematics, poetry and a surprising vision of what machines might one day do.",
+   "Ada was born in 1815, the only legitimate child of the famous poet Lord Byron. Her parents separated when she was a baby, and she never knew her father. Her mother, Annabella Milbanke, who was herself gifted in mathematics, was determined that Ada should not inherit what she saw as Byron's dangerous imagination. She arranged for her daughter to be educated in mathematics and science, unusual subjects for a girl at the time.",
+   "At seventeen, Ada met Charles Babbage, a mathematician and inventor who had designed a mechanical calculator called the Difference Engine. Babbage was working on a far more ambitious machine, the Analytical Engine. It was never completed, but its design included many features of modern computers: a 'store' for holding numbers, a 'mill' for performing calculations, and the ability to receive instructions on punched cards, a technique borrowed from weaving looms.",
+   "In 1842, an Italian engineer published an article in French describing the Analytical Engine, and Ada was asked to translate it into English. She added her own notes, which ended up nearly three times as long as the original article. In the final note, Note G, she set out a step-by-step method for the engine to calculate a complex series of numbers known as Bernoulli numbers. This is often called the first published computer program.",
+   "Some historians argue that Babbage himself had written similar programs earlier, and that Ada's mathematical contribution has been exaggerated. What is less disputed is the originality of her ideas about what the machine could mean. Babbage saw the engine mainly as a powerful calculator. Ada suggested that it could work with any symbols, not just numbers, and might one day compose elaborate pieces of music. At the same time, she warned that the engine 'has no pretensions to originate anything': it could only do what it was told.",
+   "Ada died of cancer at the age of thirty-six. Her work was largely forgotten until the twentieth century, when computer pioneers rediscovered her notes. In 1980, the US Department of Defense named a programming language 'Ada' in her honour, and the second Tuesday of October is now celebrated as Ada Lovelace Day, recognising women in science and technology."
+  ],
+  "questions": [
+   {
+    "prompt": "What is surprising about Ada being called the first programmer?",
+    "options": [
+     "She was very young",
+     "She was a poet",
+     "She never learned mathematics",
+     "She lived long before electronic computers existed"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "almost a century before the first electronic computers were built",
+    "explain_kk": "Электронды компьютерден бір ғасыр бұрын."
+   },
+   {
+    "prompt": "Ada grew up with her father, Lord Byron.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әкесін білмеген.",
+    "evidence": "she never knew her father"
+   },
+   {
+    "prompt": "Why did Ada's mother encourage her to study mathematics?",
+    "options": [
+     "To prepare her for university",
+     "Because Byron asked her to",
+     "To protect her from inheriting Byron's imagination",
+     "To help her become a teacher"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "was determined that Ada should not inherit what she saw as Byron's dangerous imagination",
+    "explain_kk": "Байронның қиялынан сақтау."
+   },
+   {
+    "prompt": "The Analytical Engine was completed in Babbage's lifetime.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аяқталмаған.",
+    "evidence": "It was never completed"
+   },
+   {
+    "prompt": "Where did the idea of punched cards come from?",
+    "options": [
+     "Music boxes",
+     "Weaving looms",
+     "Printing presses",
+     "Clocks"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a technique borrowed from weaving looms",
+    "explain_kk": "Тоқу станоктары."
+   },
+   {
+    "prompt": "Ada's notes were longer than the article she translated.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Үш есе ұзын.",
+    "evidence": "nearly three times as long as the original article"
+   },
+   {
+    "prompt": "What does Note G contain?",
+    "options": [
+     "A method to calculate Bernoulli numbers",
+     "A poem about machines",
+     "A letter to Babbage",
+     "A design for a new engine"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a step-by-step method for the engine to calculate a complex series of numbers known as Bernoulli numbers",
+    "explain_kk": "Бернулли сандарын есептеу әдісі."
+   },
+   {
+    "prompt": "What do some historians argue about Ada?",
+    "options": [
+     "She did not write the notes",
+     "She invented the Analytical Engine",
+     "She worked in Italy",
+     "Her mathematical contribution has been overstated"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Ada's mathematical contribution has been exaggerated",
+    "explain_kk": "Үлесі әсірелеп айтылған."
+   },
+   {
+    "prompt": "How did Ada's view of the engine differ from Babbage's?",
+    "options": [
+     "She thought it was useless",
+     "She thought it could think for itself",
+     "She saw it working with any symbols, even music",
+     "She wanted to sell it"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "it could work with any symbols, not just numbers",
+    "explain_kk": "Кез келген символмен жұмыс істей алады."
+   },
+   {
+    "prompt": "Ada believed the engine could create original ideas.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өздігінен ештеңе жасай алмайды деді.",
+    "evidence": "has no pretensions to originate anything"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A programming language was named 'Ada' in her ___. (1 word)",
+    "accept": [
+     "honour"
+    ],
+    "focus": "vocab",
+    "evidence": "in her honour",
+    "explain_kk": "in honour of – құрметіне."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In Babbage's design, the part that held numbers was called the '___'. (1 word)",
+    "accept": [
+     "store"
+    ],
+    "focus": "vocab",
+    "evidence": "a 'store' for holding numbers",
+    "explain_kk": "store – жад (сақтау орны)."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "legitimate",
+    "ipa": "/lɪˈdʒɪtɪmət/",
+    "pos": "adjective",
+    "kk": "заңды",
+    "example": "A legitimate child."
+   },
+   {
+    "word": "separated",
+    "ipa": "/ˈsepəreɪtɪd/",
+    "pos": "verb",
+    "kk": "ажырасты",
+    "example": "Her parents separated."
+   },
+   {
+    "word": "inherit",
+    "ipa": "/ɪnˈherɪt/",
+    "pos": "verb",
+    "kk": "мұра ету",
+    "example": "Inherit a house."
+   },
+   {
+    "word": "ambitious",
+    "ipa": "/æmˈbɪʃəs/",
+    "pos": "adjective",
+    "kk": "өршіл, ауқымды",
+    "example": "An ambitious plan."
+   },
+   {
+    "word": "punched",
+    "ipa": "/pʌntʃt/",
+    "pos": "adjective",
+    "kk": "тесілген",
+    "example": "Punched cards."
+   },
+   {
+    "word": "looms",
+    "ipa": "/luːmz/",
+    "pos": "noun",
+    "kk": "тоқу станоктары",
+    "example": "Weaving looms."
+   },
+   {
+    "word": "exaggerated",
+    "ipa": "/ɪɡˈzædʒəreɪtɪd/",
+    "pos": "verb",
+    "kk": "асыра айтылған",
+    "example": "The story was exaggerated."
+   },
+   {
+    "word": "disputed",
+    "ipa": "/dɪˈspjuːtɪd/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "A disputed border."
+   },
+   {
+    "word": "elaborate",
+    "ipa": "/ɪˈlæbərət/",
+    "pos": "adjective",
+    "kk": "күрделі, мұқият",
+    "example": "An elaborate design."
+   },
+   {
+    "word": "pioneers",
+    "ipa": "/ˌpaɪəˈnɪəz/",
+    "pos": "noun",
+    "kk": "алғашқы жол салушылар",
+    "example": "Aviation pioneers."
+   },
+   {
+    "word": "recognising",
+    "ipa": "/ˈrekəɡnaɪzɪŋ/",
+    "pos": "verb",
+    "kk": "мойындау",
+    "example": "Recognising effort."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of computing and Ada Lovelace's 1843 notes"
+  }
+ },
+ {
+  "id": "b2-r-203",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Venice and the battle against the sea",
+  "minutes": 11,
+  "text": [
+   "For more than a thousand years, Venice has lived with water. Built on over a hundred small islands in a shallow lagoon in north-east Italy, the city has canals instead of streets and boats instead of cars. But the relationship has always been fragile, and in recent decades the sea has been winning.",
+   "Venetians use the term acqua alta, 'high water', for the floods that occur when strong winds from the south push water from the Adriatic Sea into the lagoon at the same time as a high tide. In the past, such floods were occasional. Today, St Mark's Square, the lowest part of the city, floods dozens of times a year. On 12 November 2019, the water reached 187 centimetres above normal, the second-highest level ever recorded, causing serious damage to churches, shops and homes.",
+   "Two forces are working against the city. First, Venice is sinking. Much of this subsidence was caused in the twentieth century by the pumping of groundwater for industry, which was stopped in the 1970s, but the city is still sinking slowly because of natural processes. Second, the sea is rising as the climate warms. Together, these mean that the water level relative to the city has risen by around thirty centimetres since 1900.",
+   "Italy's answer is MOSE, a system of seventy-eight huge yellow gates installed on the seabed at the three entrances to the lagoon. Normally they lie flat and invisible. When a dangerous tide is forecast, air is pumped into them and they rise to form a wall that separates the lagoon from the sea. The project was first planned in the 1980s, but delays and a major corruption scandal meant that it was not used until October 2020. Its cost has been estimated at more than six billion euros.",
+   "Since then, MOSE has prevented dozens of floods. However, critics have concerns. The gates are designed for a sea-level rise of about twenty to thirty centimetres; if the sea rises faster, they will have to close so often that the lagoon could become cut off from the sea, harming the fish and plants that depend on exchanges of water. Some scientists say that, in the long term, more radical solutions may be needed.",
+   "Meanwhile, Venice also faces a human problem. Its population has fallen from around 175,000 in 1951 to under 50,000 in the historic centre, while millions of tourists visit each year. In 2024, the city began charging day visitors an entry fee on busy days, hoping to protect a place that many fear is turning into a museum."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the first paragraph?",
+    "options": [
+     "Venice has no cars",
+     "Venice's relationship with the sea is under growing threat",
+     "Venice was built recently",
+     "Venice is the largest city in Italy"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "in recent decades the sea has been winning",
+    "explain_kk": "Теңіз басым түсіп келеді."
+   },
+   {
+    "prompt": "What causes acqua alta?",
+    "options": [
+     "Southern winds combined with a high tide",
+     "Heavy rain alone",
+     "Melting snow",
+     "Ships entering the lagoon"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "strong winds from the south push water from the Adriatic Sea into the lagoon at the same time as a high tide",
+    "explain_kk": "Жел мен су тасуы қатар."
+   },
+   {
+    "prompt": "The 2019 flood was the highest ever recorded in Venice.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екінші орында.",
+    "evidence": "the second-highest level ever recorded"
+   },
+   {
+    "prompt": "Pumping of groundwater for industry continues today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1970 жылдары тоқтатылды.",
+    "evidence": "which was stopped in the 1970s"
+   },
+   {
+    "prompt": "By how much has the water risen relative to the city since 1900?",
+    "options": [
+     "About 3 cm",
+     "About 187 cm",
+     "About 78 cm",
+     "About 30 cm"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "risen by around thirty centimetres since 1900",
+    "explain_kk": "Шамамен 30 см."
+   },
+   {
+    "prompt": "What happens to the MOSE gates when a dangerous tide is forecast?",
+    "options": [
+     "They are removed",
+     "They are filled with sand",
+     "Air is pumped in and they rise",
+     "Boats pull them up"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "air is pumped into them and they rise",
+    "explain_kk": "Ауа толтырылып, көтеріледі."
+   },
+   {
+    "prompt": "MOSE was used for the first time in October 2020.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it was not used until October 2020"
+   },
+   {
+    "prompt": "The MOSE project was completed on schedule.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кешіктірілді.",
+    "evidence": "delays and a major corruption scandal"
+   },
+   {
+    "prompt": "What do critics fear if the sea rises faster than expected?",
+    "options": [
+     "The gates will break",
+     "The lagoon could be cut off from the sea too often",
+     "Tourists will stop coming",
+     "The city will float"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the lagoon could become cut off from the sea",
+    "explain_kk": "Лагуна теңізден жиі оқшауланады."
+   },
+   {
+    "prompt": "The word 'radical' in paragraph 5 is closest in meaning to",
+    "options": [
+     "fundamental and far-reaching",
+     "cheap",
+     "temporary",
+     "traditional"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "more radical solutions may be needed",
+    "explain_kk": "radical – түбегейлі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The gradual sinking of land is called ___. (1 word)",
+    "accept": [
+     "subsidence"
+    ],
+    "focus": "vocab",
+    "evidence": "Much of this subsidence",
+    "explain_kk": "subsidence – жердің шөгуі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Since 2024, day visitors pay an entry ___ on busy days. (1 word)",
+    "accept": [
+     "fee"
+    ],
+    "focus": "vocab",
+    "evidence": "charging day visitors an entry fee",
+    "explain_kk": "fee – ақы, төлем."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "lagoon",
+    "ipa": "/ləˈɡuːn/",
+    "pos": "noun",
+    "kk": "лагуна",
+    "example": "A blue lagoon."
+   },
+   {
+    "word": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "pos": "adjective",
+    "kk": "нәзік, осал",
+    "example": "A fragile vase."
+   },
+   {
+    "word": "occasional",
+    "ipa": "/əˈkeɪʒənl/",
+    "pos": "adjective",
+    "kk": "анда-санда болатын",
+    "example": "An occasional visit."
+   },
+   {
+    "word": "subsidence",
+    "ipa": "/səbˈsaɪdns/",
+    "pos": "noun",
+    "kk": "шөгу",
+    "example": "Land subsidence."
+   },
+   {
+    "word": "relative",
+    "ipa": "/ˈrelətɪv/",
+    "pos": "adjective",
+    "kk": "салыстырмалы",
+    "example": "Relative to the city."
+   },
+   {
+    "word": "seabed",
+    "ipa": "/ˈsiːbed/",
+    "pos": "noun",
+    "kk": "теңіз түбі",
+    "example": "On the seabed."
+   },
+   {
+    "word": "invisible",
+    "ipa": "/ɪnˈvɪzəbl/",
+    "pos": "adjective",
+    "kk": "көрінбейтін",
+    "example": "Invisible ink."
+   },
+   {
+    "word": "forecast",
+    "ipa": "/ˈfɔːkɑːst/",
+    "pos": "verb",
+    "kk": "болжанды",
+    "example": "Rain is forecast."
+   },
+   {
+    "word": "corruption",
+    "ipa": "/kəˈrʌpʃn/",
+    "pos": "noun",
+    "kk": "сыбайлас жемқорлық",
+    "example": "Fight corruption."
+   },
+   {
+    "word": "exchanges",
+    "ipa": "/ɪksˈtʃeɪndʒɪz/",
+    "pos": "noun",
+    "kk": "алмасу",
+    "example": "Water exchanges."
+   },
+   {
+    "word": "radical",
+    "ipa": "/ˈrædɪkl/",
+    "pos": "adjective",
+    "kk": "түбегейлі",
+    "example": "Radical change."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on reports on Venice flooding and the MOSE project"
+  }
+ },
+ {
+  "id": "b2-r-204",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "space",
+  "title": "The Golden Record: a message for aliens",
+  "minutes": 11,
+  "text": [
+   "In 1977, NASA launched two spacecraft, Voyager 1 and Voyager 2, to study Jupiter, Saturn and the outer planets. Their mission was scientific, but each also carried an unusual passenger: a gold-plated copper disc, about thirty centimetres across, containing sounds and images from Earth. The Golden Record was designed as a message to any intelligent beings who might one day find the spacecraft drifting between the stars.",
+   "The record was put together in less than a year by a committee led by the astronomer Carl Sagan. It contains 115 images, encoded as sound signals, showing everything from DNA and the human body to cities, supermarkets and people eating and drinking. There are greetings in fifty-five languages, ancient and modern, from Akkadian, spoken in Mesopotamia thousands of years ago, to Chinese dialects. A recording of natural sounds includes wind, thunder, birds, whales and a mother kissing her child.",
+   "Music takes up the largest part of the record: ninety minutes from many cultures, including Bach, Beethoven, Chuck Berry's 'Johnny B. Goode', Indian ragas, Peruvian pan pipes and singing from Georgia, Azerbaijan and Japan. The team also recorded the brain waves of Ann Druyan, the project's creative director, while she thought about various subjects, including, as she later revealed, what it was like to fall in love.",
+   "How would aliens play the record? On the cover, the team engraved instructions in the form of diagrams, showing how to use the needle provided and how to turn the signals into pictures. To show where the record came from, they included a map locating the Sun relative to fourteen pulsars, stars that send out regular radio pulses, which could act like cosmic lighthouses.",
+   "Not everyone approved. Some critics asked whether it was wise to tell possible aliens where we live. Others pointed out that the record presented an idealised picture of humanity, leaving out war, poverty and disease. Sagan himself admitted that the chances of the record ever being found were extremely small. Space is vast, and Voyager 1 will not pass close to another star for about forty thousand years.",
+   "Perhaps the record's real audience is us. It asks what we would choose to say about ourselves if we had only one chance, and it reminds us how small and connected our world is. Voyager 1, now more than twenty-four billion kilometres away, is the most distant human-made object, still sending weak signals home."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the main mission of the Voyager spacecraft?",
+    "options": [
+     "To find aliens",
+     "To play music in space",
+     "To map the Sun",
+     "To study the outer planets"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "to study Jupiter, Saturn and the outer planets",
+    "explain_kk": "Сыртқы планеталарды зерттеу."
+   },
+   {
+    "prompt": "The Golden Record is made of pure gold.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Алтын жалатылған мыс.",
+    "evidence": "a gold-plated copper disc"
+   },
+   {
+    "prompt": "Carl Sagan led the committee that created the record.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a committee led by the astronomer Carl Sagan"
+   },
+   {
+    "prompt": "How were the images stored on the record?",
+    "options": [
+     "As printed photographs",
+     "As paintings",
+     "As sound signals",
+     "As written descriptions"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "encoded as sound signals",
+    "explain_kk": "Дыбыс сигналдары ретінде."
+   },
+   {
+    "prompt": "What does the record include from Akkadian?",
+    "options": [
+     "Music",
+     "A greeting",
+     "An image",
+     "A map"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "There are greetings in fifty-five languages, ancient and modern, from Akkadian",
+    "explain_kk": "Сәлемдесу."
+   },
+   {
+    "prompt": "Music takes up most of the record.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ең үлкен бөлігі.",
+    "evidence": "Music takes up the largest part of the record"
+   },
+   {
+    "prompt": "What did Ann Druyan later reveal?",
+    "options": [
+     "She thought about falling in love while her brain waves were recorded",
+     "She chose all the music",
+     "She disagreed with Sagan",
+     "She designed the cover"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "what it was like to fall in love",
+    "explain_kk": "Ғашық болу туралы ойлаған."
+   },
+   {
+    "prompt": "Why does the writer compare pulsars to lighthouses?",
+    "options": [
+     "They are bright and white",
+     "They are on Earth",
+     "They guide ships",
+     "Their regular signals can help locate a position"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "which could act like cosmic lighthouses",
+    "explain_kk": "Тұрақты сигналдар орынды анықтауға көмектеседі."
+   },
+   {
+    "prompt": "What criticism of the record is mentioned?",
+    "options": [
+     "It was too expensive",
+     "It had no music",
+     "It showed only the positive side of humanity",
+     "It was too heavy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "presented an idealised picture of humanity",
+    "explain_kk": "Адамзатты тек жақсы жағынан көрсетті."
+   },
+   {
+    "prompt": "Sagan was confident that aliens would find the record.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мүмкіндігі өте аз деді.",
+    "evidence": "the chances of the record ever being found were extremely small"
+   },
+   {
+    "prompt": "What does the writer suggest in the final paragraph?",
+    "options": [
+     "The record was a waste of money",
+     "The record is really meaningful for humans",
+     "Voyager has stopped working",
+     "Aliens have replied"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "Perhaps the record's real audience is us",
+    "explain_kk": "Шын мәнінде бізге арналған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Instructions were ___ on the record's cover as diagrams. (1 word)",
+    "accept": [
+     "engraved"
+    ],
+    "focus": "vocab",
+    "evidence": "the team engraved instructions",
+    "explain_kk": "engrave – ою, гравюралау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "spacecraft",
+    "ipa": "/ˈspeɪskrɑːft/",
+    "pos": "noun",
+    "kk": "ғарыш аппараты",
+    "example": "A robotic spacecraft."
+   },
+   {
+    "word": "drifting",
+    "ipa": "/ˈdrɪftɪŋ/",
+    "pos": "verb",
+    "kk": "қалқып жүру",
+    "example": "A boat drifting at sea."
+   },
+   {
+    "word": "encoded",
+    "ipa": "/ɪnˈkəʊdɪd/",
+    "pos": "verb",
+    "kk": "кодталған",
+    "example": "Encoded data."
+   },
+   {
+    "word": "greetings",
+    "ipa": "/ˈɡriːtɪŋz/",
+    "pos": "noun",
+    "kk": "сәлемдесулер",
+    "example": "Warm greetings."
+   },
+   {
+    "word": "dialects",
+    "ipa": "/ˈdaɪəlekts/",
+    "pos": "noun",
+    "kk": "диалектілер",
+    "example": "Local dialects."
+   },
+   {
+    "word": "revealed",
+    "ipa": "/rɪˈviːld/",
+    "pos": "verb",
+    "kk": "ашып айтты",
+    "example": "She revealed a secret."
+   },
+   {
+    "word": "engraved",
+    "ipa": "/ɪnˈɡreɪvd/",
+    "pos": "verb",
+    "kk": "ойып жазды",
+    "example": "Engraved on a ring."
+   },
+   {
+    "word": "pulsars",
+    "ipa": "/ˈpʌlsɑːz/",
+    "pos": "noun",
+    "kk": "пульсарлар",
+    "example": "Pulsars spin fast."
+   },
+   {
+    "word": "idealised",
+    "ipa": "/aɪˈdɪəlaɪzd/",
+    "pos": "adjective",
+    "kk": "идеалдандырылған",
+    "example": "An idealised image."
+   },
+   {
+    "word": "poverty",
+    "ipa": "/ˈpɒvəti/",
+    "pos": "noun",
+    "kk": "кедейлік",
+    "example": "Live in poverty."
+   },
+   {
+    "word": "vast",
+    "ipa": "/vɑːst/",
+    "pos": "adjective",
+    "kk": "ұлан-ғайыр",
+    "example": "A vast desert."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on NASA information about the Voyager Golden Record"
+  }
+ },
+ {
+  "id": "b2-r-205",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The chemistry of cooking: why food turns brown",
+  "minutes": 11,
+  "text": [
+   "Why does toast smell so much better than bread? Why does a grilled steak taste different from a boiled one? The answer lies in a group of chemical reactions named after Louis-Camille Maillard, a French doctor and chemist who first described them in 1912. Without knowing it, every cook who has fried an onion or roasted coffee beans has been a practical chemist.",
+   "The Maillard reaction takes place between amino acids, the building blocks of proteins, and certain types of sugar when they are heated together. It is not a single reaction but a complex network of hundreds of them, producing a wide range of new molecules. Some of these are brown pigments; others are responsible for the rich, savoury smells and flavours we associate with baked, roasted and fried food. The exact flavours depend on which amino acids and sugars are present, which is why roasted meat, bread crust and chocolate all taste different.",
+   "Temperature is crucial. The reaction happens slowly at room temperature but speeds up greatly above about 140 degrees Celsius. This explains why boiled food does not brown: water cannot get hotter than 100 degrees at normal pressure. It is also why cooks are advised to dry meat before frying it, since moisture on the surface keeps it too cool for browning. Adding a little baking soda can also speed up the reaction, because the reaction works faster in less acidic conditions.",
+   "The Maillard reaction is often confused with caramelisation, but they are different. Caramelisation involves only sugar, which breaks down when heated to high temperatures, producing the sweet, slightly bitter taste of caramel. The Maillard reaction needs proteins as well, which is why it produces more savoury flavours.",
+   "Not all browning is welcome. In 2002, Swedish scientists discovered that a substance called acrylamide forms when starchy foods, such as potatoes and bread, are cooked at high temperatures. Acrylamide causes cancer in laboratory animals at high doses, although evidence for a risk to humans at normal levels of consumption is limited. Food safety agencies advise cooking chips and toast to a golden yellow colour rather than dark brown.",
+   "The reaction is also important far beyond the kitchen. Food manufacturers use it to create flavourings, and scientists study similar reactions in the human body, where sugars slowly combine with proteins over a lifetime, a process linked to ageing and to complications of diabetes. A simple slice of toast, it turns out, connects cooking with some of the central questions of biochemistry."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the writer's main point in the first paragraph?",
+    "options": [
+     "Everyday cooking involves chemistry",
+     "Toast is healthier than bread",
+     "Maillard was a famous chef",
+     "Grilled food is better than boiled food"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "every cook who has fried an onion or roasted coffee beans has been a practical chemist",
+    "explain_kk": "Аспазшылық – химия."
+   },
+   {
+    "prompt": "Maillard first described the reactions in the nineteenth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1912 жылы – ХХ ғасыр.",
+    "evidence": "who first described them in 1912"
+   },
+   {
+    "prompt": "Why do roasted meat, bread crust and chocolate taste different?",
+    "options": [
+     "They are cooked for different times",
+     "They use different oils",
+     "They are cooked at different heights",
+     "They contain different amino acids and sugars"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "depend on which amino acids and sugars are present",
+    "explain_kk": "Әр түрлі амин қышқылдары мен қант."
+   },
+   {
+    "prompt": "Why does boiled food not turn brown?",
+    "options": [
+     "Water removes the sugar",
+     "Boiling destroys proteins",
+     "Water cannot exceed 100 degrees at normal pressure",
+     "Boiled food has no amino acids"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "water cannot get hotter than 100 degrees at normal pressure",
+    "explain_kk": "Су 100°-тан ыстық болмайды."
+   },
+   {
+    "prompt": "Cooks are advised to dry meat before frying it.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "cooks are advised to dry meat before frying it"
+   },
+   {
+    "prompt": "Why can baking soda speed up browning?",
+    "options": [
+     "It adds sugar",
+     "It makes conditions less acidic",
+     "It adds protein",
+     "It lowers the temperature"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the reaction works faster in less acidic conditions",
+    "explain_kk": "Қышқылдықты азайтады."
+   },
+   {
+    "prompt": "How is caramelisation different from the Maillard reaction?",
+    "options": [
+     "It involves only sugar",
+     "It needs proteins",
+     "It happens at room temperature",
+     "It produces savoury flavours"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Caramelisation involves only sugar",
+    "explain_kk": "Тек қант қатысады."
+   },
+   {
+    "prompt": "The word 'savoury' in paragraph 2 is closest in meaning to",
+    "options": [
+     "sweet",
+     "sour",
+     "tasteless",
+     "salty or spicy rather than sweet"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "rich, savoury smells and flavours",
+    "explain_kk": "savoury – тұзды-дәмді (тәтті емес)."
+   },
+   {
+    "prompt": "Acrylamide has been proven to cause cancer in humans at normal levels.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Адамға дәлелі шектеулі.",
+    "evidence": "evidence for a risk to humans at normal levels of consumption is limited"
+   },
+   {
+    "prompt": "Acrylamide was discovered by Swedish scientists.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Swedish scientists discovered that a substance called acrylamide forms"
+   },
+   {
+    "prompt": "The Maillard reaction was used in ancient Egyptian medicine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Amino acids are the building blocks of ___. (1 word)",
+    "accept": [
+     "proteins"
+    ],
+    "focus": "vocab",
+    "evidence": "the building blocks of proteins",
+    "explain_kk": "proteins – ақуыздар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "grilled",
+    "ipa": "/ɡrɪld/",
+    "pos": "adjective",
+    "kk": "отқа қақталған",
+    "example": "Grilled fish."
+   },
+   {
+    "word": "roasted",
+    "ipa": "/ˈrəʊstɪd/",
+    "pos": "verb",
+    "kk": "қуырылған",
+    "example": "Roasted chicken."
+   },
+   {
+    "word": "pigments",
+    "ipa": "/ˈpɪɡmənts/",
+    "pos": "noun",
+    "kk": "пигменттер, бояғыштар",
+    "example": "Natural pigments."
+   },
+   {
+    "word": "savoury",
+    "ipa": "/ˈseɪvəri/",
+    "pos": "adjective",
+    "kk": "дәмді (тәтті емес)",
+    "example": "Savoury snacks."
+   },
+   {
+    "word": "crust",
+    "ipa": "/krʌst/",
+    "pos": "noun",
+    "kk": "қабық",
+    "example": "Bread crust."
+   },
+   {
+    "word": "crucial",
+    "ipa": "/ˈkruːʃl/",
+    "pos": "adjective",
+    "kk": "шешуші",
+    "example": "A crucial moment."
+   },
+   {
+    "word": "moisture",
+    "ipa": "/ˈmɔɪstʃə/",
+    "pos": "noun",
+    "kk": "ылғал",
+    "example": "Moisture in the air."
+   },
+   {
+    "word": "acidic",
+    "ipa": "/əˈsɪdɪk/",
+    "pos": "adjective",
+    "kk": "қышқыл",
+    "example": "Acidic soil."
+   },
+   {
+    "word": "starchy",
+    "ipa": "/ˈstɑːtʃi/",
+    "pos": "adjective",
+    "kk": "крахмалды",
+    "example": "Starchy foods."
+   },
+   {
+    "word": "consumption",
+    "ipa": "/kənˈsʌmpʃn/",
+    "pos": "noun",
+    "kk": "тұтыну",
+    "example": "Energy consumption."
+   },
+   {
+    "word": "complications",
+    "ipa": "/ˌkɒmplɪˈkeɪʃnz/",
+    "pos": "noun",
+    "kk": "асқынулар",
+    "example": "Serious complications."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on food chemistry research on the Maillard reaction"
+  }
+ }
+]

@@ -1,0 +1,1079 @@
+[
+ {
+  "id": "b1-r-136",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Why do chilli peppers taste hot?",
+  "minutes": 8,
+  "text": [
+   "Bite into a chilli pepper and within seconds your mouth feels as if it is on fire. Your eyes may water, your nose may run and your face may turn red. Yet the pepper is not actually hot at all. Your brain has simply been tricked.",
+   "The trick is played by a chemical called capsaicin. Our mouths contain special receptors whose normal job is to detect dangerous heat, for example from a cup of tea that is too hot. Capsaicin happens to fit these receptors perfectly, like a key in a lock. When it does, the receptors send the same signal to the brain as real heat would. The brain responds as if you were being burned: you sweat, your heart rate rises and you feel pain.",
+   "The 'heat' of peppers is measured on the Scoville scale, created in 1912 by the American chemist Wilbur Scoville. A sweet bell pepper scores zero, a jalapeño a few thousand units, and the hottest peppers in the world more than two million.",
+   "Why would a plant produce such a chemical? Scientists believe it protects the pepper from mammals, such as mice, whose teeth destroy the seeds. Birds, however, do not have the same receptors and can eat even the hottest peppers without feeling anything. They swallow the seeds whole and spread them over long distances, which helps the plant.",
+   "If you eat something too spicy, water is not much help, because capsaicin does not dissolve well in water. Milk or yoghurt works better, because a protein in milk surrounds the capsaicin and washes it away.",
+   "Strangely, millions of people enjoy this pain. Some researchers think that the body releases natural painkillers in response, creating a pleasant feeling. Others suggest that eating chillies is like riding a roller coaster: a safe way to experience danger."
+  ],
+  "questions": [
+   {
+    "prompt": "Chilli peppers are physically hot.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шын мәнінде ыстық емес.",
+    "evidence": "the pepper is not actually hot at all"
+   },
+   {
+    "prompt": "What is the normal job of the receptors in our mouths?",
+    "options": [
+     "To taste sugar",
+     "To detect dangerous heat",
+     "To produce saliva",
+     "To fight bacteria"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "whose normal job is to detect dangerous heat",
+    "explain_kk": "Қауіпті ыстықты сезу."
+   },
+   {
+    "prompt": "Why does the writer compare capsaicin to a key?",
+    "options": [
+     "It fits the heat receptors perfectly",
+     "It opens the mouth",
+     "It is made of metal",
+     "It locks the taste"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Capsaicin happens to fit these receptors perfectly, like a key in a lock",
+    "explain_kk": "Рецепторға дәл сәйкес келеді."
+   },
+   {
+    "prompt": "A bell pepper scores zero on the Scoville scale.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Нөл.",
+    "evidence": "A sweet bell pepper scores zero"
+   },
+   {
+    "prompt": "Wilbur Scoville grew the hottest pepper in the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "prompt": "Why do scientists think peppers produce capsaicin?",
+    "options": [
+     "To attract insects",
+     "To grow faster",
+     "To change colour",
+     "To protect seeds from mammals"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "it protects the pepper from mammals",
+    "explain_kk": "Тұқымды сүтқоректілерден қорғау."
+   },
+   {
+    "prompt": "Birds feel the same burning sensation as humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Құстар сезбейді.",
+    "evidence": "Birds, however, do not have the same receptors"
+   },
+   {
+    "prompt": "Why is milk better than water after spicy food?",
+    "options": [
+     "It is colder",
+     "It contains sugar",
+     "A protein in it removes capsaicin",
+     "It is thicker"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a protein in milk surrounds the capsaicin and washes it away",
+    "explain_kk": "Ақуыз капсаицинді шайып кетеді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Capsaicin does not ___ well in water. (1 word)",
+    "accept": [
+     "dissolve"
+    ],
+    "focus": "vocab",
+    "evidence": "capsaicin does not dissolve well in water",
+    "explain_kk": "dissolve – еру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Eating chillies may be like riding a roller ___. (1 word)",
+    "accept": [
+     "coaster"
+    ],
+    "focus": "vocab",
+    "evidence": "riding a roller coaster",
+    "explain_kk": "roller coaster – американ төбешігі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tricked",
+    "ipa": "/trɪkt/",
+    "pos": "verb",
+    "kk": "алданды",
+    "example": "He tricked me into paying."
+   },
+   {
+    "word": "receptors",
+    "ipa": "/rɪˈseptəz/",
+    "pos": "noun",
+    "kk": "рецепторлар",
+    "example": "Our skin has heat receptors."
+   },
+   {
+    "word": "detect",
+    "ipa": "/dɪˈtekt/",
+    "pos": "verb",
+    "kk": "анықтау, сезу",
+    "example": "Dogs can detect drugs."
+   },
+   {
+    "word": "signal",
+    "ipa": "/ˈsɪɡnəl/",
+    "pos": "noun",
+    "kk": "сигнал",
+    "example": "The brain receives a signal."
+   },
+   {
+    "word": "sweat",
+    "ipa": "/swet/",
+    "pos": "verb",
+    "kk": "терлеу",
+    "example": "I sweat when I run."
+   },
+   {
+    "word": "scale",
+    "ipa": "/skeɪl/",
+    "pos": "noun",
+    "kk": "шкала",
+    "example": "Rate it on a scale of 1 to 10."
+   },
+   {
+    "word": "mammals",
+    "ipa": "/ˈmæməlz/",
+    "pos": "noun",
+    "kk": "сүтқоректілер",
+    "example": "Whales are mammals."
+   },
+   {
+    "word": "swallow",
+    "ipa": "/ˈswɒləʊ/",
+    "pos": "verb",
+    "kk": "жұту",
+    "example": "Swallow the pill with water."
+   },
+   {
+    "word": "spicy",
+    "ipa": "/ˈspaɪsi/",
+    "pos": "adjective",
+    "kk": "ащы",
+    "example": "I love spicy food."
+   },
+   {
+    "word": "painkillers",
+    "ipa": "/ˈpeɪnkɪləz/",
+    "pos": "noun",
+    "kk": "ауырсынуды басатын дәрілер",
+    "example": "Take painkillers for a headache."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-137",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "people",
+  "title": "Kanysh Satbayev: the man who found copper in the steppe",
+  "minutes": 8,
+  "text": [
+   "Many people in Kazakhstan know the name Satbayev from a university, a city and countless streets. But fewer know the story of the man behind the name: a geologist whose discoveries helped turn the steppe into one of the most important mining regions in the world.",
+   "Kanysh Satbayev was born in 1899 in the Pavlodar region. As a child he studied at a local school, and later at a teachers' seminary in Semey, where he became interested in science. In 1921 he met a geologist who saw his talent and encouraged him to study mining. Satbayev went to Tomsk, in Siberia, and graduated as a mining engineer in 1926, becoming one of the first Kazakhs with this qualification.",
+   "Soon afterwards he was sent to work in central Kazakhstan, near a place called Zhezkazgan. Earlier geologists had found traces of copper there but believed the deposits were too small to be useful. Satbayev did not agree. He spent years walking across the dry land, studying rocks and drilling. He became convinced that Zhezkazgan contained one of the largest copper deposits in the world, and his research eventually proved him right.",
+   "His work became especially important during the Second World War, when copper and other metals were urgently needed. Zhezkazgan's ore was used to produce weapons and equipment, and Satbayev also helped to find manganese, another important metal for making steel.",
+   "In 1946, when the Academy of Sciences of the Kazakh SSR was founded, Satbayev became its first president. He encouraged young scientists and helped develop many areas of research, not only geology. He also loved history and literature and wrote about Kazakh culture.",
+   "Satbayev died in 1964. The city that grew up near the copper mines was later named Satbayev in his honour, and the leading technical university in Almaty also carries his name."
+  ],
+  "questions": [
+   {
+    "prompt": "Satbayev was born in the Pavlodar region.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Павлодар облысы.",
+    "evidence": "born in 1899 in the Pavlodar region"
+   },
+   {
+    "prompt": "Who encouraged Satbayev to study mining?",
+    "options": [
+     "His father",
+     "A geologist he met in 1921",
+     "A teacher in Tomsk",
+     "A government minister"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "In 1921 he met a geologist who saw his talent and encouraged him",
+    "explain_kk": "1921 жылы кездескен геолог."
+   },
+   {
+    "prompt": "He studied mining in Moscow.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Томскіде оқыған.",
+    "evidence": "Satbayev went to Tomsk, in Siberia"
+   },
+   {
+    "prompt": "What did earlier geologists think about Zhezkazgan?",
+    "options": [
+     "Its copper deposits were too small to be useful",
+     "It had huge gold deposits",
+     "It had no minerals",
+     "It was too cold to work"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "believed the deposits were too small to be useful",
+    "explain_kk": "Кен аз деп ойлаған."
+   },
+   {
+    "prompt": "How did Satbayev study the area?",
+    "options": [
+     "From aeroplanes",
+     "From old maps only",
+     "By asking local people",
+     "By walking, studying rocks and drilling"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "walking across the dry land, studying rocks and drilling",
+    "explain_kk": "Жаяу жүріп, жынысты зерттеп, бұрғылаған."
+   },
+   {
+    "prompt": "Satbayev's research proved that Zhezkazgan's copper deposit was very large.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Дұрыс болып шықты.",
+    "evidence": "his research eventually proved him right"
+   },
+   {
+    "prompt": "Why was his work important during the war?",
+    "options": [
+     "He became a soldier",
+     "He built factories abroad",
+     "Copper and other metals were urgently needed",
+     "He wrote war songs"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "when copper and other metals were urgently needed",
+    "explain_kk": "Металл қатты қажет болды."
+   },
+   {
+    "prompt": "Satbayev was only interested in geology.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тарих пен әдебиетті де сүйген.",
+    "evidence": "He also loved history and literature"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 1946 Satbayev became the first ___ of the Academy of Sciences. (1 word)",
+    "accept": [
+     "president"
+    ],
+    "focus": "vocab",
+    "evidence": "Satbayev became its first president",
+    "explain_kk": "president – президент."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Manganese is an important metal for making ___. (1 word)",
+    "accept": [
+     "steel"
+    ],
+    "focus": "vocab",
+    "evidence": "another important metal for making steel",
+    "explain_kk": "steel – болат."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "geologist",
+    "ipa": "/dʒiˈɒlədʒɪst/",
+    "pos": "noun",
+    "kk": "геолог",
+    "example": "The geologist studied the rocks."
+   },
+   {
+    "word": "mining",
+    "ipa": "/ˈmaɪnɪŋ/",
+    "pos": "noun",
+    "kk": "кен өндіру",
+    "example": "Mining is important for the economy."
+   },
+   {
+    "word": "seminary",
+    "ipa": "/ˈsemɪnəri/",
+    "pos": "noun",
+    "kk": "семинария (оқу орны)",
+    "example": "He studied at a teachers' seminary."
+   },
+   {
+    "word": "graduated",
+    "ipa": "/ˈɡrædʒueɪtɪd/",
+    "pos": "verb",
+    "kk": "бітірді",
+    "example": "She graduated in 2020."
+   },
+   {
+    "word": "qualification",
+    "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "біліктілік",
+    "example": "You need a teaching qualification."
+   },
+   {
+    "word": "traces",
+    "ipa": "/ˈtreɪsɪz/",
+    "pos": "noun",
+    "kk": "іздер",
+    "example": "There were traces of gold in the river."
+   },
+   {
+    "word": "deposits",
+    "ipa": "/dɪˈpɒzɪts/",
+    "pos": "noun",
+    "kk": "кен орындары",
+    "example": "The region has rich coal deposits."
+   },
+   {
+    "word": "drilling",
+    "ipa": "/ˈdrɪlɪŋ/",
+    "pos": "noun",
+    "kk": "бұрғылау",
+    "example": "Drilling for oil is expensive."
+   },
+   {
+    "word": "ore",
+    "ipa": "/ɔː/",
+    "pos": "noun",
+    "kk": "кен",
+    "example": "Iron ore is used to make steel."
+   },
+   {
+    "word": "honour",
+    "ipa": "/ˈɒnə/",
+    "pos": "noun",
+    "kk": "құрмет",
+    "example": "The street was named in his honour."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-138",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "How does a 3D printer work?",
+  "minutes": 8,
+  "text": [
+   "A normal printer puts ink on a flat sheet of paper. A 3D printer does something that sounds like science fiction: it builds solid objects, such as toys, tools, shoe soles or even parts of houses, from a digital design.",
+   "The basic idea is simple. First, a designer creates a three-dimensional model on a computer. Special software then slices this model into hundreds or thousands of very thin horizontal layers. The printer builds the object one layer at a time, from the bottom up, each layer sticking to the one below it. For this reason, the process is also called additive manufacturing: material is added, rather than cut away as in traditional methods.",
+   "The most common home printers work a little like a hot glue gun. A thin plastic thread is pushed through a heated nozzle, which moves across the surface and draws each layer with melted plastic. The plastic cools and hardens within seconds. Other printers use a laser to harden liquid resin or to fuse fine metal powder, which allows much more detailed or stronger objects.",
+   "The first 3D printing technology was developed in the 1980s by the American engineer Chuck Hull. For many years the machines were expensive and used mainly by large companies to make prototypes, early test versions of new products. Today a basic printer costs less than a smartphone.",
+   "3D printing has found surprising uses. Doctors print models of patients' organs to plan difficult operations, and some hospitals produce custom-made prosthetic hands for children, which must be replaced often as they grow. Construction companies have printed entire small houses from concrete in a few days.",
+   "There are limits, though. Printing is still slow compared with mass production in factories, and many printed objects are less strong. But for unique, complex or customised items, 3D printing is changing how things are made."
+  ],
+  "questions": [
+   {
+    "prompt": "What does a 3D printer produce?",
+    "options": [
+     "Flat images",
+     "Solid objects",
+     "Digital files",
+     "Ink"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "it builds solid objects",
+    "explain_kk": "Қатты заттар."
+   },
+   {
+    "prompt": "What does the software do with the 3D model?",
+    "options": [
+     "Slices it into thin layers",
+     "Paints it",
+     "Makes it bigger",
+     "Sends it by email"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "slices this model into hundreds or thousands of very thin horizontal layers",
+    "explain_kk": "Жұқа қабаттарға бөледі."
+   },
+   {
+    "prompt": "The printer builds objects from the top down.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Төменнен жоғары.",
+    "evidence": "from the bottom up"
+   },
+   {
+    "prompt": "Why is it called 'additive manufacturing'?",
+    "options": [
+     "It adds colour",
+     "It is added to other machines",
+     "It uses addition in maths",
+     "Material is added layer by layer"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "material is added, rather than cut away",
+    "explain_kk": "Материал қосылады."
+   },
+   {
+    "prompt": "How do common home printers work?",
+    "options": [
+     "Like a camera",
+     "Like a washing machine",
+     "Like a hot glue gun",
+     "Like a laser pointer"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "work a little like a hot glue gun",
+    "explain_kk": "Ыстық желім тапаншасы сияқты."
+   },
+   {
+    "prompt": "Some printers use lasers to harden liquid resin.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Лазермен шайырды қатайтады.",
+    "evidence": "use a laser to harden liquid resin"
+   },
+   {
+    "prompt": "Chuck Hull developed 3D printing in the 1990s.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1980 жылдары.",
+    "evidence": "developed in the 1980s by the American engineer Chuck Hull"
+   },
+   {
+    "prompt": "Why are printed prosthetic hands useful for children?",
+    "options": [
+     "They are made of metal",
+     "Children need new ones often as they grow",
+     "They are invisible",
+     "They never break"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "which must be replaced often as they grow",
+    "explain_kk": "Өскен сайын ауыстыру керек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Early test versions of new products are called ___. (1 word)",
+    "accept": [
+     "prototypes"
+    ],
+    "focus": "vocab",
+    "evidence": "to make prototypes",
+    "explain_kk": "prototype – прототип."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Printing is still slow compared with ___ production in factories. (1 word)",
+    "accept": [
+     "mass"
+    ],
+    "focus": "vocab",
+    "evidence": "compared with mass production",
+    "explain_kk": "mass production – жаппай өндіріс."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "solid",
+    "ipa": "/ˈsɒlɪd/",
+    "pos": "adjective",
+    "kk": "қатты, тұтас",
+    "example": "Ice is solid water."
+   },
+   {
+    "word": "digital",
+    "ipa": "/ˈdɪdʒɪtl/",
+    "pos": "adjective",
+    "kk": "цифрлық",
+    "example": "I have a digital camera."
+   },
+   {
+    "word": "slices",
+    "ipa": "/ˈslaɪsɪz/",
+    "pos": "verb",
+    "kk": "тіліктерге бөледі",
+    "example": "He slices the bread."
+   },
+   {
+    "word": "horizontal",
+    "ipa": "/ˌhɒrɪˈzɒntl/",
+    "pos": "adjective",
+    "kk": "көлденең",
+    "example": "Draw a horizontal line."
+   },
+   {
+    "word": "nozzle",
+    "ipa": "/ˈnɒzl/",
+    "pos": "noun",
+    "kk": "саптама, ұшы",
+    "example": "Clean the nozzle of the printer."
+   },
+   {
+    "word": "hardens",
+    "ipa": "/ˈhɑːdnz/",
+    "pos": "verb",
+    "kk": "қатаяды",
+    "example": "Clay hardens in the sun."
+   },
+   {
+    "word": "fuse",
+    "ipa": "/fjuːz/",
+    "pos": "verb",
+    "kk": "балқытып біріктіру",
+    "example": "Heat can fuse the pieces together."
+   },
+   {
+    "word": "prototypes",
+    "ipa": "/ˈprəʊtətaɪps/",
+    "pos": "noun",
+    "kk": "прототиптер",
+    "example": "They tested three prototypes."
+   },
+   {
+    "word": "prosthetic",
+    "ipa": "/prɒsˈθetɪk/",
+    "pos": "adjective",
+    "kk": "протездік",
+    "example": "He has a prosthetic leg."
+   },
+   {
+    "word": "customised",
+    "ipa": "/ˈkʌstəmaɪzd/",
+    "pos": "adjective",
+    "kk": "жеке тапсырыспен жасалған",
+    "example": "She has a customised phone case."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-139",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Introverts and extroverts: what's the difference?",
+  "minutes": 8,
+  "text": [
+   "Are you the kind of person who feels full of energy after a big party, or do you need a quiet evening alone to recover? Your answer may say something about where you sit between two famous personality types: introversion and extroversion.",
+   "The terms were made popular in the 1920s by the Swiss psychiatrist Carl Jung. He suggested that extroverts are directed towards the outside world of people and activity, while introverts are directed more towards their inner world of thoughts and feelings. Modern psychologists still use the idea, but they see it as a scale rather than two boxes. Most people are somewhere in the middle, and are sometimes called ambiverts.",
+   "A common myth is that introverts are simply shy. In fact, shyness is a fear of being judged by others, and both introverts and extroverts can be shy. Many introverts are confident speakers and enjoy company; they just prefer small groups or one-to-one conversations, and they find long social events tiring. Extroverts, by contrast, often feel bored or flat when they spend too much time alone.",
+   "Some research suggests that the difference may be partly biological. Introverts may react more strongly to stimulation such as noise and crowds, so they reach their comfortable limit sooner. Extroverts may need more stimulation to feel alert and happy.",
+   "In 2012, the writer Susan Cain published a bestselling book called 'Quiet', which argued that schools and workplaces often favour extroverts. Group work, open-plan offices and a focus on speaking up in meetings can make it harder for introverts to show their abilities. She suggested that teachers and managers should also value careful listening, deep concentration and independent work.",
+   "The message for students is useful: there is no 'better' type. Knowing your own style can help you choose how you study, how you rest and how you work with others."
+  ],
+  "questions": [
+   {
+    "prompt": "Who made the terms 'introvert' and 'extrovert' popular?",
+    "options": [
+     "Carl Jung",
+     "Susan Cain",
+     "Sigmund Freud",
+     "A modern teacher"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "made popular in the 1920s by the Swiss psychiatrist Carl Jung",
+    "explain_kk": "Карл Юнг."
+   },
+   {
+    "prompt": "Modern psychologists see personality as a scale, not two boxes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шкала ретінде.",
+    "evidence": "they see it as a scale rather than two boxes"
+   },
+   {
+    "prompt": "What is an 'ambivert'?",
+    "options": [
+     "A very shy person",
+     "An extreme extrovert",
+     "A psychologist",
+     "Someone between introvert and extrovert"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Most people are somewhere in the middle, and are sometimes called ambiverts",
+    "explain_kk": "Ортасындағы адам."
+   },
+   {
+    "prompt": "Introverts are always shy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұл миф.",
+    "evidence": "A common myth is that introverts are simply shy"
+   },
+   {
+    "prompt": "What is shyness, according to the text?",
+    "options": [
+     "Preferring to be alone",
+     "Being tired after parties",
+     "A fear of being judged by others",
+     "Disliking noise"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "shyness is a fear of being judged by others",
+    "explain_kk": "Басқалардың бағалауынан қорқу."
+   },
+   {
+    "prompt": "How might introverts react to noise and crowds?",
+    "options": [
+     "They need more of them",
+     "They react more strongly and reach their limit sooner",
+     "They do not notice them",
+     "They become more alert"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Introverts may react more strongly to stimulation",
+    "explain_kk": "Күштірек әсерленеді."
+   },
+   {
+    "prompt": "Susan Cain argued that workplaces often favour extroverts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Экстраверттерді артық көреді.",
+    "evidence": "argued that schools and workplaces often favour extroverts"
+   },
+   {
+    "prompt": "Susan Cain is a professor of psychology.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ (жазушы деп қана айтылған)."
+   },
+   {
+    "prompt": "What is the main message for students?",
+    "options": [
+     "No type is better; know your own style",
+     "Try to become an extrovert",
+     "Avoid group work",
+     "Introverts are smarter"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "there is no 'better' type",
+    "explain_kk": "Ешқайсысы артық емес."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Extroverts may need more ___ to feel alert and happy. (1 word)",
+    "accept": [
+     "stimulation"
+    ],
+    "focus": "vocab",
+    "evidence": "Extroverts may need more stimulation",
+    "explain_kk": "stimulation – тітіркендіргіш, қоздыру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "recover",
+    "ipa": "/rɪˈkʌvə/",
+    "pos": "verb",
+    "kk": "қалпына келу",
+    "example": "I need a day to recover."
+   },
+   {
+    "word": "psychiatrist",
+    "ipa": "/saɪˈkaɪətrɪst/",
+    "pos": "noun",
+    "kk": "психиатр",
+    "example": "She visited a psychiatrist."
+   },
+   {
+    "word": "inner",
+    "ipa": "/ˈɪnə/",
+    "pos": "adjective",
+    "kk": "ішкі",
+    "example": "He has a rich inner life."
+   },
+   {
+    "word": "shy",
+    "ipa": "/ʃaɪ/",
+    "pos": "adjective",
+    "kk": "ұялшақ",
+    "example": "The shy boy didn't speak."
+   },
+   {
+    "word": "confident",
+    "ipa": "/ˈkɒnfɪdənt/",
+    "pos": "adjective",
+    "kk": "өзіне сенімді",
+    "example": "She is a confident speaker."
+   },
+   {
+    "word": "tiring",
+    "ipa": "/ˈtaɪərɪŋ/",
+    "pos": "adjective",
+    "kk": "шаршататын",
+    "example": "It was a tiring day."
+   },
+   {
+    "word": "stimulation",
+    "ipa": "/ˌstɪmjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "қоздыру, тітіркендіру",
+    "example": "Babies need stimulation to learn."
+   },
+   {
+    "word": "alert",
+    "ipa": "/əˈlɜːt/",
+    "pos": "adjective",
+    "kk": "сергек",
+    "example": "Coffee keeps me alert."
+   },
+   {
+    "word": "favour",
+    "ipa": "/ˈfeɪvə/",
+    "pos": "verb",
+    "kk": "артық көру",
+    "example": "Teachers should not favour any student."
+   },
+   {
+    "word": "independent",
+    "ipa": "/ˌɪndɪˈpendənt/",
+    "pos": "adjective",
+    "kk": "дербес",
+    "example": "She is very independent."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-140",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The Great Green Wall of Africa",
+  "minutes": 8,
+  "text": [
+   "South of the Sahara Desert lies the Sahel, a long, dry belt of land that stretches across Africa from Senegal in the west to Djibouti in the east. Millions of people there depend on farming and herding animals. But over recent decades, droughts, overgrazing and the cutting of trees have damaged the soil, and in many places the land has been turning into desert.",
+   "In 2007, the African Union launched an ambitious project to fight this problem: the Great Green Wall. The original plan was to plant a line of trees about 8,000 kilometres long and 15 kilometres wide across the whole continent, like a living barrier against the desert. The goal for 2030 is to restore 100 million hectares of damaged land.",
+   "Over time, the idea changed. Experts realised that simply planting long lines of trees in very dry areas did not work well, because many young trees died without enough water or care. Today the 'wall' is better understood as a mosaic of different projects: protecting existing trees, improving farming methods, collecting rainwater and restoring grasslands, all chosen together with local communities.",
+   "Some of the most successful methods are surprisingly simple. In Niger, farmers have protected and pruned tree stumps that were still alive under their fields, letting them grow again. This approach has helped bring back trees on millions of hectares. In Burkina Faso, a farmer named Yacouba Sawadogo became famous for improving a traditional technique called zaï: digging small pits, filling them with compost and planting seeds inside them, so that rainwater and nutrients stay near the roots.",
+   "Progress has been slower than hoped. Reports suggest that only a part of the 2030 target has been reached, partly because of lack of money and conflicts in some countries. Still, supporters say the project has shown that land can be brought back to life when local people are involved, and that a green wall made of many small actions may be stronger than a single line of trees."
+  ],
+  "questions": [
+   {
+    "prompt": "The Sahel is located south of the Sahara.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сахараның оңтүстігінде.",
+    "evidence": "South of the Sahara Desert lies the Sahel"
+   },
+   {
+    "prompt": "Which is NOT mentioned as a cause of land damage?",
+    "options": [
+     "Droughts",
+     "Overgrazing",
+     "Cutting trees",
+     "Floods"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "droughts, overgrazing and the cutting of trees",
+    "explain_kk": "Су тасқыны аталмаған."
+   },
+   {
+    "prompt": "The Great Green Wall was launched by the United Nations.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Африка одағы бастаған.",
+    "evidence": "the African Union launched an ambitious project"
+   },
+   {
+    "prompt": "What was the original plan?",
+    "options": [
+     "To build a stone wall",
+     "To move people out of the Sahel",
+     "To plant a very long line of trees across Africa",
+     "To dig rivers"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "to plant a line of trees about 8,000 kilometres long",
+    "explain_kk": "Ұзын ағаш жолағын отырғызу."
+   },
+   {
+    "prompt": "Why did the original idea change?",
+    "options": [
+     "It was too expensive to buy seeds",
+     "Many young trees died in very dry areas",
+     "Local people refused",
+     "Trees grew too quickly"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "many young trees died without enough water or care",
+    "explain_kk": "Жас ағаштар қурап қалды."
+   },
+   {
+    "prompt": "How is the 'wall' understood today?",
+    "options": [
+     "A mosaic of different local projects",
+     "A single forest",
+     "A line of fences",
+     "A national park"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "a mosaic of different projects",
+    "explain_kk": "Әртүрлі жобалардың жиынтығы."
+   },
+   {
+    "prompt": "Farmers in Niger let old tree stumps grow again.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Түбірлерді қайта өсірген.",
+    "evidence": "farmers have protected and pruned tree stumps"
+   },
+   {
+    "prompt": "What is zaï?",
+    "options": [
+     "A type of tree",
+     "A machine for collecting water",
+     "A local language",
+     "Planting seeds in small pits filled with compost"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "digging small pits, filling them with compost and planting seeds inside them",
+    "explain_kk": "Компостпен толтырылған шұңқырларға егу."
+   },
+   {
+    "prompt": "The project has already fully reached its 2030 target.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бір бөлігі.",
+    "evidence": "only a part of the 2030 target has been reached"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The project aims to ___ 100 million hectares of damaged land. (1 word)",
+    "accept": [
+     "restore"
+    ],
+    "focus": "vocab",
+    "evidence": "to restore 100 million hectares",
+    "explain_kk": "restore – қалпына келтіру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "belt",
+    "ipa": "/belt/",
+    "pos": "noun",
+    "kk": "белдеу",
+    "example": "A green belt surrounds the city."
+   },
+   {
+    "word": "herding",
+    "ipa": "/ˈhɜːdɪŋ/",
+    "pos": "noun",
+    "kk": "мал бағу",
+    "example": "Herding sheep is hard work."
+   },
+   {
+    "word": "droughts",
+    "ipa": "/draʊts/",
+    "pos": "noun",
+    "kk": "құрғақшылықтар",
+    "example": "Droughts destroy crops."
+   },
+   {
+    "word": "overgrazing",
+    "ipa": "/ˌəʊvəˈɡreɪzɪŋ/",
+    "pos": "noun",
+    "kk": "жайылымды шамадан тыс пайдалану",
+    "example": "Overgrazing damages grassland."
+   },
+   {
+    "word": "ambitious",
+    "ipa": "/æmˈbɪʃəs/",
+    "pos": "adjective",
+    "kk": "өршіл, ауқымды",
+    "example": "It is an ambitious plan."
+   },
+   {
+    "word": "barrier",
+    "ipa": "/ˈbæriə/",
+    "pos": "noun",
+    "kk": "тосқауыл",
+    "example": "The river is a natural barrier."
+   },
+   {
+    "word": "restore",
+    "ipa": "/rɪˈstɔː/",
+    "pos": "verb",
+    "kk": "қалпына келтіру",
+    "example": "They restored the old church."
+   },
+   {
+    "word": "mosaic",
+    "ipa": "/məʊˈzeɪɪk/",
+    "pos": "noun",
+    "kk": "мозаика, жиынтық",
+    "example": "The city is a mosaic of cultures."
+   },
+   {
+    "word": "pruned",
+    "ipa": "/pruːnd/",
+    "pos": "verb",
+    "kk": "бұтады, кесті",
+    "example": "She pruned the roses."
+   },
+   {
+    "word": "compost",
+    "ipa": "/ˈkɒmpɒst/",
+    "pos": "noun",
+    "kk": "компост, тыңайтқыш",
+    "example": "Put food waste in the compost."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

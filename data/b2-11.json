@@ -1,0 +1,1240 @@
+[
+ {
+  "id": "b2-r-151",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Losing the night: the problem of light pollution",
+  "minutes": 11,
+  "text": [
+   "For most of human history, a clear night revealed thousands of stars and the pale band of the Milky Way stretching across the sky. Today, more than a third of humanity, including around eighty per cent of people in North America, can no longer see the Milky Way from where they live. The cause is not clouds or smog but artificial light: street lamps, illuminated advertisements, sports grounds and the glow of countless windows.",
+   "Astronomers were among the first to raise the alarm. Observatories that were once built close to cities have had to move to remote mountains and deserts to escape what is known as 'skyglow', the brightening of the night sky caused by light scattered in the atmosphere. Yet the problem extends far beyond the needs of scientists.",
+   "Many living things depend on the natural cycle of light and darkness. Newly hatched sea turtles find their way to the ocean by heading towards the brightest horizon, which on an undisturbed beach is the sea reflecting moonlight. Near brightly lit coastal roads, they crawl inland instead and often die. Migrating birds, many of which travel at night, become disoriented by illuminated buildings and collide with them in large numbers. Insects are drawn to lamps and exhausted, which may contribute to the decline in insect populations reported in many countries.",
+   "Humans are affected too. Exposure to bright light at night, especially blue-rich light from LEDs and screens, suppresses the production of melatonin, a hormone that regulates sleep. Some studies have linked high levels of outdoor light at night to sleep problems and other health risks, although the evidence is still developing.",
+   "Ironically, the switch to energy-efficient LED street lighting has sometimes made the problem worse. Because LEDs are cheap to run, many cities installed brighter lights than before, and the bluish light they emit scatters more strongly in the atmosphere. A study based on observations by citizen scientists suggested that the night sky became brighter by nearly ten per cent a year between 2011 and 2022.",
+   "Unlike many environmental problems, however, light pollution is easy to reverse. Shielding lamps so that light points downwards, using warmer colours, and dimming or switching off lights when they are not needed can make a dramatic difference almost overnight. Some places have been certified as 'dark sky' reserves, where visitors travel specifically to experience a view that our ancestors took for granted."
+  ],
+  "questions": [
+   {
+    "prompt": "Most people in North America can no longer see the Milky Way from home.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "80%.",
+    "evidence": "around eighty per cent of people in North America, can no longer see the Milky Way"
+   },
+   {
+    "prompt": "What is 'skyglow'?",
+    "options": [
+     "Light from the Moon",
+     "Brightening of the night sky by scattered artificial light",
+     "A type of cloud",
+     "Light from stars"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the brightening of the night sky caused by light scattered in the atmosphere",
+    "explain_kk": "Шашыраған жасанды жарық."
+   },
+   {
+    "prompt": "Why did some observatories move?",
+    "options": [
+     "To escape artificial light near cities",
+     "To be closer to universities",
+     "Because of earthquakes",
+     "To save money"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "have had to move to remote mountains and deserts to escape",
+    "explain_kk": "Қала жарығынан қашу."
+   },
+   {
+    "prompt": "Baby sea turtles naturally move towards the brightest horizon.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ең жарық көкжиекке.",
+    "evidence": "find their way to the ocean by heading towards the brightest horizon"
+   },
+   {
+    "prompt": "What happens to turtles near brightly lit roads?",
+    "options": [
+     "They swim faster",
+     "They stop moving",
+     "They find the sea easily",
+     "They crawl inland and often die"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they crawl inland instead and often die",
+    "explain_kk": "Құрлыққа қарай кетеді."
+   },
+   {
+    "prompt": "How do lit buildings affect migrating birds?",
+    "options": [
+     "They help birds navigate",
+     "Birds nest on them",
+     "Birds become disoriented and collide with them",
+     "They have no effect"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "become disoriented by illuminated buildings and collide with them",
+    "explain_kk": "Адасып, соқтығысады."
+   },
+   {
+    "prompt": "The evidence on health risks from outdoor light is complete and certain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі дамып келеді.",
+    "evidence": "although the evidence is still developing"
+   },
+   {
+    "prompt": "What does melatonin do?",
+    "options": [
+     "Controls appetite",
+     "Regulates sleep",
+     "Improves eyesight",
+     "Increases energy"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a hormone that regulates sleep",
+    "explain_kk": "Ұйқыны реттейді."
+   },
+   {
+    "prompt": "Why have LEDs sometimes worsened light pollution?",
+    "options": [
+     "Cities installed brighter lights and bluish light scatters more",
+     "They break easily",
+     "They flash",
+     "They are expensive"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "many cities installed brighter lights than before, and the bluish light they emit scatters more strongly",
+    "explain_kk": "Жарығырақ әрі көкшіл."
+   },
+   {
+    "prompt": "Light pollution can only be solved over several decades.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тез өзгертуге болады.",
+    "evidence": "can make a dramatic difference almost overnight"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Light from LEDs and screens ___ the production of melatonin. (1 word)",
+    "accept": [
+     "suppresses"
+    ],
+    "focus": "vocab",
+    "evidence": "suppresses the production of melatonin",
+    "explain_kk": "suppress – басу, тежеу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Pointing light downwards is called ___ lamps. (1 word)",
+    "accept": [
+     "shielding"
+    ],
+    "focus": "vocab",
+    "evidence": "Shielding lamps so that light points downwards",
+    "explain_kk": "shield – қалқалау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "smog",
+    "ipa": "/smɒɡ/",
+    "pos": "noun",
+    "kk": "түтінді тұман",
+    "example": "The city was covered in smog."
+   },
+   {
+    "word": "illuminated",
+    "ipa": "/ɪˈluːmɪneɪtɪd/",
+    "pos": "adjective",
+    "kk": "жарықтандырылған",
+    "example": "An illuminated sign."
+   },
+   {
+    "word": "remote",
+    "ipa": "/rɪˈməʊt/",
+    "pos": "adjective",
+    "kk": "шалғай",
+    "example": "A remote village."
+   },
+   {
+    "word": "scattered",
+    "ipa": "/ˈskætəd/",
+    "pos": "adjective",
+    "kk": "шашыраған",
+    "example": "Light is scattered by air."
+   },
+   {
+    "word": "hatched",
+    "ipa": "/hætʃt/",
+    "pos": "adjective",
+    "kk": "жұмыртқадан шыққан",
+    "example": "Newly hatched chicks."
+   },
+   {
+    "word": "crawl",
+    "ipa": "/krɔːl/",
+    "pos": "verb",
+    "kk": "еңбектеу",
+    "example": "Babies crawl before they walk."
+   },
+   {
+    "word": "collide",
+    "ipa": "/kəˈlaɪd/",
+    "pos": "verb",
+    "kk": "соқтығысу",
+    "example": "Two cars collided."
+   },
+   {
+    "word": "exhausted",
+    "ipa": "/ɪɡˈzɔːstɪd/",
+    "pos": "adjective",
+    "kk": "әбден шаршаған",
+    "example": "I was exhausted after work."
+   },
+   {
+    "word": "suppresses",
+    "ipa": "/səˈpresɪz/",
+    "pos": "verb",
+    "kk": "басады, тежейді",
+    "example": "The drug suppresses pain."
+   },
+   {
+    "word": "certified",
+    "ipa": "/ˈsɜːtɪfaɪd/",
+    "pos": "verb",
+    "kk": "куәландырылды",
+    "example": "The product is certified organic."
+   },
+   {
+    "word": "took for granted",
+    "ipa": "/tʊk fə ˈɡrɑːntɪd/",
+    "pos": "phrase",
+    "kk": "әдеттегі нәрсе деп санады",
+    "example": "We took clean water for granted."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-152",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Cryptocurrency: revolution or speculation?",
+  "minutes": 11,
+  "text": [
+   "In October 2008, as the global financial system was in crisis, a mysterious author using the name Satoshi Nakamoto published a nine-page paper describing 'a purely peer-to-peer version of electronic cash'. A few months later, the first bitcoins were created. The identity of Nakamoto remains unknown, but the idea has grown into a market worth well over a trillion dollars.",
+   "The central innovation was the blockchain, a shared public record of every transaction. Instead of a bank keeping the accounts, thousands of computers around the world hold copies of the record and check new transactions against it. Once a block of transactions is added, altering it would require enormous computing power, which makes the record extremely difficult to falsify. Supporters argue that this removes the need to trust banks or governments.",
+   "Bitcoin also has a fixed supply: no more than 21 million coins will ever exist. Enthusiasts compare it to digital gold, a protection against inflation caused by central banks printing money. Critics reply that gold at least has industrial and decorative uses, whereas the value of bitcoin depends entirely on what others are willing to pay for it.",
+   "That value has been notoriously volatile. Bitcoin has repeatedly lost more than half of its value within months, only to recover later. Such swings make it impractical as everyday money: few people want to be paid in a currency that might lose a third of its purchasing power before their next salary. In 2021, El Salvador became the first country to make bitcoin legal tender, but adoption among ordinary citizens remained low, and the policy was later scaled back.",
+   "Environmental concerns have also grown. The process of 'mining', in which computers compete to solve mathematical puzzles to add new blocks, consumes vast amounts of electricity, by some estimates comparable to the annual consumption of a medium-sized country. Kazakhstan briefly became one of the world's largest mining centres in 2021, which put pressure on its power grid.",
+   "Meanwhile, the technology has attracted fraudsters. The collapse of the FTX exchange in 2022, which left customers unable to withdraw billions of dollars, showed that the crypto world can reproduce the very problems of trust it was meant to solve. Whether cryptocurrency becomes a lasting part of the financial system or remains mainly a vehicle for speculation is still an open question."
+  ],
+  "questions": [
+   {
+    "prompt": "The identity of Satoshi Nakamoto is now publicly known.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгісіз.",
+    "evidence": "The identity of Nakamoto remains unknown"
+   },
+   {
+    "prompt": "What is a blockchain?",
+    "options": [
+     "A type of bank",
+     "A computer virus",
+     "A mining machine",
+     "A shared public record of every transaction"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a shared public record of every transaction",
+    "explain_kk": "Ортақ жария тізілім."
+   },
+   {
+    "prompt": "Why is the blockchain hard to falsify?",
+    "options": [
+     "The police guard it",
+     "It is written on paper",
+     "Changing it would need enormous computing power",
+     "Only one bank holds it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "altering it would require enormous computing power",
+    "explain_kk": "Үлкен есептеу қуаты керек."
+   },
+   {
+    "prompt": "The number of bitcoins that can exist is limited.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "21 миллионнан аспайды.",
+    "evidence": "no more than 21 million coins will ever exist"
+   },
+   {
+    "prompt": "What is the critics' argument about 'digital gold'?",
+    "options": [
+     "Gold is cheaper",
+     "Gold has real uses, while bitcoin's value depends only on demand",
+     "Bitcoin is heavier",
+     "Gold is digital too"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the value of bitcoin depends entirely on what others are willing to pay for it",
+    "explain_kk": "Алтынның нақты қолданысы бар."
+   },
+   {
+    "prompt": "Why is bitcoin impractical as everyday money?",
+    "options": [
+     "Its value changes too sharply",
+     "It is too slow",
+     "It cannot be divided",
+     "It is illegal everywhere"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Such swings make it impractical as everyday money",
+    "explain_kk": "Құны күрт өзгереді."
+   },
+   {
+    "prompt": "Most people in El Salvador began using bitcoin daily.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аз қолданылды.",
+    "evidence": "adoption among ordinary citizens remained low"
+   },
+   {
+    "prompt": "What is 'mining' in cryptocurrency?",
+    "options": [
+     "Digging for gold",
+     "Selling coins",
+     "Printing money",
+     "Computers solving puzzles to add new blocks"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "computers compete to solve mathematical puzzles to add new blocks",
+    "explain_kk": "Блок қосу үшін есеп шығару."
+   },
+   {
+    "prompt": "Crypto mining in Kazakhstan put pressure on the electricity system.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Электр желісіне салмақ.",
+    "evidence": "which put pressure on its power grid"
+   },
+   {
+    "prompt": "What does the writer suggest the FTX collapse showed?",
+    "options": [
+     "Crypto is completely safe",
+     "Banks are worse",
+     "Crypto can repeat the trust problems it aimed to solve",
+     "Mining is profitable"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the crypto world can reproduce the very problems of trust it was meant to solve",
+    "explain_kk": "Сенім мәселесі қайталанды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bitcoin's value has been notoriously ___. (1 word)",
+    "accept": [
+     "volatile"
+    ],
+    "focus": "vocab",
+    "evidence": "notoriously volatile",
+    "explain_kk": "volatile – құбылмалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "El Salvador made bitcoin legal ___. (1 word)",
+    "accept": [
+     "tender"
+    ],
+    "focus": "vocab",
+    "evidence": "legal tender",
+    "explain_kk": "legal tender – заңды төлем құралы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "peer-to-peer",
+    "ipa": "/ˌpɪə tə ˈpɪə/",
+    "pos": "adjective",
+    "kk": "тікелей (делдалсыз)",
+    "example": "A peer-to-peer network."
+   },
+   {
+    "word": "transaction",
+    "ipa": "/trænˈzækʃn/",
+    "pos": "noun",
+    "kk": "транзакция, мәміле",
+    "example": "Each transaction is recorded."
+   },
+   {
+    "word": "falsify",
+    "ipa": "/ˈfɔːlsɪfaɪ/",
+    "pos": "verb",
+    "kk": "бұрмалау",
+    "example": "He tried to falsify the documents."
+   },
+   {
+    "word": "enthusiasts",
+    "ipa": "/ɪnˈθjuːziæsts/",
+    "pos": "noun",
+    "kk": "әуесқойлар",
+    "example": "Car enthusiasts met in the park."
+   },
+   {
+    "word": "notoriously",
+    "ipa": "/nəʊˈtɔːriəsli/",
+    "pos": "adverb",
+    "kk": "белгілі түрде (жаман мағынада)",
+    "example": "The weather is notoriously bad."
+   },
+   {
+    "word": "volatile",
+    "ipa": "/ˈvɒlətaɪl/",
+    "pos": "adjective",
+    "kk": "құбылмалы",
+    "example": "Prices are volatile."
+   },
+   {
+    "word": "legal tender",
+    "ipa": "/ˈliːɡl ˈtendə/",
+    "pos": "noun",
+    "kk": "заңды төлем құралы",
+    "example": "The euro is legal tender in Spain."
+   },
+   {
+    "word": "adoption",
+    "ipa": "/əˈdɒpʃn/",
+    "pos": "noun",
+    "kk": "қабылдау, енгізу",
+    "example": "The adoption of new technology."
+   },
+   {
+    "word": "grid",
+    "ipa": "/ɡrɪd/",
+    "pos": "noun",
+    "kk": "желі",
+    "example": "The power grid failed."
+   },
+   {
+    "word": "fraudsters",
+    "ipa": "/ˈfrɔːdstəz/",
+    "pos": "noun",
+    "kk": "алаяқтар",
+    "example": "Fraudsters stole her money."
+   },
+   {
+    "word": "speculation",
+    "ipa": "/ˌspekjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "алыпсатарлық",
+    "example": "Speculation pushed prices up."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-153",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Tamgaly: a gallery carved in stone",
+  "minutes": 11,
+  "text": [
+   "About 170 kilometres north-west of Almaty, in a quiet gorge among low hills, the rocks are covered with images. There are bulls and horses, camels and wild goats, hunters with bows and dancing figures holding hands. Most remarkable of all are mysterious human figures whose heads are surrounded by circles of rays, like the sun. This is Tamgaly, one of the richest collections of rock art in Central Asia, and since 2004 a UNESCO World Heritage Site.",
+   "Archaeologists have counted around five thousand petroglyphs, images carved or pecked into the surface of the rock, in the area. Most were made during the Bronze Age, in the second half of the second millennium BC, but people continued to add images over many centuries, up to the early twentieth century. Tamgaly is therefore not a single work of art but a record of how different peoples used the same place over three thousand years.",
+   "The dark surface of the rocks made the work possible. Over time, a thin dark layer called desert varnish forms on exposed stone. By striking it with a harder tool, ancient artists exposed the lighter rock underneath, creating images that are still clearly visible today.",
+   "What the images meant is a matter of interpretation. The concentration of carvings, together with the discovery of burials and altars nearby, suggests that the gorge was a sacred site where rituals were performed. The 'sun-headed' figures are often interpreted as deities or as priests in ceremonial dress, perhaps connected to a cult of the sun that was important to cattle-herding communities. Scenes of animals may express hopes for successful hunting or for the fertility of herds.",
+   "The name itself is a clue to the site's long history. 'Tamgaly' is usually translated as 'a place with marks' or 'painted place'. The word 'tamga' later came to mean the symbol used by a Kazakh clan to mark its property, such as horses.",
+   "Like many rock art sites, Tamgaly faces threats. Weathering slowly damages the surfaces, and some visitors have scratched their own names next to images that have survived for millennia. Protecting the site requires not only fences and guards but also an understanding among visitors that they are walking through one of the oldest archives of human imagination in the region."
+  ],
+  "questions": [
+   {
+    "prompt": "Tamgaly is located near Astana.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Алматыға жақын.",
+    "evidence": "About 170 kilometres north-west of Almaty"
+   },
+   {
+    "prompt": "What are the 'sun-headed' figures?",
+    "options": [
+     "Animals",
+     "Human figures with circles of rays around their heads",
+     "Hunting tools",
+     "Maps"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "human figures whose heads are surrounded by circles of rays, like the sun",
+    "explain_kk": "Басы күн сияқты адам бейнелері."
+   },
+   {
+    "prompt": "Tamgaly became a UNESCO World Heritage Site in 2004.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2004 жылдан.",
+    "evidence": "since 2004 a UNESCO World Heritage Site"
+   },
+   {
+    "prompt": "Why does the writer say Tamgaly is 'not a single work of art'?",
+    "options": [
+     "Images were added over about three thousand years",
+     "It was made by one artist",
+     "It is very small",
+     "It was destroyed"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "a record of how different peoples used the same place over three thousand years",
+    "explain_kk": "Үш мың жыл бойы толықтырылған."
+   },
+   {
+    "prompt": "How did artists create the images?",
+    "options": [
+     "By painting with blood",
+     "By using metal paints",
+     "By burning the rock",
+     "By striking through the dark surface to show lighter rock"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "exposed the lighter rock underneath",
+    "explain_kk": "Қара қабатты ұрып, ашық тасты көрсеткен."
+   },
+   {
+    "prompt": "What evidence suggests that the gorge was sacred?",
+    "options": [
+     "Written texts",
+     "Coins",
+     "Burials and altars near many carvings",
+     "Old roads"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the discovery of burials and altars nearby",
+    "explain_kk": "Қорымдар мен құрбандық орындары."
+   },
+   {
+    "prompt": "All experts agree on what the sun-headed figures represent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Түрлі түсіндірмелер бар.",
+    "evidence": "are often interpreted as deities or as priests"
+   },
+   {
+    "prompt": "What might animal scenes express?",
+    "options": [
+     "Fear of animals",
+     "Hopes for good hunting or fertile herds",
+     "Records of trade",
+     "Weather forecasts"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "hopes for successful hunting or for the fertility of herds",
+    "explain_kk": "Аң аулау мен мал өсімі."
+   },
+   {
+    "prompt": "What did the word 'tamga' later come to mean?",
+    "options": [
+     "A clan symbol marking property",
+     "A sacred dance",
+     "A type of rock",
+     "A sun god"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the symbol used by a Kazakh clan to mark its property",
+    "explain_kk": "Ру таңбасы."
+   },
+   {
+    "prompt": "Tamgaly's images were first described by a Russian scientist.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The thin dark layer that forms on stone is called desert ___. (1 word)",
+    "accept": [
+     "varnish"
+    ],
+    "focus": "vocab",
+    "evidence": "desert varnish",
+    "explain_kk": "varnish – лак, жылтыр қабат."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Images carved into rock are called ___. (1 word)",
+    "accept": [
+     "petroglyphs"
+    ],
+    "focus": "vocab",
+    "evidence": "five thousand petroglyphs",
+    "explain_kk": "petroglyph – петроглиф, жартастағы сурет."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "gorge",
+    "ipa": "/ɡɔːdʒ/",
+    "pos": "noun",
+    "kk": "шатқал",
+    "example": "A river runs through the gorge."
+   },
+   {
+    "word": "petroglyphs",
+    "ipa": "/ˈpetrəɡlɪfs/",
+    "pos": "noun",
+    "kk": "петроглифтер",
+    "example": "Ancient petroglyphs show animals."
+   },
+   {
+    "word": "pecked",
+    "ipa": "/pekt/",
+    "pos": "verb",
+    "kk": "шұқып салынған",
+    "example": "Images were pecked into the rock."
+   },
+   {
+    "word": "millennium",
+    "ipa": "/mɪˈleniəm/",
+    "pos": "noun",
+    "kk": "мыңжылдық",
+    "example": "The second millennium BC."
+   },
+   {
+    "word": "exposed",
+    "ipa": "/ɪkˈspəʊzd/",
+    "pos": "adjective",
+    "kk": "ашық қалған",
+    "example": "Exposed rock."
+   },
+   {
+    "word": "interpretation",
+    "ipa": "/ɪnˌtɜːprɪˈteɪʃn/",
+    "pos": "noun",
+    "kk": "түсіндіру",
+    "example": "Each poem has many interpretations."
+   },
+   {
+    "word": "altars",
+    "ipa": "/ˈɔːltəz/",
+    "pos": "noun",
+    "kk": "құрбандық орындары",
+    "example": "Stone altars were found."
+   },
+   {
+    "word": "rituals",
+    "ipa": "/ˈrɪtʃuəlz/",
+    "pos": "noun",
+    "kk": "рәсімдер",
+    "example": "Wedding rituals."
+   },
+   {
+    "word": "deities",
+    "ipa": "/ˈdeɪɪtiz/",
+    "pos": "noun",
+    "kk": "құдайлар",
+    "example": "Ancient deities."
+   },
+   {
+    "word": "fertility",
+    "ipa": "/fəˈtɪləti/",
+    "pos": "noun",
+    "kk": "құнарлылық, өсімталдық",
+    "example": "The fertility of the soil."
+   },
+   {
+    "word": "weathering",
+    "ipa": "/ˈweðərɪŋ/",
+    "pos": "noun",
+    "kk": "үгілу",
+    "example": "Weathering damages old stones."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on facts about the Tamgaly archaeological landscape"
+  }
+ },
+ {
+  "id": "b2-r-154",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The science of first impressions",
+  "minutes": 11,
+  "text": [
+   "We are often told not to judge a book by its cover, but where other people are concerned, we can hardly help it. Research suggests that we form impressions of strangers astonishingly quickly. In a well-known 2006 study, the psychologists Janine Willis and Alexander Todorov showed participants photographs of unfamiliar faces for just one tenth of a second. Their judgements of how trustworthy, competent or likeable a person seemed were very similar to those made by people who had unlimited time to look. Giving people more time mainly made them more confident, not more different in their conclusions.",
+   "Such rapid judgements can be surprisingly informative. In the 1990s, Nalini Ambady and Robert Rosenthal showed students silent video clips of university teachers lasting only thirty seconds. The students' ratings of the teachers' warmth and enthusiasm closely predicted the evaluations given by students who had attended the teachers' courses for an entire semester. Ambady called this ability 'thin-slicing': drawing meaningful conclusions from a very small sample of behaviour.",
+   "However, speed is not the same as accuracy. Studies of facial appearance have found that judgements of trustworthiness based on faces alone are only weakly related, if at all, to people's actual behaviour. A face that looks friendly may belong to someone who is not, and vice versa. The danger is that first impressions are not merely quick but also sticky. Once formed, they shape how we interpret everything that follows, so that ambiguous behaviour is read in a way that confirms our initial view.",
+   "First impressions can also have serious consequences. Research by Todorov and colleagues found that judgements of competence based on politicians' faces, made in a fraction of a second, predicted the outcome of a substantial proportion of US Senate elections. In courtrooms, defendants judged to look less trustworthy may receive harsher treatment.",
+   "Psychologists do not suggest that we can switch off this automatic process; it is deeply rooted in how the brain handles social information. What we can do is treat first impressions as hypotheses rather than conclusions. Deliberately seeking information that might contradict our initial judgement, and giving people the chance to show who they are over time, can reduce the influence of a face on the decisions that matter.",
+   "For those who worry about making a good impression themselves, the research offers some comfort. Over repeated encounters, what people actually do gradually outweighs how they first appeared."
+  ],
+  "questions": [
+   {
+    "prompt": "How long were faces shown in the Willis and Todorov study?",
+    "options": [
+     "Ten seconds",
+     "One minute",
+     "Thirty seconds",
+     "One tenth of a second"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "for just one tenth of a second",
+    "explain_kk": "Секундтың оннан бірі."
+   },
+   {
+    "prompt": "Giving participants more time greatly changed their judgements.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өзгерген жоқ, тек сенімдірек болды.",
+    "evidence": "Giving people more time mainly made them more confident, not more different in their conclusions"
+   },
+   {
+    "prompt": "What did the teacher video study show?",
+    "options": [
+     "Students preferred long videos",
+     "Teachers behaved differently on video",
+     "Short clips predicted semester-long ratings",
+     "Silent clips were useless"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "closely predicted the evaluations given by students who had attended the teachers' courses for an entire semester",
+    "explain_kk": "Қысқа бейне ұзақ бағаны болжады."
+   },
+   {
+    "prompt": "What is 'thin-slicing'?",
+    "options": [
+     "Cutting food thinly",
+     "Drawing conclusions from a very small sample of behaviour",
+     "Ignoring first impressions",
+     "Studying faces for a long time"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "drawing meaningful conclusions from a very small sample of behaviour",
+    "explain_kk": "Аз мәліметтен қорытынды."
+   },
+   {
+    "prompt": "Face-based judgements of trustworthiness strongly predict real behaviour.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлсіз байланысты.",
+    "evidence": "are only weakly related, if at all, to people's actual behaviour"
+   },
+   {
+    "prompt": "What does the writer mean by first impressions being 'sticky'?",
+    "options": [
+     "They are hard to change once formed",
+     "They are pleasant",
+     "They are forgotten quickly",
+     "They are always correct"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Once formed, they shape how we interpret everything that follows",
+    "explain_kk": "Өзгерту қиын."
+   },
+   {
+    "prompt": "What did judgements of politicians' faces predict?",
+    "options": [
+     "Their salaries",
+     "Their age",
+     "Their policies",
+     "Many election results"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "predicted the outcome of a substantial proportion of US Senate elections",
+    "explain_kk": "Сайлау нәтижелері."
+   },
+   {
+    "prompt": "Defendants who look less trustworthy may be treated more harshly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қатаңырақ.",
+    "evidence": "defendants judged to look less trustworthy may receive harsher treatment"
+   },
+   {
+    "prompt": "What do psychologists recommend?",
+    "options": [
+     "Switching off first impressions",
+     "Avoiding strangers",
+     "Treating first impressions as hypotheses",
+     "Trusting faces"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "treat first impressions as hypotheses rather than conclusions",
+    "explain_kk": "Гипотеза ретінде қабылдау."
+   },
+   {
+    "prompt": "Todorov has written a popular book about faces.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Over repeated encounters, what people do gradually ___ how they first appeared. (1 word)",
+    "accept": [
+     "outweighs"
+    ],
+    "focus": "vocab",
+    "evidence": "gradually outweighs how they first appeared",
+    "explain_kk": "outweigh – басым түсу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ambiguous behaviour is read in a way that ___ our initial view. (1 word)",
+    "accept": [
+     "confirms"
+    ],
+    "focus": "vocab",
+    "evidence": "in a way that confirms our initial view",
+    "explain_kk": "confirm – растау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "astonishingly",
+    "ipa": "/əˈstɒnɪʃɪŋli/",
+    "pos": "adverb",
+    "kk": "таңғаларлықтай",
+    "example": "She was astonishingly fast."
+   },
+   {
+    "word": "trustworthy",
+    "ipa": "/ˈtrʌstwɜːði/",
+    "pos": "adjective",
+    "kk": "сенімді",
+    "example": "He is a trustworthy friend."
+   },
+   {
+    "word": "competent",
+    "ipa": "/ˈkɒmpɪtənt/",
+    "pos": "adjective",
+    "kk": "білікті",
+    "example": "A competent doctor."
+   },
+   {
+    "word": "informative",
+    "ipa": "/ɪnˈfɔːmətɪv/",
+    "pos": "adjective",
+    "kk": "мағлұматты",
+    "example": "An informative lecture."
+   },
+   {
+    "word": "evaluations",
+    "ipa": "/ɪˌvæljuˈeɪʃnz/",
+    "pos": "noun",
+    "kk": "бағалаулар",
+    "example": "Teacher evaluations."
+   },
+   {
+    "word": "semester",
+    "ipa": "/sɪˈmestə/",
+    "pos": "noun",
+    "kk": "семестр",
+    "example": "The semester ends in May."
+   },
+   {
+    "word": "vice versa",
+    "ipa": "/ˌvaɪs ˈvɜːsə/",
+    "pos": "phrase",
+    "kk": "керісінше",
+    "example": "He helps her and vice versa."
+   },
+   {
+    "word": "ambiguous",
+    "ipa": "/æmˈbɪɡjuəs/",
+    "pos": "adjective",
+    "kk": "екіұшты",
+    "example": "An ambiguous answer."
+   },
+   {
+    "word": "defendants",
+    "ipa": "/dɪˈfendənts/",
+    "pos": "noun",
+    "kk": "айыпталушылар",
+    "example": "The defendants entered the court."
+   },
+   {
+    "word": "hypotheses",
+    "ipa": "/haɪˈpɒθəsiːz/",
+    "pos": "noun",
+    "kk": "гипотезалар",
+    "example": "Scientists test hypotheses."
+   },
+   {
+    "word": "outweighs",
+    "ipa": "/ˌaʊtˈweɪz/",
+    "pos": "verb",
+    "kk": "басым түседі",
+    "example": "The benefit outweighs the cost."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-155",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "city",
+  "title": "Why some cities are sinking",
+  "minutes": 11,
+  "text": [
+   "Rising sea levels are usually discussed as a problem of the ocean. But in many coastal cities, an equally serious threat comes from below: the ground itself is sinking. This process, known as subsidence, is happening in places as different as Jakarta, Mexico City, Bangkok and parts of California, and in some cases it is advancing far faster than the sea is rising.",
+   "Jakarta, the Indonesian capital, is one of the most dramatic examples. Some districts in the north of the city have sunk by several metres over recent decades, and parts are still subsiding by up to around twenty-five centimetres a year. Large areas now lie below sea level and are protected only by sea walls. During heavy rains or high tides, floods have become routine. The situation was one of the reasons the Indonesian government decided to build a new capital, Nusantara, on the island of Borneo.",
+   "The main cause is not natural. Many cities are built on soft sediments, layers of clay and sand deposited by rivers. These sediments contain water in the spaces between their grains. When people pump large quantities of groundwater from wells, often because the public water supply is unreliable, the layers lose that water and compact, like a sponge being squeezed. Unlike a sponge, however, clay rarely recovers its original volume. The weight of buildings adds further pressure.",
+   "Mexico City illustrates how long-lasting the damage can be. Built on the bed of an ancient lake, it has been extracting groundwater for more than a century. Some areas have sunk by over ten metres, damaging pipes, roads and historic buildings, including the cathedral, which tilts visibly.",
+   "There are solutions, but they require political will. Tokyo experienced severe subsidence in the twentieth century until strict limits on groundwater pumping were introduced from the 1960s, after which the sinking largely stopped. Shanghai has gone further, injecting water back into the ground to stabilise it. Both cities had to provide reliable piped water as an alternative, which is costly and slow.",
+   "Subsidence therefore offers a lesson in how local decisions interact with global change. Even if the world succeeds in slowing sea-level rise, cities that continue to drain the ground beneath them may still find the water rising around their streets."
+  ],
+  "questions": [
+   {
+    "prompt": "In some cities, the ground is sinking faster than the sea is rising.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тезірек.",
+    "evidence": "advancing far faster than the sea is rising"
+   },
+   {
+    "prompt": "What is 'subsidence'?",
+    "options": [
+     "Rising sea levels",
+     "The sinking of the ground",
+     "A kind of earthquake",
+     "Heavy rain"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the ground itself is sinking. This process, known as subsidence",
+    "explain_kk": "Жердің шөгуі."
+   },
+   {
+    "prompt": "All parts of Jakarta lie above sea level.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көп бөлігі теңіз деңгейінен төмен.",
+    "evidence": "Large areas now lie below sea level"
+   },
+   {
+    "prompt": "What was one reason for building Nusantara?",
+    "options": [
+     "Jakarta's sinking and flooding",
+     "Tourism",
+     "A new airport",
+     "An earthquake"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The situation was one of the reasons the Indonesian government decided to build a new capital",
+    "explain_kk": "Джакартаның шөгуі."
+   },
+   {
+    "prompt": "Why do people in such cities pump groundwater?",
+    "options": [
+     "To build swimming pools",
+     "It is required by law",
+     "To cool buildings",
+     "The public water supply is often unreliable"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "often because the public water supply is unreliable",
+    "explain_kk": "Су жүйесі сенімсіз."
+   },
+   {
+    "prompt": "Why is the sponge comparison only partly accurate?",
+    "options": [
+     "Sponges are softer",
+     "Clay contains no water",
+     "Clay rarely returns to its original volume",
+     "Sponges are smaller"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Unlike a sponge, however, clay rarely recovers its original volume",
+    "explain_kk": "Саз бастапқы көлеміне қайтпайды."
+   },
+   {
+    "prompt": "Mexico City was built on an ancient lake bed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Көне көл түбінде.",
+    "evidence": "Built on the bed of an ancient lake"
+   },
+   {
+    "prompt": "What happened in Tokyo after limits on pumping were introduced?",
+    "options": [
+     "Floods increased",
+     "Sinking largely stopped",
+     "The city moved",
+     "Buildings collapsed"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "after which the sinking largely stopped",
+    "explain_kk": "Шөгу тоқтады."
+   },
+   {
+    "prompt": "What has Shanghai done?",
+    "options": [
+     "Injected water back into the ground",
+     "Moved the capital",
+     "Built higher walls only",
+     "Banned buildings"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "injecting water back into the ground to stabilise it",
+    "explain_kk": "Суды жерге қайта айдайды."
+   },
+   {
+    "prompt": "Mexico City's cathedral has been moved to a new location.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде тек қисайғаны айтылған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When sediments lose water, they ___, like a squeezed sponge. (1 word)",
+    "accept": [
+     "compact"
+    ],
+    "focus": "vocab",
+    "evidence": "the layers lose that water and compact",
+    "explain_kk": "compact – тығыздалу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Solutions to subsidence require political ___. (1 word)",
+    "accept": [
+     "will"
+    ],
+    "focus": "vocab",
+    "evidence": "they require political will",
+    "explain_kk": "political will – саяси ерік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "subsidence",
+    "ipa": "/səbˈsaɪdns/",
+    "pos": "noun",
+    "kk": "жер шөгуі",
+    "example": "Subsidence damaged the house."
+   },
+   {
+    "word": "dramatic",
+    "ipa": "/drəˈmætɪk/",
+    "pos": "adjective",
+    "kk": "күрт, әсерлі",
+    "example": "A dramatic change."
+   },
+   {
+    "word": "routine",
+    "ipa": "/ruːˈtiːn/",
+    "pos": "adjective",
+    "kk": "әдеттегі",
+    "example": "Floods have become routine."
+   },
+   {
+    "word": "sediments",
+    "ipa": "/ˈsedɪmənts/",
+    "pos": "noun",
+    "kk": "шөгінділер",
+    "example": "Rivers carry sediments."
+   },
+   {
+    "word": "deposited",
+    "ipa": "/dɪˈpɒzɪtɪd/",
+    "pos": "verb",
+    "kk": "шөктірілген",
+    "example": "Sand deposited by the river."
+   },
+   {
+    "word": "groundwater",
+    "ipa": "/ˈɡraʊndwɔːtə/",
+    "pos": "noun",
+    "kk": "жерасты суы",
+    "example": "Wells take groundwater."
+   },
+   {
+    "word": "unreliable",
+    "ipa": "/ˌʌnrɪˈlaɪəbl/",
+    "pos": "adjective",
+    "kk": "сенімсіз",
+    "example": "The bus is unreliable."
+   },
+   {
+    "word": "extracting",
+    "ipa": "/ɪkˈstræktɪŋ/",
+    "pos": "verb",
+    "kk": "өндіру, алу",
+    "example": "They are extracting oil."
+   },
+   {
+    "word": "tilts",
+    "ipa": "/tɪlts/",
+    "pos": "verb",
+    "kk": "қисаяды",
+    "example": "The tower tilts to one side."
+   },
+   {
+    "word": "stabilise",
+    "ipa": "/ˈsteɪbəlaɪz/",
+    "pos": "verb",
+    "kk": "тұрақтандыру",
+    "example": "Measures to stabilise prices."
+   },
+   {
+    "word": "interact",
+    "ipa": "/ˌɪntərˈækt/",
+    "pos": "verb",
+    "kk": "өзара әрекеттесу",
+    "example": "Drugs can interact."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,939 @@
+[
+ {
+  "id": "a2-r-121",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why is the sky blue?",
+  "minutes": 6,
+  "text": [
+   "On a clear day the sky above us is bright blue. But space is black, and sunlight looks white. So where does the blue colour come from?",
+   "White sunlight is really a mixture of all the colours of the rainbow. Each colour travels as a wave, and the waves have different lengths. Red light has long waves, and blue light has short waves.",
+   "When sunlight enters our atmosphere, it hits tiny gas molecules in the air. These molecules scatter the light in all directions. Short blue waves are scattered much more than long red waves. So when we look up, blue light comes to our eyes from every part of the sky. Scientists call this Rayleigh scattering, after the British scientist who explained it.",
+   "Violet light has even shorter waves than blue, so why is the sky not purple? There are two reasons. Some violet light is absorbed high in the atmosphere, and our eyes are simply more sensitive to blue.",
+   "At sunrise and sunset, the sun is low. Its light must travel through much more air before it reaches us. On this long journey, most of the blue light is scattered away, and mainly red, orange and yellow light is left. That is why the evening sky often glows red.",
+   "The sky is not blue everywhere. On Mars, fine red dust fills the thin air, and the daytime sky looks pinkish-brown. Strangely, Martian sunsets are blue!"
+  ],
+  "questions": [
+   {
+    "prompt": "Sunlight contains many different colours.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ақ күн сәулесі – барлық түстердің қоспасы.",
+    "evidence": "White sunlight is really a mixture of all the colours of the rainbow."
+   },
+   {
+    "prompt": "Red light has shorter waves than blue light.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қызыл – ұзын, көк – қысқа толқын.",
+    "evidence": "Red light has long waves, and blue light has short waves."
+   },
+   {
+    "prompt": "What happens to blue light in the air?",
+    "options": [
+     "It is absorbed by the ground",
+     "It is spread in many directions",
+     "It turns into red light",
+     "It travels in a straight line only"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "These molecules scatter the light in all directions",
+    "explain_kk": "Scatter = жан-жаққа шашырату."
+   },
+   {
+    "prompt": "Why don't we see a purple sky?",
+    "options": [
+     "There is no violet light in sunlight",
+     "Our eyes notice blue more easily",
+     "Violet light is too hot",
+     "Clouds block violet light"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "our eyes are simply more sensitive to blue",
+    "explain_kk": "Көзіміз көкке сезімталырақ."
+   },
+   {
+    "prompt": "Rayleigh was a French scientist.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Британ ғалымы.",
+    "evidence": "after the British scientist who explained it"
+   },
+   {
+    "prompt": "Why is the sky often red in the evening?",
+    "options": [
+     "The sun is hotter in the evening",
+     "Light passes through more air and loses its blue",
+     "Dust only appears at night",
+     "The sun changes colour"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Its light must travel through much more air before it reaches us",
+    "explain_kk": "Жарық ұзақ жол жүріп, көгін жоғалтады."
+   },
+   {
+    "prompt": "Scientists plan to send people to Mars soon.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде бұл туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Light is ___ by gas molecules in the air. (1 word)",
+    "accept": [
+     "scattered"
+    ],
+    "focus": "vocab",
+    "evidence": "Short blue waves are scattered much more than long red waves",
+    "explain_kk": "scattered – шашыраған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "On Mars, red ___ in the air makes the sky pinkish-brown. (1 word)",
+    "accept": [
+     "dust"
+    ],
+    "focus": "vocab",
+    "evidence": "fine red dust fills the thin air",
+    "explain_kk": "dust – шаң."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "mixture",
+    "ipa": "/ˈmɪkstʃə/",
+    "pos": "noun",
+    "kk": "қоспа",
+    "example": "Tea with milk is a mixture."
+   },
+   {
+    "word": "wave",
+    "ipa": "/weɪv/",
+    "pos": "noun",
+    "kk": "толқын",
+    "example": "Light travels as a wave."
+   },
+   {
+    "word": "atmosphere",
+    "ipa": "/ˈætməsfɪə/",
+    "pos": "noun",
+    "kk": "атмосфера",
+    "example": "The Earth's atmosphere protects us."
+   },
+   {
+    "word": "molecules",
+    "ipa": "/ˈmɒlɪkjuːlz/",
+    "pos": "noun",
+    "kk": "молекулалар",
+    "example": "Water molecules are very small."
+   },
+   {
+    "word": "scatter",
+    "ipa": "/ˈskætə/",
+    "pos": "verb",
+    "kk": "шашырату",
+    "example": "The wind can scatter leaves."
+   },
+   {
+    "word": "absorbed",
+    "ipa": "/əbˈzɔːbd/",
+    "pos": "verb",
+    "kk": "сіңірілген",
+    "example": "The water was absorbed by the towel."
+   },
+   {
+    "word": "sensitive",
+    "ipa": "/ˈsensətɪv/",
+    "pos": "adjective",
+    "kk": "сезімтал",
+    "example": "Cats are sensitive to sound."
+   },
+   {
+    "word": "glows",
+    "ipa": "/ɡləʊz/",
+    "pos": "verb",
+    "kk": "жарқырайды",
+    "example": "The lamp glows in the dark."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-122",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "language",
+  "title": "Why is English spelling so strange?",
+  "minutes": 6,
+  "text": [
+   "Why do 'knight' and 'night' sound the same? Why is there a 'b' in 'doubt'? Many learners think English spelling is crazy. In fact, there are historical reasons for most of these strange words.",
+   "About six hundred years ago, people really pronounced many of these letters. In 'knight', both the 'k' and the 'gh' were spoken. Over time, people stopped saying these sounds, but the spelling did not change.",
+   "An important moment came in 1476, when William Caxton brought the printing press to England. Printers began to fix spellings in books. At the same time, the way people pronounced vowels was slowly changing. This long process, called the Great Vowel Shift, happened between about 1400 and 1700. So the spelling stayed the same, but the sounds moved.",
+   "Some letters were added on purpose. Scholars who loved Latin put a 'b' into 'doubt' because the Latin word was 'dubitare'. Nobody had ever pronounced that 'b' in English.",
+   "English also borrowed thousands of words from other languages, such as French, Greek and Arabic, and often kept their spelling.",
+   "In the 1800s, an American named Noah Webster tried to make spelling simpler. Thanks to his dictionary, Americans write 'color' and 'center', while the British still write 'colour' and 'centre'.",
+   "So next time a word looks strange, remember: it is often a small piece of history."
+  ],
+  "questions": [
+   {
+    "prompt": "The letter 'k' in 'knight' was once pronounced.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бұрын «k» айтылған.",
+    "evidence": "In 'knight', both the 'k' and the 'gh' were spoken."
+   },
+   {
+    "prompt": "What happened when people stopped saying some sounds?",
+    "options": [
+     "The spelling changed too",
+     "The spelling stayed the same",
+     "The words disappeared",
+     "Printers removed the letters"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "but the spelling did not change",
+    "explain_kk": "Жазылуы өзгермеді."
+   },
+   {
+    "prompt": "William Caxton invented the printing press.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде ол баспаны Англияға «әкелді» делінген, ойлап тапты деп айтылмаған."
+   },
+   {
+    "prompt": "What was the Great Vowel Shift?",
+    "options": [
+     "A change in how vowels were spoken",
+     "A new spelling rule",
+     "A famous dictionary",
+     "A war between countries"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "the way people pronounced vowels was slowly changing",
+    "explain_kk": "Дауысты дыбыстардың айтылуы өзгерген."
+   },
+   {
+    "prompt": "People used to pronounce the 'b' in 'doubt'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешкім айтпаған – әдейі қосылған.",
+    "evidence": "Nobody had ever pronounced that 'b' in English."
+   },
+   {
+    "prompt": "Why did scholars add the 'b' to 'doubt'?",
+    "options": [
+     "To make it easier to read",
+     "Because of the Latin word",
+     "Because French people asked",
+     "By mistake"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "because the Latin word was 'dubitare'",
+    "explain_kk": "Латын сөзіне байланысты."
+   },
+   {
+    "prompt": "Noah Webster wanted to make spelling more difficult.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жеңілдетуге тырысқан.",
+    "evidence": "tried to make spelling simpler"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "English ___ many words from French, Greek and Arabic. (1 word)",
+    "accept": [
+     "borrowed"
+    ],
+    "focus": "vocab",
+    "evidence": "English also borrowed thousands of words",
+    "explain_kk": "borrowed – басқа тілден алды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Printers began to ___ spellings in books. (1 word)",
+    "accept": [
+     "fix"
+    ],
+    "focus": "vocab",
+    "evidence": "Printers began to fix spellings in books",
+    "explain_kk": "fix – тұрақтандыру, бекіту."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pronounced",
+    "ipa": "/prəˈnaʊnst/",
+    "pos": "verb",
+    "kk": "айтылды",
+    "example": "The word was pronounced clearly."
+   },
+   {
+    "word": "spelling",
+    "ipa": "/ˈspelɪŋ/",
+    "pos": "noun",
+    "kk": "емле, жазылу",
+    "example": "Check the spelling of this word."
+   },
+   {
+    "word": "printing press",
+    "ipa": "/ˈprɪntɪŋ pres/",
+    "pos": "noun",
+    "kk": "баспа станогы",
+    "example": "The printing press made books cheaper."
+   },
+   {
+    "word": "vowels",
+    "ipa": "/ˈvaʊəlz/",
+    "pos": "noun",
+    "kk": "дауысты дыбыстар",
+    "example": "A, E, I, O and U are vowels."
+   },
+   {
+    "word": "process",
+    "ipa": "/ˈprəʊses/",
+    "pos": "noun",
+    "kk": "процесс",
+    "example": "Learning a language is a long process."
+   },
+   {
+    "word": "scholars",
+    "ipa": "/ˈskɒləz/",
+    "pos": "noun",
+    "kk": "ғалымдар",
+    "example": "Scholars study old books."
+   },
+   {
+    "word": "on purpose",
+    "ipa": "/ɒn ˈpɜːpəs/",
+    "pos": "phrase",
+    "kk": "әдейі",
+    "example": "He broke the cup on purpose."
+   },
+   {
+    "word": "borrowed",
+    "ipa": "/ˈbɒrəʊd/",
+    "pos": "verb",
+    "kk": "алды (қарызға)",
+    "example": "I borrowed a pen from my friend."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-123",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Great Wall of China",
+  "minutes": 6,
+  "text": [
+   "The Great Wall of China is one of the most famous buildings in the world. But many people do not know that it is not one single wall. It is a long system of walls, towers and forts that different Chinese states and dynasties built over about two thousand years.",
+   "The first walls were built more than 2,000 years ago to protect farmers from attacks by nomads from the north. Early builders used earth, wood and stones. Later, the emperor Qin Shi Huang connected several older walls.",
+   "Most of the wall that tourists visit today is much younger. It was built during the Ming dynasty, between 1368 and 1644. The Ming builders used bricks and stone. Scientists have discovered that they mixed sticky rice into their mortar, which made it very strong.",
+   "How long is the wall? In 2012, Chinese researchers measured all its parts and got a total of more than 21,000 kilometres. That is about half the distance around the Earth.",
+   "There is a popular myth that you can see the Great Wall from space with your eyes. This is not true. The wall is very long, but it is quite narrow, and its colour is similar to the land around it. In 2003, China's first astronaut, Yang Liwei, said that he could not see it.",
+   "Today, some parts of the wall are in danger because of wind, rain and visitors, and people are working to protect them."
+  ],
+  "questions": [
+   {
+    "prompt": "The Great Wall is one continuous wall.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір ғана қабырға емес – жүйе.",
+    "evidence": "it is not one single wall"
+   },
+   {
+    "prompt": "Why were the first walls built?",
+    "options": [
+     "To mark a border for tourists",
+     "To protect farmers from attacks",
+     "To keep animals inside",
+     "To show the emperor's wealth"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "to protect farmers from attacks by nomads from the north",
+    "explain_kk": "Егіншілерді шабуылдан қорғау үшін."
+   },
+   {
+    "prompt": "Qin Shi Huang joined some older walls together.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "connected = біріктірді.",
+    "evidence": "connected several older walls"
+   },
+   {
+    "prompt": "Which part do most tourists see today?",
+    "options": [
+     "The oldest wooden part",
+     "The part built in the Ming period",
+     "The part built in 2012",
+     "A copy made for films"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "It was built during the Ming dynasty",
+    "explain_kk": "Мин әулеті кезінде салынған бөлік."
+   },
+   {
+    "prompt": "Sticky rice helped to make the Ming wall stronger.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жабысқақ күріш ерітіндіні берік еткен.",
+    "evidence": "they mixed sticky rice into their mortar, which made it very strong"
+   },
+   {
+    "prompt": "The wall is longer than the distance around the Earth.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек жарты айналымындай.",
+    "evidence": "That is about half the distance around the Earth"
+   },
+   {
+    "prompt": "Why is it hard to see the wall from space?",
+    "options": [
+     "It is underground",
+     "It is narrow and has a similar colour to the land",
+     "It is too short",
+     "It is always covered by clouds"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "it is quite narrow, and its colour is similar to the land around it",
+    "explain_kk": "Жіңішке әрі түсі жерге ұқсас."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The idea that you can see the wall from space is a ___. (1 word)",
+    "accept": [
+     "myth"
+    ],
+    "focus": "vocab",
+    "evidence": "There is a popular myth",
+    "explain_kk": "myth – жалған пікір, аңыз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Builders mixed rice into the ___ that held the bricks together. (1 word)",
+    "accept": [
+     "mortar"
+    ],
+    "focus": "vocab",
+    "evidence": "they mixed sticky rice into their mortar",
+    "explain_kk": "mortar – құрылыс ерітіндісі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "forts",
+    "ipa": "/fɔːts/",
+    "pos": "noun",
+    "kk": "бекіністер",
+    "example": "Soldiers lived in the forts."
+   },
+   {
+    "word": "dynasties",
+    "ipa": "/ˈdɪnəstiz/",
+    "pos": "noun",
+    "kk": "әулеттер",
+    "example": "Many dynasties ruled China."
+   },
+   {
+    "word": "nomads",
+    "ipa": "/ˈnəʊmædz/",
+    "pos": "noun",
+    "kk": "көшпенділер",
+    "example": "Nomads move from place to place."
+   },
+   {
+    "word": "emperor",
+    "ipa": "/ˈempərə/",
+    "pos": "noun",
+    "kk": "император",
+    "example": "The emperor lived in a palace."
+   },
+   {
+    "word": "bricks",
+    "ipa": "/brɪks/",
+    "pos": "noun",
+    "kk": "кірпіштер",
+    "example": "The house is made of red bricks."
+   },
+   {
+    "word": "sticky",
+    "ipa": "/ˈstɪki/",
+    "pos": "adjective",
+    "kk": "жабысқақ",
+    "example": "Honey is sticky."
+   },
+   {
+    "word": "narrow",
+    "ipa": "/ˈnærəʊ/",
+    "pos": "adjective",
+    "kk": "тар, жіңішке",
+    "example": "The street is very narrow."
+   },
+   {
+    "word": "myth",
+    "ipa": "/mɪθ/",
+    "pos": "noun",
+    "kk": "жалған түсінік; миф",
+    "example": "It is a myth that goldfish forget everything."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-124",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "What are hiccups?",
+  "minutes": 6,
+  "text": [
+   "Almost everyone has had hiccups. Your body jumps a little, and you make a funny 'hic' sound again and again. It is usually harmless, but it can be very annoying. So what is happening inside you?",
+   "Under your lungs there is a large, flat muscle called the diaphragm. It helps you breathe. Normally it moves smoothly up and down. During hiccups, the diaphragm suddenly tightens by itself. Air rushes into your lungs, and less than a second later the opening between your vocal cords closes. This quick stop of air makes the 'hic' sound.",
+   "Hiccups can start for many simple reasons: eating too fast, drinking fizzy drinks, laughing a lot or feeling nervous or excited. Even babies get hiccups, and they can have them before they are born.",
+   "Most cases stop after a few minutes. However, a few people have them for much longer. An American farmer, Charles Osborne, had hiccups for 68 years, from 1922 to 1990. He still married and had eight children.",
+   "People have many home remedies: holding your breath, drinking a glass of water quickly, or eating a spoon of sugar. Some of these may help a little, but scientists have not proved that any of them work every time.",
+   "If hiccups last for more than two days, it is a good idea to see a doctor, because they can sometimes be a sign of another health problem."
+  ],
+  "questions": [
+   {
+    "prompt": "Hiccups are usually dangerous.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әдетте зиянсыз.",
+    "evidence": "It is usually harmless"
+   },
+   {
+    "prompt": "What is the diaphragm?",
+    "options": [
+     "A part of the stomach",
+     "A muscle that helps us breathe",
+     "A bone in the chest",
+     "A type of food"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a large, flat muscle called the diaphragm. It helps you breathe",
+    "explain_kk": "Тыныс алуға көмектесетін бұлшықет."
+   },
+   {
+    "prompt": "What makes the 'hic' sound?",
+    "options": [
+     "Food in the throat",
+     "The vocal cords closing suddenly",
+     "The heart beating fast",
+     "Air leaving the stomach"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the opening between your vocal cords closes",
+    "explain_kk": "Дауыс байламдары жабылады."
+   },
+   {
+    "prompt": "Babies can get hiccups before they are born.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Туылмай тұрып та болады.",
+    "evidence": "they can have them before they are born"
+   },
+   {
+    "prompt": "Charles Osborne's hiccups stopped him from having a family.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Үйленіп, сегіз бала сүйген.",
+    "evidence": "He still married and had eight children"
+   },
+   {
+    "prompt": "Charles Osborne became famous on television.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде бұл туралы айтылмаған."
+   },
+   {
+    "prompt": "What does the writer say about home remedies?",
+    "options": [
+     "They always work",
+     "They are dangerous",
+     "None has been proved to work every time",
+     "Doctors recommend sugar"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "scientists have not proved that any of them work every time",
+    "explain_kk": "Әрдайым көмектесетіні дәлелденбеген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Drinking ___ drinks can cause hiccups. (1 word)",
+    "accept": [
+     "fizzy"
+    ],
+    "focus": "vocab",
+    "evidence": "drinking fizzy drinks",
+    "explain_kk": "fizzy – газдалған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "If hiccups last more than two days, you should see a ___. (1 word)",
+    "accept": [
+     "doctor"
+    ],
+    "focus": "detail",
+    "evidence": "it is a good idea to see a doctor",
+    "explain_kk": "Дәрігерге көріну керек."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "harmless",
+    "ipa": "/ˈhɑːmləs/",
+    "pos": "adjective",
+    "kk": "зиянсыз",
+    "example": "This spider is harmless."
+   },
+   {
+    "word": "annoying",
+    "ipa": "/əˈnɔɪɪŋ/",
+    "pos": "adjective",
+    "kk": "мазаны алатын",
+    "example": "The noise is annoying."
+   },
+   {
+    "word": "lungs",
+    "ipa": "/lʌŋz/",
+    "pos": "noun",
+    "kk": "өкпе",
+    "example": "Smoking damages your lungs."
+   },
+   {
+    "word": "muscle",
+    "ipa": "/ˈmʌsl/",
+    "pos": "noun",
+    "kk": "бұлшықет",
+    "example": "The heart is a muscle."
+   },
+   {
+    "word": "tightens",
+    "ipa": "/ˈtaɪtnz/",
+    "pos": "verb",
+    "kk": "тартылады, қысылады",
+    "example": "Your stomach tightens when you are nervous."
+   },
+   {
+    "word": "vocal cords",
+    "ipa": "/ˈvəʊkl kɔːdz/",
+    "pos": "noun",
+    "kk": "дауыс байламдары",
+    "example": "Singers take care of their vocal cords."
+   },
+   {
+    "word": "remedies",
+    "ipa": "/ˈremədiz/",
+    "pos": "noun",
+    "kk": "емдеу тәсілдері",
+    "example": "Honey is one of many remedies for a cold."
+   },
+   {
+    "word": "sign",
+    "ipa": "/saɪn/",
+    "pos": "noun",
+    "kk": "белгі",
+    "example": "A high temperature is a sign of illness."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "a2-r-125",
+  "level": "A2",
+  "skill": "reading",
+  "topic": "people",
+  "title": "Shokan Valikhanov: a young explorer",
+  "minutes": 6,
+  "text": [
+   "Shokan Valikhanov lived only about thirty years, but he is remembered as one of the first Kazakh scientists. He was an explorer, a historian and an artist.",
+   "Shokan was born in 1835 in a family of Kazakh nobles. He was a great-grandson of Ablai Khan. As a boy, he studied at a Kazakh school, and at the age of twelve he entered the Cadet Corps in Omsk. There he learned Russian, history and geography very quickly, and he loved drawing.",
+   "In Omsk, Shokan became friends with the famous Russian writer Fyodor Dostoevsky. They wrote letters to each other, and Dostoevsky believed that his young friend could do great things for his people.",
+   "His most dangerous journey began in 1858. Shokan travelled to Kashgar, a city in western China. At that time, foreigners there were in danger, so he dressed as a merchant and used another name. He spent several months in the city and wrote a detailed report about its history, people and trade.",
+   "Shokan also collected Kazakh and Kyrgyz songs and legends. He wrote down part of the great Kyrgyz epic 'Manas', so it is one of the earliest written records of the poem.",
+   "He died in 1865, probably from tuberculosis. Today, a university, streets and a town carry his name, and his drawings help us see the steppe of the nineteenth century."
+  ],
+  "questions": [
+   {
+    "prompt": "Shokan Valikhanov lived a long life.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Небәрі 30 жылдай өмір сүрген.",
+    "evidence": "lived only about thirty years"
+   },
+   {
+    "prompt": "He was related to Ablai Khan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Абылай ханның шөбересі.",
+    "evidence": "He was a great-grandson of Ablai Khan"
+   },
+   {
+    "prompt": "What did Shokan study in Omsk?",
+    "options": [
+     "Medicine and music",
+     "Russian, history and geography",
+     "Only drawing",
+     "Trade and business"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "he learned Russian, history and geography very quickly",
+    "explain_kk": "Орыс тілі, тарих, география."
+   },
+   {
+    "prompt": "How did Dostoevsky feel about Shokan?",
+    "options": [
+     "He thought Shokan was lazy",
+     "He believed Shokan had a great future",
+     "He did not trust him",
+     "He never met him"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Dostoevsky believed that his young friend could do great things for his people",
+    "explain_kk": "Үлкен іс тындырады деп сенген."
+   },
+   {
+    "prompt": "Why did Shokan dress as a merchant in Kashgar?",
+    "options": [
+     "To sell goods",
+     "Because it was dangerous for foreigners",
+     "Because he was poor",
+     "To join a theatre"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "foreigners there were in danger, so he dressed as a merchant",
+    "explain_kk": "Шетелдіктерге қауіпті болған."
+   },
+   {
+    "prompt": "Shokan wrote a book about Chinese cooking.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде тек тарих, халық, сауда туралы есеп айтылған."
+   },
+   {
+    "prompt": "His record of 'Manas' is one of the first written versions of the poem.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ең алғашқы жазбалардың бірі.",
+    "evidence": "one of the earliest written records of the poem"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In Kashgar, Shokan wrote a detailed ___ about the city. (1 word)",
+    "accept": [
+     "report"
+    ],
+    "focus": "vocab",
+    "evidence": "wrote a detailed report about its history",
+    "explain_kk": "report – баяндама, есеп."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "He also collected songs and ___. (1 word)",
+    "accept": [
+     "legends"
+    ],
+    "focus": "vocab",
+    "evidence": "collected Kazakh and Kyrgyz songs and legends",
+    "explain_kk": "legends – аңыздар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "explorer",
+    "ipa": "/ɪkˈsplɔːrə/",
+    "pos": "noun",
+    "kk": "зерттеуші-саяхатшы",
+    "example": "The explorer crossed the desert."
+   },
+   {
+    "word": "nobles",
+    "ipa": "/ˈnəʊblz/",
+    "pos": "noun",
+    "kk": "ақсүйектер",
+    "example": "The nobles lived in big houses."
+   },
+   {
+    "word": "great-grandson",
+    "ipa": "/ˌɡreɪt ˈɡrænsʌn/",
+    "pos": "noun",
+    "kk": "шөбере",
+    "example": "He is the great-grandson of a famous poet."
+   },
+   {
+    "word": "journey",
+    "ipa": "/ˈdʒɜːni/",
+    "pos": "noun",
+    "kk": "сапар",
+    "example": "The journey took three days."
+   },
+   {
+    "word": "merchant",
+    "ipa": "/ˈmɜːtʃənt/",
+    "pos": "noun",
+    "kk": "саудагер",
+    "example": "The merchant sold silk."
+   },
+   {
+    "word": "detailed",
+    "ipa": "/ˈdiːteɪld/",
+    "pos": "adjective",
+    "kk": "егжей-тегжейлі",
+    "example": "She gave a detailed answer."
+   },
+   {
+    "word": "legends",
+    "ipa": "/ˈledʒəndz/",
+    "pos": "noun",
+    "kk": "аңыздар",
+    "example": "Every nation has old legends."
+   },
+   {
+    "word": "epic",
+    "ipa": "/ˈepɪk/",
+    "pos": "noun",
+    "kk": "эпос",
+    "example": "'Manas' is a very long epic."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

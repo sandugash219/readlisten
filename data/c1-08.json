@@ -1,0 +1,1337 @@
+[
+ {
+  "id": "c1-r-136",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Gödel and the limits of proof",
+  "minutes": 13,
+  "text": [
+   "At the beginning of the twentieth century, many mathematicians shared an ambitious dream. Led by the German mathematician David Hilbert, they hoped to place the whole of mathematics on a perfectly secure foundation: a finite set of axioms, or basic assumptions, from which every true mathematical statement could be derived by strict logical rules. Such a system would be complete, in the sense that every true statement could be proved, and consistent, meaning that it would never produce a contradiction.",
+   "In 1931, a twenty-five-year-old Austrian logician named Kurt Gödel demonstrated that this dream could not be fulfilled. His first incompleteness theorem showed that any consistent formal system powerful enough to describe ordinary arithmetic must contain statements that are true but cannot be proved within that system. His second theorem added a further blow: such a system cannot prove its own consistency.",
+   "The core of Gödel's argument was ingenious. He devised a method of assigning a unique number to every symbol, formula and proof, so that statements about mathematics could themselves be expressed as statements about numbers. This allowed him to construct a sentence that, in effect, says of itself: 'This statement cannot be proved.' If the system could prove the sentence, it would be proving something false, and would therefore be inconsistent. If it cannot prove it, then the sentence is true, and the system is incomplete. The structure echoes the ancient liar paradox, 'This sentence is false', but Gödel transformed a verbal puzzle into a rigorous result.",
+   "It is important to be precise about what the theorems do not say. They do not claim that mathematics is arbitrary or that truth is merely a matter of opinion. Nor do they mean that particular unprovable statements are permanently unknowable: a statement unprovable in one system may be provable in a stronger one, although that stronger system will have unprovable statements of its own. The limitation is structural rather than a failure of any individual mathematician.",
+   "Gödel's results have frequently been stretched far beyond their domain. Writers have invoked them to argue that human minds can never be replicated by computers, that legal systems are necessarily flawed, or even that God exists. Most logicians regard such applications with scepticism, since the theorems concern formal systems with very specific properties, and everyday reasoning rarely satisfies those conditions.",
+   "Nonetheless, the theorems did influence the development of computing. Alan Turing's 1936 proof that no general procedure can decide whether every program will eventually halt was closely related to Gödel's work. Together, they revealed that there are questions which no mechanical method, however powerful, can answer. Far from diminishing mathematics, this discovery has given it a strange and lasting humility."
+  ],
+  "questions": [
+   {
+    "prompt": "What was Hilbert's goal?",
+    "options": [
+     "To prove that mathematics is arbitrary",
+     "To build mathematics on a complete and consistent set of axioms",
+     "To design the first computer",
+     "To solve the liar paradox"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "to place the whole of mathematics on a perfectly secure foundation",
+    "explain_kk": "Толық әрі қайшылықсыз негіз."
+   },
+   {
+    "prompt": "A consistent system, as defined in the text, never produces a contradiction.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қайшылық тумайды.",
+    "evidence": "consistent, meaning that it would never produce a contradiction"
+   },
+   {
+    "prompt": "What did the first incompleteness theorem show?",
+    "options": [
+     "Some true statements cannot be proved within a sufficiently powerful consistent system",
+     "All true statements can be proved",
+     "Arithmetic is inconsistent",
+     "Axioms are unnecessary"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "must contain statements that are true but cannot be proved within that system",
+    "explain_kk": "Дәлелденбейтін ақиқаттар бар."
+   },
+   {
+    "prompt": "Gödel's second theorem states that such a system can prove its own consistency.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлелдей алмайды.",
+    "evidence": "such a system cannot prove its own consistency"
+   },
+   {
+    "prompt": "Why did Gödel assign numbers to symbols and proofs?",
+    "options": [
+     "To make calculations faster",
+     "To create secret codes",
+     "To count the axioms",
+     "So that statements about mathematics could be expressed as statements about numbers"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "so that statements about mathematics could themselves be expressed as statements about numbers",
+    "explain_kk": "Математика туралы тұжырымдарды сандармен өрнектеу."
+   },
+   {
+    "prompt": "If the system could prove the self-referential sentence, what would follow?",
+    "options": [
+     "It would be complete",
+     "It would be stronger",
+     "It would be inconsistent",
+     "It would become arithmetic"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "it would be proving something false, and would therefore be inconsistent",
+    "explain_kk": "Қайшылықты болар еді."
+   },
+   {
+    "prompt": "How does Gödel's sentence relate to the liar paradox?",
+    "options": [
+     "It is identical to it",
+     "It echoes its structure but turns it into a rigorous result",
+     "It disproves it",
+     "It has no connection"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Gödel transformed a verbal puzzle into a rigorous result",
+    "explain_kk": "Құрылымы ұқсас, бірақ қатаң нәтиже."
+   },
+   {
+    "prompt": "According to the text, an unprovable statement can never be proved in any system.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күштірек жүйеде дәлелденуі мүмкін.",
+    "evidence": "a statement unprovable in one system may be provable in a stronger one"
+   },
+   {
+    "prompt": "How do most logicians view applications of Gödel's theorems to law or religion?",
+    "options": [
+     "With scepticism",
+     "With enthusiasm",
+     "As proven facts",
+     "As the main purpose of the theorems"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Most logicians regard such applications with scepticism",
+    "explain_kk": "Күмәнмен қарайды."
+   },
+   {
+    "prompt": "Gödel later worked with Turing at Princeton.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "What did Turing's 1936 proof concern?",
+    "options": [
+     "How to build faster machines",
+     "The consistency of physics",
+     "The structure of language",
+     "Whether every program will halt can't be decided by a general procedure"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "no general procedure can decide whether every program will eventually halt",
+    "explain_kk": "Тоқтау мәселесі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Basic assumptions from which statements are derived are called ___. (1 word)",
+    "accept": [
+     "axioms"
+    ],
+    "focus": "vocab",
+    "evidence": "a finite set of axioms",
+    "explain_kk": "axiom – аксиома."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The discovery has given mathematics a strange and lasting ___. (1 word)",
+    "accept": [
+     "humility"
+    ],
+    "focus": "vocab",
+    "evidence": "a strange and lasting humility",
+    "explain_kk": "humility – кішіпейілділік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ambitious",
+    "ipa": "/æmˈbɪʃəs/",
+    "pos": "adjective",
+    "kk": "өршіл, ауқымды",
+    "example": "It was an ambitious plan."
+   },
+   {
+    "word": "axioms",
+    "ipa": "/ˈæksiəmz/",
+    "pos": "noun",
+    "kk": "аксиомалар",
+    "example": "Geometry starts from axioms."
+   },
+   {
+    "word": "derived",
+    "ipa": "/dɪˈraɪvd/",
+    "pos": "verb",
+    "kk": "қорытылды",
+    "example": "The formula is derived from Newton's laws."
+   },
+   {
+    "word": "contradiction",
+    "ipa": "/ˌkɒntrəˈdɪkʃn/",
+    "pos": "noun",
+    "kk": "қайшылық",
+    "example": "There is a contradiction in his story."
+   },
+   {
+    "word": "theorem",
+    "ipa": "/ˈθɪərəm/",
+    "pos": "noun",
+    "kk": "теорема",
+    "example": "Pythagoras' theorem."
+   },
+   {
+    "word": "ingenious",
+    "ipa": "/ɪnˈdʒiːniəs/",
+    "pos": "adjective",
+    "kk": "тапқыр, ұтымды",
+    "example": "An ingenious solution."
+   },
+   {
+    "word": "rigorous",
+    "ipa": "/ˈrɪɡərəs/",
+    "pos": "adjective",
+    "kk": "қатаң, мұқият",
+    "example": "A rigorous proof."
+   },
+   {
+    "word": "arbitrary",
+    "ipa": "/ˈɑːbɪtrəri/",
+    "pos": "adjective",
+    "kk": "кездейсоқ, еркін",
+    "example": "The choice was arbitrary."
+   },
+   {
+    "word": "invoked",
+    "ipa": "/ɪnˈvəʊkt/",
+    "pos": "verb",
+    "kk": "сілтеме жасады",
+    "example": "He invoked the law."
+   },
+   {
+    "word": "scepticism",
+    "ipa": "/ˈskeptɪsɪzəm/",
+    "pos": "noun",
+    "kk": "күмәншілдік",
+    "example": "The idea was met with scepticism."
+   },
+   {
+    "word": "halt",
+    "ipa": "/hɔːlt/",
+    "pos": "verb",
+    "kk": "тоқтау",
+    "example": "The train came to a halt."
+   },
+   {
+    "word": "diminishing",
+    "ipa": "/dɪˈmɪnɪʃɪŋ/",
+    "pos": "verb",
+    "kk": "кемітіп",
+    "example": "Nothing is diminishing his success."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-137",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Easter Island: a collapse reconsidered",
+  "minutes": 13,
+  "text": [
+   "For decades, Easter Island, or Rapa Nui, served as the ultimate cautionary tale about environmental destruction. The story, popularised by the geographer Jared Diamond in his 2005 book 'Collapse', ran roughly as follows. Polynesian settlers arrived on a lush, forested island, prospered and began carving the giant stone statues known as moai. Competition between clans to build ever larger statues led them to cut down every tree, partly to transport the monuments. Without trees, soil eroded, canoes could no longer be built, and society descended into famine, warfare and even cannibalism. By the time Europeans arrived in 1722, only a remnant population survived.",
+   "The narrative was powerful because it seemed to offer a miniature model of the planet: an isolated society that consumed its resources until nothing was left. In recent years, however, archaeologists have challenged almost every element of it.",
+   "The first challenge concerns the trees. The island was indeed once covered by palm forests that later disappeared, but researchers such as Terry Hunt and Carl Lipo have argued that humans were not the only culprits. Polynesian rats, which arrived with the first settlers, multiplied rapidly in the absence of predators and ate the palm seeds, preventing the forest from regenerating. Deforestation, in this account, was gradual and partly beyond human control.",
+   "The second challenge concerns the supposed collapse itself. Radiocarbon dating now suggests that the island was settled later than once believed, perhaps around 1200, and that the population remained relatively stable until European contact. Islanders developed ingenious farming techniques, such as 'rock gardens' in which stones were scattered over fields to retain moisture and protect crops from the wind. A 2020 study of the moai sites found that statue building continued after 1722, which is hard to reconcile with a society already in ruins.",
+   "If a catastrophe did occur, the evidence points mainly to the period after European arrival. Visiting ships introduced diseases such as smallpox and tuberculosis, against which the islanders had no immunity. In 1862, Peruvian slave raiders kidnapped around 1,500 people, roughly a third of the population. By 1877, only about 110 Rapa Nui remained on the island.",
+   "The debate is not purely academic. The ecocide narrative implicitly blamed the islanders for their own misfortune, while overlooking the role of outsiders. The revised account suggests a different lesson: that a small society can adapt remarkably well to a harsh environment, yet remain vulnerable to shocks arriving from beyond the horizon."
+  ],
+  "questions": [
+   {
+    "prompt": "According to the traditional story, why were the trees cut down?",
+    "options": [
+     "To build houses for Europeans",
+     "To make room for rats",
+     "Partly to transport the moai in competition between clans",
+     "For export"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Competition between clans to build ever larger statues led them to cut down every tree, partly to transport the monuments",
+    "explain_kk": "Мүсін тасымалдау үшін."
+   },
+   {
+    "prompt": "Why was the traditional narrative so appealing?",
+    "options": [
+     "It was supported by islanders' records",
+     "It seemed a miniature model of the whole planet",
+     "It was proved by DNA",
+     "It came from European sailors"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "it seemed to offer a miniature model of the planet",
+    "explain_kk": "Планетаның кішірейтілген моделі."
+   },
+   {
+    "prompt": "Archaeologists now deny that palm forests ever existed on the island.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Орман болған.",
+    "evidence": "The island was indeed once covered by palm forests that later disappeared"
+   },
+   {
+    "prompt": "What role did rats play, according to Hunt and Lipo?",
+    "options": [
+     "They ate palm seeds and prevented regrowth",
+     "They spread disease",
+     "They destroyed the statues",
+     "They were the islanders' main food"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "ate the palm seeds, preventing the forest from regenerating",
+    "explain_kk": "Тұқымдарды жеп қойған."
+   },
+   {
+    "prompt": "Radiocarbon dating suggests the island was settled earlier than once thought.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейінірек.",
+    "evidence": "the island was settled later than once believed"
+   },
+   {
+    "prompt": "What was the purpose of 'rock gardens'?",
+    "options": [
+     "Decoration",
+     "To build statues",
+     "To mark clan borders",
+     "To keep moisture and protect crops from wind"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "to retain moisture and protect crops from the wind",
+    "explain_kk": "Ылғал сақтау, желден қорғау."
+   },
+   {
+    "prompt": "Why is the 2020 moai study significant?",
+    "options": [
+     "It shows statue building ended early",
+     "It proved cannibalism",
+     "Continued statue building after 1722 conflicts with the idea of prior collapse",
+     "It found new statues underwater"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "statue building continued after 1722, which is hard to reconcile with a society already in ruins",
+    "explain_kk": "Құлдырау теориясына қайшы."
+   },
+   {
+    "prompt": "Peruvian raiders took about a third of the population in 1862.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Үштен бірі.",
+    "evidence": "kidnapped around 1,500 people, roughly a third of the population"
+   },
+   {
+    "prompt": "What happened to the population by 1877?",
+    "options": [
+     "It doubled",
+     "It fell to about 110 people",
+     "It stayed stable",
+     "It moved to Peru"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "only about 110 Rapa Nui remained",
+    "explain_kk": "Шамамен 110 адам."
+   },
+   {
+    "prompt": "What criticism does the writer make of the ecocide narrative?",
+    "options": [
+     "It blamed the islanders and overlooked outsiders",
+     "It ignored the statues",
+     "It was too optimistic",
+     "It was written in French"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "implicitly blamed the islanders for their own misfortune, while overlooking the role of outsiders",
+    "explain_kk": "Аралдықтарды кінәлап, сырттағыларды елемеген."
+   },
+   {
+    "prompt": "Jared Diamond has accepted the revised account.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Islanders had no ___ against diseases such as smallpox. (1 word)",
+    "accept": [
+     "immunity"
+    ],
+    "focus": "vocab",
+    "evidence": "against which the islanders had no immunity",
+    "explain_kk": "immunity – иммунитет."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The island served as the ultimate ___ tale about environmental destruction. (1 word)",
+    "accept": [
+     "cautionary"
+    ],
+    "focus": "vocab",
+    "evidence": "the ultimate cautionary tale",
+    "explain_kk": "cautionary tale – сабақ болатын әңгіме."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "cautionary",
+    "ipa": "/ˈkɔːʃənəri/",
+    "pos": "adjective",
+    "kk": "ескерту беретін",
+    "example": "A cautionary tale for children."
+   },
+   {
+    "word": "lush",
+    "ipa": "/lʌʃ/",
+    "pos": "adjective",
+    "kk": "жайқалған",
+    "example": "Lush green fields."
+   },
+   {
+    "word": "eroded",
+    "ipa": "/ɪˈrəʊdɪd/",
+    "pos": "verb",
+    "kk": "эрозияға ұшырады",
+    "example": "The coast has eroded."
+   },
+   {
+    "word": "remnant",
+    "ipa": "/ˈremnənt/",
+    "pos": "noun",
+    "kk": "қалдық",
+    "example": "A remnant of the old wall."
+   },
+   {
+    "word": "culprits",
+    "ipa": "/ˈkʌlprɪts/",
+    "pos": "noun",
+    "kk": "кінәлілер",
+    "example": "Police found the culprits."
+   },
+   {
+    "word": "regenerating",
+    "ipa": "/rɪˈdʒenəreɪtɪŋ/",
+    "pos": "verb",
+    "kk": "қалпына келу",
+    "example": "The forest is regenerating."
+   },
+   {
+    "word": "retain",
+    "ipa": "/rɪˈteɪn/",
+    "pos": "verb",
+    "kk": "сақтау",
+    "example": "Clay soil retains water."
+   },
+   {
+    "word": "reconcile",
+    "ipa": "/ˈrekənsaɪl/",
+    "pos": "verb",
+    "kk": "үйлестіру",
+    "example": "Hard to reconcile the two facts."
+   },
+   {
+    "word": "immunity",
+    "ipa": "/ɪˈmjuːnəti/",
+    "pos": "noun",
+    "kk": "иммунитет",
+    "example": "Vaccines give immunity."
+   },
+   {
+    "word": "kidnapped",
+    "ipa": "/ˈkɪdnæpt/",
+    "pos": "verb",
+    "kk": "ұрлап әкетті",
+    "example": "The child was kidnapped."
+   },
+   {
+    "word": "implicitly",
+    "ipa": "/ɪmˈplɪsɪtli/",
+    "pos": "adverb",
+    "kk": "жанама түрде",
+    "example": "He implicitly agreed."
+   },
+   {
+    "word": "vulnerable",
+    "ipa": "/ˈvʌlnərəbl/",
+    "pos": "adjective",
+    "kk": "осал",
+    "example": "Old people are vulnerable to flu."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-138",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The rise and fall of the Flynn effect",
+  "minutes": 13,
+  "text": [
+   "For most of the twentieth century, something strange was happening to human intelligence, or at least to the scores that are meant to measure it. Every few decades, the companies that publish IQ tests have to 'renorm' them, adjusting the scoring so that the average person still receives a score of 100. When the political scientist James Flynn examined these adjustments in the 1980s, he noticed that raw scores had been rising steadily across dozens of countries, by roughly three points per decade.",
+   "The implications were startling. If the trend were taken literally, an average person from 1900, scored against today's norms, would appear to have an IQ of around 70, close to the threshold traditionally associated with intellectual disability. Yet our great-grandparents ran farms, businesses and governments perfectly competently. Clearly, the gains could not simply mean that people had become dramatically more intelligent in any everyday sense.",
+   "Flynn himself offered an elegant interpretation. The largest improvements appeared not in vocabulary or arithmetic but in tests of abstract reasoning, such as identifying patterns or classifying objects by category. He argued that modern societies had trained people to think in 'scientific spectacles', treating hypothetical and abstract questions as natural. Asked what a dog and a rabbit have in common, a farmer in 1900 might answer that one hunts the other; a modern student is more likely to say that both are mammals. Neither answer is unintelligent, but only the second earns points on an IQ test.",
+   "Other explanations emphasised physical factors: better nutrition, reduced childhood disease, smaller families and longer schooling. These factors are not mutually exclusive, and most researchers believe they all contributed. What the Flynn effect demonstrated beyond doubt was that IQ scores are highly sensitive to environment, since genes cannot change across populations in a few decades.",
+   "Then, from around the 1990s, the trend began to stall and even reverse in some countries, notably Norway, Denmark and Finland. A 2018 study of Norwegian military conscripts was especially revealing. By comparing brothers, the researchers showed that younger brothers scored lower than older ones born earlier, ruling out the possibility that the decline was caused by changes in who was having children. The cause, again, appeared to be environmental.",
+   "What exactly has changed remains disputed. Suggestions include declining reading habits, changes in education or the tests themselves becoming outdated. Whatever the answer, the rise and fall of the Flynn effect is a reminder that intelligence, as we measure it, is not a fixed inheritance but something shaped by the world we create."
+  ],
+  "questions": [
+   {
+    "prompt": "Why are IQ tests periodically 'renormed'?",
+    "options": [
+     "To make them harder to cheat",
+     "To translate them",
+     "To shorten them",
+     "To keep the average score at 100"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "adjusting the scoring so that the average person still receives a score of 100",
+    "explain_kk": "Орташа 100 болу үшін."
+   },
+   {
+    "prompt": "Flynn found rising scores in only one country.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ондаған елде.",
+    "evidence": "rising steadily across dozens of countries"
+   },
+   {
+    "prompt": "Why does the writer mention our great-grandparents running farms and governments?",
+    "options": [
+     "To show they were more intelligent",
+     "To praise farming",
+     "To show the gains cannot mean a dramatic rise in everyday intelligence",
+     "To criticise governments"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the gains could not simply mean that people had become dramatically more intelligent in any everyday sense",
+    "explain_kk": "Күнделікті ақыл күрт өспеген."
+   },
+   {
+    "prompt": "Where were the largest improvements found?",
+    "options": [
+     "Vocabulary",
+     "Abstract reasoning",
+     "Arithmetic",
+     "General knowledge"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "tests of abstract reasoning",
+    "explain_kk": "Абстрактілі ойлау."
+   },
+   {
+    "prompt": "What does the dog and rabbit example illustrate?",
+    "options": [
+     "Modern people tend to classify in abstract categories",
+     "Farmers were less intelligent",
+     "Animals are hard to classify",
+     "IQ tests are always wrong"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "a modern student is more likely to say that both are mammals",
+    "explain_kk": "Абстрактілі категориялар."
+   },
+   {
+    "prompt": "The writer says the farmer's answer about the dog and rabbit is unintelligent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ақылсыз емес.",
+    "evidence": "Neither answer is unintelligent"
+   },
+   {
+    "prompt": "What did the Flynn effect clearly demonstrate?",
+    "options": [
+     "IQ is fully genetic",
+     "Nutrition does not matter",
+     "Schooling lowers IQ",
+     "IQ scores are highly sensitive to environment"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "IQ scores are highly sensitive to environment",
+    "explain_kk": "Ортаға сезімтал."
+   },
+   {
+    "prompt": "Why does the change over a few decades point to environment?",
+    "options": [
+     "Tests were not used before",
+     "Families were bigger",
+     "Genes cannot change across populations that quickly",
+     "Schools closed"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "since genes cannot change across populations in a few decades",
+    "explain_kk": "Гендер тез өзгермейді."
+   },
+   {
+    "prompt": "The Flynn effect has reversed in some Scandinavian countries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Скандинавияда кері кетті.",
+    "evidence": "the trend began to stall and even reverse in some countries, notably Norway, Denmark and Finland"
+   },
+   {
+    "prompt": "Why was comparing brothers useful in the Norwegian study?",
+    "options": [
+     "Brothers share the same school",
+     "It ruled out changes in who was having children",
+     "Older brothers are smarter",
+     "It was cheaper"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "ruling out the possibility that the decline was caused by changes in who was having children",
+    "explain_kk": "Демографиялық себепті жоққа шығарды."
+   },
+   {
+    "prompt": "The Norwegian study found that video games caused the decline.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Flynn said modern people see the world through 'scientific ___'. (1 word)",
+    "accept": [
+     "spectacles"
+    ],
+    "focus": "vocab",
+    "evidence": "'scientific spectacles'",
+    "explain_kk": "spectacles – көзілдірік (бейнелі)."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Intelligence is not a fixed ___ but is shaped by the world we create. (1 word)",
+    "accept": [
+     "inheritance"
+    ],
+    "focus": "vocab",
+    "evidence": "not a fixed inheritance",
+    "explain_kk": "inheritance – мұра."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "renorm",
+    "ipa": "/riːˈnɔːm/",
+    "pos": "verb",
+    "kk": "нормасын қайта белгілеу",
+    "example": "Tests must be renormed regularly."
+   },
+   {
+    "word": "startling",
+    "ipa": "/ˈstɑːtlɪŋ/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "The results were startling."
+   },
+   {
+    "word": "threshold",
+    "ipa": "/ˈθreʃhəʊld/",
+    "pos": "noun",
+    "kk": "шек",
+    "example": "The threshold for passing is 50%."
+   },
+   {
+    "word": "competently",
+    "ipa": "/ˈkɒmpɪtəntli/",
+    "pos": "adverb",
+    "kk": "білікті түрде",
+    "example": "She did the job competently."
+   },
+   {
+    "word": "elegant",
+    "ipa": "/ˈelɪɡənt/",
+    "pos": "adjective",
+    "kk": "әсем, ұтымды",
+    "example": "An elegant solution."
+   },
+   {
+    "word": "hypothetical",
+    "ipa": "/ˌhaɪpəˈθetɪkl/",
+    "pos": "adjective",
+    "kk": "болжамды",
+    "example": "It's a hypothetical question."
+   },
+   {
+    "word": "mutually exclusive",
+    "ipa": "/ˈmjuːtʃuəli ɪkˈskluːsɪv/",
+    "pos": "phrase",
+    "kk": "бірін-бірі жоққа шығаратын",
+    "example": "The options are not mutually exclusive."
+   },
+   {
+    "word": "stall",
+    "ipa": "/stɔːl/",
+    "pos": "verb",
+    "kk": "тоқырау",
+    "example": "Talks began to stall."
+   },
+   {
+    "word": "conscripts",
+    "ipa": "/ˈkɒnskrɪpts/",
+    "pos": "noun",
+    "kk": "әскерге шақырылғандар",
+    "example": "The conscripts took a test."
+   },
+   {
+    "word": "ruling out",
+    "ipa": "/ˈruːlɪŋ aʊt/",
+    "pos": "phrasal verb",
+    "kk": "жоққа шығару",
+    "example": "Ruling out other causes is hard."
+   },
+   {
+    "word": "disputed",
+    "ipa": "/dɪˈspjuːtɪd/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "The border is disputed."
+   },
+   {
+    "word": "outdated",
+    "ipa": "/ˌaʊtˈdeɪtɪd/",
+    "pos": "adjective",
+    "kk": "ескірген",
+    "example": "The software is outdated."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-139",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Survivorship bias: the lesson of the missing bombers",
+  "minutes": 13,
+  "text": [
+   "During the Second World War, the American military faced a grim practical question. Bombers returning from missions over Europe were riddled with bullet holes, and commanders wanted to add armour to protect them. Armour is heavy, however, and too much of it would make aircraft slower and less fuel-efficient, so it had to be placed only where it was most needed.",
+   "Military analysts studied the returning planes and found that the damage was concentrated in certain areas, notably the wings and the fuselage, while the engines showed comparatively few holes. The obvious conclusion was to reinforce the most damaged parts. The mathematician Abraham Wald, working for a research group at Columbia University, argued precisely the opposite.",
+   "Wald's insight was that the analysts were looking only at the planes that had come back. Bullets, he reasoned, would strike aircraft more or less evenly. If returning planes rarely had holes in their engines, this was not because engines were seldom hit, but because planes hit in the engines tended not to return at all. The missing holes were on the missing planes. Armour, therefore, belonged where the survivors showed the least damage.",
+   "This error, drawing conclusions only from the cases that passed some selection process while ignoring those that did not, is now known as survivorship bias. Once recognised, it appears everywhere. Business books study successful companies and identify their habits, without asking how many failed companies shared exactly the same habits. Investors are shown the records of funds that are still operating, while funds that performed badly have quietly closed and vanished from the statistics. We admire old buildings and conclude that architecture used to be sturdier, forgetting that the poorly built ones have long since collapsed.",
+   "The bias also distorts personal advice. The university dropout who became a billionaire is interviewed constantly; the thousands of dropouts whose businesses failed are not. Their stories are not told precisely because they did not succeed, and so the evidence available to us is systematically skewed towards the exceptional.",
+   "Avoiding survivorship bias requires a deliberate act of imagination: asking not only what the evidence shows, but what process produced the evidence, and what might be missing from it. It is a habit of mind that is easy to describe and remarkably difficult to practise. As Wald's example shows, the most important information is sometimes precisely the information that never reaches us."
+  ],
+  "questions": [
+   {
+    "prompt": "Why couldn't the military simply cover bombers in armour?",
+    "options": [
+     "Too much armour would make planes slower and less efficient",
+     "Armour was too expensive to produce",
+     "Pilots refused",
+     "There was no metal"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "too much of it would make aircraft slower and less fuel-efficient",
+    "explain_kk": "Ауыр, баяулатады."
+   },
+   {
+    "prompt": "Returning planes showed relatively few holes in their engines.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қозғалтқышта тесік аз.",
+    "evidence": "the engines showed comparatively few holes"
+   },
+   {
+    "prompt": "What did the analysts initially want to do?",
+    "options": [
+     "Reinforce the engines",
+     "Remove armour",
+     "Fly at night",
+     "Reinforce the most damaged parts"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The obvious conclusion was to reinforce the most damaged parts",
+    "explain_kk": "Көп зақымдалған жерлерді күшейту."
+   },
+   {
+    "prompt": "What was Wald's key insight?",
+    "options": [
+     "Engines are rarely hit",
+     "Bullets only hit wings",
+     "Planes hit in the engines usually did not return",
+     "The data was falsified"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "planes hit in the engines tended not to return at all",
+    "explain_kk": "Қозғалтқышқа тигендер оралмаған."
+   },
+   {
+    "prompt": "Wald assumed bullets would hit aircraft roughly evenly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Біркелкі тиеді деп ойлаған.",
+    "evidence": "Bullets, he reasoned, would strike aircraft more or less evenly"
+   },
+   {
+    "prompt": "What does 'The missing holes were on the missing planes' mean?",
+    "options": [
+     "Some planes had no damage",
+     "The evidence of fatal damage was on planes that never returned",
+     "Planes were lost in storage",
+     "Holes were repaired"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "The missing holes were on the missing planes",
+    "explain_kk": "Өлімге әкелген зақым оралмаған ұшақтарда."
+   },
+   {
+    "prompt": "What is the problem with business books, according to the text?",
+    "options": [
+     "They ignore failed companies with the same habits",
+     "They are too long",
+     "They study only small firms",
+     "They are written by investors"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "without asking how many failed companies shared exactly the same habits",
+    "explain_kk": "Сәтсіз компанияларды елемейді."
+   },
+   {
+    "prompt": "Why might investment statistics look better than reality?",
+    "options": [
+     "Funds lie about results",
+     "Investors are lucky",
+     "Statistics are secret",
+     "Badly performing funds closed and disappeared from the data"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "funds that performed badly have quietly closed and vanished from the statistics",
+    "explain_kk": "Нашар қорлар жоғалып кеткен."
+   },
+   {
+    "prompt": "According to the text, old buildings prove that architecture used to be better.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нашарлары құлап қалған.",
+    "evidence": "forgetting that the poorly built ones have long since collapsed"
+   },
+   {
+    "prompt": "Why are failed dropouts' stories rarely heard?",
+    "options": [
+     "They are not interesting",
+     "They refuse interviews",
+     "They did not succeed, so they are not told",
+     "They are secret"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Their stories are not told precisely because they did not succeed",
+    "explain_kk": "Сәтсіз болғандықтан айтылмайды."
+   },
+   {
+    "prompt": "Wald received a military medal for his work.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Returning bombers were ___ with bullet holes. (1 word)",
+    "accept": [
+     "riddled"
+    ],
+    "focus": "vocab",
+    "evidence": "were riddled with bullet holes",
+    "explain_kk": "riddled – тесік-тесік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The available evidence is systematically ___ towards the exceptional. (1 word)",
+    "accept": [
+     "skewed"
+    ],
+    "focus": "vocab",
+    "evidence": "systematically skewed towards the exceptional",
+    "explain_kk": "skewed – бұрмаланған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "grim",
+    "ipa": "/ɡrɪm/",
+    "pos": "adjective",
+    "kk": "ауыр, қатал",
+    "example": "The news was grim."
+   },
+   {
+    "word": "riddled",
+    "ipa": "/ˈrɪdld/",
+    "pos": "adjective",
+    "kk": "толы, тесік-тесік",
+    "example": "The wall was riddled with holes."
+   },
+   {
+    "word": "armour",
+    "ipa": "/ˈɑːmə/",
+    "pos": "noun",
+    "kk": "сауыт, броня",
+    "example": "The tank has thick armour."
+   },
+   {
+    "word": "fuselage",
+    "ipa": "/ˈfjuːzəlɑːʒ/",
+    "pos": "noun",
+    "kk": "ұшақ корпусы",
+    "example": "The fuselage was damaged."
+   },
+   {
+    "word": "reinforce",
+    "ipa": "/ˌriːɪnˈfɔːs/",
+    "pos": "verb",
+    "kk": "күшейту",
+    "example": "We need to reinforce the bridge."
+   },
+   {
+    "word": "insight",
+    "ipa": "/ˈɪnsaɪt/",
+    "pos": "noun",
+    "kk": "терең түсінік",
+    "example": "She has great insight."
+   },
+   {
+    "word": "selection",
+    "ipa": "/sɪˈlekʃn/",
+    "pos": "noun",
+    "kk": "іріктеу",
+    "example": "Natural selection."
+   },
+   {
+    "word": "vanished",
+    "ipa": "/ˈvænɪʃt/",
+    "pos": "verb",
+    "kk": "жоқ болды",
+    "example": "The ship vanished."
+   },
+   {
+    "word": "sturdier",
+    "ipa": "/ˈstɜːdiə/",
+    "pos": "adjective",
+    "kk": "берігірек",
+    "example": "Old chairs were sturdier."
+   },
+   {
+    "word": "distorts",
+    "ipa": "/dɪˈstɔːts/",
+    "pos": "verb",
+    "kk": "бұрмалайды",
+    "example": "The mirror distorts your face."
+   },
+   {
+    "word": "skewed",
+    "ipa": "/skjuːd/",
+    "pos": "adjective",
+    "kk": "бұрмаланған",
+    "example": "The results were skewed."
+   },
+   {
+    "word": "deliberate",
+    "ipa": "/dɪˈlɪbərət/",
+    "pos": "adjective",
+    "kk": "саналы, әдейі",
+    "example": "It was a deliberate choice."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-140",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Why 'Ulysses' is worth the struggle",
+  "minutes": 13,
+  "text": [
+   "James Joyce's 'Ulysses' regularly appears on lists of the greatest novels ever written, and just as regularly on lists of the books that readers abandon unfinished. Both reputations are deserved. Published in Paris in 1922, the novel is long, allusive and stylistically restless. Yet its basic subject could hardly be more ordinary: a single day, 16 June 1904, in the lives of a few people in Dublin.",
+   "The main character, Leopold Bloom, is an advertising salesman of Hungarian-Jewish descent, an outsider in Catholic Ireland. We follow him as he cooks breakfast, attends a funeral, visits a newspaper office, eats lunch, wanders the city and, late at night, encounters the young teacher and aspiring writer Stephen Dedalus. Meanwhile his wife, Molly, spends the day at home, where, as Bloom knows, she will receive her lover. The novel ends with Molly's famous monologue, a torrent of thought that runs for dozens of pages almost without punctuation and closes with the word 'yes'.",
+   "The title points to Homer's 'Odyssey', and each of the eighteen episodes loosely corresponds to an adventure of Odysseus. The parallels are often ironic: the epic hero who battles monsters becomes a modest, mildly humiliated man who buys a kidney for breakfast. But the irony cuts both ways. Joyce suggests that an ordinary life, examined closely enough, contains as much heroism, desire and suffering as any legend.",
+   "What makes the book demanding is its technique. Joyce developed what critics call 'stream of consciousness', presenting characters' thoughts as they occur, with their associations, fragments and sudden shifts. Moreover, every episode adopts a different style. One imitates the history of English prose from Anglo-Saxon to modern slang; another is written as a series of questions and answers; another takes the form of a play. Readers who expect a stable narrative voice find themselves constantly disoriented.",
+   "The novel's frank treatment of sexuality led to its prosecution for obscenity, and it was banned in the United States until a federal judge ruled in 1933 that it was not pornographic but a serious work of art. That decision became a landmark in debates about literary freedom.",
+   "How, then, should a newcomer approach it? Many experienced readers advise against trying to catch every reference on a first reading. It helps to read some passages aloud, since Joyce's prose is intensely musical, and to accept a degree of confusion as part of the experience. Every year on 16 June, enthusiasts around the world celebrate 'Bloomsday' with readings and costumed walks. Their devotion suggests that the effort, for many, is richly rewarded."
+  ],
+  "questions": [
+   {
+    "prompt": "'Ulysses' was first published in Dublin.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Парижде.",
+    "evidence": "Published in Paris in 1922"
+   },
+   {
+    "prompt": "What is the time span of the novel's story?",
+    "options": [
+     "A whole year",
+     "A single day",
+     "Ten years",
+     "A week"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a single day, 16 June 1904",
+    "explain_kk": "Бір күн."
+   },
+   {
+    "prompt": "Why is Leopold Bloom described as an outsider?",
+    "options": [
+     "He is of Hungarian-Jewish descent in Catholic Ireland",
+     "He is a foreign tourist",
+     "He lives outside Dublin",
+     "He cannot speak English"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "of Hungarian-Jewish descent, an outsider in Catholic Ireland",
+    "explain_kk": "Шығу тегіне байланысты."
+   },
+   {
+    "prompt": "What is special about Molly's monologue?",
+    "options": [
+     "It is written in verse",
+     "It is in Latin",
+     "It is spoken by Stephen",
+     "It runs for many pages almost without punctuation"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "runs for dozens of pages almost without punctuation",
+    "explain_kk": "Тыныс белгісіз."
+   },
+   {
+    "prompt": "The novel has eighteen episodes linked to the 'Odyssey'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "18 эпизод.",
+    "evidence": "each of the eighteen episodes loosely corresponds to an adventure of Odysseus"
+   },
+   {
+    "prompt": "What does the writer mean by 'the irony cuts both ways'?",
+    "options": [
+     "Homer mocked Joyce",
+     "The novel is a comedy only",
+     "Ordinary life is shown to hold as much as any legend",
+     "Both heroes die"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "an ordinary life, examined closely enough, contains as much heroism, desire and suffering as any legend",
+    "explain_kk": "Қарапайым өмір де аңыздай мәнді."
+   },
+   {
+    "prompt": "What is 'stream of consciousness'?",
+    "options": [
+     "A river in Dublin",
+     "Presenting thoughts as they occur, with associations and shifts",
+     "A style of poetry",
+     "A kind of play"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "presenting characters' thoughts as they occur",
+    "explain_kk": "Ой ағыны."
+   },
+   {
+    "prompt": "Every episode of the novel is written in the same style.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әр эпизод әртүрлі стильде.",
+    "evidence": "every episode adopts a different style"
+   },
+   {
+    "prompt": "Why do readers often feel disoriented?",
+    "options": [
+     "There is no stable narrative voice",
+     "The book has no characters",
+     "The print is small",
+     "It has no ending"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Readers who expect a stable narrative voice find themselves constantly disoriented",
+    "explain_kk": "Тұрақты баяндаушы жоқ."
+   },
+   {
+    "prompt": "Why was the 1933 ruling important?",
+    "options": [
+     "It made Joyce rich",
+     "It banned the book in Europe",
+     "It created Bloomsday",
+     "It became a landmark in literary freedom"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "That decision became a landmark in debates about literary freedom",
+    "explain_kk": "Әдеби еркіндік үшін маңызды."
+   },
+   {
+    "prompt": "Joyce attended the first Bloomsday celebration.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The novel was prosecuted for ___. (1 word)",
+    "accept": [
+     "obscenity"
+    ],
+    "focus": "vocab",
+    "evidence": "its prosecution for obscenity",
+    "explain_kk": "obscenity – әдепсіздік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Experienced readers suggest reading passages ___, because the prose is musical. (1 word)",
+    "accept": [
+     "aloud"
+    ],
+    "focus": "vocab",
+    "evidence": "read some passages aloud",
+    "explain_kk": "aloud – дауыстап."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "abandon",
+    "ipa": "/əˈbændən/",
+    "pos": "verb",
+    "kk": "тастап кету",
+    "example": "Don't abandon your plan."
+   },
+   {
+    "word": "allusive",
+    "ipa": "/əˈluːsɪv/",
+    "pos": "adjective",
+    "kk": "астарлы сілтемелерге толы",
+    "example": "His style is allusive."
+   },
+   {
+    "word": "descent",
+    "ipa": "/dɪˈsent/",
+    "pos": "noun",
+    "kk": "шығу тегі",
+    "example": "She is of Korean descent."
+   },
+   {
+    "word": "aspiring",
+    "ipa": "/əˈspaɪərɪŋ/",
+    "pos": "adjective",
+    "kk": "талапкер, болашақ",
+    "example": "An aspiring actor."
+   },
+   {
+    "word": "monologue",
+    "ipa": "/ˈmɒnəlɒɡ/",
+    "pos": "noun",
+    "kk": "монолог",
+    "example": "The play ends with a monologue."
+   },
+   {
+    "word": "torrent",
+    "ipa": "/ˈtɒrənt/",
+    "pos": "noun",
+    "kk": "тасқын",
+    "example": "A torrent of words."
+   },
+   {
+    "word": "humiliated",
+    "ipa": "/hjuːˈmɪlieɪtɪd/",
+    "pos": "adjective",
+    "kk": "қорланған",
+    "example": "He felt humiliated."
+   },
+   {
+    "word": "fragments",
+    "ipa": "/ˈfræɡmənts/",
+    "pos": "noun",
+    "kk": "үзінділер",
+    "example": "Fragments of a song."
+   },
+   {
+    "word": "disoriented",
+    "ipa": "/dɪsˈɔːrientɪd/",
+    "pos": "adjective",
+    "kk": "бағдарын жоғалтқан",
+    "example": "I felt disoriented after the flight."
+   },
+   {
+    "word": "prosecution",
+    "ipa": "/ˌprɒsɪˈkjuːʃn/",
+    "pos": "noun",
+    "kk": "қудалау, айыптау",
+    "example": "The prosecution lasted a year."
+   },
+   {
+    "word": "landmark",
+    "ipa": "/ˈlændmɑːk/",
+    "pos": "noun",
+    "kk": "белес, маңызды оқиға",
+    "example": "A landmark decision."
+   },
+   {
+    "word": "devotion",
+    "ipa": "/dɪˈvəʊʃn/",
+    "pos": "noun",
+    "kk": "берілгендік",
+    "example": "Her devotion to music."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

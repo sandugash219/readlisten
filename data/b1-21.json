@@ -1,0 +1,1145 @@
+[
+ {
+  "id": "b1-r-206",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Marie Curie: two Nobel Prizes and a dangerous glow",
+  "minutes": 8,
+  "text": [
+   "Maria Skłodowska was born in Warsaw in 1867, when Poland was controlled by the Russian Empire. Her parents were both teachers, and she was a brilliant student. However, women were not allowed to study at the University of Warsaw. Maria and her older sister Bronisława made an agreement: Maria would work as a private teacher to pay for her sister's medical studies in Paris, and later her sister would help her.",
+   "In 1891, at the age of twenty-four, Maria finally moved to Paris and studied physics and mathematics at the Sorbonne. She had very little money. In winter, her small room was so cold that she sometimes wore all her clothes in bed. In 1895 she married Pierre Curie, a French physicist, and became known as Marie Curie.",
+   "At that time, scientists had just discovered that the metal uranium gave off mysterious rays. Marie decided to study these rays for her doctorate. She found that the strength of the rays depended only on the amount of uranium, and she invented the word 'radioactivity' to describe this. While testing a mineral called pitchblende, she noticed that it was more radioactive than its uranium could explain. She believed it must contain new elements.",
+   "Pierre stopped his own research to help her. Working in an old shed with a leaking roof, they processed tonnes of pitchblende by hand. In 1898 they announced two new elements: polonium, named after Marie's home country, and radium, which glowed in the dark. In 1903, Marie and Pierre shared the Nobel Prize in Physics with Henri Becquerel. Marie was the first woman ever to receive a Nobel Prize.",
+   "Tragedy came in 1906, when Pierre was killed in a street accident in Paris. Marie continued their work and took his place as a professor, becoming the first female professor at the Sorbonne. In 1911 she received a second Nobel Prize, this time in Chemistry. She is still the only person to win Nobel Prizes in two different sciences.",
+   "During the First World War, she created mobile X-ray units, known as 'little Curies', which helped doctors find bullets in wounded soldiers. Nobody understood the dangers of radiation at the time, and Marie often carried radium in her pockets. She died in 1934 from an illness caused by radiation. Even today, her notebooks are so radioactive that they are kept in lead boxes."
+  ],
+  "questions": [
+   {
+    "prompt": "Why did Maria not study at the University of Warsaw?",
+    "options": [
+     "She had no money",
+     "Women were not allowed to study there",
+     "She failed the exams",
+     "Her parents did not agree"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "women were not allowed to study at the University of Warsaw",
+    "explain_kk": "Әйелдерге рұқсат болмады."
+   },
+   {
+    "prompt": "What was the agreement between Maria and her sister?",
+    "options": [
+     "Maria would pay for her sister's studies first",
+     "They would study together in Warsaw",
+     "Her sister would pay for Maria first",
+     "They would both become teachers"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Maria would work as a private teacher to pay for her sister's medical studies",
+    "explain_kk": "Алдымен әпкесінің оқуын төледі."
+   },
+   {
+    "prompt": "Maria's life in Paris was comfortable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қиын болды.",
+    "evidence": "her small room was so cold that she sometimes wore all her clothes in bed"
+   },
+   {
+    "prompt": "Marie Curie created the word 'radioactivity'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "she invented the word 'radioactivity'"
+   },
+   {
+    "prompt": "Why did Marie think pitchblende contained new elements?",
+    "options": [
+     "It was a strange colour",
+     "It was very heavy",
+     "Pierre told her",
+     "It was more radioactive than its uranium could explain"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "it was more radioactive than its uranium could explain",
+    "explain_kk": "Ураннан күштірек сәуле шығарды."
+   },
+   {
+    "prompt": "Where did polonium get its name?",
+    "options": [
+     "From Pierre's family",
+     "From a Greek word",
+     "From Poland",
+     "From the Sorbonne"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "named after Marie's home country",
+    "explain_kk": "Польша атынан."
+   },
+   {
+    "prompt": "The Curies worked in a modern, well-equipped laboratory.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ескі сарай.",
+    "evidence": "Working in an old shed with a leaking roof"
+   },
+   {
+    "prompt": "Marie Curie was the first woman to win a Nobel Prize.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Marie was the first woman ever to receive a Nobel Prize"
+   },
+   {
+    "prompt": "Marie Curie had two daughters.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "During the war, mobile X-ray units were called 'little ___'. (1 word)",
+    "accept": [
+     "Curies"
+    ],
+    "focus": "vocab",
+    "evidence": "known as 'little Curies'",
+    "explain_kk": "Curies – «кішкентай Кюрилер»."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Her notebooks are kept in ___ boxes because they are radioactive. (1 word)",
+    "accept": [
+     "lead"
+    ],
+    "focus": "vocab",
+    "evidence": "they are kept in lead boxes",
+    "explain_kk": "lead – қорғасын."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "brilliant",
+    "ipa": "/ˈbrɪliənt/",
+    "pos": "adjective",
+    "kk": "өте талантты",
+    "example": "A brilliant idea."
+   },
+   {
+    "word": "agreement",
+    "ipa": "/əˈɡriːmənt/",
+    "pos": "noun",
+    "kk": "келісім",
+    "example": "Make an agreement."
+   },
+   {
+    "word": "physicist",
+    "ipa": "/ˈfɪzɪsɪst/",
+    "pos": "noun",
+    "kk": "физик",
+    "example": "A famous physicist."
+   },
+   {
+    "word": "mysterious",
+    "ipa": "/mɪˈstɪəriəs/",
+    "pos": "adjective",
+    "kk": "жұмбақ",
+    "example": "A mysterious visitor."
+   },
+   {
+    "word": "doctorate",
+    "ipa": "/ˈdɒktərət/",
+    "pos": "noun",
+    "kk": "докторлық дәреже",
+    "example": "She has a doctorate."
+   },
+   {
+    "word": "mineral",
+    "ipa": "/ˈmɪnərəl/",
+    "pos": "noun",
+    "kk": "минерал",
+    "example": "Mineral water."
+   },
+   {
+    "word": "shed",
+    "ipa": "/ʃed/",
+    "pos": "noun",
+    "kk": "сарай, қора",
+    "example": "A garden shed."
+   },
+   {
+    "word": "elements",
+    "ipa": "/ˈelɪmənts/",
+    "pos": "noun",
+    "kk": "элементтер",
+    "example": "Chemical elements."
+   },
+   {
+    "word": "tragedy",
+    "ipa": "/ˈtrædʒədi/",
+    "pos": "noun",
+    "kk": "қасірет",
+    "example": "A terrible tragedy."
+   },
+   {
+    "word": "wounded",
+    "ipa": "/ˈwuːndɪd/",
+    "pos": "adjective",
+    "kk": "жараланған",
+    "example": "Wounded soldiers."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on biographies of Marie Curie and Nobel Prize records"
+  }
+ },
+ {
+  "id": "b1-r-207",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Tea: from a Chinese legend to every table in the world",
+  "minutes": 8,
+  "text": [
+   "After water, tea is the most popular drink in the world. Billions of cups are drunk every day, from China and India to Britain, Turkey and Kazakhstan. But how did leaves from one plant, Camellia sinensis, travel so far?",
+   "According to a Chinese legend, tea was discovered around 2737 BC by the emperor Shennong. He was boiling water in his garden when a few leaves fell from a tree into the pot. He tasted the drink and liked it. Historians cannot confirm this story, but we know that people in south-west China were drinking tea at least two thousand years ago. Under the Tang dynasty, from the seventh to the tenth century, tea became the national drink of China, and a writer called Lu Yu wrote 'The Classic of Tea', the first book about how to grow and prepare it.",
+   "Tea travelled along trade routes to Tibet, Mongolia and Central Asia. In these regions, people often pressed the leaves into hard 'bricks', which were easy to carry and could even be used as money. Japan learned about tea from Chinese Buddhist monks, and later developed its famous tea ceremony.",
+   "Europeans discovered tea much later. Dutch traders brought it to Europe in the early seventeenth century, and it reached Britain around 1650. At first it was very expensive, a luxury for rich people. Its popularity grew after Catherine of Braganza, a Portuguese princess who loved tea, married the English king Charles II in 1662. By the nineteenth century, tea had become Britain's national drink.",
+   "Britain bought so much tea from China that it worried about losing too much silver. To grow its own tea, the British East India Company started huge plantations in India, first in Assam and later in Darjeeling, and then in Ceylon, now Sri Lanka. In 1848, a Scottish plant collector, Robert Fortune, secretly took thousands of tea plants and seeds out of China, which was illegal at the time.",
+   "Today, all types of tea, including green, black and white, come from the same plant. The difference is how the leaves are processed: for black tea, they are left to react with oxygen in the air, which makes them dark, while green tea leaves are heated quickly to stop this. In Kazakhstan, black tea with milk is the most common, and offering tea to guests is an important part of hospitality."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the most popular drink in the world?",
+    "options": [
+     "Tea",
+     "Water",
+     "Coffee",
+     "Milk"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "After water, tea is the most popular drink in the world",
+    "explain_kk": "Судан кейін шай."
+   },
+   {
+    "prompt": "Historians have proved the story of Shennong.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлелдей алмайды.",
+    "evidence": "Historians cannot confirm this story"
+   },
+   {
+    "prompt": "What was 'The Classic of Tea'?",
+    "options": [
+     "The first book about growing and preparing tea",
+     "A Chinese poem",
+     "A tea company",
+     "A Japanese ceremony"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the first book about how to grow and prepare it",
+    "explain_kk": "Шай туралы алғашқы кітап."
+   },
+   {
+    "prompt": "Why were tea bricks useful in Central Asia?",
+    "options": [
+     "They tasted better",
+     "They lasted only a week",
+     "They were cheaper to grow",
+     "They were easy to carry and could be used as money"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "which were easy to carry and could even be used as money",
+    "explain_kk": "Тасымалға ыңғайлы, ақша ретінде."
+   },
+   {
+    "prompt": "Japan learned about tea from Buddhist monks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Japan learned about tea from Chinese Buddhist monks"
+   },
+   {
+    "prompt": "Tea was cheap when it first arrived in Britain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өте қымбат болды.",
+    "evidence": "At first it was very expensive"
+   },
+   {
+    "prompt": "How did Catherine of Braganza influence tea in Britain?",
+    "options": [
+     "She banned it",
+     "She started plantations",
+     "She made it more popular",
+     "She brought it from China"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Its popularity grew after Catherine of Braganza",
+    "explain_kk": "Танымалдығын арттырды."
+   },
+   {
+    "prompt": "Why did Britain start tea plantations in India?",
+    "options": [
+     "Indian tea was tastier",
+     "To stop losing silver to China",
+     "The Chinese asked them to",
+     "Tea grew better in Europe"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "it worried about losing too much silver",
+    "explain_kk": "Күмісті жоғалтпау үшін."
+   },
+   {
+    "prompt": "Green and black tea come from different plants.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір өсімдіктен.",
+    "evidence": "all types of tea, including green, black and white, come from the same plant"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Robert Fortune ___ took tea plants out of China. (1 word)",
+    "accept": [
+     "secretly"
+    ],
+    "focus": "vocab",
+    "evidence": "secretly took thousands of tea plants",
+    "explain_kk": "secretly – жасырын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Offering tea to guests is an important part of ___ in Kazakhstan. (1 word)",
+    "accept": [
+     "hospitality"
+    ],
+    "focus": "vocab",
+    "evidence": "an important part of hospitality",
+    "explain_kk": "hospitality – қонақжайлық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "legend",
+    "ipa": "/ˈledʒənd/",
+    "pos": "noun",
+    "kk": "аңыз",
+    "example": "An old legend."
+   },
+   {
+    "word": "emperor",
+    "ipa": "/ˈempərə/",
+    "pos": "noun",
+    "kk": "император",
+    "example": "The Chinese emperor."
+   },
+   {
+    "word": "dynasty",
+    "ipa": "/ˈdɪnəsti/",
+    "pos": "noun",
+    "kk": "әулет",
+    "example": "The Tang dynasty."
+   },
+   {
+    "word": "pressed",
+    "ipa": "/prest/",
+    "pos": "verb",
+    "kk": "нығыздалды",
+    "example": "Pressed flowers."
+   },
+   {
+    "word": "monks",
+    "ipa": "/mʌŋks/",
+    "pos": "noun",
+    "kk": "монахтар",
+    "example": "Buddhist monks."
+   },
+   {
+    "word": "ceremony",
+    "ipa": "/ˈserəməni/",
+    "pos": "noun",
+    "kk": "рәсім",
+    "example": "A wedding ceremony."
+   },
+   {
+    "word": "luxury",
+    "ipa": "/ˈlʌkʃəri/",
+    "pos": "noun",
+    "kk": "сән-салтанат",
+    "example": "A luxury hotel."
+   },
+   {
+    "word": "plantations",
+    "ipa": "/plɑːnˈteɪʃnz/",
+    "pos": "noun",
+    "kk": "плантациялар",
+    "example": "Tea plantations."
+   },
+   {
+    "word": "illegal",
+    "ipa": "/ɪˈliːɡl/",
+    "pos": "adjective",
+    "kk": "заңсыз",
+    "example": "Illegal parking."
+   },
+   {
+    "word": "hospitality",
+    "ipa": "/ˌhɒspɪˈtæləti/",
+    "pos": "noun",
+    "kk": "қонақжайлық",
+    "example": "Kazakh hospitality."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on histories of tea"
+  }
+ },
+ {
+  "id": "b1-r-208",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Jeans: from workers' trousers to world fashion",
+  "minutes": 8,
+  "text": [
+   "Almost everyone in the world owns a pair of jeans. Students, farmers, office workers and presidents wear them. But jeans began as simple, strong clothes for people doing hard physical work.",
+   "The story starts in the 1850s with Levi Strauss, a German immigrant who moved to San Francisco during the California Gold Rush. He sold cloth and other goods to small shops. One of his customers was Jacob Davis, a tailor in Nevada. Davis had a problem: the trousers worn by miners and workers kept tearing, especially at the pockets. He had an idea: he put small metal pins, called rivets, at the corners of the pockets to make them stronger. The trousers were a great success.",
+   "Davis did not have enough money to protect his invention, so he asked Levi Strauss to become his partner. On 20 May 1873, they received a patent for 'improvement in fastening pocket-openings'. This date is often called the birthday of blue jeans. The trousers were made from denim, a strong cotton cloth, coloured with a blue dye called indigo.",
+   "The word 'denim' probably comes from the French phrase 'serge de Nîmes', meaning a type of cloth from the town of Nîmes in France. The word 'jeans' may come from Genoa, an Italian city where sailors wore trousers made of a similar cloth.",
+   "For many years, jeans were mostly worn by cowboys, miners and factory workers. This changed in the 1950s, when Hollywood stars such as Marlon Brando and James Dean wore them in films. Young people began to wear jeans as a sign of rebellion, and some schools in the United States even banned them. In the Soviet Union, real American jeans were very hard to find, and people paid huge prices for them on the black market.",
+   "Today, jeans are a global industry worth billions of dollars. However, they also have an environmental cost. Producing one pair can use thousands of litres of water, mostly to grow the cotton, and the chemicals used to dye and wash denim can pollute rivers. Some companies now use recycled cotton and less water, and experts suggest a simple solution: wash your jeans less often and wear them for longer."
+  ],
+  "questions": [
+   {
+    "prompt": "What were jeans originally designed for?",
+    "options": [
+     "Hard physical work",
+     "Fashion",
+     "Sport",
+     "School uniforms"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "strong clothes for people doing hard physical work",
+    "explain_kk": "Ауыр жұмысқа арналған."
+   },
+   {
+    "prompt": "Levi Strauss was born in the United States.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Германиядан келген.",
+    "evidence": "a German immigrant"
+   },
+   {
+    "prompt": "What problem did Jacob Davis want to solve?",
+    "options": [
+     "The trousers were too expensive",
+     "The trousers were the wrong colour",
+     "Miners did not like trousers",
+     "The trousers kept tearing at the pockets"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the trousers worn by miners and workers kept tearing, especially at the pockets",
+    "explain_kk": "Қалталары жыртылды."
+   },
+   {
+    "prompt": "Why did Davis ask Strauss to be his partner?",
+    "options": [
+     "Strauss was a better tailor",
+     "Strauss owned a factory in Nevada",
+     "Davis could not afford to protect his invention",
+     "They were brothers"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Davis did not have enough money to protect his invention",
+    "explain_kk": "Патентке ақшасы жетпеді."
+   },
+   {
+    "prompt": "The patent was received in 1873.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "On 20 May 1873, they received a patent"
+   },
+   {
+    "prompt": "Where does the word 'denim' probably come from?",
+    "options": [
+     "An Italian city",
+     "A French town",
+     "A German word",
+     "A cowboy's name"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a type of cloth from the town of Nîmes in France",
+    "explain_kk": "Франциядағы Ним қаласы."
+   },
+   {
+    "prompt": "What changed in the 1950s?",
+    "options": [
+     "Film stars made jeans popular with young people",
+     "Jeans became cheaper",
+     "Jeans were made in new colours",
+     "Miners stopped wearing jeans"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Hollywood stars such as Marlon Brando and James Dean wore them",
+    "explain_kk": "Кино жұлдыздары танымал етті."
+   },
+   {
+    "prompt": "Some American schools did not allow students to wear jeans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "some schools in the United States even banned them"
+   },
+   {
+    "prompt": "Levi Strauss became the richest man in California.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The small metal pins used to strengthen pockets are called ___. (1 word)",
+    "accept": [
+     "rivets"
+    ],
+    "focus": "vocab",
+    "evidence": "called rivets",
+    "explain_kk": "rivets – тойтармалар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The blue dye used for denim is called ___. (1 word)",
+    "accept": [
+     "indigo"
+    ],
+    "focus": "vocab",
+    "evidence": "a blue dye called indigo",
+    "explain_kk": "indigo – индиго бояуы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "immigrant",
+    "ipa": "/ˈɪmɪɡrənt/",
+    "pos": "noun",
+    "kk": "иммигрант",
+    "example": "A young immigrant."
+   },
+   {
+    "word": "tailor",
+    "ipa": "/ˈteɪlə/",
+    "pos": "noun",
+    "kk": "тігінші",
+    "example": "A skilled tailor."
+   },
+   {
+    "word": "miners",
+    "ipa": "/ˈmaɪnəz/",
+    "pos": "noun",
+    "kk": "кеншілер",
+    "example": "Coal miners."
+   },
+   {
+    "word": "tearing",
+    "ipa": "/ˈteərɪŋ/",
+    "pos": "verb",
+    "kk": "жыртылу",
+    "example": "The paper kept tearing."
+   },
+   {
+    "word": "patent",
+    "ipa": "/ˈpætnt/",
+    "pos": "noun",
+    "kk": "патент",
+    "example": "Apply for a patent."
+   },
+   {
+    "word": "fastening",
+    "ipa": "/ˈfɑːsnɪŋ/",
+    "pos": "noun",
+    "kk": "бекіткіш",
+    "example": "A fastening on a bag."
+   },
+   {
+    "word": "dye",
+    "ipa": "/daɪ/",
+    "pos": "noun",
+    "kk": "бояу",
+    "example": "Hair dye."
+   },
+   {
+    "word": "rebellion",
+    "ipa": "/rɪˈbeljən/",
+    "pos": "noun",
+    "kk": "бүлік, наразылық",
+    "example": "Teenage rebellion."
+   },
+   {
+    "word": "banned",
+    "ipa": "/bænd/",
+    "pos": "verb",
+    "kk": "тыйым салды",
+    "example": "Smoking is banned."
+   },
+   {
+    "word": "pollute",
+    "ipa": "/pəˈluːt/",
+    "pos": "verb",
+    "kk": "ластау",
+    "example": "Cars pollute the air."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Levi Strauss & Co. and denim"
+  }
+ },
+ {
+  "id": "b1-r-209",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Leafcutter ants: the farmers of the forest",
+  "minutes": 8,
+  "text": [
+   "Humans began farming about twelve thousand years ago. But some ants have been farming for around fifty million years. In the rainforests of Central and South America, leafcutter ants grow their own food in underground gardens, and their society is one of the most complex in the animal world.",
+   "If you walk through a tropical forest, you may see a long line of ants, each carrying a piece of green leaf much bigger than itself. A leafcutter ant can carry around twenty times its own weight. However, the ants do not eat these leaves. Instead, they take them into their nest, where smaller workers cut them into tiny pieces and chew them. The ants then use this leaf paste to grow a special fungus, which is their main food.",
+   "The relationship between the ants and the fungus is so close that neither can survive without the other. The fungus provides food for the ants, and the ants give the fungus leaves, protection and care. They even remove harmful moulds and use a kind of natural medicine, produced by bacteria on their bodies, to keep the garden healthy.",
+   "A leafcutter colony can contain several million ants. They all come from one queen, who can live for more than ten years and lay millions of eggs. The workers have different jobs depending on their size. The largest ones, called soldiers, protect the nest. Medium-sized ants cut and carry leaves. The smallest ones take care of the fungus garden and the young. Some tiny workers even ride on the leaves that others are carrying, to protect them from flies that attack the carriers.",
+   "The nests can be enormous. Scientists in Brazil once filled an old nest with concrete and then carefully dug it out. They found that it went eight metres deep and contained more than a thousand rooms, connected by tunnels and with a system of air passages to keep the fungus at the right temperature. They calculated that the ants had moved about forty tonnes of soil to build it.",
+   "For farmers, leafcutter ants can be a serious problem, because a colony can strip a fruit tree of its leaves in one night. But in the forest, they play an important role, helping to recycle plant material and mix the soil."
+  ],
+  "questions": [
+   {
+    "prompt": "What is surprising about leafcutter ants, according to paragraph 1?",
+    "options": [
+     "They are very large",
+     "They live in deserts",
+     "They eat only meat",
+     "They have been farming much longer than humans"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "some ants have been farming for around fifty million years",
+    "explain_kk": "Адамнан әлдеқайда бұрын егіншілікпен айналысады."
+   },
+   {
+    "prompt": "Leafcutter ants eat the leaves they carry.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жапырақты жемейді.",
+    "evidence": "the ants do not eat these leaves"
+   },
+   {
+    "prompt": "What do the ants use the leaves for?",
+    "options": [
+     "Building walls",
+     "Feeding the queen directly",
+     "Growing a fungus",
+     "Keeping warm"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "use this leaf paste to grow a special fungus",
+    "explain_kk": "Саңырауқұлақ өсіру."
+   },
+   {
+    "prompt": "What does 'neither can survive without the other' mean?",
+    "options": [
+     "Only the ants need the fungus",
+     "Ants and fungus depend on each other",
+     "The fungus kills the ants",
+     "The ants can live alone"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "neither can survive without the other",
+    "explain_kk": "Бір-біріне тәуелді."
+   },
+   {
+    "prompt": "Bacteria on the ants' bodies help protect the fungus garden.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "produced by bacteria on their bodies, to keep the garden healthy"
+   },
+   {
+    "prompt": "A colony has several queens.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір ғана патшайым.",
+    "evidence": "They all come from one queen"
+   },
+   {
+    "prompt": "Why do some tiny workers ride on the leaves?",
+    "options": [
+     "To protect the carriers from flies",
+     "They are tired",
+     "To eat the leaves",
+     "To show the way"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "to protect them from flies that attack the carriers",
+    "explain_kk": "Шыбындардан қорғау."
+   },
+   {
+    "prompt": "How did scientists study the shape of an old nest?",
+    "options": [
+     "With cameras",
+     "By counting ants",
+     "With satellites",
+     "By filling it with concrete and digging it out"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "filled an old nest with concrete and then carefully dug it out",
+    "explain_kk": "Бетон құйып, қазып алды."
+   },
+   {
+    "prompt": "The nest in Brazil had air passages to control the temperature.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a system of air passages to keep the fungus at the right temperature"
+   },
+   {
+    "prompt": "Leafcutter ants also live in Africa.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде тек Орталық және Оңтүстік Америка айтылады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A colony can ___ a fruit tree of its leaves in one night. (1 word)",
+    "accept": [
+     "strip"
+    ],
+    "focus": "vocab",
+    "evidence": "a colony can strip a fruit tree of its leaves",
+    "explain_kk": "strip – тазартып алу, жалаңаштау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "complex",
+    "ipa": "/ˈkɒmpleks/",
+    "pos": "adjective",
+    "kk": "күрделі",
+    "example": "A complex system."
+   },
+   {
+    "word": "tropical",
+    "ipa": "/ˈtrɒpɪkl/",
+    "pos": "adjective",
+    "kk": "тропиктік",
+    "example": "Tropical fruit."
+   },
+   {
+    "word": "chew",
+    "ipa": "/tʃuː/",
+    "pos": "verb",
+    "kk": "шайнау",
+    "example": "Chew your food."
+   },
+   {
+    "word": "paste",
+    "ipa": "/peɪst/",
+    "pos": "noun",
+    "kk": "паста, ботқа",
+    "example": "Tomato paste."
+   },
+   {
+    "word": "fungus",
+    "ipa": "/ˈfʌŋɡəs/",
+    "pos": "noun",
+    "kk": "саңырауқұлақ",
+    "example": "A type of fungus."
+   },
+   {
+    "word": "moulds",
+    "ipa": "/məʊldz/",
+    "pos": "noun",
+    "kk": "зеңдер",
+    "example": "Moulds grow on bread."
+   },
+   {
+    "word": "colony",
+    "ipa": "/ˈkɒləni/",
+    "pos": "noun",
+    "kk": "колония",
+    "example": "An ant colony."
+   },
+   {
+    "word": "concrete",
+    "ipa": "/ˈkɒŋkriːt/",
+    "pos": "noun",
+    "kk": "бетон",
+    "example": "A concrete wall."
+   },
+   {
+    "word": "tunnels",
+    "ipa": "/ˈtʌnlz/",
+    "pos": "noun",
+    "kk": "туннельдер",
+    "example": "Long tunnels."
+   },
+   {
+    "word": "recycle",
+    "ipa": "/riːˈsaɪkl/",
+    "pos": "verb",
+    "kk": "қайта өңдеу",
+    "example": "Recycle paper."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on leafcutter ants (Atta)"
+  }
+ },
+ {
+  "id": "b1-r-210",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The chemistry of fireworks",
+  "minutes": 8,
+  "text": [
+   "Every New Year, cities around the world, including Astana and Almaty, light up the sky with fireworks. The bright colours and loud bangs seem like magic, but each firework is a carefully designed piece of chemistry.",
+   "Fireworks were invented in China more than a thousand years ago. Chinese chemists mixed saltpetre, charcoal and sulphur and created gunpowder, which burns very quickly and produces a lot of hot gas. Early fireworks were simply bamboo tubes filled with gunpowder that exploded with a loud noise. People believed the sound frightened away evil spirits. Later, the technology spread along trade routes to the Middle East and Europe.",
+   "A modern aerial firework, called a shell, has several parts. At the bottom is a 'lift charge' of gunpowder, which launches the shell high into the sky from a tube on the ground. A slow-burning fuse is lit at the same time. When the shell reaches the right height, the fuse reaches a 'burst charge' in the middle, which explodes and throws out small balls called 'stars' in all directions. The pattern the stars make depends on how they are arranged inside the shell.",
+   "The colours come from metal salts inside the stars. When these chemicals are heated, their atoms absorb energy and then release it as light of a particular colour. Strontium gives red, sodium gives yellow-orange, barium gives green and copper gives blue. Blue is the hardest colour to make, because copper compounds break down if the temperature is too high, which makes the colour look white instead. Mixing chemicals can create other colours, such as purple from strontium and copper.",
+   "The bang also has a scientific explanation. When the burst charge explodes, gases expand faster than the speed of sound, creating a shock wave that we hear as a boom. Because light travels much faster than sound, we usually see a firework before we hear it.",
+   "Fireworks are beautiful, but they are not without problems. Every year, people are injured, often because they hold fireworks in their hands or stand too close. Fireworks also release smoke and metal particles into the air, and the noise can frighten pets and wild animals. For these reasons, some cities have started using drone light shows instead, where hundreds of small flying robots create pictures in the sky."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the first paragraph?",
+    "options": [
+     "Fireworks are dangerous",
+     "Fireworks are only used in Kazakhstan",
+     "Fireworks are a product of chemistry",
+     "Fireworks are magic"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "each firework is a carefully designed piece of chemistry",
+    "explain_kk": "Әр отшашу – химия."
+   },
+   {
+    "prompt": "Gunpowder was invented in China.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Chinese chemists mixed saltpetre, charcoal and sulphur and created gunpowder"
+   },
+   {
+    "prompt": "Why did people in early China use fireworks?",
+    "options": [
+     "To send messages",
+     "To frighten away evil spirits",
+     "To light their homes",
+     "To celebrate birthdays"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the sound frightened away evil spirits",
+    "explain_kk": "Жын-перілерді қорқыту."
+   },
+   {
+    "prompt": "What is the job of the 'lift charge'?",
+    "options": [
+     "To launch the shell into the sky",
+     "To make colours",
+     "To make the boom",
+     "To light the fuse"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "which launches the shell high into the sky",
+    "explain_kk": "Снарядты аспанға көтереді."
+   },
+   {
+    "prompt": "The 'stars' are thrown out by the burst charge.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "explodes and throws out small balls called 'stars'"
+   },
+   {
+    "prompt": "Which metal gives a green colour?",
+    "options": [
+     "Strontium",
+     "Sodium",
+     "Copper",
+     "Barium"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "barium gives green",
+    "explain_kk": "Барий – жасыл."
+   },
+   {
+    "prompt": "Why is blue difficult to make?",
+    "options": [
+     "Copper is very expensive",
+     "Blue is not visible at night",
+     "Copper compounds break down at high temperatures",
+     "Blue needs three metals"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "copper compounds break down if the temperature is too high",
+    "explain_kk": "Жоғары температурада ыдырайды."
+   },
+   {
+    "prompt": "Why do we usually see a firework before we hear it?",
+    "options": [
+     "Our eyes are better than our ears",
+     "Light travels faster than sound",
+     "The sound is very quiet",
+     "The shell explodes twice"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "light travels much faster than sound",
+    "explain_kk": "Жарық дыбыстан жылдам."
+   },
+   {
+    "prompt": "Fireworks are completely harmless to animals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жануарларды қорқытады.",
+    "evidence": "the noise can frighten pets and wild animals"
+   },
+   {
+    "prompt": "Drone shows are more expensive than fireworks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Баға туралы айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A slow-burning ___ is lit at the same time as the lift charge. (1 word)",
+    "accept": [
+     "fuse"
+    ],
+    "focus": "vocab",
+    "evidence": "A slow-burning fuse is lit at the same time",
+    "explain_kk": "fuse – білте."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bangs",
+    "ipa": "/bæŋz/",
+    "pos": "noun",
+    "kk": "гүрсілдер",
+    "example": "Loud bangs."
+   },
+   {
+    "word": "saltpetre",
+    "ipa": "/ˌsɔːltˈpiːtə/",
+    "pos": "noun",
+    "kk": "селитра",
+    "example": "Saltpetre and sulphur."
+   },
+   {
+    "word": "charcoal",
+    "ipa": "/ˈtʃɑːkəʊl/",
+    "pos": "noun",
+    "kk": "көмір (ағаш)",
+    "example": "Charcoal for cooking."
+   },
+   {
+    "word": "sulphur",
+    "ipa": "/ˈsʌlfə/",
+    "pos": "noun",
+    "kk": "күкірт",
+    "example": "Sulphur smells bad."
+   },
+   {
+    "word": "aerial",
+    "ipa": "/ˈeəriəl/",
+    "pos": "adjective",
+    "kk": "әуедегі",
+    "example": "An aerial view."
+   },
+   {
+    "word": "fuse",
+    "ipa": "/fjuːz/",
+    "pos": "noun",
+    "kk": "білте",
+    "example": "Light the fuse."
+   },
+   {
+    "word": "absorb",
+    "ipa": "/əbˈzɔːb/",
+    "pos": "verb",
+    "kk": "сіңіру",
+    "example": "Plants absorb water."
+   },
+   {
+    "word": "compounds",
+    "ipa": "/ˈkɒmpaʊndz/",
+    "pos": "noun",
+    "kk": "қосылыстар",
+    "example": "Chemical compounds."
+   },
+   {
+    "word": "injured",
+    "ipa": "/ˈɪndʒəd/",
+    "pos": "adjective",
+    "kk": "жарақаттанған",
+    "example": "Injured people."
+   },
+   {
+    "word": "particles",
+    "ipa": "/ˈpɑːtɪklz/",
+    "pos": "noun",
+    "kk": "бөлшектер",
+    "example": "Dust particles."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the chemistry and history of fireworks"
+  }
+ }
+]

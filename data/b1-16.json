@@ -1,0 +1,1158 @@
+[
+ {
+  "id": "b1-r-181",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The songs of the humpback whale",
+  "minutes": 8,
+  "text": [
+   "In the 1960s, scientists listening to recordings made in the ocean noticed something strange. Among the noises of the sea were long, repeated patterns of sound: groans, whistles and cries that rose and fell like music. They came from humpback whales. In 1971, the American biologists Roger Payne and Scott McVay published a paper showing that these sounds were real songs, with themes that were repeated in a fixed order.",
+   "A year earlier, an album of these recordings, 'Songs of the Humpback Whale', had been released. It became surprisingly popular and helped to change how people saw whales. At that time, whales were still hunted in large numbers. Hearing their songs made many people feel that these animals were intelligent and worth protecting, and it gave energy to the campaign to stop commercial whaling.",
+   "Only male humpbacks sing, and they usually sing in the warm waters where whales breed. One song can last from ten to twenty minutes, and a male may repeat it for hours. Scientists are still not completely sure why they sing. The most common idea is that the songs help to attract females or to compete with other males, but this has not been proven.",
+   "The most remarkable fact is that all the males in one area sing almost the same song, and the song slowly changes over time. Even more surprising, new songs can spread from one population to another. Researchers in Australia found that songs moved across the South Pacific from east to west, from one group of whales to the next, over a few years. Some scientists describe this as a kind of animal culture.",
+   "Today, whale songs face a new problem: noise. Ships, oil exploration and military sonar fill the oceans with sound. This can make it harder for whales to hear each other over long distances.",
+   "In 1977, humpback whale songs were included on a golden record carried by the two Voyager spacecraft, together with music and greetings from Earth. So, in a way, whale songs are now travelling beyond our solar system."
+  ],
+  "questions": [
+   {
+    "prompt": "What did scientists notice in ocean recordings in the 1960s?",
+    "options": [
+     "Ship engines",
+     "Long, repeated patterns of sound",
+     "Silence",
+     "Human voices"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "long, repeated patterns of sound",
+    "explain_kk": "Қайталанатын дыбыстар."
+   },
+   {
+    "prompt": "Payne and McVay showed that the sounds had themes in a fixed order.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "with themes that were repeated in a fixed order"
+   },
+   {
+    "prompt": "How did the album affect people?",
+    "options": [
+     "It helped them see whales as intelligent and worth protecting",
+     "It made them afraid of whales",
+     "It encouraged whaling",
+     "It had no effect"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "made many people feel that these animals were intelligent and worth protecting",
+    "explain_kk": "Қорғауға лайық."
+   },
+   {
+    "prompt": "Both male and female humpbacks sing.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек еркектері.",
+    "evidence": "Only male humpbacks sing"
+   },
+   {
+    "prompt": "How long can one song last?",
+    "options": [
+     "One minute",
+     "Two days",
+     "A few seconds",
+     "Ten to twenty minutes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "One song can last from ten to twenty minutes",
+    "explain_kk": "10–20 минут."
+   },
+   {
+    "prompt": "Scientists have proven exactly why whales sing.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлелденбеген.",
+    "evidence": "this has not been proven"
+   },
+   {
+    "prompt": "What is the 'most remarkable fact' about the songs?",
+    "options": [
+     "They are very loud",
+     "They never change",
+     "All males in one area sing almost the same song, which changes",
+     "Females copy them"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "all the males in one area sing almost the same song, and the song slowly changes over time",
+    "explain_kk": "Бір аймақта бір ән."
+   },
+   {
+    "prompt": "Why do some scientists talk about 'animal culture'?",
+    "options": [
+     "Whales live in groups",
+     "Songs spread from one population to another",
+     "Whales build homes",
+     "Whales use tools"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "new songs can spread from one population to another",
+    "explain_kk": "Әндер тараулы."
+   },
+   {
+    "prompt": "Why is noise a problem for whales?",
+    "options": [
+     "It makes it harder to hear each other",
+     "It makes them sing louder",
+     "It hurts their skin",
+     "It changes the water temperature"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "make it harder for whales to hear each other",
+    "explain_kk": "Бірін-бірі естуі қиындайды."
+   },
+   {
+    "prompt": "Whale songs were sent into space on the Voyager spacecraft.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Voyager.",
+    "evidence": "carried by the two Voyager spacecraft"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Only males sing, usually in the warm waters where whales ___. (1 word)",
+    "accept": [
+     "breed"
+    ],
+    "focus": "vocab",
+    "evidence": "the warm waters where whales breed",
+    "explain_kk": "breed – көбею."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "groans",
+    "ipa": "/ɡrəʊnz/",
+    "pos": "noun",
+    "kk": "ыңылдар",
+    "example": "Long groans."
+   },
+   {
+    "word": "themes",
+    "ipa": "/θiːmz/",
+    "pos": "noun",
+    "kk": "тақырыптар, сарындар",
+    "example": "Musical themes."
+   },
+   {
+    "word": "released",
+    "ipa": "/rɪˈliːst/",
+    "pos": "verb",
+    "kk": "шығарылды",
+    "example": "The album was released."
+   },
+   {
+    "word": "commercial",
+    "ipa": "/kəˈmɜːʃl/",
+    "pos": "adjective",
+    "kk": "коммерциялық",
+    "example": "Commercial whaling."
+   },
+   {
+    "word": "attract",
+    "ipa": "/əˈtrækt/",
+    "pos": "verb",
+    "kk": "тарту",
+    "example": "Attract a partner."
+   },
+   {
+    "word": "compete",
+    "ipa": "/kəmˈpiːt/",
+    "pos": "verb",
+    "kk": "бәсекелесу",
+    "example": "Compete with others."
+   },
+   {
+    "word": "remarkable",
+    "ipa": "/rɪˈmɑːkəbl/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "A remarkable fact."
+   },
+   {
+    "word": "population",
+    "ipa": "/ˌpɒpjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "популяция",
+    "example": "A whale population."
+   },
+   {
+    "word": "exploration",
+    "ipa": "/ˌekspləˈreɪʃn/",
+    "pos": "noun",
+    "kk": "барлау",
+    "example": "Oil exploration."
+   },
+   {
+    "word": "greetings",
+    "ipa": "/ˈɡriːtɪŋz/",
+    "pos": "noun",
+    "kk": "сәлемдер",
+    "example": "Greetings from Earth."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research on humpback whale song"
+  }
+ },
+ {
+  "id": "b1-r-182",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Lego: the little brick that conquered the world",
+  "minutes": 8,
+  "text": [
+   "In 1932, in the small Danish village of Billund, a carpenter named Ole Kirk Christiansen began making wooden toys. Times were hard, and he needed to support his family. Two years later he gave his company a name: Lego, from the Danish words 'leg godt', which mean 'play well'.",
+   "For years, the company made wooden ducks, cars and yo-yos. Then, in 1949, it began producing plastic bricks that could be joined together. At first they were not very successful. Many shops preferred wooden toys, and the early bricks did not hold together very firmly.",
+   "The solution came in 1958. Christiansen's son, Godtfred, developed a new design with small tubes inside each brick. These tubes held the studs on top of the brick below, so the bricks clicked firmly together but could still be pulled apart easily. The company patented this design, and it is still used today. Amazingly, a brick made in 1958 will still fit a brick made this year.",
+   "The secret is precision. Lego bricks are made with extremely small differences in size, just a few thousandths of a millimetre. Without this accuracy, the bricks would be either too loose or too tight. Mathematicians have calculated that six standard bricks with eight studs each can be combined in more than 900 million different ways.",
+   "Lego's history has not always been a success story. In the early 2000s, the company was losing a lot of money. It had tried too many new products, such as clothes and video games, and many of them failed. A new leader decided to focus again on the classic brick. Later, films such as 'The Lego Movie' in 2014 made the brand more popular than ever.",
+   "Today, Lego is one of the biggest toy companies in the world, and it is still owned by the Christiansen family. Many adults also build with Lego, and some even use it in architecture, science teaching and therapy. The little brick has shown that a simple idea, made very well, can last for generations."
+  ],
+  "questions": [
+   {
+    "prompt": "What was Ole Kirk Christiansen's job?",
+    "options": [
+     "Teacher",
+     "Engineer",
+     "Farmer",
+     "Carpenter"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a carpenter named Ole Kirk Christiansen",
+    "explain_kk": "Ағаш шебері."
+   },
+   {
+    "prompt": "What does 'leg godt' mean?",
+    "options": [
+     "Build well",
+     "Good toys",
+     "Play well",
+     "Little brick"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "which mean 'play well'",
+    "explain_kk": "Жақсы ойна."
+   },
+   {
+    "prompt": "The first plastic bricks were an immediate success.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірден сәтті болмады.",
+    "evidence": "At first they were not very successful"
+   },
+   {
+    "prompt": "Why did many shops prefer wooden toys at first?",
+    "options": [
+     "Plastic was illegal",
+     "The early bricks did not hold together well, and shops liked wood",
+     "Wooden toys were cheaper",
+     "Children were afraid of plastic"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Many shops preferred wooden toys",
+    "explain_kk": "Ағаш ойыншықтарды жақсы көрді."
+   },
+   {
+    "prompt": "What did the 1958 design add?",
+    "options": [
+     "Small tubes inside each brick",
+     "Colours",
+     "Wheels",
+     "Magnets"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a new design with small tubes inside each brick",
+    "explain_kk": "Ішкі түтікшелер."
+   },
+   {
+    "prompt": "A brick from 1958 still fits a modern brick.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "a brick made in 1958 will still fit a brick made this year"
+   },
+   {
+    "prompt": "Why is precision so important for Lego?",
+    "options": [
+     "It makes bricks cheaper",
+     "It changes their colour",
+     "It makes them heavier",
+     "Without it, bricks would be too loose or too tight"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Without this accuracy, the bricks would be either too loose or too tight",
+    "explain_kk": "Дәлдік."
+   },
+   {
+    "prompt": "Why was Lego losing money in the early 2000s?",
+    "options": [
+     "It stopped making bricks",
+     "Children stopped playing",
+     "It tried too many new products that failed",
+     "A factory burned down"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "It had tried too many new products",
+    "explain_kk": "Тым көп жаңа өнім."
+   },
+   {
+    "prompt": "Lego is now owned by a large American company.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Отбасы иелігінде.",
+    "evidence": "it is still owned by the Christiansen family"
+   },
+   {
+    "prompt": "Lego was the first company to make plastic toys.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some adults use Lego in architecture, science teaching and ___. (1 word)",
+    "accept": [
+     "therapy"
+    ],
+    "focus": "vocab",
+    "evidence": "science teaching and therapy",
+    "explain_kk": "therapy – терапия, ем."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "carpenter",
+    "ipa": "/ˈkɑːpəntə/",
+    "pos": "noun",
+    "kk": "ағаш ұстасы",
+    "example": "A skilled carpenter."
+   },
+   {
+    "word": "support",
+    "ipa": "/səˈpɔːt/",
+    "pos": "verb",
+    "kk": "асырау, қолдау",
+    "example": "Support a family."
+   },
+   {
+    "word": "bricks",
+    "ipa": "/brɪks/",
+    "pos": "noun",
+    "kk": "кірпіштер",
+    "example": "Plastic bricks."
+   },
+   {
+    "word": "firmly",
+    "ipa": "/ˈfɜːmli/",
+    "pos": "adverb",
+    "kk": "берік",
+    "example": "Hold firmly."
+   },
+   {
+    "word": "studs",
+    "ipa": "/stʌdz/",
+    "pos": "noun",
+    "kk": "дөңестер",
+    "example": "Studs on top."
+   },
+   {
+    "word": "patented",
+    "ipa": "/ˈpætntɪd/",
+    "pos": "verb",
+    "kk": "патенттеді",
+    "example": "They patented the design."
+   },
+   {
+    "word": "precision",
+    "ipa": "/prɪˈsɪʒn/",
+    "pos": "noun",
+    "kk": "дәлдік",
+    "example": "Great precision."
+   },
+   {
+    "word": "loose",
+    "ipa": "/luːs/",
+    "pos": "adjective",
+    "kk": "бос, борпылдақ",
+    "example": "Too loose."
+   },
+   {
+    "word": "brand",
+    "ipa": "/brænd/",
+    "pos": "noun",
+    "kk": "бренд, сауда белгісі",
+    "example": "A famous brand."
+   },
+   {
+    "word": "generations",
+    "ipa": "/ˌdʒenəˈreɪʃnz/",
+    "pos": "noun",
+    "kk": "ұрпақтар",
+    "example": "For generations."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the Lego company"
+  }
+ },
+ {
+  "id": "b1-r-183",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "growth",
+  "title": "Pen or laptop: which is better for taking notes?",
+  "minutes": 8,
+  "text": [
+   "In many university lectures today, almost every student has a laptop open. Typing is fast, and notes are easy to save and search. But is it the best way to learn? In 2014, two psychologists, Pam Mueller and Daniel Oppenheimer, published a study with a memorable title: 'The Pen Is Mightier Than the Keyboard'.",
+   "In their experiments, students watched short talks and took notes, either by hand or on a laptop without internet. Later, they answered questions about the talks. The laptop users wrote much more, and they often copied the speaker's words almost exactly. The students who wrote by hand could not write so fast, so they had to choose what was important and put it into their own words.",
+   "On simple factual questions, both groups did about equally well. But on questions that required understanding ideas, the students who had written by hand did better. The researchers suggested that the slower process of handwriting forces the brain to think more deeply about the material.",
+   "The study became very famous, and many teachers started asking students to close their laptops. However, science rarely stops with one study. In 2019, a team of researchers repeated the experiments and found that the difference between the two groups was smaller and less clear than in the original study. So the 'pen is better' message may have been too simple.",
+   "What is clear is that how you take notes matters more than the tool. Copying every word without thinking is not very useful, whether you use a pen or a keyboard. Summarising, asking questions and connecting new ideas to what you already know help memory much more. There is also another problem with laptops: distraction. When the internet is available, it is very easy to check messages or social media during a lecture, and studies show that this hurts learning, not only for the user but also for students sitting nearby who can see the screen.",
+   "So, pen or laptop? The best answer may be: whichever helps you think, not just write."
+  ],
+  "questions": [
+   {
+    "prompt": "Why do many students use laptops in lectures?",
+    "options": [
+     "They are required",
+     "Typing is fast and notes are easy to save and search",
+     "Pens are expensive",
+     "Teachers prefer it"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Typing is fast, and notes are easy to save and search",
+    "explain_kk": "Жылдам әрі ыңғайлы."
+   },
+   {
+    "prompt": "In the experiments, the laptops had internet access.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Интернетсіз.",
+    "evidence": "on a laptop without internet"
+   },
+   {
+    "prompt": "How did laptop users take notes?",
+    "options": [
+     "They often copied the speaker's words almost exactly",
+     "They wrote less",
+     "They drew pictures",
+     "They did not take notes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they often copied the speaker's words almost exactly",
+    "explain_kk": "Сөзбе-сөз көшірді."
+   },
+   {
+    "prompt": "Why did handwriters have to choose what was important?",
+    "options": [
+     "They had less paper",
+     "Teachers told them to",
+     "They were bored",
+     "They could not write so fast"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "could not write so fast",
+    "explain_kk": "Жылдам жаза алмады."
+   },
+   {
+    "prompt": "Both groups did about equally well on simple factual questions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "both groups did about equally well"
+   },
+   {
+    "prompt": "On which questions did handwriters do better?",
+    "options": [
+     "Factual",
+     "Maths",
+     "Questions that required understanding ideas",
+     "Spelling"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "on questions that required understanding ideas",
+    "explain_kk": "Түсінуді талап ететін."
+   },
+   {
+    "prompt": "What did the 2019 study find?",
+    "options": [
+     "The difference was even bigger",
+     "The difference was smaller and less clear",
+     "Laptops were much better",
+     "Pens were banned"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the difference between the two groups was smaller and less clear",
+    "explain_kk": "Айырмашылық аз."
+   },
+   {
+    "prompt": "What does the writer mean by 'science rarely stops with one study'?",
+    "options": [
+     "Results need to be tested again by other studies",
+     "Scientists are lazy",
+     "One study is always enough",
+     "Studies are expensive"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "science rarely stops with one study",
+    "explain_kk": "Нәтиже қайта тексеріледі."
+   },
+   {
+    "prompt": "According to the writer, what matters more than the tool?",
+    "options": [
+     "The colour of the pen",
+     "The speed of the laptop",
+     "The length of the lecture",
+     "How you take notes"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "how you take notes matters more than the tool",
+    "explain_kk": "Қалай жазу маңызды."
+   },
+   {
+    "prompt": "Laptop distraction can hurt students sitting nearby.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Көршілерге де.",
+    "evidence": "not only for the user but also for students sitting nearby"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The study's title was 'The Pen Is ___ Than the Keyboard'. (1 word)",
+    "accept": [
+     "Mightier"
+    ],
+    "focus": "vocab",
+    "evidence": "'The Pen Is Mightier Than the Keyboard'",
+    "explain_kk": "mightier – күштірек."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "lectures",
+    "ipa": "/ˈlektʃəz/",
+    "pos": "noun",
+    "kk": "дәрістер",
+    "example": "University lectures."
+   },
+   {
+    "word": "memorable",
+    "ipa": "/ˈmemərəbl/",
+    "pos": "adjective",
+    "kk": "есте қаларлық",
+    "example": "A memorable title."
+   },
+   {
+    "word": "exactly",
+    "ipa": "/ɪɡˈzæktli/",
+    "pos": "adverb",
+    "kk": "дәл",
+    "example": "Almost exactly."
+   },
+   {
+    "word": "factual",
+    "ipa": "/ˈfæktʃuəl/",
+    "pos": "adjective",
+    "kk": "фактілік",
+    "example": "Factual questions."
+   },
+   {
+    "word": "required",
+    "ipa": "/rɪˈkwaɪəd/",
+    "pos": "verb",
+    "kk": "талап етті",
+    "example": "It required thinking."
+   },
+   {
+    "word": "process",
+    "ipa": "/ˈprəʊses/",
+    "pos": "noun",
+    "kk": "үдеріс",
+    "example": "A slow process."
+   },
+   {
+    "word": "original",
+    "ipa": "/əˈrɪdʒənl/",
+    "pos": "adjective",
+    "kk": "алғашқы, түпнұсқа",
+    "example": "The original study."
+   },
+   {
+    "word": "summarising",
+    "ipa": "/ˈsʌməraɪzɪŋ/",
+    "pos": "noun",
+    "kk": "қорытындылау",
+    "example": "Summarising ideas."
+   },
+   {
+    "word": "distraction",
+    "ipa": "/dɪˈstrækʃn/",
+    "pos": "noun",
+    "kk": "алаңдау",
+    "example": "A big distraction."
+   },
+   {
+    "word": "whichever",
+    "ipa": "/wɪtʃˈevə/",
+    "pos": "pronoun",
+    "kk": "қайсысы болса да",
+    "example": "Choose whichever you like."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research (Mueller & Oppenheimer 2014; Morehead et al. 2019)"
+  }
+ },
+ {
+  "id": "b1-r-184",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why do we get headaches?",
+  "minutes": 8,
+  "text": [
+   "Almost everyone has had a headache. It is one of the most common health problems in the world. But here is a surprising fact: the brain itself cannot feel pain. It has no pain receptors. So where does the pain come from?",
+   "The answer is the tissues around the brain. The muscles of the head and neck, the blood vessels, the nerves and the thin layers that cover the brain all have pain receptors. When these are irritated or tense, we feel a headache.",
+   "The most common type is the tension headache. It often feels like a tight band around the forehead. Stress, poor posture, long hours in front of a screen and lack of sleep can all cause it. Many people get this kind of headache at the end of a long working or school day.",
+   "Migraine is different and usually more serious. A migraine can last from a few hours to three days. The pain is often on one side of the head and may come with nausea and strong sensitivity to light and sound. Some people see flashing lights or zigzag lines before the pain begins. Migraines often run in families, and they are about three times more common in women than in men.",
+   "There are many everyday triggers. Not drinking enough water is a common one, so a glass of water is a simple first step. Skipping meals can cause headaches too. People who drink a lot of coffee may get a headache if they suddenly stop, because their body has got used to caffeine. And then there is the famous 'brain freeze': a short, sharp pain when you eat ice cream or drink something very cold too quickly.",
+   "Most headaches are harmless and go away with rest, water or simple painkillers. However, taking painkillers too often can actually cause more headaches. Doctors say you should get medical help if a headache is extremely sudden and severe, or comes with a high fever, confusion or problems with speech or vision.",
+   "Good sleep, regular meals, enough water and breaks from screens are still the best ways to keep headaches away."
+  ],
+  "questions": [
+   {
+    "prompt": "The brain itself has pain receptors.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жоқ.",
+    "evidence": "It has no pain receptors"
+   },
+   {
+    "prompt": "Where does headache pain come from?",
+    "options": [
+     "The brain cells",
+     "The stomach",
+     "The tissues around the brain",
+     "The eyes only"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The answer is the tissues around the brain",
+    "explain_kk": "Мидың айналасындағы тіндер."
+   },
+   {
+    "prompt": "What does a tension headache often feel like?",
+    "options": [
+     "Flashing lights",
+     "A tight band around the forehead",
+     "A pain in the stomach",
+     "Ringing in the ears"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a tight band around the forehead",
+    "explain_kk": "Маңдайды қысқан белдік."
+   },
+   {
+    "prompt": "Which of these can cause tension headaches?",
+    "options": [
+     "Stress and long hours in front of a screen",
+     "Too much exercise",
+     "Eating fruit",
+     "Cold weather only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Stress, poor posture, long hours in front of a screen",
+    "explain_kk": "Стресс, экран."
+   },
+   {
+    "prompt": "A migraine can last up to three days.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Үш күнге дейін.",
+    "evidence": "from a few hours to three days"
+   },
+   {
+    "prompt": "Which symptom is mentioned for migraine?",
+    "options": [
+     "Itchy skin",
+     "Hair loss",
+     "Toothache",
+     "Sensitivity to light and sound"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "strong sensitivity to light and sound",
+    "explain_kk": "Жарық пен дыбысқа сезімталдық."
+   },
+   {
+    "prompt": "Migraines are more common in men than in women.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әйелдерде жиі.",
+    "evidence": "about three times more common in women than in men"
+   },
+   {
+    "prompt": "Why can stopping coffee suddenly cause a headache?",
+    "options": [
+     "Coffee is poisonous",
+     "Water is missing",
+     "The body has got used to caffeine",
+     "It causes stress"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "their body has got used to caffeine",
+    "explain_kk": "Кофеинге үйренген."
+   },
+   {
+    "prompt": "What is surprising about painkillers?",
+    "options": [
+     "They never work",
+     "Taking them too often can cause more headaches",
+     "They cause brain freeze",
+     "They are banned"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "taking painkillers too often can actually cause more headaches",
+    "explain_kk": "Жиі ішсе, бас ауруы көбейеді."
+   },
+   {
+    "prompt": "Every headache needs urgent medical help.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбі зиянсыз.",
+    "evidence": "Most headaches are harmless"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A migraine may come with ___, a feeling that you want to vomit. (1 word)",
+    "accept": [
+     "nausea"
+    ],
+    "focus": "vocab",
+    "evidence": "may come with nausea",
+    "explain_kk": "nausea – жүрек айну."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "receptors",
+    "ipa": "/rɪˈseptəz/",
+    "pos": "noun",
+    "kk": "рецепторлар",
+    "example": "Pain receptors."
+   },
+   {
+    "word": "tissues",
+    "ipa": "/ˈtɪʃuːz/",
+    "pos": "noun",
+    "kk": "тіндер",
+    "example": "Body tissues."
+   },
+   {
+    "word": "irritated",
+    "ipa": "/ˈɪrɪteɪtɪd/",
+    "pos": "adjective",
+    "kk": "тітіркенген",
+    "example": "Irritated skin."
+   },
+   {
+    "word": "tense",
+    "ipa": "/tens/",
+    "pos": "adjective",
+    "kk": "ширыққан",
+    "example": "Tense muscles."
+   },
+   {
+    "word": "posture",
+    "ipa": "/ˈpɒstʃə/",
+    "pos": "noun",
+    "kk": "дене қалпы",
+    "example": "Poor posture."
+   },
+   {
+    "word": "nausea",
+    "ipa": "/ˈnɔːziə/",
+    "pos": "noun",
+    "kk": "жүрек айну",
+    "example": "A feeling of nausea."
+   },
+   {
+    "word": "sensitivity",
+    "ipa": "/ˌsensəˈtɪvəti/",
+    "pos": "noun",
+    "kk": "сезімталдық",
+    "example": "Sensitivity to light."
+   },
+   {
+    "word": "triggers",
+    "ipa": "/ˈtrɪɡəz/",
+    "pos": "noun",
+    "kk": "қоздырғыштар",
+    "example": "Common triggers."
+   },
+   {
+    "word": "severe",
+    "ipa": "/sɪˈvɪə/",
+    "pos": "adjective",
+    "kk": "қатты, ауыр",
+    "example": "Severe pain."
+   },
+   {
+    "word": "confusion",
+    "ipa": "/kənˈfjuːʒn/",
+    "pos": "noun",
+    "kk": "сананың шатасуы",
+    "example": "Confusion and fever."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on public health information"
+  }
+ },
+ {
+  "id": "b1-r-185",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The first photograph",
+  "minutes": 8,
+  "text": [
+   "Today we take billions of photos every day, often without thinking. But the first photograph that still survives took hours, or possibly even days, to make. It was created around 1827 by a French inventor called Joseph Nicéphore Niépce.",
+   "Niépce had been trying for years to capture an image with light. He used a camera obscura, a dark box with a small hole or lens that projects an image of the outside world onto a surface. Artists had used this device for a long time to help them draw. Niépce's dream was to make the image stay without drawing it.",
+   "He coated a metal plate with a kind of natural asphalt, called bitumen, that becomes hard when it is exposed to light. He placed the plate in the camera, pointed it out of an upstairs window of his house, and waited. After a very long exposure, he washed the plate with a liquid that removed the soft, unexposed parts. What remained was a blurry image of buildings and a tree. Because the exposure lasted so long, the sun moved across the sky, so light falls on both sides of the buildings.",
+   "Niépce later worked with another Frenchman, Louis Daguerre. After Niépce died in 1833, Daguerre continued the work and developed a much faster method. In 1839, his 'daguerreotype' was presented to the public in Paris. It produced sharp, detailed images, and photography studios quickly opened in many cities.",
+   "At almost the same time in England, William Henry Fox Talbot invented a different process. It produced a negative image on paper, from which many positive copies could be printed. This idea of negatives and prints became the basis of photography for more than 150 years, until digital cameras arrived.",
+   "Niépce's original plate is now kept at the University of Texas in the United States. It is small, about the size of a postcard, and difficult to see clearly. But it is the beginning of a story that changed how we remember the world."
+  ],
+  "questions": [
+   {
+    "prompt": "The first surviving photograph was made in just a few seconds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сағаттар не күндер.",
+    "evidence": "took hours, or possibly even days, to make"
+   },
+   {
+    "prompt": "What is a camera obscura?",
+    "options": [
+     "A dark box that projects an image through a hole or lens",
+     "A modern digital camera",
+     "A type of painting",
+     "A metal plate"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a dark box with a small hole or lens that projects an image",
+    "explain_kk": "Қараңғы қорап."
+   },
+   {
+    "prompt": "What was Niépce's dream?",
+    "options": [
+     "To paint better",
+     "To sell cameras",
+     "To travel",
+     "To make the projected image stay without drawing it"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Niépce's dream was to make the image stay without drawing it",
+    "explain_kk": "Бейнені сақтау."
+   },
+   {
+    "prompt": "What special property does bitumen have?",
+    "options": [
+     "It becomes soft in light",
+     "It changes colour in water",
+     "It becomes hard when exposed to light",
+     "It glows in the dark"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "becomes hard when it is exposed to light",
+    "explain_kk": "Жарықта қатаяды."
+   },
+   {
+    "prompt": "Why does light fall on both sides of the buildings in the image?",
+    "options": [
+     "There were two suns",
+     "The sun moved during the long exposure",
+     "Niépce used two cameras",
+     "The plate was damaged"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "the sun moved across the sky",
+    "explain_kk": "Күн жылжыды."
+   },
+   {
+    "prompt": "Daguerre continued the work after Niépce died.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "After Niépce died in 1833, Daguerre continued the work"
+   },
+   {
+    "prompt": "What was special about the daguerreotype?",
+    "options": [
+     "It was faster and produced sharp, detailed images",
+     "It was in colour",
+     "It was printed on paper",
+     "It was very cheap"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "It produced sharp, detailed images",
+    "explain_kk": "Анық, егжей-тегжейлі."
+   },
+   {
+    "prompt": "What was the main advantage of Talbot's process?",
+    "options": [
+     "It was in colour",
+     "It needed no light",
+     "It was digital",
+     "Many copies could be printed from one negative"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "from which many positive copies could be printed",
+    "explain_kk": "Көп көшірме."
+   },
+   {
+    "prompt": "Talbot's idea remained the basis of photography for over 150 years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "became the basis of photography for more than 150 years"
+   },
+   {
+    "prompt": "Niépce's original plate is kept in a museum in Paris.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Техас университеті.",
+    "evidence": "is now kept at the University of Texas"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Niépce's plate is about the size of a ___. (1 word)",
+    "accept": [
+     "postcard"
+    ],
+    "focus": "vocab",
+    "evidence": "about the size of a postcard",
+    "explain_kk": "postcard – ашықхат."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "survives",
+    "ipa": "/səˈvaɪvz/",
+    "pos": "verb",
+    "kk": "сақталған",
+    "example": "The photo survives."
+   },
+   {
+    "word": "capture",
+    "ipa": "/ˈkæptʃə/",
+    "pos": "verb",
+    "kk": "түсіріп алу",
+    "example": "Capture an image."
+   },
+   {
+    "word": "projects",
+    "ipa": "/prəˈdʒekts/",
+    "pos": "verb",
+    "kk": "проекциялайды",
+    "example": "It projects an image."
+   },
+   {
+    "word": "coated",
+    "ipa": "/ˈkəʊtɪd/",
+    "pos": "verb",
+    "kk": "жапты",
+    "example": "He coated the plate."
+   },
+   {
+    "word": "exposed",
+    "ipa": "/ɪkˈspəʊzd/",
+    "pos": "adjective",
+    "kk": "әсер еткен (жарық)",
+    "example": "Exposed to light."
+   },
+   {
+    "word": "exposure",
+    "ipa": "/ɪkˈspəʊʒə/",
+    "pos": "noun",
+    "kk": "экспозиция",
+    "example": "A long exposure."
+   },
+   {
+    "word": "blurry",
+    "ipa": "/ˈblɜːri/",
+    "pos": "adjective",
+    "kk": "бұлдыр",
+    "example": "A blurry image."
+   },
+   {
+    "word": "detailed",
+    "ipa": "/ˈdiːteɪld/",
+    "pos": "adjective",
+    "kk": "егжей-тегжейлі",
+    "example": "Detailed images."
+   },
+   {
+    "word": "negative",
+    "ipa": "/ˈneɡətɪv/",
+    "pos": "noun",
+    "kk": "негатив",
+    "example": "A paper negative."
+   },
+   {
+    "word": "basis",
+    "ipa": "/ˈbeɪsɪs/",
+    "pos": "noun",
+    "kk": "негіз",
+    "example": "The basis of photography."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of photography"
+  }
+ }
+]

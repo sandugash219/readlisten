@@ -1,0 +1,1267 @@
+[
+ {
+  "id": "b2-r-161",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "travel",
+  "title": "Traffic jams on the roof of the world",
+  "minutes": 11,
+  "text": [
+   "In May 2019, a photograph taken near the summit of Mount Everest shocked people around the world. It showed a long line of climbers in brightly coloured suits, standing one behind another on a narrow ridge, waiting for their turn to reach the top. The image seemed to contradict everything we imagine about climbing the world's highest mountain: instead of solitude and wilderness, it showed a queue.",
+   "The queue was more than an inconvenience. Above roughly 8,000 metres lies what mountaineers call the 'death zone', where the air contains only about a third of the oxygen available at sea level. The human body cannot adapt to these conditions for long. Even with bottled oxygen, climbers gradually weaken, and the risk of altitude sickness, frostbite and exhaustion increases with every hour. Waiting in line for several hours at that height can turn a successful expedition into a fatal one. Eleven people died on Everest during the 2019 season.",
+   "Several factors explain the crowding. Weather windows, periods of calm conditions suitable for reaching the summit, are short, and on some days hundreds of climbers set off at once. The number of permits issued by Nepal has grown, and commercial expedition companies now offer guided climbs to clients with limited mountaineering experience. Critics argue that some of these clients lack the skills to cope if something goes wrong, and that inexperienced teams slow down everyone behind them.",
+   "The commercialisation of Everest is also controversial for other reasons. Climbers leave behind tonnes of rubbish, including empty oxygen bottles, tents and human waste, and the bodies of some who died remain on the mountain because recovering them is too dangerous. At the same time, mountaineering is an essential source of income for Nepal and especially for the Sherpa people, who work as guides and porters and take on many of the greatest risks, such as fixing ropes and carrying loads through the dangerous Khumbu Icefall.",
+   "Nepal has introduced reforms in response. Permit fees have been raised, climbers are now required to carry their waste back down, and authorities have discussed requiring proof of previous experience on high mountains. Some guiding companies use detailed weather forecasts to spread their clients across more days.",
+   "Behind the debate lies a broader question about adventure in an age of mass tourism. When a once heroic achievement becomes a purchasable product, does it lose its meaning, or is it right that more people should be able to experience the world's great places, provided they do so safely and responsibly?"
+  ],
+  "questions": [
+   {
+    "prompt": "Why did the 2019 photograph shock people?",
+    "options": [
+     "It showed an avalanche",
+     "It showed a long queue of climbers near the summit",
+     "It showed an empty mountain",
+     "It was taken from space"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "showed a long line of climbers",
+    "explain_kk": "Ұзын кезек."
+   },
+   {
+    "prompt": "What is the 'death zone'?",
+    "options": [
+     "The altitude above about 8,000 metres with very little oxygen",
+     "The area below base camp",
+     "A dangerous glacier",
+     "A closed area"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Above roughly 8,000 metres lies what mountaineers call the 'death zone'",
+    "explain_kk": "8000 м-ден жоғары."
+   },
+   {
+    "prompt": "At the summit, the air contains about one third of the oxygen at sea level.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Үштен бірі.",
+    "evidence": "only about a third of the oxygen available at sea level"
+   },
+   {
+    "prompt": "Why is waiting in line at high altitude dangerous?",
+    "options": [
+     "Climbers become bored",
+     "The rope breaks",
+     "It is illegal",
+     "Risks increase with every hour spent there"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the risk of altitude sickness, frostbite and exhaustion increases with every hour",
+    "explain_kk": "Әр сағат қауіпті."
+   },
+   {
+    "prompt": "Eleven people died on Everest in the 2019 season.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Он бір адам.",
+    "evidence": "Eleven people died on Everest during the 2019 season"
+   },
+   {
+    "prompt": "What are 'weather windows'?",
+    "options": [
+     "Windows in tents",
+     "Weather stations",
+     "Short periods of calm weather suitable for the summit",
+     "Holes in the clouds"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "periods of calm conditions suitable for reaching the summit",
+    "explain_kk": "Қолайлы ауа райы кезеңі."
+   },
+   {
+    "prompt": "What do critics say about some commercial clients?",
+    "options": [
+     "They pay too little",
+     "They may lack the skills to cope with problems",
+     "They climb too fast",
+     "They refuse guides"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "some of these clients lack the skills to cope if something goes wrong",
+    "explain_kk": "Дағды жетіспейді."
+   },
+   {
+    "prompt": "All bodies of climbers who died have been brought down.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі қалған.",
+    "evidence": "the bodies of some who died remain on the mountain"
+   },
+   {
+    "prompt": "What role do Sherpas play?",
+    "options": [
+     "They work as guides and porters and face great risks",
+     "They issue permits",
+     "They run hotels only",
+     "They forecast the weather"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "work as guides and porters and take on many of the greatest risks",
+    "explain_kk": "Жолбасшы, жүк тасушы."
+   },
+   {
+    "prompt": "Nepal has banned commercial expeditions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тыйым салмаған, реформа жасаған.",
+    "evidence": "Permit fees have been raised"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Climbers are now required to carry their ___ back down. (1 word)",
+    "accept": [
+     "waste"
+    ],
+    "focus": "vocab",
+    "evidence": "carry their waste back down",
+    "explain_kk": "waste – қалдық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Sherpas carry loads through the dangerous Khumbu ___. (1 word)",
+    "accept": [
+     "icefall"
+    ],
+    "focus": "vocab",
+    "evidence": "the dangerous Khumbu Icefall",
+    "explain_kk": "icefall – мұз құламасы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "summit",
+    "ipa": "/ˈsʌmɪt/",
+    "pos": "noun",
+    "kk": "шың",
+    "example": "They reached the summit."
+   },
+   {
+    "word": "ridge",
+    "ipa": "/rɪdʒ/",
+    "pos": "noun",
+    "kk": "жота",
+    "example": "A narrow ridge."
+   },
+   {
+    "word": "solitude",
+    "ipa": "/ˈsɒlɪtjuːd/",
+    "pos": "noun",
+    "kk": "жалғыздық, оңашалық",
+    "example": "He enjoys solitude."
+   },
+   {
+    "word": "inconvenience",
+    "ipa": "/ˌɪnkənˈviːniəns/",
+    "pos": "noun",
+    "kk": "қолайсыздық",
+    "example": "Sorry for the inconvenience."
+   },
+   {
+    "word": "frostbite",
+    "ipa": "/ˈfrɒstbaɪt/",
+    "pos": "noun",
+    "kk": "үсік",
+    "example": "He lost a finger to frostbite."
+   },
+   {
+    "word": "fatal",
+    "ipa": "/ˈfeɪtl/",
+    "pos": "adjective",
+    "kk": "өлімге әкелген",
+    "example": "A fatal accident."
+   },
+   {
+    "word": "permits",
+    "ipa": "/ˈpɜːmɪts/",
+    "pos": "noun",
+    "kk": "рұқсат қағаздары",
+    "example": "Climbing permits."
+   },
+   {
+    "word": "commercialisation",
+    "ipa": "/kəˌmɜːʃəlaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "коммерцияландыру",
+    "example": "The commercialisation of sport."
+   },
+   {
+    "word": "porters",
+    "ipa": "/ˈpɔːtəz/",
+    "pos": "noun",
+    "kk": "жүк тасушылар",
+    "example": "Porters carried our bags."
+   },
+   {
+    "word": "reforms",
+    "ipa": "/rɪˈfɔːmz/",
+    "pos": "noun",
+    "kk": "реформалар",
+    "example": "Education reforms."
+   },
+   {
+    "word": "purchasable",
+    "ipa": "/ˈpɜːtʃəsəbl/",
+    "pos": "adjective",
+    "kk": "сатып алуға болатын",
+    "example": "Is happiness purchasable?"
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-162",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The memory palace: an ancient technique for modern minds",
+  "minutes": 11,
+  "text": [
+   "According to an ancient story, the Greek poet Simonides of Ceos was attending a banquet when he was called outside. Moments later, the roof of the hall collapsed, killing everyone inside and leaving the bodies unrecognisable. Simonides found that he could identify the victims by recalling where each guest had been sitting. From this tragedy, the story goes, he developed a memory technique that has been used for more than two thousand years: the method of loci, better known today as the memory palace.",
+   "The principle is simple. You imagine a place you know well, such as your home or the route to school. Then, to remember a list of items, you mentally place a vivid image of each item at a specific location along the way: a giant loaf of bread blocking the front door, a cat juggling eggs on the sofa, and so on. To recall the list, you simply take an imaginary walk through the place and 'see' what you left there.",
+   "The technique works because it exploits two strengths of human memory. We are remarkably good at remembering places and routes, an ability that was crucial for our ancestors' survival. We also remember unusual, emotional and visual images far better than abstract information. By converting dry facts into bizarre pictures arranged in a familiar space, the memory palace turns our weaknesses into strengths.",
+   "Ancient orators used the method to deliver long speeches without notes, and medieval scholars used it to memorise entire books. Today it is the favourite tool of 'memory athletes', who compete to memorise the order of shuffled decks of cards or long sequences of numbers in minutes. Many of them insist that they were born with ordinary memories.",
+   "Scientific research supports that claim. In a 2017 study led by Martin Dresler, ordinary participants trained in the memory palace technique for about thirty minutes a day over six weeks. Their ability to remember lists of words more than doubled, from around 26 to 62 words, and the improvement was still visible four months later. Brain scans showed that their patterns of brain connectivity had become more similar to those of champion memorisers.",
+   "The method does have limits. It is excellent for remembering lists, sequences and vocabulary, but it does not by itself produce understanding. Knowing the order of a hundred historical dates is not the same as knowing why the events happened. For students, the memory palace is best seen as a useful tool for specific tasks, alongside techniques that build deep comprehension."
+  ],
+  "questions": [
+   {
+    "prompt": "How did Simonides identify the victims, according to the story?",
+    "options": [
+     "By their clothes",
+     "By their voices",
+     "By a guest list",
+     "By remembering where each guest was sitting"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "by recalling where each guest had been sitting",
+    "explain_kk": "Отырған орнынан."
+   },
+   {
+    "prompt": "What is the basic idea of the memory palace?",
+    "options": [
+     "Writing notes on walls",
+     "Repeating words aloud",
+     "Placing vivid images at locations in a familiar place",
+     "Building a real palace"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "mentally place a vivid image of each item at a specific location",
+    "explain_kk": "Таныс жерге бейнелер қою."
+   },
+   {
+    "prompt": "Why are the images in the example so strange?",
+    "options": [
+     "They are funny for children",
+     "Unusual images are remembered better",
+     "They are easy to draw",
+     "They are traditional"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "We also remember unusual, emotional and visual images far better",
+    "explain_kk": "Ерекше бейне есте қалады."
+   },
+   {
+    "prompt": "Humans are naturally good at remembering places and routes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жақсы есте сақтаймыз.",
+    "evidence": "We are remarkably good at remembering places and routes"
+   },
+   {
+    "prompt": "How did ancient orators use the method?",
+    "options": [
+     "To deliver long speeches without notes",
+     "To write books",
+     "To build houses",
+     "To teach maths"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "to deliver long speeches without notes",
+    "explain_kk": "Жазбасыз сөз сөйлеу."
+   },
+   {
+    "prompt": "Most memory athletes say they were born with exceptional memories.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қарапайым жадымен туған.",
+    "evidence": "Many of them insist that they were born with ordinary memories"
+   },
+   {
+    "prompt": "How long did participants train in Dresler's study?",
+    "options": [
+     "One day",
+     "Six months",
+     "Two hours a day for a year",
+     "About 30 minutes a day for six weeks"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "about thirty minutes a day over six weeks",
+    "explain_kk": "6 апта, күніне 30 минут."
+   },
+   {
+    "prompt": "The improvement disappeared after one month.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Төрт айдан кейін де болды.",
+    "evidence": "the improvement was still visible four months later"
+   },
+   {
+    "prompt": "What did brain scans show?",
+    "options": [
+     "No change",
+     "The brain grew larger",
+     "Connectivity became more like that of champion memorisers",
+     "Memory areas shrank"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "patterns of brain connectivity had become more similar to those of champion memorisers",
+    "explain_kk": "Чемпиондарға ұқсады."
+   },
+   {
+    "prompt": "What is the main limitation of the technique?",
+    "options": [
+     "It is too slow",
+     "It does not by itself produce understanding",
+     "It only works for numbers",
+     "It is dangerous"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "it does not by itself produce understanding",
+    "explain_kk": "Түсінік бермейді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The method is also known as the method of ___. (1 word)",
+    "accept": [
+     "loci"
+    ],
+    "focus": "vocab",
+    "evidence": "the method of loci",
+    "explain_kk": "loci – орындар (латынша)."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Memory athletes memorise ___ decks of cards. (1 word)",
+    "accept": [
+     "shuffled"
+    ],
+    "focus": "vocab",
+    "evidence": "shuffled decks of cards",
+    "explain_kk": "shuffled – араластырылған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "banquet",
+    "ipa": "/ˈbæŋkwɪt/",
+    "pos": "noun",
+    "kk": "той, зиялы ас",
+    "example": "A wedding banquet."
+   },
+   {
+    "word": "unrecognisable",
+    "ipa": "/ʌnˈrekəɡnaɪzəbl/",
+    "pos": "adjective",
+    "kk": "танылмайтын",
+    "example": "The town was unrecognisable."
+   },
+   {
+    "word": "vivid",
+    "ipa": "/ˈvɪvɪd/",
+    "pos": "adjective",
+    "kk": "айқын, жарқын",
+    "example": "A vivid dream."
+   },
+   {
+    "word": "juggling",
+    "ipa": "/ˈdʒʌɡlɪŋ/",
+    "pos": "verb",
+    "kk": "жонглерлік ету",
+    "example": "He is juggling three balls."
+   },
+   {
+    "word": "crucial",
+    "ipa": "/ˈkruːʃl/",
+    "pos": "adjective",
+    "kk": "шешуші",
+    "example": "A crucial decision."
+   },
+   {
+    "word": "bizarre",
+    "ipa": "/bɪˈzɑː/",
+    "pos": "adjective",
+    "kk": "оғаш",
+    "example": "A bizarre story."
+   },
+   {
+    "word": "orators",
+    "ipa": "/ˈɒrətəz/",
+    "pos": "noun",
+    "kk": "шешендер",
+    "example": "Great orators of Rome."
+   },
+   {
+    "word": "shuffled",
+    "ipa": "/ˈʃʌfld/",
+    "pos": "adjective",
+    "kk": "араластырылған",
+    "example": "A shuffled deck."
+   },
+   {
+    "word": "sequences",
+    "ipa": "/ˈsiːkwənsɪz/",
+    "pos": "noun",
+    "kk": "тізбектер",
+    "example": "Number sequences."
+   },
+   {
+    "word": "connectivity",
+    "ipa": "/ˌkɒnekˈtɪvəti/",
+    "pos": "noun",
+    "kk": "байланыстылық",
+    "example": "Brain connectivity."
+   },
+   {
+    "word": "comprehension",
+    "ipa": "/ˌkɒmprɪˈhenʃn/",
+    "pos": "noun",
+    "kk": "түсіну",
+    "example": "Reading comprehension."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-163",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The long road to fusion power",
+  "minutes": 11,
+  "text": [
+   "Every second, the Sun converts around 600 million tonnes of hydrogen into helium, releasing enormous amounts of energy. For more than seventy years, scientists have dreamed of reproducing this process, nuclear fusion, on Earth. If they succeed, fusion could provide almost limitless electricity without greenhouse gas emissions and with far less long-lived radioactive waste than today's nuclear power stations. The difficulty is that recreating a star in a laboratory is extraordinarily hard.",
+   "Fusion occurs when the nuclei of light atoms, usually forms of hydrogen called deuterium and tritium, collide with enough force to overcome their natural repulsion and merge. In the Sun, immense gravity and pressure make this possible. On Earth, scientists must compensate by heating fuel to temperatures of over 100 million degrees Celsius, several times hotter than the Sun's core. At such temperatures, matter becomes plasma, and no material container can hold it.",
+   "Two main approaches have been developed. The first uses powerful magnetic fields to hold the plasma in a doughnut-shaped chamber called a tokamak. The largest such project, ITER, is being built in southern France by a consortium including the European Union, China, India, Japan, Russia, South Korea and the United States. It has suffered repeated delays and huge cost increases, and full operation is not expected until the late 2030s.",
+   "The second approach, inertial confinement, uses lasers to compress a tiny pellet of fuel so rapidly that fusion occurs before it can fly apart. In December 2022, the National Ignition Facility in California announced a historic milestone: for the first time, a fusion reaction produced more energy than the laser energy delivered to the fuel, about 3.15 megajoules compared with 2.05. This achievement, known as ignition, was widely celebrated, though experts pointed out an important qualification. The lasers themselves had consumed far more electricity from the grid than the reaction produced.",
+   "In recent years, private companies have entered the field, attracting billions of dollars in investment and promising faster progress with new magnet technologies and smaller designs. Sceptics note that fusion has long been described, only half-jokingly, as the energy source that is always thirty years away.",
+   "Even optimists accept that fusion is unlikely to contribute significantly to the fight against climate change before the second half of this century. For that reason, most energy experts argue that it should be seen as a long-term complement to renewables such as solar and wind, not as a reason to delay cutting emissions today."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the Sun convert hydrogen into?",
+    "options": [
+     "Helium",
+     "Oxygen",
+     "Carbon",
+     "Plasma only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "converts around 600 million tonnes of hydrogen into helium",
+    "explain_kk": "Гелийге."
+   },
+   {
+    "prompt": "Fusion would produce more long-lived radioactive waste than current nuclear plants.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлдеқайда аз.",
+    "evidence": "far less long-lived radioactive waste"
+   },
+   {
+    "prompt": "Why must fusion fuel on Earth be heated so much?",
+    "options": [
+     "To make it liquid",
+     "To produce light",
+     "To cool the reactor",
+     "To compensate for the lack of the Sun's gravity and pressure"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "On Earth, scientists must compensate by heating fuel",
+    "explain_kk": "Күннің гравитациясының орнын толтыру."
+   },
+   {
+    "prompt": "Fusion fuel on Earth must be hotter than the Sun's core.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бірнеше есе ыстық.",
+    "evidence": "several times hotter than the Sun's core"
+   },
+   {
+    "prompt": "What is a tokamak?",
+    "options": [
+     "A laser",
+     "A type of fuel",
+     "A doughnut-shaped chamber using magnetic fields",
+     "A power line"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a doughnut-shaped chamber called a tokamak",
+    "explain_kk": "Тор пішінді камера."
+   },
+   {
+    "prompt": "ITER has been completed on schedule and within budget.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кешіккен, қымбаттаған.",
+    "evidence": "It has suffered repeated delays and huge cost increases"
+   },
+   {
+    "prompt": "How does inertial confinement work?",
+    "options": [
+     "Using magnets",
+     "Using lasers to compress a fuel pellet",
+     "Using gravity",
+     "Using water"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "uses lasers to compress a tiny pellet of fuel",
+    "explain_kk": "Лазермен сығу."
+   },
+   {
+    "prompt": "What happened at the National Ignition Facility in 2022?",
+    "options": [
+     "Fusion produced more energy than the lasers delivered to the fuel",
+     "The reactor exploded",
+     "ITER was finished",
+     "Fusion was banned"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a fusion reaction produced more energy than the laser energy delivered to the fuel",
+    "explain_kk": "Тұтану."
+   },
+   {
+    "prompt": "What qualification did experts make about the 2022 result?",
+    "options": [
+     "The result was fake",
+     "It happened in France",
+     "It used no fuel",
+     "The lasers used far more grid electricity than the reaction produced"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The lasers themselves had consumed far more electricity from the grid than the reaction produced",
+    "explain_kk": "Лазерлер көбірек энергия жұмсаған."
+   },
+   {
+    "prompt": "What does the joke 'always thirty years away' suggest?",
+    "options": [
+     "Fusion is very close",
+     "Fusion takes thirty years to build",
+     "Fusion has been promised for decades without arriving",
+     "Fusion lasts thirty years"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the energy source that is always thirty years away",
+    "explain_kk": "Үнемі алыстағы уәде."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "At extreme temperatures, matter becomes ___. (1 word)",
+    "accept": [
+     "plasma"
+    ],
+    "focus": "vocab",
+    "evidence": "matter becomes plasma",
+    "explain_kk": "plasma – плазма."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Fusion should be seen as a long-term ___ to renewables. (1 word)",
+    "accept": [
+     "complement"
+    ],
+    "focus": "vocab",
+    "evidence": "a long-term complement to renewables",
+    "explain_kk": "complement – толықтырушы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "limitless",
+    "ipa": "/ˈlɪmɪtləs/",
+    "pos": "adjective",
+    "kk": "шексіз",
+    "example": "Limitless energy."
+   },
+   {
+    "word": "emissions",
+    "ipa": "/iˈmɪʃnz/",
+    "pos": "noun",
+    "kk": "шығарындылар",
+    "example": "Carbon emissions."
+   },
+   {
+    "word": "nuclei",
+    "ipa": "/ˈnjuːkliaɪ/",
+    "pos": "noun",
+    "kk": "ядролар",
+    "example": "Atomic nuclei."
+   },
+   {
+    "word": "repulsion",
+    "ipa": "/rɪˈpʌlʃn/",
+    "pos": "noun",
+    "kk": "тебілу",
+    "example": "Electric repulsion."
+   },
+   {
+    "word": "compensate",
+    "ipa": "/ˈkɒmpenseɪt/",
+    "pos": "verb",
+    "kk": "орнын толтыру",
+    "example": "Nothing can compensate for the loss."
+   },
+   {
+    "word": "plasma",
+    "ipa": "/ˈplæzmə/",
+    "pos": "noun",
+    "kk": "плазма",
+    "example": "Stars are made of plasma."
+   },
+   {
+    "word": "consortium",
+    "ipa": "/kənˈsɔːtiəm/",
+    "pos": "noun",
+    "kk": "консорциум",
+    "example": "A consortium of banks."
+   },
+   {
+    "word": "pellet",
+    "ipa": "/ˈpelɪt/",
+    "pos": "noun",
+    "kk": "түйіршік",
+    "example": "A tiny pellet."
+   },
+   {
+    "word": "milestone",
+    "ipa": "/ˈmaɪlstəʊn/",
+    "pos": "noun",
+    "kk": "маңызды белес",
+    "example": "A historic milestone."
+   },
+   {
+    "word": "qualification",
+    "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "ескертпе, шектеу",
+    "example": "An important qualification."
+   },
+   {
+    "word": "complement",
+    "ipa": "/ˈkɒmplɪmənt/",
+    "pos": "noun",
+    "kk": "толықтырушы",
+    "example": "Wine is a complement to food."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-164",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "language",
+  "title": "Why do some languages give nouns a gender?",
+  "minutes": 11,
+  "text": [
+   "For speakers of Kazakh, English or Turkish, the idea that a table, a spoon or the sun might be masculine or feminine can seem puzzling. Yet in many of the world's languages, every noun belongs to a grammatical category known as gender. In French, the sun is masculine and the moon is feminine; in German, it is the other way round. German also has a third, neuter gender, and Russian assigns the word for 'sun' to the neuter category.",
+   "Grammatical gender is not really about sex. The word 'gender' comes from the Latin 'genus', meaning 'kind' or 'type', and linguists use it for any system that divides nouns into classes which affect other words in the sentence. In French, for example, adjectives and articles change their form to agree with the noun. Some languages have far more than three classes. Swahili and its relatives divide nouns into more than a dozen classes based partly on meaning, such as people, plants and abstract ideas.",
+   "Where did such systems come from? Linguists believe that many gender systems developed from older classifier words, which were gradually attached to nouns and eventually became grammatical endings. Over time, the original meanings faded, leaving categories that now appear largely arbitrary. That is why a German girl, 'das Mädchen', is grammatically neuter: the word ends in a suffix that makes nouns neuter.",
+   "Gender systems have practical functions. Agreement between nouns, adjectives and pronouns helps listeners track who or what is being discussed in a complex sentence, especially when word order is flexible. On the other hand, gender is notoriously difficult for adult learners, who must memorise the gender of each noun.",
+   "A more controversial question is whether grammatical gender influences thought. In a widely cited experiment from the early 2000s, Lera Boroditsky and colleagues reported that German speakers described a bridge, which is feminine in German, with words like 'elegant' and 'beautiful', while Spanish speakers, for whom it is masculine, used words like 'strong' and 'long'. The findings attracted great attention, but later attempts to replicate similar experiments have produced mixed or weak results. Many researchers now think any such effects, if they exist, are small and depend heavily on the task.",
+   "Kazakh, like other Turkic languages, has no grammatical gender at all; even the pronoun 'ол' covers 'he', 'she' and 'it'. For Kazakh learners of Russian, French or German, this makes gender one of the hardest features to master, but it also offers a fascinating window into how differently languages can organise the world."
+  ],
+  "questions": [
+   {
+    "prompt": "In French, the moon is feminine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Әйел тегі.",
+    "evidence": "the moon is feminine"
+   },
+   {
+    "prompt": "Where does the word 'gender' come from?",
+    "options": [
+     "A Greek word for sex",
+     "The Latin word meaning 'kind' or 'type'",
+     "A French word for noun",
+     "A German word for class"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "from the Latin 'genus', meaning 'kind' or 'type'",
+    "explain_kk": "«Түр»."
+   },
+   {
+    "prompt": "What do linguists mean by grammatical gender?",
+    "options": [
+     "Noun classes that affect other words in the sentence",
+     "The sex of the speaker",
+     "A type of pronunciation",
+     "The number of words"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "any system that divides nouns into classes which affect other words",
+    "explain_kk": "Басқа сөздерге әсер ететін тектер."
+   },
+   {
+    "prompt": "Swahili has only two noun classes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ондаған класс.",
+    "evidence": "more than a dozen classes"
+   },
+   {
+    "prompt": "How did many gender systems develop, according to linguists?",
+    "options": [
+     "From royal decrees",
+     "From religious texts",
+     "From borrowing English words",
+     "From classifier words that became endings"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "developed from older classifier words",
+    "explain_kk": "Классификатор сөздерден."
+   },
+   {
+    "prompt": "Why is 'das Mädchen' neuter?",
+    "options": [
+     "Girls are considered children",
+     "It is a mistake",
+     "Its suffix makes nouns neuter",
+     "It is a foreign word"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the word ends in a suffix that makes nouns neuter",
+    "explain_kk": "Жұрнаққа байланысты."
+   },
+   {
+    "prompt": "What practical function does agreement serve?",
+    "options": [
+     "It makes words shorter",
+     "It helps listeners track who or what is being discussed",
+     "It makes speech faster",
+     "It shows politeness"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "helps listeners track who or what is being discussed",
+    "explain_kk": "Кім/не туралы екенін бақылау."
+   },
+   {
+    "prompt": "Adult learners find gender easy to learn.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қиын.",
+    "evidence": "gender is notoriously difficult for adult learners"
+   },
+   {
+    "prompt": "How did German speakers describe a bridge in Boroditsky's study?",
+    "options": [
+     "Elegant and beautiful",
+     "Strong and long",
+     "Old and dangerous",
+     "Big and heavy"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "with words like 'elegant' and 'beautiful'",
+    "explain_kk": "Әдемі, сымбатты."
+   },
+   {
+    "prompt": "What is the current view of many researchers on gender and thought?",
+    "options": [
+     "The effect is huge",
+     "It has been completely proven",
+     "It only affects children",
+     "Any effects are probably small and task-dependent"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "any such effects, if they exist, are small and depend heavily on the task",
+    "explain_kk": "Әсері аз."
+   },
+   {
+    "prompt": "Boroditsky now works in Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Later attempts to ___ similar experiments gave mixed results. (1 word)",
+    "accept": [
+     "replicate"
+    ],
+    "focus": "vocab",
+    "evidence": "later attempts to replicate similar experiments",
+    "explain_kk": "replicate – қайталау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Kazakh pronoun 'ол' covers 'he', 'she' and '___'. (1 word)",
+    "accept": [
+     "it"
+    ],
+    "focus": "vocab",
+    "evidence": "covers 'he', 'she' and 'it'",
+    "explain_kk": "it – ол (зат)."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "puzzling",
+    "ipa": "/ˈpʌzlɪŋ/",
+    "pos": "adjective",
+    "kk": "түсініксіз",
+    "example": "A puzzling question."
+   },
+   {
+    "word": "masculine",
+    "ipa": "/ˈmæskjəlɪn/",
+    "pos": "adjective",
+    "kk": "еркек тегі",
+    "example": "A masculine noun."
+   },
+   {
+    "word": "feminine",
+    "ipa": "/ˈfemənɪn/",
+    "pos": "adjective",
+    "kk": "әйел тегі",
+    "example": "A feminine noun."
+   },
+   {
+    "word": "neuter",
+    "ipa": "/ˈnjuːtə/",
+    "pos": "adjective",
+    "kk": "орта тек",
+    "example": "A neuter noun."
+   },
+   {
+    "word": "articles",
+    "ipa": "/ˈɑːtɪklz/",
+    "pos": "noun",
+    "kk": "артикльдер",
+    "example": "'The' and 'a' are articles."
+   },
+   {
+    "word": "classifier",
+    "ipa": "/ˈklæsɪfaɪə/",
+    "pos": "noun",
+    "kk": "классификатор",
+    "example": "A classifier word."
+   },
+   {
+    "word": "suffix",
+    "ipa": "/ˈsʌfɪks/",
+    "pos": "noun",
+    "kk": "жұрнақ",
+    "example": "'-ness' is a suffix."
+   },
+   {
+    "word": "agreement",
+    "ipa": "/əˈɡriːmənt/",
+    "pos": "noun",
+    "kk": "қиысу, сәйкестік",
+    "example": "Subject-verb agreement."
+   },
+   {
+    "word": "pronouns",
+    "ipa": "/ˈprəʊnaʊnz/",
+    "pos": "noun",
+    "kk": "есімдіктер",
+    "example": "'He' and 'she' are pronouns."
+   },
+   {
+    "word": "replicate",
+    "ipa": "/ˈreplɪkeɪt/",
+    "pos": "verb",
+    "kk": "қайталау",
+    "example": "Replicate an experiment."
+   },
+   {
+    "word": "fascinating",
+    "ipa": "/ˈfæsɪneɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "қызықты",
+    "example": "A fascinating book."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-165",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "people",
+  "title": "Manshuk and Aliya: two heroines of the war",
+  "minutes": 11,
+  "text": [
+   "In the centre of Almaty and in towns across Kazakhstan, streets, schools and monuments bear the names of two young women: Manshuk Mametova and Aliya Moldagulova. Both died in the Second World War before reaching the age of twenty-two, and both were posthumously awarded the title Hero of the Soviet Union, the country's highest military honour. Their stories have become part of Kazakhstan's national memory.",
+   "Manshuk Mametova was born in 1922 in the West Kazakhstan region and grew up in Almaty, where she studied medicine and worked as a secretary in a government office. When the war began, she repeatedly asked to be sent to the front, and in 1942 she finally joined the 100th Kazakh rifle brigade. She first served as a clerk, but she insisted on being trained as a machine-gunner. On 15 October 1943, during fierce fighting near the town of Nevel in Russia, she continued firing her machine gun even after being badly wounded and after the soldiers around her had been killed. She was twenty-one. In 1944, she became the first Kazakh woman to receive the title of Hero.",
+   "Aliya Moldagulova's childhood was marked by loss. Born in 1925 in the Aktobe region, she lost her mother early and was raised by relatives, later living in a children's home in Leningrad. After the city was besieged by German forces, she was evacuated. In 1942, still a teenager, she volunteered for the army and was trained at the Central Women's School of Sniper Training near Moscow. At the front, she became known for her accuracy. In January 1944, near Novosokolniki, she was killed while leading soldiers in an attack. She was eighteen years old.",
+   "Why have these two figures become so important? Part of the answer lies in the role that Soviet propaganda gave to heroic individuals, whose stories were used to inspire sacrifice. But their memory has also taken on new meanings since independence. For many Kazakhs, Manshuk and Aliya symbolise the contribution of Kazakhstan to a war in which hundreds of thousands of its citizens died, and they challenge the stereotype that war is only a male story.",
+   "Historians point out that thousands of other women served at the front as nurses, pilots, signallers and snipers, and that most of their names are forgotten. Remembering Manshuk and Aliya can therefore be a starting point for wider questions: whose experiences are recorded, and whose are lost? Their short lives remind us that history is made not only by generals and politicians, but also by young people facing impossible choices."
+  ],
+  "questions": [
+   {
+    "prompt": "Both women died before the age of twenty-two.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "22-ге толмай.",
+    "evidence": "Both died in the Second World War before reaching the age of twenty-two"
+   },
+   {
+    "prompt": "What does 'posthumously' mean in the text?",
+    "options": [
+     "Before the war",
+     "In a ceremony",
+     "After their death",
+     "Secretly"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "posthumously awarded",
+    "explain_kk": "Қайтыс болғаннан кейін."
+   },
+   {
+    "prompt": "What did Manshuk study in Almaty?",
+    "options": [
+     "Law",
+     "Medicine",
+     "Engineering",
+     "History"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "she studied medicine",
+    "explain_kk": "Медицина."
+   },
+   {
+    "prompt": "Manshuk was immediately sent to the front as a machine-gunner.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Алдымен хатшы болған.",
+    "evidence": "She first served as a clerk, but she insisted on being trained as a machine-gunner"
+   },
+   {
+    "prompt": "What did Manshuk do near Nevel?",
+    "options": [
+     "She kept firing despite her wounds",
+     "She retreated",
+     "She nursed soldiers",
+     "She surrendered"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "she continued firing her machine gun even after being badly wounded",
+    "explain_kk": "Жараланса да атқан."
+   },
+   {
+    "prompt": "Manshuk was the first Kazakh woman to receive the title of Hero.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бірінші қазақ әйелі.",
+    "evidence": "she became the first Kazakh woman to receive the title of Hero"
+   },
+   {
+    "prompt": "Where did Aliya live before the war?",
+    "options": [
+     "In Almaty",
+     "In Moscow",
+     "In Aktobe only",
+     "In a children's home in Leningrad"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "later living in a children's home in Leningrad",
+    "explain_kk": "Ленинградтағы балалар үйі."
+   },
+   {
+    "prompt": "Where was Aliya trained?",
+    "options": [
+     "At a medical school",
+     "At a pilot school",
+     "At a sniper training school near Moscow",
+     "In Almaty"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "trained at the Central Women's School of Sniper Training near Moscow",
+    "explain_kk": "Мерген мектебі."
+   },
+   {
+    "prompt": "Aliya was killed while leading soldiers in an attack.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шабуылды бастап бара жатып.",
+    "evidence": "she was killed while leading soldiers in an attack"
+   },
+   {
+    "prompt": "What new meaning has their memory taken on since independence?",
+    "options": [
+     "They are no longer remembered",
+     "They symbolise Kazakhstan's contribution to the war and women's role",
+     "They are seen as politicians",
+     "They represent the Soviet army only"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "symbolise the contribution of Kazakhstan to a war",
+    "explain_kk": "Қазақстанның үлесі және әйелдер рөлі."
+   },
+   {
+    "prompt": "Manshuk and Aliya served in the same unit.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Their stories challenge the ___ that war is only a male story. (1 word)",
+    "accept": [
+     "stereotype"
+    ],
+    "focus": "vocab",
+    "evidence": "challenge the stereotype",
+    "explain_kk": "stereotype – қалыптасқан түсінік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Soviet ___ used heroic stories to inspire sacrifice. (1 word)",
+    "accept": [
+     "propaganda"
+    ],
+    "focus": "vocab",
+    "evidence": "Soviet propaganda",
+    "explain_kk": "propaganda – үгіт-насихат."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "posthumously",
+    "ipa": "/ˈpɒstjʊməsli/",
+    "pos": "adverb",
+    "kk": "қайтыс болғаннан кейін",
+    "example": "Awarded posthumously."
+   },
+   {
+    "word": "front",
+    "ipa": "/frʌnt/",
+    "pos": "noun",
+    "kk": "майдан",
+    "example": "Sent to the front."
+   },
+   {
+    "word": "brigade",
+    "ipa": "/brɪˈɡeɪd/",
+    "pos": "noun",
+    "kk": "бригада",
+    "example": "A rifle brigade."
+   },
+   {
+    "word": "clerk",
+    "ipa": "/klɑːk/",
+    "pos": "noun",
+    "kk": "хатшы, кеңсе қызметкері",
+    "example": "A bank clerk."
+   },
+   {
+    "word": "fierce",
+    "ipa": "/fɪəs/",
+    "pos": "adjective",
+    "kk": "қатты, қызу",
+    "example": "Fierce fighting."
+   },
+   {
+    "word": "wounded",
+    "ipa": "/ˈwuːndɪd/",
+    "pos": "adjective",
+    "kk": "жараланған",
+    "example": "A wounded soldier."
+   },
+   {
+    "word": "besieged",
+    "ipa": "/bɪˈsiːdʒd/",
+    "pos": "verb",
+    "kk": "қоршауға алынды",
+    "example": "The city was besieged."
+   },
+   {
+    "word": "sniper",
+    "ipa": "/ˈsnaɪpə/",
+    "pos": "noun",
+    "kk": "мерген",
+    "example": "A trained sniper."
+   },
+   {
+    "word": "propaganda",
+    "ipa": "/ˌprɒpəˈɡændə/",
+    "pos": "noun",
+    "kk": "үгіт-насихат",
+    "example": "War propaganda."
+   },
+   {
+    "word": "sacrifice",
+    "ipa": "/ˈsækrɪfaɪs/",
+    "pos": "noun",
+    "kk": "құрбандық",
+    "example": "Parents make sacrifices."
+   },
+   {
+    "word": "stereotype",
+    "ipa": "/ˈsteriətaɪp/",
+    "pos": "noun",
+    "kk": "стереотип",
+    "example": "A gender stereotype."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical facts about M. Mametova and A. Moldagulova"
+  }
+ }
+]

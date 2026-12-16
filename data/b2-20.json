@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "b2-r-196",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Our lost relatives: Neanderthals and Denisovans",
+  "minutes": 11,
+  "text": [
+   "For most of human history, our species, Homo sapiens, was not alone. Until about 40,000 years ago, Europe and western Asia were home to the Neanderthals, a different kind of human with strong, stocky bodies adapted to cold climates. For a long time, popular culture pictured them as primitive brutes. Recent research has painted a very different picture, and it has also revealed that many of us carry part of them inside our own cells.",
+   "The revolution began with ancient DNA. The Swedish geneticist Svante Pääbo spent decades developing methods to extract and read genetic material from bones tens of thousands of years old, avoiding contamination from modern DNA. In 2010 his team published a draft of the Neanderthal genome. Comparing it with modern humans, they found that people of non-African ancestry carry roughly one to two per cent Neanderthal DNA. Our ancestors and Neanderthals had met and had children together. For this work, Pääbo received the Nobel Prize in Physiology or Medicine in 2022.",
+   "The same year, an even more surprising discovery was announced. DNA extracted from a tiny finger bone found in Denisova Cave, in the Altai Mountains of Siberia, not far from the border with Kazakhstan, belonged to a previously unknown group of humans, now called Denisovans. Almost all that is known about them comes from their genes, since only a few fragments of their skeletons have been found. Yet their genetic legacy is significant: people in Papua New Guinea and parts of Oceania carry several per cent Denisovan DNA.",
+   "Some inherited genes appear to have been useful. A version of a gene called EPAS1, which helps Tibetans live at high altitude with little oxygen, seems to have come from Denisovans. Some Neanderthal genes affect the immune system and the skin. Others may be linked to health risks; certain Neanderthal variants, for example, have been associated with a higher risk of severe illness from COVID-19.",
+   "Meanwhile, archaeology has challenged the old image of Neanderthals. They controlled fire, made complex stone tools, hunted large animals, cared for injured members of their group and sometimes buried their dead. Some researchers believe that red markings in Spanish caves, dated to more than 64,000 years ago, were made by Neanderthals, which would make them the earliest known cave art, although these dates are debated.",
+   "Why the Neanderthals disappeared remains uncertain. Explanations include climate change, competition with modern humans, small population size and simply being absorbed into the larger population of Homo sapiens. In a sense, they never completely vanished: they live on in the DNA of billions of people today."
+  ],
+  "questions": [
+   {
+    "prompt": "When did Neanderthals disappear?",
+    "options": [
+     "About 4,000 years ago",
+     "About 40,000 years ago",
+     "About 400,000 years ago",
+     "About 4 million years ago"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Until about 40,000 years ago",
+    "explain_kk": "Шамамен 40 000 жыл бұрын."
+   },
+   {
+    "prompt": "Recent research confirms that Neanderthals were primitive brutes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқаша сурет.",
+    "evidence": "Recent research has painted a very different picture"
+   },
+   {
+    "prompt": "What was Pääbo's main challenge?",
+    "options": [
+     "Extracting ancient DNA without modern contamination",
+     "Finding caves",
+     "Funding",
+     "Translating texts"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "avoiding contamination from modern DNA",
+    "explain_kk": "Ластанусыз ДНҚ алу."
+   },
+   {
+    "prompt": "How much Neanderthal DNA do people of non-African ancestry carry?",
+    "options": [
+     "None",
+     "About fifty per cent",
+     "Ten per cent",
+     "Roughly one to two per cent"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "roughly one to two per cent Neanderthal DNA",
+    "explain_kk": "1–2%."
+   },
+   {
+    "prompt": "Pääbo received the Nobel Prize in 2022.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "received the Nobel Prize in Physiology or Medicine in 2022"
+   },
+   {
+    "prompt": "Where was the Denisovan finger bone found?",
+    "options": [
+     "In Spain",
+     "In Tibet",
+     "In the Altai Mountains of Siberia",
+     "In Papua New Guinea"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Denisova Cave, in the Altai Mountains of Siberia",
+    "explain_kk": "Алтай."
+   },
+   {
+    "prompt": "Why do we know about Denisovans mainly from genes?",
+    "options": [
+     "They left many books",
+     "Only a few skeleton fragments have been found",
+     "They lived recently",
+     "They were very tall"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "only a few fragments of their skeletons have been found",
+    "explain_kk": "Сүйектер аз табылған."
+   },
+   {
+    "prompt": "How does the EPAS1 gene help Tibetans?",
+    "options": [
+     "It helps them live at high altitude",
+     "It improves eyesight",
+     "It makes them taller",
+     "It protects from cold"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "helps Tibetans live at high altitude with little oxygen",
+    "explain_kk": "Биіктікте өмір сүру."
+   },
+   {
+    "prompt": "All inherited Neanderthal genes are beneficial.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі қауіпті.",
+    "evidence": "Others may be linked to health risks"
+   },
+   {
+    "prompt": "Why are the dates of the Spanish cave markings important?",
+    "options": [
+     "They prove Neanderthals wrote",
+     "They show Denisovans lived in Spain",
+     "They are very recent",
+     "They would make them the earliest known cave art, if correct"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "which would make them the earliest known cave art",
+    "explain_kk": "Ең көне үңгір өнері."
+   },
+   {
+    "prompt": "What does the final sentence suggest?",
+    "options": [
+     "Neanderthals still live in caves",
+     "Neanderthals were never real",
+     "Neanderthals survive in our DNA",
+     "Scientists will clone them"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "they live on in the DNA of billions of people today",
+    "explain_kk": "ДНҚ-да өмір сүреді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Neanderthals had strong, ___ bodies adapted to cold climates. (1 word)",
+    "accept": [
+     "stocky"
+    ],
+    "focus": "vocab",
+    "evidence": "strong, stocky bodies",
+    "explain_kk": "stocky – тапал, мығым."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "stocky",
+    "ipa": "/ˈstɒki/",
+    "pos": "adjective",
+    "kk": "мығым",
+    "example": "A stocky body."
+   },
+   {
+    "word": "primitive",
+    "ipa": "/ˈprɪmətɪv/",
+    "pos": "adjective",
+    "kk": "қарабайыр",
+    "example": "Primitive tools."
+   },
+   {
+    "word": "brutes",
+    "ipa": "/bruːts/",
+    "pos": "noun",
+    "kk": "дөрекі мақұлықтар",
+    "example": "Pictured as brutes."
+   },
+   {
+    "word": "geneticist",
+    "ipa": "/dʒəˈnetɪsɪst/",
+    "pos": "noun",
+    "kk": "генетик",
+    "example": "A Swedish geneticist."
+   },
+   {
+    "word": "contamination",
+    "ipa": "/kənˌtæmɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "ластану",
+    "example": "Avoid contamination."
+   },
+   {
+    "word": "genome",
+    "ipa": "/ˈdʒiːnəʊm/",
+    "pos": "noun",
+    "kk": "геном",
+    "example": "The human genome."
+   },
+   {
+    "word": "ancestry",
+    "ipa": "/ˈænsestri/",
+    "pos": "noun",
+    "kk": "тек",
+    "example": "African ancestry."
+   },
+   {
+    "word": "fragments",
+    "ipa": "/ˈfræɡmənts/",
+    "pos": "noun",
+    "kk": "сынықтар",
+    "example": "Bone fragments."
+   },
+   {
+    "word": "altitude",
+    "ipa": "/ˈæltɪtjuːd/",
+    "pos": "noun",
+    "kk": "биіктік",
+    "example": "High altitude."
+   },
+   {
+    "word": "variants",
+    "ipa": "/ˈveəriənts/",
+    "pos": "noun",
+    "kk": "нұсқалар",
+    "example": "Gene variants."
+   },
+   {
+    "word": "absorbed",
+    "ipa": "/əbˈzɔːbd/",
+    "pos": "verb",
+    "kk": "сіңіп кетті",
+    "example": "Absorbed into the population."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research in palaeogenetics"
+  }
+ },
+ {
+  "id": "b2-r-197",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "space",
+  "title": "Halley's comet: the visitor that proved a prediction",
+  "minutes": 11,
+  "text": [
+   "Comets have appeared in the night sky throughout human history, and for most of that time they were regarded as unpredictable and often ominous. They were blamed for wars, plagues and the deaths of kings. The idea that a comet might return on a regular timetable, like a planet, seemed unlikely until an English astronomer named Edmond Halley took a closer look at the records.",
+   "Halley was a friend of Isaac Newton and helped to publish Newton's great work on gravity in 1687. Using Newton's laws, he calculated the orbits of a number of comets that had been observed in the past. He noticed that comets seen in 1531, 1607 and 1682 followed remarkably similar paths. In 1705 he proposed that they were in fact the same object, travelling around the Sun on a long, elliptical orbit lasting about 76 years. He predicted that it would return around the end of 1758.",
+   "Halley died in 1742 and did not live to see whether he was right. On Christmas night in 1758, a German farmer and amateur astronomer, Johann Palitzsch, spotted the comet in the sky. The prediction had come true, and it provided powerful public evidence for Newton's theory of gravity. The comet was named in Halley's honour.",
+   "Once its period was known, historians were able to identify earlier appearances. One is shown on the Bayeux Tapestry, which tells the story of the Norman conquest of England in 1066; the comet appeared a few months before the Battle of Hastings and was widely seen as an omen. The Italian painter Giotto may have included it as the Star of Bethlehem in a fresco painted soon after its appearance in 1301.",
+   "The American writer Mark Twain was born in 1835, shortly after the comet's appearance, and predicted that he would 'go out with it' too. He died in 1910, one day after the comet's closest approach to the Sun.",
+   "In 1986 the comet was visited for the first time by spacecraft. The European probe Giotto, named after the painter, flew within about 600 kilometres of its nucleus and photographed it. The images revealed a dark, potato-shaped body about 15 kilometres long, darker than coal, with jets of gas and dust bursting from its surface as it was heated by the Sun. Halley's comet is due to return in 2061. Anyone reading this text today has a good chance of seeing it."
+  ],
+  "questions": [
+   {
+    "prompt": "How were comets usually viewed in the past?",
+    "options": [
+     "As predictable visitors",
+     "As unpredictable and often ominous",
+     "As planets",
+     "As stars"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they were regarded as unpredictable and often ominous",
+    "explain_kk": "Болжап болмайтын, жаман белгі."
+   },
+   {
+    "prompt": "What does 'ominous' mean?",
+    "options": [
+     "Suggesting that something bad will happen",
+     "Beautiful",
+     "Bright",
+     "Distant"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "often ominous. They were blamed for wars, plagues",
+    "explain_kk": "Жаманшылық белгісі."
+   },
+   {
+    "prompt": "Halley helped publish Newton's work on gravity.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "helped to publish Newton's great work on gravity in 1687"
+   },
+   {
+    "prompt": "What did Halley notice about the comets of 1531, 1607 and 1682?",
+    "options": [
+     "They were different colours",
+     "They were very small",
+     "They hit the Earth",
+     "They followed remarkably similar paths"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "followed remarkably similar paths",
+    "explain_kk": "Ұқсас жол."
+   },
+   {
+    "prompt": "Halley lived to see his prediction come true.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көрмеді.",
+    "evidence": "Halley died in 1742 and did not live to see whether he was right"
+   },
+   {
+    "prompt": "Who first spotted the comet's return in 1758?",
+    "options": [
+     "Halley",
+     "Newton",
+     "A German farmer and amateur astronomer",
+     "A French king"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a German farmer and amateur astronomer, Johann Palitzsch",
+    "explain_kk": "Иоганн Палич."
+   },
+   {
+    "prompt": "Why was the comet's return important for science?",
+    "options": [
+     "It showed comets are dangerous",
+     "It proved Newton's theory of gravity publicly",
+     "It changed the calendar",
+     "It ended astronomy"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "provided powerful public evidence for Newton's theory of gravity",
+    "explain_kk": "Ньютон теориясын дәлелдеді."
+   },
+   {
+    "prompt": "What appears on the Bayeux Tapestry?",
+    "options": [
+     "The comet of 1066",
+     "A battle at sea",
+     "A portrait of Halley",
+     "A map"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "One is shown on the Bayeux Tapestry",
+    "explain_kk": "1066 жылғы құйрықты жұлдыз."
+   },
+   {
+    "prompt": "Mark Twain died the day after the comet's closest approach to the Sun in 1910.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "He died in 1910, one day after the comet's closest approach"
+   },
+   {
+    "prompt": "What did the Giotto probe reveal?",
+    "options": [
+     "A bright, icy sphere",
+     "A rocky planet",
+     "Nothing",
+     "A dark, potato-shaped nucleus with jets of gas and dust"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a dark, potato-shaped body about 15 kilometres long",
+    "explain_kk": "Қараңғы, картоп пішінді."
+   },
+   {
+    "prompt": "Halley's comet will return in 2061.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "due to return in 2061"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Halley said the comet travels on a long, ___ orbit. (1 word)",
+    "accept": [
+     "elliptical"
+    ],
+    "focus": "vocab",
+    "evidence": "a long, elliptical orbit",
+    "explain_kk": "elliptical – эллипстік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ominous",
+    "ipa": "/ˈɒmɪnəs/",
+    "pos": "adjective",
+    "kk": "қауіпті белгі беретін",
+    "example": "An ominous sign."
+   },
+   {
+    "word": "plagues",
+    "ipa": "/pleɪɡz/",
+    "pos": "noun",
+    "kk": "індеттер",
+    "example": "Wars and plagues."
+   },
+   {
+    "word": "timetable",
+    "ipa": "/ˈtaɪmteɪbl/",
+    "pos": "noun",
+    "kk": "кесте",
+    "example": "A regular timetable."
+   },
+   {
+    "word": "orbits",
+    "ipa": "/ˈɔːbɪts/",
+    "pos": "noun",
+    "kk": "орбиталар",
+    "example": "Comet orbits."
+   },
+   {
+    "word": "elliptical",
+    "ipa": "/ɪˈlɪptɪkl/",
+    "pos": "adjective",
+    "kk": "эллипстік",
+    "example": "An elliptical path."
+   },
+   {
+    "word": "amateur",
+    "ipa": "/ˈæmətə/",
+    "pos": "adjective",
+    "kk": "әуесқой",
+    "example": "An amateur astronomer."
+   },
+   {
+    "word": "omen",
+    "ipa": "/ˈəʊmən/",
+    "pos": "noun",
+    "kk": "нышан, ырым",
+    "example": "A bad omen."
+   },
+   {
+    "word": "fresco",
+    "ipa": "/ˈfreskəʊ/",
+    "pos": "noun",
+    "kk": "фреска",
+    "example": "A church fresco."
+   },
+   {
+    "word": "probe",
+    "ipa": "/prəʊb/",
+    "pos": "noun",
+    "kk": "зонд",
+    "example": "A space probe."
+   },
+   {
+    "word": "nucleus",
+    "ipa": "/ˈnjuːkliəs/",
+    "pos": "noun",
+    "kk": "ядро",
+    "example": "The comet's nucleus."
+   },
+   {
+    "word": "jets",
+    "ipa": "/dʒets/",
+    "pos": "noun",
+    "kk": "ағындар",
+    "example": "Jets of gas."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of astronomy"
+  }
+ },
+ {
+  "id": "b2-r-198",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Nostalgia: from disease to psychological resource",
+  "minutes": 11,
+  "text": [
+   "In 1688, a Swiss medical student named Johannes Hofer described a new illness that he observed among Swiss soldiers serving abroad. They suffered from sadness, loss of appetite, sleeplessness and even fever, and some, he claimed, died. The cause, he believed, was an intense longing for home. He combined two Greek words, 'nostos', meaning return home, and 'algos', meaning pain, and called the condition nostalgia.",
+   "For the next two centuries, nostalgia was treated as a serious medical problem. Doctors proposed all kinds of explanations and cures, and some armies reportedly banned soldiers from singing songs that reminded them of home. Gradually, the concept moved from medicine to psychology, but it continued to be seen as negative, a kind of depression or an unhealthy escape from the present.",
+   "Over the past twenty years, however, researchers have challenged this view. The psychologist Constantine Sedikides and his colleagues at the University of Southampton have conducted many studies in which people are asked to recall a nostalgic memory and then complete questionnaires. Compared with people who recalled an ordinary memory, those who felt nostalgic generally reported higher self-esteem, a stronger sense of social connection and a greater feeling that life has meaning.",
+   "Nostalgic memories, the researchers found, often follow a typical pattern. They usually involve the self interacting with close others, such as family and friends, at important events like holidays or celebrations. They frequently begin with a difficulty or sadness but end with a positive outcome. In this sense, nostalgia is 'bittersweet', but more sweet than bitter.",
+   "Nostalgia also appears to serve as a response to difficult feelings. People tend to feel more nostalgic when they are lonely, anxious or bored, and nostalgia seems to help counteract these states. In one surprising series of studies, participants felt more nostalgic on cold days, and recalling nostalgic memories made them feel physically warmer and able to tolerate cold for longer.",
+   "Researchers also note that we are especially nostalgic about the period from roughly ages ten to thirty, a phenomenon called the 'reminiscence bump'. This is when many 'firsts' happen and our identity forms, which may explain why the music we heard as teenagers often stays with us for life.",
+   "Nostalgia is not always beneficial. Excessive longing for an idealised past can make the present seem worse, and politicians sometimes exploit collective nostalgia for a 'golden age' that never really existed. But in moderation, looking back with affection appears to help people move forward."
+  ],
+  "questions": [
+   {
+    "prompt": "Who first described nostalgia?",
+    "options": [
+     "A Greek philosopher",
+     "A British psychologist",
+     "A Swiss medical student, Johannes Hofer",
+     "A soldier"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a Swiss medical student named Johannes Hofer",
+    "explain_kk": "Иоганнес Хофер."
+   },
+   {
+    "prompt": "What does 'algos' mean?",
+    "options": [
+     "Home",
+     "Pain",
+     "Return",
+     "Memory"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "'algos', meaning pain",
+    "explain_kk": "Ауырсыну."
+   },
+   {
+    "prompt": "For two centuries, nostalgia was treated as a serious medical problem.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "For the next two centuries, nostalgia was treated as a serious medical problem"
+   },
+   {
+    "prompt": "Why did some armies reportedly ban certain songs?",
+    "options": [
+     "They reminded soldiers of home",
+     "They were too loud",
+     "They were foreign",
+     "They were sad"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "songs that reminded them of home",
+    "explain_kk": "Үйді еске салды."
+   },
+   {
+    "prompt": "What did Sedikides's studies find about people who felt nostalgic?",
+    "options": [
+     "Lower self-esteem",
+     "More anger",
+     "No differences",
+     "Higher self-esteem and stronger social connection"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "reported higher self-esteem, a stronger sense of social connection",
+    "explain_kk": "Өзін-өзі бағалау жоғары."
+   },
+   {
+    "prompt": "What do nostalgic memories typically involve?",
+    "options": [
+     "Being alone at work",
+     "Strangers",
+     "The self with close others at important events",
+     "Failures with no positive ending"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "involve the self interacting with close others",
+    "explain_kk": "Жақындармен маңызды сәттер."
+   },
+   {
+    "prompt": "What does 'bittersweet' mean here?",
+    "options": [
+     "Only sad",
+     "Mixing sadness and happiness",
+     "Tasting of sugar",
+     "Very angry"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "In this sense, nostalgia is 'bittersweet'",
+    "explain_kk": "Мұңды әрі тәтті."
+   },
+   {
+    "prompt": "When do people tend to feel more nostalgic?",
+    "options": [
+     "When lonely, anxious or bored",
+     "When excited",
+     "When eating",
+     "When travelling"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "when they are lonely, anxious or bored",
+    "explain_kk": "Жалғыз, мазасыз, зерігіп."
+   },
+   {
+    "prompt": "Nostalgic memories made people feel physically colder.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жылырақ сезінді.",
+    "evidence": "made them feel physically warmer"
+   },
+   {
+    "prompt": "What is the 'reminiscence bump'?",
+    "options": [
+     "A head injury",
+     "Forgetting childhood",
+     "A type of song",
+     "Being especially nostalgic about ages ten to thirty"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "especially nostalgic about the period from roughly ages ten to thirty",
+    "explain_kk": "10–30 жас естеліктері."
+   },
+   {
+    "prompt": "What risk of nostalgia does the writer mention?",
+    "options": [
+     "It causes fever",
+     "It improves memory too much",
+     "Politicians can exploit nostalgia for a 'golden age'",
+     "It makes people travel"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "politicians sometimes exploit collective nostalgia",
+    "explain_kk": "Саясаткерлер пайдаланады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Nostalgia comes from 'nostos', meaning return ___. (1 word)",
+    "accept": [
+     "home"
+    ],
+    "focus": "vocab",
+    "evidence": "meaning return home",
+    "explain_kk": "home – үй."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "appetite",
+    "ipa": "/ˈæpɪtaɪt/",
+    "pos": "noun",
+    "kk": "тәбет",
+    "example": "Loss of appetite."
+   },
+   {
+    "word": "longing",
+    "ipa": "/ˈlɒŋɪŋ/",
+    "pos": "noun",
+    "kk": "сағыныш",
+    "example": "A longing for home."
+   },
+   {
+    "word": "concept",
+    "ipa": "/ˈkɒnsept/",
+    "pos": "noun",
+    "kk": "ұғым",
+    "example": "A useful concept."
+   },
+   {
+    "word": "questionnaires",
+    "ipa": "/ˌkwestʃəˈneəz/",
+    "pos": "noun",
+    "kk": "сауалнамалар",
+    "example": "Complete questionnaires."
+   },
+   {
+    "word": "self-esteem",
+    "ipa": "/ˌself ɪˈstiːm/",
+    "pos": "noun",
+    "kk": "өзін-өзі бағалау",
+    "example": "High self-esteem."
+   },
+   {
+    "word": "bittersweet",
+    "ipa": "/ˌbɪtəˈswiːt/",
+    "pos": "adjective",
+    "kk": "мұңды-тәтті",
+    "example": "A bittersweet memory."
+   },
+   {
+    "word": "counteract",
+    "ipa": "/ˌkaʊntərˈækt/",
+    "pos": "verb",
+    "kk": "қарсы әрекет ету",
+    "example": "Counteract loneliness."
+   },
+   {
+    "word": "tolerate",
+    "ipa": "/ˈtɒləreɪt/",
+    "pos": "verb",
+    "kk": "төзу",
+    "example": "Tolerate cold."
+   },
+   {
+    "word": "excessive",
+    "ipa": "/ɪkˈsesɪv/",
+    "pos": "adjective",
+    "kk": "шамадан тыс",
+    "example": "Excessive longing."
+   },
+   {
+    "word": "idealised",
+    "ipa": "/aɪˈdɪəlaɪzd/",
+    "pos": "adjective",
+    "kk": "идеалдандырылған",
+    "example": "An idealised past."
+   },
+   {
+    "word": "moderation",
+    "ipa": "/ˌmɒdəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "қалыптылық",
+    "example": "In moderation."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published psychology research on nostalgia"
+  }
+ },
+ {
+  "id": "b2-r-199",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "space",
+  "title": "Apollo 13: the successful failure",
+  "minutes": 11,
+  "text": [
+   "On 11 April 1970, Apollo 13 lifted off from Florida carrying three astronauts, Jim Lovell, Jack Swigert and Fred Haise, on what was meant to be the third human landing on the Moon. After two successful landings, the public had already started to lose interest; television networks did not even broadcast the crew's live programme from space. Within hours, that would change.",
+   "Nearly 56 hours into the flight, about 320,000 kilometres from Earth, Swigert followed a routine instruction to stir the oxygen tanks in the service module. Damaged wiring inside one tank caused a short circuit and a fire, and the tank exploded. 'Houston, we've had a problem,' Swigert reported. Oxygen was leaking into space, and with it the source of the spacecraft's electricity, water and breathable air.",
+   "The Moon landing was immediately cancelled. The only question now was whether the crew could get home alive. The command module, named Odyssey, would be needed for re-entry into Earth's atmosphere, so its batteries had to be saved. The astronauts moved into the lunar module, Aquarius, which had been designed to support two men on the Moon for about two days, not three men for four.",
+   "Engineers at Mission Control in Houston worked around the clock to solve one problem after another. One of the most famous was carbon dioxide. The lunar module's filters could not cope with three people's breath, and the spare filters from the command module were square, while the lunar module's system needed round ones. Engineers designed a solution using only items available on board, including plastic bags, cardboard, a sock and tape, and talked the astronauts through building it.",
+   "To return to Earth, the spacecraft had to swing around the Moon and use its gravity. The crew used the lunar module's engine to adjust their path, at one point steering manually by keeping the Earth in the window. Conditions inside were miserable: the temperature fell to near freezing, water was strictly rationed and the men barely slept. Haise developed a kidney infection.",
+   "On 17 April, the crew moved back into Odyssey, powered it up, and released the lunar module that had saved them. After a tense period of radio silence during re-entry, the capsule's parachutes appeared over the Pacific Ocean. Millions of people around the world watched with relief.",
+   "Apollo 13 never reached the Moon, but it is often described as a 'successful failure'. It demonstrated the value of teamwork, calm problem-solving and creative improvisation under extreme pressure, lessons still taught to engineers and managers today."
+  ],
+  "questions": [
+   {
+    "prompt": "Why had public interest in the Moon missions declined?",
+    "options": [
+     "The missions were secret",
+     "There had already been two successful landings",
+     "Television was too expensive",
+     "The astronauts were unknown"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "After two successful landings, the public had already started to lose interest",
+    "explain_kk": "Екі сәтті қону болған."
+   },
+   {
+    "prompt": "Television networks broadcast the crew's live programme before the accident.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көрсетпеді.",
+    "evidence": "television networks did not even broadcast the crew's live programme"
+   },
+   {
+    "prompt": "What caused the explosion?",
+    "options": [
+     "Damaged wiring causing a short circuit and fire in an oxygen tank",
+     "A meteor",
+     "An engine failure",
+     "A computer error"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Damaged wiring inside one tank caused a short circuit and a fire",
+    "explain_kk": "Зақымдалған сым."
+   },
+   {
+    "prompt": "What was being lost with the oxygen?",
+    "options": [
+     "Only air",
+     "Fuel for landing",
+     "Food",
+     "Electricity, water and breathable air"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the source of the spacecraft's electricity, water and breathable air",
+    "explain_kk": "Электр, су, ауа."
+   },
+   {
+    "prompt": "Why did the astronauts move into the lunar module?",
+    "options": [
+     "It was bigger",
+     "It was warmer",
+     "The command module's batteries had to be saved for re-entry",
+     "Mission Control preferred it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "its batteries had to be saved",
+    "explain_kk": "Батареяларды сақтау."
+   },
+   {
+    "prompt": "The lunar module was designed to support three men for four days.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екі адам, екі күн.",
+    "evidence": "designed to support two men on the Moon for about two days"
+   },
+   {
+    "prompt": "What was the problem with the carbon dioxide filters?",
+    "options": [
+     "They were missing",
+     "Command module filters were square but the lunar module needed round ones",
+     "They were too heavy",
+     "They were broken by the explosion"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the spare filters from the command module were square, while the lunar module's system needed round ones",
+    "explain_kk": "Төртбұрыш пен дөңгелек."
+   },
+   {
+    "prompt": "What does the filter solution show?",
+    "options": [
+     "Creative improvisation with available items",
+     "Engineers had planned everything",
+     "Astronauts carry many tools",
+     "NASA was careless"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "using only items available on board",
+    "explain_kk": "Шығармашылық импровизация."
+   },
+   {
+    "prompt": "The temperature inside fell to near freezing.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the temperature fell to near freezing"
+   },
+   {
+    "prompt": "Why is Apollo 13 called a 'successful failure'?",
+    "options": [
+     "It landed on the Moon",
+     "It was cheap",
+     "It found water",
+     "It failed its mission but saved the crew through teamwork"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "It demonstrated the value of teamwork, calm problem-solving",
+    "explain_kk": "Миссия орындалмады, бірақ экипаж аман."
+   },
+   {
+    "prompt": "The capsule landed in the Atlantic Ocean.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тынық мұхит.",
+    "evidence": "over the Pacific Ocean"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Water on board was strictly ___. (1 word)",
+    "accept": [
+     "rationed"
+    ],
+    "focus": "vocab",
+    "evidence": "water was strictly rationed",
+    "explain_kk": "ration – мөлшерлеп беру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "broadcast",
+    "ipa": "/ˈbrɔːdkɑːst/",
+    "pos": "verb",
+    "kk": "эфирге беру",
+    "example": "Broadcast live."
+   },
+   {
+    "word": "routine",
+    "ipa": "/ruːˈtiːn/",
+    "pos": "adjective",
+    "kk": "күнделікті",
+    "example": "A routine instruction."
+   },
+   {
+    "word": "wiring",
+    "ipa": "/ˈwaɪərɪŋ/",
+    "pos": "noun",
+    "kk": "сымдар",
+    "example": "Damaged wiring."
+   },
+   {
+    "word": "leaking",
+    "ipa": "/ˈliːkɪŋ/",
+    "pos": "verb",
+    "kk": "ағып жатқан",
+    "example": "Oxygen was leaking."
+   },
+   {
+    "word": "re-entry",
+    "ipa": "/ˌriː ˈentri/",
+    "pos": "noun",
+    "kk": "атмосфераға қайта кіру",
+    "example": "Re-entry into the atmosphere."
+   },
+   {
+    "word": "filters",
+    "ipa": "/ˈfɪltəz/",
+    "pos": "noun",
+    "kk": "сүзгілер",
+    "example": "Air filters."
+   },
+   {
+    "word": "cope",
+    "ipa": "/kəʊp/",
+    "pos": "verb",
+    "kk": "төтеп беру",
+    "example": "Cope with pressure."
+   },
+   {
+    "word": "manually",
+    "ipa": "/ˈmænjuəli/",
+    "pos": "adverb",
+    "kk": "қолмен",
+    "example": "Steering manually."
+   },
+   {
+    "word": "miserable",
+    "ipa": "/ˈmɪzrəbl/",
+    "pos": "adjective",
+    "kk": "ауыр, нашар",
+    "example": "Miserable conditions."
+   },
+   {
+    "word": "rationed",
+    "ipa": "/ˈræʃnd/",
+    "pos": "verb",
+    "kk": "мөлшерленді",
+    "example": "Food was rationed."
+   },
+   {
+    "word": "improvisation",
+    "ipa": "/ˌɪmprəvaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "импровизация",
+    "example": "Creative improvisation."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on NASA's account of the Apollo 13 mission"
+  }
+ },
+ {
+  "id": "b2-r-200",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "language",
+  "title": "Everyone has an accent: why we judge the way people speak",
+  "minutes": 11,
+  "text": [
+   "Many people believe that they speak 'normally' while others have accents. In fact, everyone has an accent. An accent is simply the way a person pronounces a language, shaped by where they grew up, the people around them and, for second-language speakers, their first language. What feels neutral to us is usually just familiar.",
+   "Accents develop because language is always changing, and communities change it in different directions. When groups are separated by distance, mountains or social barriers, small differences in pronunciation build up over generations. Even the speech of a single person can shift over time. A study of the Christmas broadcasts of Queen Elizabeth II found that her vowels had moved gradually over several decades, becoming slightly closer to those of younger, less upper-class speakers.",
+   "Children learn the accent of their community remarkably early. Babies begin to tune in to the sounds of their native language within their first year. Studies have found that young children prefer to accept toys from, and to befriend, people who speak with their own accent, even before they understand what accents mean socially.",
+   "As adults, we quickly form impressions of people based on how they speak, and these judgements are not always fair. In one well-known experiment, listeners heard simple trivia statements, such as 'Ants don't sleep', read by native speakers and by speakers with foreign accents. The statements read with stronger accents were rated as less likely to be true, even though the listeners knew the speakers were only reading sentences written by someone else. The researchers suggested that because accented speech requires more effort to process, listeners mistakenly interpreted this difficulty as a sign that the statement was less reliable.",
+   "Such biases can have real consequences in job interviews, classrooms and courts. Research in several countries has found that people with certain regional or foreign accents are sometimes judged as less intelligent or less competent, regardless of what they actually say. Some broadcasters and companies have responded by deliberately including a wider range of accents.",
+   "For language learners, there is an encouraging message. The goal of communication is to be understood, not to sound like a native speaker from a particular city. Clear pronunciation matters, but an accent is not a mistake. It is part of a person's identity and history, and with a little attention, listeners quickly adapt to accents that are unfamiliar to them."
+  ],
+  "questions": [
+   {
+    "prompt": "According to the writer, some people speak without any accent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Барлығында бар.",
+    "evidence": "In fact, everyone has an accent"
+   },
+   {
+    "prompt": "Why does a certain accent feel 'neutral' to us?",
+    "options": [
+     "It is objectively correct",
+     "It is used on television",
+     "It is usually just familiar",
+     "It is the oldest"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "What feels neutral to us is usually just familiar",
+    "explain_kk": "Таныс болғандықтан."
+   },
+   {
+    "prompt": "Why do accents develop?",
+    "options": [
+     "Because of schools",
+     "Because communities change language in different directions when separated",
+     "Because of the internet",
+     "Because of laws"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "communities change it in different directions",
+    "explain_kk": "Қауымдар әртүрлі өзгертеді."
+   },
+   {
+    "prompt": "What did the study of the Queen's broadcasts find?",
+    "options": [
+     "Her vowels shifted gradually over decades",
+     "Her accent never changed",
+     "She spoke French",
+     "She stopped broadcasting"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "her vowels had moved gradually over several decades",
+    "explain_kk": "Дауыстылары өзгерді."
+   },
+   {
+    "prompt": "Babies start tuning in to their native language's sounds within their first year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "within their first year"
+   },
+   {
+    "prompt": "What do young children prefer?",
+    "options": [
+     "People with foreign accents",
+     "Silent people",
+     "Older people only",
+     "People who speak with their own accent"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "prefer to accept toys from, and to befriend, people who speak with their own accent",
+    "explain_kk": "Өз екпінімен сөйлейтіндер."
+   },
+   {
+    "prompt": "What happened in the trivia experiment?",
+    "options": [
+     "All statements were rated equally",
+     "Native speakers were trusted less",
+     "Accented statements were rated less likely to be true",
+     "Listeners refused to answer"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "were rated as less likely to be true",
+    "explain_kk": "Шындыққа азырақ сенді."
+   },
+   {
+    "prompt": "Why did listeners trust accented statements less, according to the researchers?",
+    "options": [
+     "The speakers were lying",
+     "Processing difficulty was mistaken for unreliability",
+     "The statements were false",
+     "The recordings were bad"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "listeners mistakenly interpreted this difficulty as a sign that the statement was less reliable",
+    "explain_kk": "Қиындықты сенімсіздік деп қабылдау."
+   },
+   {
+    "prompt": "What does 'biases' mean in paragraph 5?",
+    "options": [
+     "Unfair judgements",
+     "Grammar rules",
+     "Exams",
+     "Accents"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Such biases can have real consequences",
+    "explain_kk": "Біржақты, әділетсіз пікірлер."
+   },
+   {
+    "prompt": "All companies have stopped judging accents.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "What is the message for language learners?",
+    "options": [
+     "Lose your accent completely",
+     "Only native speakers can communicate",
+     "Avoid speaking",
+     "The goal is to be understood; an accent is not a mistake"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "an accent is not a mistake",
+    "explain_kk": "Екпін – қате емес."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Accented speech requires more effort to ___. (1 word)",
+    "accept": [
+     "process"
+    ],
+    "focus": "vocab",
+    "evidence": "requires more effort to process",
+    "explain_kk": "process – өңдеу, қабылдау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pronounces",
+    "ipa": "/prəˈnaʊnsɪz/",
+    "pos": "verb",
+    "kk": "айтады",
+    "example": "He pronounces it well."
+   },
+   {
+    "word": "neutral",
+    "ipa": "/ˈnjuːtrəl/",
+    "pos": "adjective",
+    "kk": "бейтарап",
+    "example": "A neutral accent."
+   },
+   {
+    "word": "barriers",
+    "ipa": "/ˈbæriəz/",
+    "pos": "noun",
+    "kk": "кедергілер",
+    "example": "Social barriers."
+   },
+   {
+    "word": "vowels",
+    "ipa": "/ˈvaʊəlz/",
+    "pos": "noun",
+    "kk": "дауысты дыбыстар",
+    "example": "English vowels."
+   },
+   {
+    "word": "befriend",
+    "ipa": "/bɪˈfrend/",
+    "pos": "verb",
+    "kk": "дос болу",
+    "example": "Befriend someone."
+   },
+   {
+    "word": "impressions",
+    "ipa": "/ɪmˈpreʃnz/",
+    "pos": "noun",
+    "kk": "әсерлер",
+    "example": "First impressions."
+   },
+   {
+    "word": "trivia",
+    "ipa": "/ˈtrɪviə/",
+    "pos": "noun",
+    "kk": "ұсақ фактілер",
+    "example": "Trivia questions."
+   },
+   {
+    "word": "biases",
+    "ipa": "/ˈbaɪəsɪz/",
+    "pos": "noun",
+    "kk": "біржақтылықтар",
+    "example": "Hidden biases."
+   },
+   {
+    "word": "competent",
+    "ipa": "/ˈkɒmpɪtənt/",
+    "pos": "adjective",
+    "kk": "білікті",
+    "example": "A competent worker."
+   },
+   {
+    "word": "deliberately",
+    "ipa": "/dɪˈlɪbərətli/",
+    "pos": "adverb",
+    "kk": "әдейі",
+    "example": "Deliberately chosen."
+   },
+   {
+    "word": "identity",
+    "ipa": "/aɪˈdentəti/",
+    "pos": "noun",
+    "kk": "болмыс, бірегейлік",
+    "example": "Part of her identity."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published sociolinguistic research"
+  }
+ }
+]

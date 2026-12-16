@@ -1,0 +1,1306 @@
+[
+ {
+  "id": "b2-r-226",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "John Snow and the Broad Street pump",
+  "minutes": 11,
+  "text": [
+   "In the summer of 1854, a terrifying outbreak of cholera struck the Soho district of central London. Within about ten days, more than five hundred people living in a few crowded streets had died. Cholera causes severe diarrhoea and dehydration, and in the nineteenth century it could kill a healthy adult within hours. Nobody knew exactly how it spread.",
+   "The dominant explanation at the time was the miasma theory, which held that diseases were carried by 'bad air' rising from rubbish, sewage and rotting matter. It seemed reasonable: the poorest and smelliest parts of cities were exactly where disease was worst. A London doctor named John Snow, however, was sceptical. Snow, who was already well known as a pioneer of anaesthesia and had given chloroform to Queen Victoria during childbirth, believed that cholera was spread through contaminated water.",
+   "When the Soho outbreak began, Snow saw an opportunity to test his idea. He collected the addresses of the victims and marked each death on a street map. The pattern was striking. The deaths clustered around a public water pump on Broad Street, where local people collected their drinking water. Snow also noticed revealing exceptions. A nearby workhouse, home to hundreds of people, had very few deaths; it had its own well. Workers at a local brewery were also largely spared, partly because they were given free beer and rarely drank water from the pump.",
+   "On 7 September, Snow presented his evidence to the local authorities. They were not fully convinced, but they agreed to remove the handle of the pump the next day, so that it could no longer be used. The outbreak, which was already declining because many residents had fled, soon came to an end. Later, a local clergyman, Henry Whitehead, who had initially doubted Snow, traced the probable source: a baby who had fallen ill with cholera, and whose nappies had been washed in water that drained into a cesspit just a few feet from the well.",
+   "Snow's ideas were not widely accepted during his lifetime, and he died in 1858. Ironically, it was the 'Great Stink' of that same summer, when the smell from the polluted River Thames became unbearable, that finally pushed Parliament to fund a modern sewer system, largely because politicians still believed in bad air.",
+   "Today, Snow is often called one of the founders of epidemiology, the study of how diseases spread through populations. His map is still shown to students as an early example of how careful data collection and clear visualisation can reveal hidden causes and save lives."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The history of London's breweries",
+     "How one doctor used data to link a disease to a water source",
+     "Why cholera has disappeared from the world",
+     "The career of Queen Victoria's doctors"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "His map is still shown to students as an early example",
+    "explain_kk": "Карта мен деректер арқылы себепті табу."
+   },
+   {
+    "prompt": "Cholera could kill a healthy adult very quickly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бірнеше сағатта.",
+    "evidence": "it could kill a healthy adult within hours"
+   },
+   {
+    "prompt": "According to the miasma theory, disease was spread by",
+    "options": [
+     "unpleasant air from decaying material",
+     "dirty water",
+     "insects",
+     "contact between people"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "diseases were carried by 'bad air' rising from rubbish, sewage and rotting matter",
+    "explain_kk": "«Жаман ауа»."
+   },
+   {
+    "prompt": "Why did the miasma theory seem convincing?",
+    "options": [
+     "Doctors had proved it in experiments",
+     "Queen Victoria supported it",
+     "It explained the success of anaesthesia",
+     "Disease was worst in the dirtiest, smelliest areas"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the poorest and smelliest parts of cities were exactly where disease was worst",
+    "explain_kk": "Ең сасық жерлерде ауру көп."
+   },
+   {
+    "prompt": "Before 1854, Snow was an unknown doctor.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Анестезия бойынша танымал болған.",
+    "evidence": "was already well known as a pioneer of anaesthesia"
+   },
+   {
+    "prompt": "Why were the workhouse and the brewery important to Snow's argument?",
+    "options": [
+     "They were the source of the outbreak",
+     "They had high death rates",
+     "They had few deaths and did not depend on the pump",
+     "They paid for his research"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "it had its own well",
+    "explain_kk": "Сорғыны пайдаланбаған – өлім аз."
+   },
+   {
+    "prompt": "The word 'sceptical' in paragraph 2 is closest in meaning to",
+    "options": [
+     "enthusiastic",
+     "doubtful",
+     "frightened",
+     "certain"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "was sceptical",
+    "explain_kk": "sceptical – күмәнді."
+   },
+   {
+    "prompt": "The authorities were completely persuaded by Snow's evidence.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Толық сенбеген.",
+    "evidence": "They were not fully convinced"
+   },
+   {
+    "prompt": "What does the text say about the end of the outbreak?",
+    "options": [
+     "It was already decreasing before the handle was removed",
+     "It ended only because the handle was removed",
+     "It continued for another year",
+     "It spread to other cities"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "which was already declining because many residents had fled",
+    "explain_kk": "Қазірдің өзінде азайып келе жатқан."
+   },
+   {
+    "prompt": "Henry Whitehead later received a medal for his work.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде медаль туралы ештеңе жоқ."
+   },
+   {
+    "prompt": "What is ironic about the building of London's sewers?",
+    "options": [
+     "They were built before the outbreak",
+     "Snow designed them himself",
+     "They made cholera worse",
+     "They were built partly because of a belief Snow rejected"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "largely because politicians still believed in bad air",
+    "explain_kk": "Snow жоққа шығарған теорияға сеніп салған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The deaths were grouped around a public water ___ on Broad Street. (1 word)",
+    "accept": [
+     "pump"
+    ],
+    "focus": "vocab",
+    "evidence": "The deaths clustered around a public water pump on Broad Street",
+    "explain_kk": "pump – сорғы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Snow is called a founder of ___, the study of how diseases spread. (1 word)",
+    "accept": [
+     "epidemiology"
+    ],
+    "focus": "vocab",
+    "evidence": "one of the founders of epidemiology",
+    "explain_kk": "epidemiology – эпидемиология."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "outbreak",
+    "ipa": "/ˈaʊtbreɪk/",
+    "pos": "noun",
+    "kk": "індеттің басталуы, өршуі",
+    "example": "An outbreak of flu."
+   },
+   {
+    "word": "dehydration",
+    "ipa": "/ˌdiːhaɪˈdreɪʃn/",
+    "pos": "noun",
+    "kk": "сусыздану",
+    "example": "Signs of dehydration."
+   },
+   {
+    "word": "dominant",
+    "ipa": "/ˈdɒmɪnənt/",
+    "pos": "adjective",
+    "kk": "басым, үстем",
+    "example": "The dominant view."
+   },
+   {
+    "word": "sewage",
+    "ipa": "/ˈsuːɪdʒ/",
+    "pos": "noun",
+    "kk": "ағынды су, нәжіс",
+    "example": "Untreated sewage."
+   },
+   {
+    "word": "sceptical",
+    "ipa": "/ˈskeptɪkl/",
+    "pos": "adjective",
+    "kk": "күмәншіл",
+    "example": "She was sceptical."
+   },
+   {
+    "word": "contaminated",
+    "ipa": "/kənˈtæmɪneɪtɪd/",
+    "pos": "adjective",
+    "kk": "ластанған",
+    "example": "Contaminated food."
+   },
+   {
+    "word": "clustered",
+    "ipa": "/ˈklʌstəd/",
+    "pos": "verb",
+    "kk": "топтасты, шоғырланды",
+    "example": "Houses clustered together."
+   },
+   {
+    "word": "spared",
+    "ipa": "/speəd/",
+    "pos": "verb",
+    "kk": "аман қалдырылды",
+    "example": "Nobody was spared."
+   },
+   {
+    "word": "traced",
+    "ipa": "/treɪst/",
+    "pos": "verb",
+    "kk": "ізін тапты",
+    "example": "Police traced the call."
+   },
+   {
+    "word": "unbearable",
+    "ipa": "/ʌnˈbeərəbl/",
+    "pos": "adjective",
+    "kk": "шыдатпайтын",
+    "example": "The heat was unbearable."
+   },
+   {
+    "word": "visualisation",
+    "ipa": "/ˌvɪʒuəlaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "көрнекі бейнелеу",
+    "example": "Data visualisation."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of the 1854 Broad Street cholera outbreak"
+  }
+ },
+ {
+  "id": "b2-r-227",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "travel",
+  "title": "Shackleton and the Endurance: survival in the ice",
+  "minutes": 11,
+  "text": [
+   "In August 1914, just as the First World War was beginning, the British explorer Ernest Shackleton set out on one of the most ambitious journeys ever attempted. His plan was to make the first crossing of the Antarctic continent on foot, from one coast to the other via the South Pole. His ship, the Endurance, carried twenty-eight men. None of them would ever set foot on the Antarctic mainland.",
+   "In January 1915, the Endurance became trapped in the thick pack ice of the Weddell Sea. For ten months the ship drifted slowly with the ice while the crew waited, played football on the frozen sea and tried to keep their spirits up during the long polar winter. Then the pressure of the ice began to crush the wooden hull. In October the men abandoned the ship, and in November 1915 it finally sank. They were now stranded on floating ice, hundreds of kilometres from the nearest land, with no means of calling for help.",
+   "For months they camped on the ice, living mainly on seals and penguins. When the ice finally began to break up in April 1916, they launched three small lifeboats and, after a terrible week at sea, reached Elephant Island, a bare, rocky place that no ship was likely to visit.",
+   "Shackleton realised that waiting would mean death. He chose five men and set off in the largest lifeboat, the James Caird, which was less than seven metres long, to reach the whaling stations of South Georgia, around 1,300 kilometres away across some of the stormiest seas on Earth. Thanks largely to the remarkable navigation of the ship's captain, Frank Worsley, who could take only a handful of readings from the sun, they reached the island after about sixteen days. But they had landed on the wrong side. Three of them, exhausted and poorly equipped, then crossed the island's unmapped mountains in some thirty-six hours to reach the whaling station at Stromness.",
+   "It took Shackleton four attempts to rescue the men left on Elephant Island, and he finally reached them in August 1916. Remarkably, all twenty-eight members of the Endurance crew survived.",
+   "The expedition failed completely in its original goal, yet it is now remembered as one of the greatest stories of leadership in a crisis. Shackleton is often praised for putting his men's survival above personal glory and for keeping morale high in desperate conditions. In 2022, more than a century after it sank, the wreck of the Endurance was discovered at a depth of about three thousand metres, remarkably well preserved."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the text?",
+    "options": [
+     "Shackleton successfully crossed Antarctica",
+     "The First World War stopped Antarctic exploration",
+     "An expedition that failed in its goal became a famous story of survival and leadership",
+     "Whaling was important in South Georgia"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "one of the greatest stories of leadership in a crisis",
+    "explain_kk": "Мақсат орындалмаса да – ерлік оқиғасы."
+   },
+   {
+    "prompt": "Shackleton planned to cross Antarctica from one coast to another.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бір жағалаудан екіншісіне.",
+    "evidence": "to make the first crossing of the Antarctic continent on foot, from one coast to the other"
+   },
+   {
+    "prompt": "Some of the crew reached the Antarctic mainland.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешқайсысы жетпеген.",
+    "evidence": "None of them would ever set foot on the Antarctic mainland"
+   },
+   {
+    "prompt": "What happened to the Endurance?",
+    "options": [
+     "It returned safely to Britain",
+     "It was damaged by the ice and sank",
+     "It was destroyed in a storm at sea",
+     "It was captured during the war"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the pressure of the ice began to crush the wooden hull",
+    "explain_kk": "Мұз қысып, батып кетті."
+   },
+   {
+    "prompt": "How did the crew mainly feed themselves on the ice?",
+    "options": [
+     "By hunting seals and penguins",
+     "With supplies dropped by planes",
+     "With food from the whaling station",
+     "By fishing through holes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "living mainly on seals and penguins",
+    "explain_kk": "Итбалық пен пингвин."
+   },
+   {
+    "prompt": "The word 'stranded' in paragraph 2 is closest in meaning to",
+    "options": [
+     "well protected",
+     "moving quickly",
+     "hidden",
+     "stuck with no way to leave"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "They were now stranded on floating ice",
+    "explain_kk": "stranded – қамалып қалған."
+   },
+   {
+    "prompt": "Why did Shackleton leave Elephant Island?",
+    "options": [
+     "He wanted to explore it",
+     "He was ordered to return to the war",
+     "He believed no rescue would come if they stayed",
+     "The island was too cold for sleeping"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Shackleton realised that waiting would mean death",
+    "explain_kk": "Күту – өлім."
+   },
+   {
+    "prompt": "What made the voyage to South Georgia possible, according to the text?",
+    "options": [
+     "Modern radio equipment",
+     "Worsley's skilful navigation",
+     "A large, comfortable ship",
+     "Calm weather"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Thanks largely to the remarkable navigation of the ship's captain, Frank Worsley",
+    "explain_kk": "Ворслидің навигациясы."
+   },
+   {
+    "prompt": "Worsley was able to check the sun's position many times every day.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Санаулы ғана өлшем.",
+    "evidence": "who could take only a handful of readings from the sun"
+   },
+   {
+    "prompt": "The men who crossed South Georgia had good maps of the mountains.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Картаға түспеген таулар.",
+    "evidence": "crossed the island's unmapped mountains"
+   },
+   {
+    "prompt": "Shackleton later wrote a best-selling book about the voyage.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде кітап туралы жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The lifeboat they sailed to South Georgia was called the James ___. (1 word)",
+    "accept": [
+     "Caird"
+    ],
+    "focus": "vocab",
+    "evidence": "the James Caird",
+    "explain_kk": "James Caird – қайық аты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 2022 the ___ of the Endurance was found. (1 word)",
+    "accept": [
+     "wreck"
+    ],
+    "focus": "vocab",
+    "evidence": "the wreck of the Endurance was discovered",
+    "explain_kk": "wreck – апатқа ұшыраған кеменің қалдығы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ambitious",
+    "ipa": "/æmˈbɪʃəs/",
+    "pos": "adjective",
+    "kk": "өршіл, ауқымды",
+    "example": "An ambitious plan."
+   },
+   {
+    "word": "drifted",
+    "ipa": "/ˈdrɪftɪd/",
+    "pos": "verb",
+    "kk": "ағыспен жылжыды",
+    "example": "The boat drifted away."
+   },
+   {
+    "word": "hull",
+    "ipa": "/hʌl/",
+    "pos": "noun",
+    "kk": "кеменің корпусы",
+    "example": "A wooden hull."
+   },
+   {
+    "word": "abandoned",
+    "ipa": "/əˈbændənd/",
+    "pos": "verb",
+    "kk": "тастап кетті",
+    "example": "They abandoned the car."
+   },
+   {
+    "word": "stranded",
+    "ipa": "/ˈstrændɪd/",
+    "pos": "adjective",
+    "kk": "қамалып қалған",
+    "example": "Stranded at the airport."
+   },
+   {
+    "word": "bare",
+    "ipa": "/beə/",
+    "pos": "adjective",
+    "kk": "жалаңаш, бос",
+    "example": "Bare rocks."
+   },
+   {
+    "word": "navigation",
+    "ipa": "/ˌnævɪˈɡeɪʃn/",
+    "pos": "noun",
+    "kk": "навигация, жол табу",
+    "example": "Satellite navigation."
+   },
+   {
+    "word": "exhausted",
+    "ipa": "/ɪɡˈzɔːstɪd/",
+    "pos": "adjective",
+    "kk": "әбден шаршаған",
+    "example": "I was exhausted."
+   },
+   {
+    "word": "morale",
+    "ipa": "/məˈrɑːl/",
+    "pos": "noun",
+    "kk": "рух, көңіл-күй",
+    "example": "Team morale."
+   },
+   {
+    "word": "desperate",
+    "ipa": "/ˈdespərət/",
+    "pos": "adjective",
+    "kk": "қиын, үмітсіз",
+    "example": "A desperate situation."
+   },
+   {
+    "word": "preserved",
+    "ipa": "/prɪˈzɜːvd/",
+    "pos": "adjective",
+    "kk": "сақталған",
+    "example": "Well preserved."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of the Imperial Trans-Antarctic Expedition (1914–1917)"
+  }
+ },
+ {
+  "id": "b2-r-228",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Milgram's obedience experiments",
+  "minutes": 11,
+  "text": [
+   "In 1961, a young psychologist at Yale University, Stanley Milgram, placed an advertisement in a local newspaper asking for volunteers for a study of memory and learning. Participants were paid a small fee. What they did not know was that the experiment had nothing to do with memory. Milgram wanted to find out how far ordinary people would go in obeying an authority figure who told them to hurt someone.",
+   "His question was shaped by recent history. That year, the Nazi official Adolf Eichmann was on trial in Jerusalem, and, like many others, he defended himself by claiming he had simply followed orders. Milgram wondered whether the willingness to obey was a peculiar feature of particular people or something present in most of us.",
+   "Each volunteer was told that they would be the 'teacher' and that another participant, in the next room, would be the 'learner'. In reality, the learner was an actor working with Milgram. Whenever the learner gave a wrong answer, the teacher had to press a switch to deliver an electric shock, increasing the voltage each time, from 15 volts up to 450 volts. No real shocks were given, but the teachers did not know this. As the voltage rose, the actor shouted, complained about his heart, begged to be released and finally fell silent. If the teacher hesitated, a calm experimenter in a grey coat said things like 'Please continue' and 'The experiment requires that you continue.'",
+   "Before the study, Milgram asked psychiatrists to predict the results. They expected only a tiny minority to go all the way. Instead, in the best-known version, about two thirds of participants continued to the maximum of 450 volts. Many were clearly distressed: they sweated, trembled and argued, yet they kept pressing the switches.",
+   "Milgram ran many variations. Obedience fell sharply when the experimenter gave instructions by telephone rather than in person, and when the teacher saw other 'teachers' refuse. These results suggested that the situation, not just personality, strongly influences behaviour.",
+   "The experiments also caused a fierce debate about ethics. Critics argued that deceiving participants and putting them under such stress was unacceptable, and rules for psychological research became much stricter as a result. More recently, researchers who studied Milgram's archives have claimed that the experimenters sometimes departed from the official script, which may have affected the results. Even so, partial replications carried out decades later have produced broadly similar findings, and the studies remain among the most discussed in the history of psychology."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the real purpose of Milgram's experiment?",
+    "options": [
+     "To test how far people would obey an authority figure",
+     "To study memory and learning",
+     "To measure the effects of electricity",
+     "To train actors"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Milgram wanted to find out how far ordinary people would go in obeying an authority figure",
+    "explain_kk": "Билікке бағыну."
+   },
+   {
+    "prompt": "Participants were told the true aim of the study before it began.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нақты мақсатты білмеген.",
+    "evidence": "What they did not know was that the experiment had nothing to do with memory"
+   },
+   {
+    "prompt": "Why was Milgram interested in the Eichmann trial?",
+    "options": [
+     "Eichmann had studied at Yale",
+     "Eichmann was one of the participants",
+     "The trial was about medical experiments",
+     "Eichmann claimed he had only obeyed orders"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "he defended himself by claiming he had simply followed orders",
+    "explain_kk": "Бұйрықты орындадым деген."
+   },
+   {
+    "prompt": "Who was the 'learner' in the experiment?",
+    "options": [
+     "Another volunteer chosen by chance",
+     "A psychiatrist",
+     "An actor working with Milgram",
+     "The experimenter"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "In reality, the learner was an actor working with Milgram",
+    "explain_kk": "Актер."
+   },
+   {
+    "prompt": "The teachers believed the shocks were real.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Білмеген – шын деп ойлаған.",
+    "evidence": "No real shocks were given, but the teachers did not know this"
+   },
+   {
+    "prompt": "What did the experimenter do when a teacher hesitated?",
+    "options": [
+     "Ended the experiment",
+     "Calmly told them to continue",
+     "Shouted angrily",
+     "Gave them more money"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a calm experimenter in a grey coat said things like 'Please continue'",
+    "explain_kk": "Сабырмен жалғастыруды сұраған."
+   },
+   {
+    "prompt": "How did the results compare with the psychiatrists' predictions?",
+    "options": [
+     "Far more people obeyed than expected",
+     "They were almost the same",
+     "Fewer people obeyed than expected",
+     "The psychiatrists refused to predict"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "about two thirds of participants continued to the maximum of 450 volts",
+    "explain_kk": "Күткеннен әлдеқайда көп."
+   },
+   {
+    "prompt": "The obedient participants appeared completely calm.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбі қатты күйзелген.",
+    "evidence": "Many were clearly distressed"
+   },
+   {
+    "prompt": "The word 'peculiar' in paragraph 2 is closest in meaning to",
+    "options": [
+     "common",
+     "dangerous",
+     "modern",
+     "special to a few"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a peculiar feature of particular people",
+    "explain_kk": "peculiar – ерекше, тек кейбіреуге тән."
+   },
+   {
+    "prompt": "What did the variations of the experiment suggest?",
+    "options": [
+     "Personality is the only factor",
+     "Telephone instructions increase obedience",
+     "The situation strongly affects behaviour",
+     "Nobody refuses an order"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the situation, not just personality, strongly influences behaviour",
+    "explain_kk": "Жағдай маңызды."
+   },
+   {
+    "prompt": "Milgram was dismissed from Yale because of the experiments.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Critics said that ___ participants and causing them stress was unacceptable. (1 word)",
+    "accept": [
+     "deceiving"
+    ],
+    "focus": "vocab",
+    "evidence": "deceiving participants and putting them under such stress was unacceptable",
+    "explain_kk": "deceive – алдау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Later studies that partly repeated the experiment are called partial ___. (1 word)",
+    "accept": [
+     "replications"
+    ],
+    "focus": "vocab",
+    "evidence": "partial replications carried out decades later",
+    "explain_kk": "replication – қайталау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "obeying",
+    "ipa": "/əˈbeɪɪŋ/",
+    "pos": "verb",
+    "kk": "бағыну",
+    "example": "Obeying the rules."
+   },
+   {
+    "word": "authority",
+    "ipa": "/ɔːˈθɒrəti/",
+    "pos": "noun",
+    "kk": "билік",
+    "example": "Respect for authority."
+   },
+   {
+    "word": "willingness",
+    "ipa": "/ˈwɪlɪŋnəs/",
+    "pos": "noun",
+    "kk": "дайындық, ниет",
+    "example": "Willingness to help."
+   },
+   {
+    "word": "peculiar",
+    "ipa": "/pɪˈkjuːliə/",
+    "pos": "adjective",
+    "kk": "ерекше, оғаш",
+    "example": "A peculiar smell."
+   },
+   {
+    "word": "voltage",
+    "ipa": "/ˈvəʊltɪdʒ/",
+    "pos": "noun",
+    "kk": "кернеу",
+    "example": "High voltage."
+   },
+   {
+    "word": "begged",
+    "ipa": "/beɡd/",
+    "pos": "verb",
+    "kk": "жалынып сұрады",
+    "example": "He begged for help."
+   },
+   {
+    "word": "hesitated",
+    "ipa": "/ˈhezɪteɪtɪd/",
+    "pos": "verb",
+    "kk": "тартынды, ойланып қалды",
+    "example": "She hesitated."
+   },
+   {
+    "word": "distressed",
+    "ipa": "/dɪˈstrest/",
+    "pos": "adjective",
+    "kk": "күйзелген",
+    "example": "A distressed child."
+   },
+   {
+    "word": "trembled",
+    "ipa": "/ˈtrembld/",
+    "pos": "verb",
+    "kk": "дірілдеді",
+    "example": "His hands trembled."
+   },
+   {
+    "word": "ethics",
+    "ipa": "/ˈeθɪks/",
+    "pos": "noun",
+    "kk": "этика",
+    "example": "Medical ethics."
+   },
+   {
+    "word": "deceiving",
+    "ipa": "/dɪˈsiːvɪŋ/",
+    "pos": "verb",
+    "kk": "алдау",
+    "example": "Deceiving the public."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on accounts of Stanley Milgram's obedience studies (1961–1963) and later research"
+  }
+ },
+ {
+  "id": "b2-r-229",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "space",
+  "title": "108 minutes that changed history: Gagarin's flight",
+  "minutes": 11,
+  "text": [
+   "On the morning of 12 April 1961, a rocket rose from the Baikonur Cosmodrome in the steppes of Kazakhstan. On board, inside a small spherical capsule called Vostok 1, sat a 27-year-old Soviet air force pilot named Yuri Gagarin. As the engines fired, he called out 'Poyekhali!', which means 'Let's go!'. A little over an hour and a half later, he had become the first human being to travel into space and orbit the Earth.",
+   "Gagarin had been chosen from a group of about twenty candidates who had gone through months of punishing training, including spinning in centrifuges and spending long periods in isolation chambers. He was selected partly for his skills and calm nature, but his modest background, as the son of a carpenter and a dairy worker from a collective farm, also made him an ideal symbol for the Soviet state. His small height was another advantage, as the capsule was extremely cramped.",
+   "The flight itself was largely automatic. Engineers were not sure how a human would cope with weightlessness, and some feared he might become disoriented, so the controls were locked. Gagarin was given a sealed envelope containing a code to unlock them in an emergency. During the single orbit, he reported on what he saw and felt, eating and drinking to show that this was possible in space.",
+   "The return journey was dangerous. A module failed to separate properly and the capsule spun violently before the connecting cables burned through. At an altitude of about seven kilometres, Gagarin ejected from the capsule and descended by parachute, landing in a field in the Saratov region of Russia. A farmer and her granddaughter were the first to see him; he reassured them that he was a Soviet citizen. For years, officials hid the fact that he had not landed inside his spacecraft, probably because the international rules for aviation records required the pilot to land with the vehicle.",
+   "The flight lasted about 108 minutes, and its political impact was enormous. It came during the Cold War, and it was a heavy blow to the United States, which sent Alan Shepard on a shorter flight that did not reach orbit less than a month later. Within weeks, President Kennedy announced the goal of landing a man on the Moon.",
+   "Gagarin became a world celebrity, but he never returned to space. He died in 1968 when his jet crashed during a training flight. Today, 12 April is celebrated as Cosmonautics Day and, since 2011, as the International Day of Human Space Flight."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main focus of the text?",
+    "options": [
+     "The history of the Baikonur Cosmodrome",
+     "The first human flight into orbit and its significance",
+     "Alan Shepard's career",
+     "How rockets are built"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "he had become the first human being to travel into space and orbit the Earth",
+    "explain_kk": "Алғашқы орбиталық ұшу."
+   },
+   {
+    "prompt": "Gagarin was launched from Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Байқоңыр – Қазақстанда.",
+    "evidence": "a rocket rose from the Baikonur Cosmodrome in the steppes of Kazakhstan"
+   },
+   {
+    "prompt": "Why was Gagarin's background useful for the Soviet state?",
+    "options": [
+     "His ordinary working-class origins made him a good symbol",
+     "He came from a famous scientific family",
+     "He had lived abroad",
+     "He was already a celebrity"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "his modest background, as the son of a carpenter and a dairy worker",
+    "explain_kk": "Қарапайым отбасы – символ."
+   },
+   {
+    "prompt": "Why was Gagarin's height an advantage?",
+    "options": [
+     "Tall people cope better with weightlessness",
+     "Short people are better pilots",
+     "It helped with parachuting",
+     "There was very little space inside the capsule"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the capsule was extremely cramped",
+    "explain_kk": "Капсула тар болған."
+   },
+   {
+    "prompt": "The word 'cramped' in paragraph 2 is closest in meaning to",
+    "options": [
+     "dangerously hot",
+     "dark",
+     "very small and uncomfortable",
+     "heavy"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the capsule was extremely cramped",
+    "explain_kk": "cramped – тар, қысылыңқы."
+   },
+   {
+    "prompt": "Why were the controls of Vostok 1 locked?",
+    "options": [
+     "Gagarin could not fly planes",
+     "Engineers worried weightlessness might confuse him",
+     "The controls were broken",
+     "To save fuel"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "some feared he might become disoriented",
+    "explain_kk": "Бағдарын жоғалтуы мүмкін деп қорыққан."
+   },
+   {
+    "prompt": "Gagarin had no way of taking control of the spacecraft.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Төтенше жағдайда код болған.",
+    "evidence": "a sealed envelope containing a code to unlock them in an emergency"
+   },
+   {
+    "prompt": "Gagarin was the only candidate who completed the training.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "How did Gagarin reach the ground?",
+    "options": [
+     "By parachute after leaving the capsule",
+     "Inside the capsule",
+     "In a helicopter",
+     "On a boat"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Gagarin ejected from the capsule and descended by parachute",
+    "explain_kk": "Парашютпен."
+   },
+   {
+    "prompt": "Why did officials probably hide how he landed?",
+    "options": [
+     "They were embarrassed by the parachute",
+     "The farmer asked them to",
+     "They did not know",
+     "International record rules required the pilot to land with the vehicle"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the international rules for aviation records required the pilot to land with the vehicle",
+    "explain_kk": "Рекорд ережелері."
+   },
+   {
+    "prompt": "Alan Shepard's flight was longer than Gagarin's.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қысқарақ болған.",
+    "evidence": "sent Alan Shepard on a shorter flight"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Gagarin's first words at launch, 'Poyekhali!', mean 'Let's ___!'. (1 word)",
+    "accept": [
+     "go"
+    ],
+    "focus": "vocab",
+    "evidence": "which means 'Let's go!'",
+    "explain_kk": "Кеттік!"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "12 April is celebrated in Russia and Kazakhstan as ___ Day. (1 word)",
+    "accept": [
+     "Cosmonautics"
+    ],
+    "focus": "vocab",
+    "evidence": "Cosmonautics Day",
+    "explain_kk": "Ғарышкерлер күні."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "spherical",
+    "ipa": "/ˈsferɪkl/",
+    "pos": "adjective",
+    "kk": "шар тәрізді",
+    "example": "A spherical shape."
+   },
+   {
+    "word": "candidates",
+    "ipa": "/ˈkændɪdəts/",
+    "pos": "noun",
+    "kk": "үміткерлер",
+    "example": "Job candidates."
+   },
+   {
+    "word": "punishing",
+    "ipa": "/ˈpʌnɪʃɪŋ/",
+    "pos": "adjective",
+    "kk": "өте ауыр, азапты",
+    "example": "A punishing schedule."
+   },
+   {
+    "word": "isolation",
+    "ipa": "/ˌaɪsəˈleɪʃn/",
+    "pos": "noun",
+    "kk": "оқшаулау",
+    "example": "Living in isolation."
+   },
+   {
+    "word": "cramped",
+    "ipa": "/kræmpt/",
+    "pos": "adjective",
+    "kk": "тар, қысылыңқы",
+    "example": "A cramped flat."
+   },
+   {
+    "word": "weightlessness",
+    "ipa": "/ˈweɪtləsnəs/",
+    "pos": "noun",
+    "kk": "салмақсыздық",
+    "example": "Weightlessness in orbit."
+   },
+   {
+    "word": "disoriented",
+    "ipa": "/dɪsˈɔːrientɪd/",
+    "pos": "adjective",
+    "kk": "бағдарын жоғалтқан",
+    "example": "I felt disoriented."
+   },
+   {
+    "word": "altitude",
+    "ipa": "/ˈæltɪtjuːd/",
+    "pos": "noun",
+    "kk": "биіктік",
+    "example": "At high altitude."
+   },
+   {
+    "word": "ejected",
+    "ipa": "/ɪˈdʒektɪd/",
+    "pos": "verb",
+    "kk": "катапультацияланды, лақтырылды",
+    "example": "The pilot ejected."
+   },
+   {
+    "word": "reassured",
+    "ipa": "/ˌriːəˈʃʊəd/",
+    "pos": "verb",
+    "kk": "сендірді, тыныштандырды",
+    "example": "She reassured me."
+   },
+   {
+    "word": "impact",
+    "ipa": "/ˈɪmpækt/",
+    "pos": "noun",
+    "kk": "әсер",
+    "example": "A huge impact."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of the Vostok 1 mission (1961)"
+  }
+ },
+ {
+  "id": "b2-r-230",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Deep Blue versus Kasparov: when a machine beat the champion",
+  "minutes": 11,
+  "text": [
+   "For decades, chess was seen as the ultimate test of machine intelligence. The game has simple rules but an almost unlimited number of possible positions, and playing it well seems to require planning, intuition and creativity. Early computer scientists believed that a machine able to defeat the best human player would prove that computers could truly think.",
+   "In 1996, the American company IBM challenged the world champion, Garry Kasparov, to a six-game match against its supercomputer, Deep Blue. Kasparov, widely regarded as one of the strongest players in history, lost the first game, a historic moment, but recovered to win the match comfortably by four points to two. Many people concluded that human understanding was still superior to raw calculation.",
+   "IBM's engineers spent the following year improving the machine. When the rematch took place in New York in May 1997, Deep Blue could evaluate around two hundred million positions per second. It did not learn in the way people do; instead, it combined enormous calculating power with knowledge carefully programmed into it by its developers, partly with the help of human grandmasters.",
+   "Kasparov won the first game, but the second changed everything. Deep Blue played a quiet, strategic move that Kasparov thought was too subtle for a computer. He became suspicious, later suggesting that humans might have intervened during the game, a claim IBM firmly denied. Unsettled, he played below his usual standard for the rest of the match. After three draws, Kasparov made an early mistake in the final game and resigned. Deep Blue had won by three and a half points to two and a half.",
+   "The result made headlines around the world. Some commentators announced that machines had overtaken human intelligence; others argued that Deep Blue was simply a very fast calculator that understood nothing about chess. IBM declined Kasparov's request for another rematch and soon retired the machine.",
+   "Interestingly, Kasparov himself later changed his view of the defeat. Instead of seeing computers as rivals, he promoted a form of the game in which humans and computers play together as a team, combining human judgement with machine accuracy. Today, chess programs running on ordinary phones are far stronger than Deep Blue was, and newer systems such as AlphaZero taught themselves the game simply by playing against themselves. Yet chess is more popular than ever. People still prefer watching humans play, mistakes and all, which suggests that the value of a game lies not only in perfect moves."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The rules of chess",
+     "How to become a grandmaster",
+     "A famous match between a computer and a world champion and what it meant",
+     "The history of IBM"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Deep Blue had won by three and a half points to two and a half",
+    "explain_kk": "Компьютер мен чемпион матчы."
+   },
+   {
+    "prompt": "Why was chess considered a good test of machine intelligence?",
+    "options": [
+     "It has very complicated rules",
+     "It seems to require planning, intuition and creativity",
+     "Computers were invented for chess",
+     "It is the oldest game"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "playing it well seems to require planning, intuition and creativity",
+    "explain_kk": "Жоспарлау, интуиция, шығармашылық."
+   },
+   {
+    "prompt": "Kasparov lost the 1996 match.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ол жеңген.",
+    "evidence": "recovered to win the match comfortably by four points to two"
+   },
+   {
+    "prompt": "How did Deep Blue mainly play chess?",
+    "options": [
+     "It combined huge calculation with knowledge programmed by people",
+     "It learned by playing millions of games against itself",
+     "It copied Kasparov's previous games",
+     "It guessed randomly"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it combined enormous calculating power with knowledge carefully programmed into it",
+    "explain_kk": "Есептеу + бағдарламаланған білім."
+   },
+   {
+    "prompt": "Grandmasters helped to prepare Deep Blue.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Гроссмейстерлер көмектескен.",
+    "evidence": "partly with the help of human grandmasters"
+   },
+   {
+    "prompt": "Why did Kasparov become suspicious in game two?",
+    "options": [
+     "The computer made an obvious error",
+     "The game lasted too long",
+     "IBM changed the rules",
+     "The computer played a move that seemed too subtle for a machine"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a quiet, strategic move that Kasparov thought was too subtle for a computer",
+    "explain_kk": "Тым нәзік жүріс."
+   },
+   {
+    "prompt": "The word 'unsettled' in paragraph 4 is closest in meaning to",
+    "options": [
+     "confident",
+     "angry and loud",
+     "disturbed and nervous",
+     "bored"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "Unsettled, he played below his usual standard",
+    "explain_kk": "unsettled – мазасызданған."
+   },
+   {
+    "prompt": "IBM admitted that humans had helped the computer during the game.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Үзілді-кесілді жоққа шығарған.",
+    "evidence": "a claim IBM firmly denied"
+   },
+   {
+    "prompt": "Kasparov received more prize money than Deep Blue's team.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "prompt": "What happened after the 1997 match?",
+    "options": [
+     "A third match was played in 1998",
+     "IBM refused a rematch and retired Deep Blue",
+     "Kasparov joined IBM",
+     "Chess lost its popularity"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "IBM declined Kasparov's request for another rematch and soon retired the machine",
+    "explain_kk": "Қайта ойнаудан бас тартып, тоқтатты."
+   },
+   {
+    "prompt": "What does the final paragraph suggest about chess today?",
+    "options": [
+     "People still enjoy watching imperfect human play",
+     "People have lost interest because computers are stronger",
+     "Only computers play professionally",
+     "Phones cannot run chess programs"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "People still prefer watching humans play, mistakes and all",
+    "explain_kk": "Адамдардың ойынын көргісі келеді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 1997 Deep Blue could evaluate around two hundred ___ positions per second. (1 word)",
+    "accept": [
+     "million"
+    ],
+    "focus": "vocab",
+    "evidence": "around two hundred million positions per second",
+    "explain_kk": "million – миллион."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "AlphaZero taught itself chess by playing against ___. (1 word)",
+    "accept": [
+     "themselves"
+    ],
+    "focus": "vocab",
+    "evidence": "by playing against themselves",
+    "explain_kk": "Өзімен ойнау арқылы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ultimate",
+    "ipa": "/ˈʌltɪmət/",
+    "pos": "adjective",
+    "kk": "ең жоғары, түпкі",
+    "example": "The ultimate test."
+   },
+   {
+    "word": "intuition",
+    "ipa": "/ˌɪntjuˈɪʃn/",
+    "pos": "noun",
+    "kk": "интуиция, түйсік",
+    "example": "Trust your intuition."
+   },
+   {
+    "word": "superior",
+    "ipa": "/suːˈpɪəriə/",
+    "pos": "adjective",
+    "kk": "жоғары, артық",
+    "example": "Superior quality."
+   },
+   {
+    "word": "evaluate",
+    "ipa": "/ɪˈvæljueɪt/",
+    "pos": "verb",
+    "kk": "бағалау",
+    "example": "Evaluate the results."
+   },
+   {
+    "word": "subtle",
+    "ipa": "/ˈsʌtl/",
+    "pos": "adjective",
+    "kk": "нәзік, байқалмайтын",
+    "example": "A subtle difference."
+   },
+   {
+    "word": "intervened",
+    "ipa": "/ˌɪntəˈviːnd/",
+    "pos": "verb",
+    "kk": "араласты",
+    "example": "The police intervened."
+   },
+   {
+    "word": "unsettled",
+    "ipa": "/ʌnˈsetld/",
+    "pos": "adjective",
+    "kk": "мазасыз",
+    "example": "He felt unsettled."
+   },
+   {
+    "word": "resigned",
+    "ipa": "/rɪˈzaɪnd/",
+    "pos": "verb",
+    "kk": "жеңілгенін мойындады (шахмат)",
+    "example": "He resigned after 30 moves."
+   },
+   {
+    "word": "overtaken",
+    "ipa": "/ˌəʊvəˈteɪkən/",
+    "pos": "verb",
+    "kk": "басып озды",
+    "example": "Overtaken by rivals."
+   },
+   {
+    "word": "rivals",
+    "ipa": "/ˈraɪvlz/",
+    "pos": "noun",
+    "kk": "бәсекелестер",
+    "example": "Old rivals."
+   },
+   {
+    "word": "accuracy",
+    "ipa": "/ˈækjərəsi/",
+    "pos": "noun",
+    "kk": "дәлдік",
+    "example": "With great accuracy."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on accounts of the 1996 and 1997 Kasparov–Deep Blue matches"
+  }
+ }
+]

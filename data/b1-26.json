@@ -1,0 +1,1155 @@
+[
+ {
+  "id": "b1-r-231",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Giraffes: life at the top",
+  "minutes": 8,
+  "text": [
+   "Giraffes are the tallest animals on Earth. An adult male can be more than five metres tall, about the height of a two-storey house, and its neck alone can be almost two metres long. But this amazing height brings some unusual problems, and giraffes have developed clever ways to solve them.",
+   "Surprisingly, a giraffe's long neck has the same number of bones as yours: seven. The difference is that each bone in a giraffe's neck is very long, up to about twenty-five centimetres. To move blood all the way up to the brain, a giraffe needs a very strong heart. It can weigh about eleven kilograms, and its blood pressure is roughly twice as high as a human's. Special valves in the neck stop too much blood from rushing to the head when the animal bends down to drink. Without them, it could faint.",
+   "Height helps giraffes find food. They can reach leaves high up in acacia trees that other animals cannot get. Their tongues are also remarkable: up to about fifty centimetres long and dark blue or almost black in colour. Scientists think the dark colour may protect the tongue from sunburn, because giraffes spend many hours a day eating in the hot sun. Their tongues and lips are tough enough to deal with the sharp thorns on acacia branches.",
+   "Why did giraffes develop such long necks? For a long time, the answer seemed obvious: to reach high food. Some scientists, however, have suggested another reason. Male giraffes fight by swinging their necks and hitting each other with their heads, a behaviour called 'necking'. Males with longer, heavier necks usually win these fights and have more chances to find a partner. Most researchers now think that both food and fighting may have played a role.",
+   "Giraffes also sleep very little, often only a few hours a day in short naps, sometimes standing up. Lying down makes them an easy target for lions, because getting up again takes time.",
+   "Sadly, giraffe numbers in Africa have fallen by about a third since the 1980s, mainly because of habitat loss and hunting. In 2016, scientists studying giraffe DNA suggested that there are actually four different species, not one, and some of them are now very rare. Conservation groups are working to protect giraffes, and in some places, they have even moved animals by lorry to safer areas. People sometimes call this 'saving the giraffe from silent extinction', because its decline happened while few people were paying attention."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to feed giraffes",
+     "The giraffe's body, behaviour and conservation",
+     "Lions in Africa",
+     "The history of zoos"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "this amazing height brings some unusual problems",
+    "explain_kk": "Керіктің ерекшеліктері."
+   },
+   {
+    "prompt": "A giraffe's neck has more bones than a human neck.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірдей – жеті.",
+    "evidence": "has the same number of bones as yours: seven"
+   },
+   {
+    "prompt": "Why does a giraffe need a strong heart?",
+    "options": [
+     "To pump blood up to the brain",
+     "To run fast",
+     "To keep warm",
+     "To eat leaves"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "To move blood all the way up to the brain",
+    "explain_kk": "Миға қан жеткізу."
+   },
+   {
+    "prompt": "What do the special valves in the neck do?",
+    "options": [
+     "Help giraffes sing",
+     "Make the neck longer",
+     "Clean the blood",
+     "Stop too much blood rushing to the head"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "stop too much blood from rushing to the head",
+    "explain_kk": "Басқа тым көп қан бармайды."
+   },
+   {
+    "prompt": "Why might a giraffe's tongue be dark?",
+    "options": [
+     "To scare enemies",
+     "To taste better",
+     "To protect it from sunburn",
+     "Because of the food"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "may protect the tongue from sunburn",
+    "explain_kk": "Күн күйігінен қорғау."
+   },
+   {
+    "prompt": "What is 'necking'?",
+    "options": [
+     "Eating from tall trees",
+     "Males fighting by swinging their necks",
+     "Sleeping standing up",
+     "Drinking water"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Male giraffes fight by swinging their necks",
+    "explain_kk": "Мойынмен төбелесу."
+   },
+   {
+    "prompt": "Scientists agree that giraffes' necks grew long only to reach food.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екеуі де.",
+    "evidence": "both food and fighting may have played a role"
+   },
+   {
+    "prompt": "Why don't giraffes lie down much?",
+    "options": [
+     "Getting up takes time, so they are easy targets",
+     "They are too tall for beds",
+     "They do not need sleep",
+     "Their necks hurt"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Lying down makes them an easy target for lions",
+    "explain_kk": "Арыстанға оңай олжа."
+   },
+   {
+    "prompt": "The word 'decline' in the last paragraph is closest in meaning to",
+    "options": [
+     "an increase",
+     "a journey",
+     "a disease",
+     "a fall in numbers"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "its decline happened while few people were paying attention",
+    "explain_kk": "decline – азаю."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A giraffe's tongue can be up to about ___ centimetres long. (1 number)",
+    "accept": [
+     "fifty"
+    ],
+    "focus": "vocab",
+    "evidence": "up to about fifty centimetres long",
+    "explain_kk": "50 см."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 2016, DNA studies suggested there are four different giraffe ___. (1 word)",
+    "accept": [
+     "species"
+    ],
+    "focus": "vocab",
+    "evidence": "there are actually four different species",
+    "explain_kk": "species – түр."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "storey",
+    "ipa": "/ˈstɔːri/",
+    "pos": "noun",
+    "kk": "қабат",
+    "example": "A two-storey house."
+   },
+   {
+    "word": "valves",
+    "ipa": "/vælvz/",
+    "pos": "noun",
+    "kk": "қақпақшалар",
+    "example": "Heart valves."
+   },
+   {
+    "word": "faint",
+    "ipa": "/feɪnt/",
+    "pos": "verb",
+    "kk": "есінен тану",
+    "example": "She might faint."
+   },
+   {
+    "word": "acacia",
+    "ipa": "/əˈkeɪʃə/",
+    "pos": "noun",
+    "kk": "акация",
+    "example": "Acacia trees."
+   },
+   {
+    "word": "sunburn",
+    "ipa": "/ˈsʌnbɜːn/",
+    "pos": "noun",
+    "kk": "күн күйігі",
+    "example": "Bad sunburn."
+   },
+   {
+    "word": "thorns",
+    "ipa": "/θɔːnz/",
+    "pos": "noun",
+    "kk": "тікенектер",
+    "example": "Roses have thorns."
+   },
+   {
+    "word": "swinging",
+    "ipa": "/ˈswɪŋɪŋ/",
+    "pos": "verb",
+    "kk": "сермеу",
+    "example": "Swinging a bat."
+   },
+   {
+    "word": "target",
+    "ipa": "/ˈtɑːɡɪt/",
+    "pos": "noun",
+    "kk": "нысана",
+    "example": "An easy target."
+   },
+   {
+    "word": "conservation",
+    "ipa": "/ˌkɒnsəˈveɪʃn/",
+    "pos": "noun",
+    "kk": "табиғатты қорғау",
+    "example": "Wildlife conservation."
+   },
+   {
+    "word": "extinction",
+    "ipa": "/ɪkˈstɪŋkʃn/",
+    "pos": "noun",
+    "kk": "жойылу",
+    "example": "Danger of extinction."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on zoological research on giraffes and the Giraffe Conservation Foundation"
+  }
+ },
+ {
+  "id": "b1-r-232",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "What is brain freeze?",
+  "minutes": 8,
+  "text": [
+   "You are eating ice cream or drinking a very cold drink on a hot day, and suddenly you feel a sharp pain in your forehead. It lasts for a few seconds, maybe half a minute, and then disappears. This experience is commonly called 'brain freeze' or an 'ice-cream headache'. Its scientific name is much longer: sphenopalatine ganglioneuralgia. Luckily, you do not need to remember it to understand what is happening.",
+   "Despite its name, brain freeze does not mean that your brain is actually freezing. The cold food or drink touches the roof of your mouth and the back of your throat. These areas contain many blood vessels and nerves. When they suddenly become very cold, the blood vessels first become narrower, and then quickly widen again to bring warm blood to the area. Scientists believe that this sudden change in blood flow, especially in an artery that supplies the front of the brain, causes the pain.",
+   "But why do we feel the pain in our forehead, not in our mouth? The reason is that the nerve that carries the signals from the roof of the mouth also carries signals from the face and forehead. The brain gets confused about where the problem is and 'feels' the pain in the wrong place. Doctors call this 'referred pain'. A similar thing sometimes happens during a heart attack, when people feel pain in their arm.",
+   "In 2012, a team of researchers studied brain freeze by asking volunteers to drink ice-cold water through a straw so that it touched the roof of their mouths. They measured blood flow in the brain while the volunteers raised their hands to show when the pain started and when it stopped. The results showed that blood flow increased quickly when the pain began and decreased when it went away. The researchers suggested that understanding brain freeze might help them learn more about other types of headache, such as migraines.",
+   "Not everyone gets brain freeze. Some studies suggest that people who suffer from migraines are more likely to experience it. Fortunately, it is harmless and stops on its own. If you want to make it go away faster, you can press your tongue against the roof of your mouth to warm it, or drink something warm. The best way to avoid it, of course, is simple: eat cold food slowly and let it warm up in the front of your mouth before swallowing."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "How ice cream is made",
+     "Heart attacks",
+     "What causes brain freeze and how to stop it",
+     "How the brain stores memories"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "This experience is commonly called 'brain freeze'",
+    "explain_kk": "Мидың «қатуы» себебі."
+   },
+   {
+    "prompt": "During brain freeze, the brain actually freezes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ми қатпайды.",
+    "evidence": "brain freeze does not mean that your brain is actually freezing"
+   },
+   {
+    "prompt": "Where does the cold food first cause changes?",
+    "options": [
+     "In the stomach",
+     "In the roof of the mouth and back of the throat",
+     "In the forehead",
+     "In the hands"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "touches the roof of your mouth and the back of your throat",
+    "explain_kk": "Таңдай мен тамақ."
+   },
+   {
+    "prompt": "What happens to the blood vessels?",
+    "options": [
+     "They narrow and then quickly widen",
+     "They break",
+     "They disappear",
+     "They freeze"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "first become narrower, and then quickly widen",
+    "explain_kk": "Тарылып, кеңейеді."
+   },
+   {
+    "prompt": "Why do we feel the pain in the forehead?",
+    "options": [
+     "The ice cream touches it",
+     "The forehead is cold",
+     "Our eyes are tired",
+     "The same nerve carries signals from the mouth and forehead"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the nerve that carries the signals from the roof of the mouth also carries signals from the face and forehead",
+    "explain_kk": "Бір жүйке."
+   },
+   {
+    "prompt": "What is 'referred pain'?",
+    "options": [
+     "Pain after an operation",
+     "Pain that lasts for years",
+     "Pain felt in a different place from the cause",
+     "Pain in the teeth"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "'feels' the pain in the wrong place",
+    "explain_kk": "Басқа жерде сезілетін ауырсыну."
+   },
+   {
+    "prompt": "The word 'harmless' in paragraph 5 is closest in meaning to",
+    "options": [
+     "very painful",
+     "not dangerous",
+     "common",
+     "unusual"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "it is harmless and stops on its own",
+    "explain_kk": "harmless – зиянсыз."
+   },
+   {
+    "prompt": "In the 2012 study, blood flow decreased when the pain began.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өсті.",
+    "evidence": "blood flow increased quickly when the pain began"
+   },
+   {
+    "prompt": "People with migraines may get brain freeze more often.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "people who suffer from migraines are more likely to experience it"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "You can press your ___ against the roof of your mouth to stop it faster. (1 word)",
+    "accept": [
+     "tongue"
+    ],
+    "focus": "vocab",
+    "evidence": "press your tongue against the roof of your mouth",
+    "explain_kk": "tongue – тіл."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "To avoid brain freeze, eat cold food ___. (1 word)",
+    "accept": [
+     "slowly"
+    ],
+    "focus": "vocab",
+    "evidence": "eat cold food slowly",
+    "explain_kk": "slowly – баяу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "forehead",
+    "ipa": "/ˈfɔːhed/",
+    "pos": "noun",
+    "kk": "маңдай",
+    "example": "A hot forehead."
+   },
+   {
+    "word": "roof",
+    "ipa": "/ruːf/",
+    "pos": "noun",
+    "kk": "төбе (таңдай)",
+    "example": "The roof of the mouth."
+   },
+   {
+    "word": "throat",
+    "ipa": "/θrəʊt/",
+    "pos": "noun",
+    "kk": "тамақ, көмей",
+    "example": "A sore throat."
+   },
+   {
+    "word": "vessels",
+    "ipa": "/ˈveslz/",
+    "pos": "noun",
+    "kk": "тамырлар",
+    "example": "Blood vessels."
+   },
+   {
+    "word": "narrower",
+    "ipa": "/ˈnærəʊə/",
+    "pos": "adjective",
+    "kk": "тарырақ",
+    "example": "A narrower road."
+   },
+   {
+    "word": "artery",
+    "ipa": "/ˈɑːtəri/",
+    "pos": "noun",
+    "kk": "артерия",
+    "example": "A main artery."
+   },
+   {
+    "word": "confused",
+    "ipa": "/kənˈfjuːzd/",
+    "pos": "adjective",
+    "kk": "шатасқан",
+    "example": "I am confused."
+   },
+   {
+    "word": "straw",
+    "ipa": "/strɔː/",
+    "pos": "noun",
+    "kk": "сабан түтік",
+    "example": "Drink through a straw."
+   },
+   {
+    "word": "migraines",
+    "ipa": "/ˈmiːɡreɪnz/",
+    "pos": "noun",
+    "kk": "мигрень",
+    "example": "She suffers from migraines."
+   },
+   {
+    "word": "harmless",
+    "ipa": "/ˈhɑːmləs/",
+    "pos": "adjective",
+    "kk": "зиянсыз",
+    "example": "A harmless joke."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on medical sources and research on cold-stimulus headache (2012)"
+  }
+ },
+ {
+  "id": "b1-r-233",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Why does rain smell so good?",
+  "minutes": 8,
+  "text": [
+   "After a long, dry period, the first rain often brings a special smell: fresh, earthy and pleasant. Many people love it, and some even buy perfumes and candles that try to copy it. This smell has a name: petrichor. The word was created in 1964 by two Australian scientists, Isabel Joy Bear and Richard Thomas. It comes from two Greek words: 'petra', meaning stone, and 'ichor', the liquid that was said to flow in the veins of the gods in Greek myths.",
+   "Bear and Thomas discovered that during dry weather, some plants produce oils that collect on rocks and soil. When rain falls, these oils are released into the air. But the most important part of the smell comes from tiny living things in the soil. Certain bacteria produce a chemical called geosmin, which means 'earth smell'. When raindrops hit the ground, they send geosmin into the air, and we breathe it in.",
+   "Humans are extremely sensitive to geosmin. We can smell it even when there is only a tiny amount in the air, far less than one drop in a large swimming pool. Some scientists think our ancestors may have developed this sensitivity because the smell helped them find water. Camels, too, may use the smell of geosmin to find water in the desert.",
+   "How exactly does the smell get into the air? In 2015, researchers in the United States used high-speed cameras to film raindrops hitting different surfaces. They found that when a drop lands on a porous surface such as soil, it traps tiny bubbles of air. The bubbles rise and burst, releasing a fine mist of very small particles, called aerosols, into the air, like the bubbles in a glass of fizzy drink. Light and medium rain produces the most aerosols, which is why the smell is often strongest when rain is gentle.",
+   "There is also another 'rain smell'. Before a thunderstorm, some people notice a sharp, clean smell. This comes from ozone, a gas made when lightning splits molecules in the air. Wind can carry it ahead of the storm, so the smell can warn you that rain is coming.",
+   "So next time you enjoy the smell of rain, remember that you are breathing in plant oils, chemicals made by bacteria and tiny particles released by bursting bubbles. Science can explain the smell, but it does not make it any less beautiful."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "What causes the smell of rain",
+     "How to make perfume",
+     "Why it rains in Australia",
+     "How bacteria cause disease"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "This smell has a name: petrichor",
+    "explain_kk": "Жаңбыр иісінің себебі."
+   },
+   {
+    "prompt": "The word 'petrichor' was created by Australian scientists.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "created in 1964 by two Australian scientists"
+   },
+   {
+    "prompt": "What does 'geosmin' mean?",
+    "options": [
+     "Stone liquid",
+     "Rain water",
+     "Plant oil",
+     "Earth smell"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "which means 'earth smell'",
+    "explain_kk": "Жер иісі."
+   },
+   {
+    "prompt": "Where does geosmin come from?",
+    "options": [
+     "Rain clouds",
+     "Lightning",
+     "Certain bacteria in the soil",
+     "Flowers"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Certain bacteria produce a chemical called geosmin",
+    "explain_kk": "Топырақтағы бактериялар."
+   },
+   {
+    "prompt": "Why might humans be so sensitive to geosmin?",
+    "options": [
+     "It is dangerous",
+     "It may have helped our ancestors find water",
+     "It tastes good",
+     "It keeps us warm"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the smell helped them find water",
+    "explain_kk": "Су табуға көмектескен."
+   },
+   {
+    "prompt": "What did the high-speed cameras show?",
+    "options": [
+     "Raindrops trap air bubbles that burst and release particles",
+     "Rain kills bacteria",
+     "Raindrops are square",
+     "Soil absorbs all smells"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it traps tiny bubbles of air",
+    "explain_kk": "Көпіршіктер жарылады."
+   },
+   {
+    "prompt": "Heavy rain produces the most aerosols.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жеңіл және орташа жаңбыр.",
+    "evidence": "Light and medium rain produces the most aerosols"
+   },
+   {
+    "prompt": "The word 'porous' in paragraph 4 is closest in meaning to",
+    "options": [
+     "very hard",
+     "shiny",
+     "wet",
+     "having many small holes"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a porous surface such as soil",
+    "explain_kk": "porous – кеуекті."
+   },
+   {
+    "prompt": "Where does the smell before a thunderstorm come from?",
+    "options": [
+     "Geosmin",
+     "Plant oils",
+     "Ozone made by lightning",
+     "Smoke"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "This comes from ozone",
+    "explain_kk": "Озон."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Very small particles released into the air are called ___. (1 word)",
+    "accept": [
+     "aerosols"
+    ],
+    "focus": "vocab",
+    "evidence": "called aerosols",
+    "explain_kk": "aerosol – аэрозоль."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The smell before a storm comes from a gas called ___. (1 word)",
+    "accept": [
+     "ozone"
+    ],
+    "focus": "vocab",
+    "evidence": "This comes from ozone",
+    "explain_kk": "ozone – озон."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "earthy",
+    "ipa": "/ˈɜːθi/",
+    "pos": "adjective",
+    "kk": "топырақ иісті",
+    "example": "An earthy smell."
+   },
+   {
+    "word": "perfumes",
+    "ipa": "/ˈpɜːfjuːmz/",
+    "pos": "noun",
+    "kk": "иіссулар",
+    "example": "Expensive perfumes."
+   },
+   {
+    "word": "veins",
+    "ipa": "/veɪnz/",
+    "pos": "noun",
+    "kk": "тамырлар (вена)",
+    "example": "Blood in your veins."
+   },
+   {
+    "word": "released",
+    "ipa": "/rɪˈliːst/",
+    "pos": "verb",
+    "kk": "бөлініп шықты",
+    "example": "Gas was released."
+   },
+   {
+    "word": "sensitive",
+    "ipa": "/ˈsensətɪv/",
+    "pos": "adjective",
+    "kk": "сезімтал",
+    "example": "Sensitive skin."
+   },
+   {
+    "word": "ancestors",
+    "ipa": "/ˈænsestəz/",
+    "pos": "noun",
+    "kk": "ата-бабалар",
+    "example": "Our ancestors."
+   },
+   {
+    "word": "porous",
+    "ipa": "/ˈpɔːrəs/",
+    "pos": "adjective",
+    "kk": "кеуекті",
+    "example": "Porous rock."
+   },
+   {
+    "word": "burst",
+    "ipa": "/bɜːst/",
+    "pos": "verb",
+    "kk": "жарылу",
+    "example": "Bubbles burst."
+   },
+   {
+    "word": "mist",
+    "ipa": "/mɪst/",
+    "pos": "noun",
+    "kk": "тұман, бу",
+    "example": "Morning mist."
+   },
+   {
+    "word": "fizzy",
+    "ipa": "/ˈfɪzi/",
+    "pos": "adjective",
+    "kk": "газдалған",
+    "example": "A fizzy drink."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Bear and Thomas (1964) and MIT research on raindrop aerosols (2015)"
+  }
+ },
+ {
+  "id": "b1-r-234",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The secret life of snowflakes",
+  "minutes": 8,
+  "text": [
+   "Have you ever caught a snowflake on your glove and looked at it closely? If you have, you may have seen a tiny, beautiful star with six arms. People often say that no two snowflakes are exactly alike. Is that really true, and why do they have such amazing shapes?",
+   "A snowflake begins high in a cloud, where the air is below zero. Water vapour, the gas form of water, freezes onto a tiny particle of dust or pollen. This creates a small ice crystal. As the crystal falls through the cloud, more water vapour freezes onto it, and it slowly grows.",
+   "Snowflakes almost always have six sides or six arms. This is because of the way water molecules join together when they freeze. They form a pattern with six sides, a hexagon, like the cells in a honeycomb. As the crystal grows, the six corners stick out a little more and catch more water vapour, so arms begin to grow from them.",
+   "The exact shape depends on the temperature and the amount of water in the air. In the 1930s, a Japanese scientist, Ukichiro Nakaya, became the first person to grow snow crystals in a laboratory. By changing the conditions, he discovered that different temperatures produce different shapes: flat plates, long thin needles, hollow columns or the famous star shapes with many branches. He called snowflakes 'letters sent from heaven', because their shapes tell us about the conditions in the clouds where they formed.",
+   "Each snowflake takes its own path through the cloud, meeting slightly different temperatures and amounts of moisture along the way. Because a complex snowflake is made of an enormous number of water molecules, and because its arms grow in response to tiny changes, it is extremely unlikely that two complex snowflakes will ever be exactly the same. Very simple, small crystals, however, can look almost identical.",
+   "Long before Nakaya, an American farmer named Wilson Bentley became fascinated by snowflakes. In 1885, he became the first person to photograph a single snowflake, using a camera attached to a microscope. Over his lifetime he took more than five thousand photographs, working quickly in the cold before each flake melted. His pictures helped to make the idea that every snowflake is unique famous around the world.",
+   "And one more surprise: although snowflakes are made of clear ice, snow looks white. This is because the many surfaces of the crystals reflect and scatter all colours of light equally, and when all colours are mixed, we see white."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to build a snowman",
+     "How snowflakes form and why they are different",
+     "Winter sports",
+     "Weather in Japan"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "why do they have such amazing shapes?",
+    "explain_kk": "Қар ұшқындарының пайда болуы."
+   },
+   {
+    "prompt": "What does a snowflake start around?",
+    "options": [
+     "A tiny particle of dust or pollen",
+     "A raindrop",
+     "A piece of ice from the ground",
+     "A bird feather"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "freezes onto a tiny particle of dust or pollen",
+    "explain_kk": "Шаң немесе тозаң."
+   },
+   {
+    "prompt": "Why do snowflakes usually have six sides?",
+    "options": [
+     "Because of the wind",
+     "Because clouds are hexagonal",
+     "Because they fall slowly",
+     "Because of the way water molecules join when they freeze"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "because of the way water molecules join together when they freeze",
+    "explain_kk": "Су молекулаларының қосылуы."
+   },
+   {
+    "prompt": "Nakaya was the first person to grow snow crystals in a laboratory.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "became the first person to grow snow crystals in a laboratory"
+   },
+   {
+    "prompt": "What did Nakaya discover?",
+    "options": [
+     "All snowflakes are the same",
+     "Snow is not made of ice",
+     "Different temperatures produce different shapes",
+     "Snowflakes are made of dust"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "different temperatures produce different shapes",
+    "explain_kk": "Температура пішінді өзгертеді."
+   },
+   {
+    "prompt": "Why did Nakaya call snowflakes 'letters sent from heaven'?",
+    "options": [
+     "They fall from the sky with messages",
+     "Their shapes tell us about conditions in the clouds",
+     "They are white like paper",
+     "They are beautiful"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "their shapes tell us about the conditions in the clouds",
+    "explain_kk": "Бұлттағы жағдайды көрсетеді."
+   },
+   {
+    "prompt": "Very simple small crystals can look almost the same.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Very simple, small crystals, however, can look almost identical"
+   },
+   {
+    "prompt": "The word 'unique' in paragraph 6 is closest in meaning to",
+    "options": [
+     "the only one of its kind",
+     "very cold",
+     "very small",
+     "ordinary"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "every snowflake is unique",
+    "explain_kk": "unique – бірегей."
+   },
+   {
+    "prompt": "Wilson Bentley was a professional scientist at a university.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Фермер болған.",
+    "evidence": "an American farmer named Wilson Bentley"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The six-sided pattern of frozen water is called a ___. (1 word)",
+    "accept": [
+     "hexagon"
+    ],
+    "focus": "vocab",
+    "evidence": "a hexagon, like the cells in a honeycomb",
+    "explain_kk": "hexagon – алтыбұрыш."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Snow looks white because crystals reflect and ___ all colours of light. (1 word)",
+    "accept": [
+     "scatter"
+    ],
+    "focus": "vocab",
+    "evidence": "reflect and scatter all colours of light",
+    "explain_kk": "scatter – шашырату."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "glove",
+    "ipa": "/ɡlʌv/",
+    "pos": "noun",
+    "kk": "қолғап",
+    "example": "A warm glove."
+   },
+   {
+    "word": "vapour",
+    "ipa": "/ˈveɪpə/",
+    "pos": "noun",
+    "kk": "бу",
+    "example": "Water vapour."
+   },
+   {
+    "word": "particle",
+    "ipa": "/ˈpɑːtɪkl/",
+    "pos": "noun",
+    "kk": "бөлшек",
+    "example": "A dust particle."
+   },
+   {
+    "word": "pollen",
+    "ipa": "/ˈpɒlən/",
+    "pos": "noun",
+    "kk": "тозаң",
+    "example": "Flower pollen."
+   },
+   {
+    "word": "honeycomb",
+    "ipa": "/ˈhʌnikəʊm/",
+    "pos": "noun",
+    "kk": "бал ұясы",
+    "example": "Bees build a honeycomb."
+   },
+   {
+    "word": "needles",
+    "ipa": "/ˈniːdlz/",
+    "pos": "noun",
+    "kk": "инелер",
+    "example": "Pine needles."
+   },
+   {
+    "word": "hollow",
+    "ipa": "/ˈhɒləʊ/",
+    "pos": "adjective",
+    "kk": "қуыс",
+    "example": "A hollow tree."
+   },
+   {
+    "word": "moisture",
+    "ipa": "/ˈmɔɪstʃə/",
+    "pos": "noun",
+    "kk": "ылғал",
+    "example": "Moisture in the air."
+   },
+   {
+    "word": "identical",
+    "ipa": "/aɪˈdentɪkl/",
+    "pos": "adjective",
+    "kk": "бірдей",
+    "example": "Identical twins."
+   },
+   {
+    "word": "unique",
+    "ipa": "/juˈniːk/",
+    "pos": "adjective",
+    "kk": "бірегей",
+    "example": "A unique chance."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the work of Ukichiro Nakaya and Wilson Bentley and snow crystal research"
+  }
+ },
+ {
+  "id": "b1-r-235",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "The science of popcorn",
+  "minutes": 8,
+  "text": [
+   "Popcorn is one of the world's most popular snacks, especially in cinemas. But have you ever wondered why a small, hard grain of corn suddenly explodes into a soft, white, fluffy shape? The answer is a nice example of science happening in your kitchen.",
+   "Not every kind of corn can pop. Popcorn comes from a special type of maize with very hard kernels. Inside each kernel there is soft starch and a small amount of water, about fourteen per cent. The outside is a strong, hard shell that does not let water escape easily.",
+   "When you heat the kernels, the water inside turns into steam. Because the shell is so strong, the steam cannot get out, and the pressure inside the kernel rises higher and higher. At the same time, the starch becomes soft and jelly-like. When the temperature reaches about 180 degrees Celsius, the shell suddenly breaks. The starch rushes out, expands with the steam and quickly cools into the white, foamy shape we know. A popped kernel can be many times bigger than the original grain.",
+   "In 2015, two French scientists filmed popcorn with a very fast camera, taking thousands of pictures every second. They discovered that the popping sound is not made by the shell breaking, as many people thought. Instead, it is made by the steam escaping suddenly from inside the kernel. They also saw that each kernel jumps into the air because a small part of the starch pushes against the pan, like a tiny leg.",
+   "Popcorn has a long history. Archaeologists in Peru have found ancient popcorn that is around six thousand years old, which means people in the Americas were enjoying it long before cinemas existed. In the United States, popcorn became a cinema snack during the economic crisis of the 1930s. It was cheap, so even poor families could buy it, and many cinemas that sold it survived difficult times.",
+   "Why don't all the kernels pop? Some kernels have tiny cracks in their shells, so the steam escapes slowly instead of building up pressure. Others are too dry. These unpopped kernels are sometimes called 'old maids'. To get the best results, popcorn should be stored in a closed container, so it does not lose its water. So the next time you watch a film with a bowl of popcorn, you can enjoy a little lesson in physics and chemistry as well."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The history of cinema",
+     "How to grow corn",
+     "Healthy snacks",
+     "Why and how popcorn pops"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "why a small, hard grain of corn suddenly explodes",
+    "explain_kk": "Попкорн неге жарылады."
+   },
+   {
+    "prompt": "Any kind of corn can be used to make popcorn.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кез келген жүгері емес.",
+    "evidence": "Not every kind of corn can pop"
+   },
+   {
+    "prompt": "What is inside a popcorn kernel?",
+    "options": [
+     "Air only",
+     "Oil and sugar",
+     "Soft starch and a little water",
+     "Seeds"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Inside each kernel there is soft starch and a small amount of water",
+    "explain_kk": "Крахмал мен су."
+   },
+   {
+    "prompt": "Why does pressure build up inside the kernel?",
+    "options": [
+     "The shell lets steam escape",
+     "The strong shell traps the steam",
+     "Oil enters the kernel",
+     "The kernel freezes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Because the shell is so strong, the steam cannot get out",
+    "explain_kk": "Бу шыға алмайды."
+   },
+   {
+    "prompt": "At about what temperature does the shell break?",
+    "options": [
+     "180 degrees Celsius",
+     "100 degrees Celsius",
+     "50 degrees Celsius",
+     "300 degrees Celsius"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "reaches about 180 degrees Celsius",
+    "explain_kk": "180 °C."
+   },
+   {
+    "prompt": "The French scientists found that the popping sound comes from the shell breaking.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Будың шығуынан.",
+    "evidence": "the popping sound is not made by the shell breaking"
+   },
+   {
+    "prompt": "Why does a kernel jump into the air?",
+    "options": [
+     "The steam pushes it upwards",
+     "The pan shakes",
+     "Hot oil pushes it",
+     "Part of the starch pushes against the pan like a leg"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a small part of the starch pushes against the pan, like a tiny leg",
+    "explain_kk": "Крахмал «аяқ» сияқты итереді."
+   },
+   {
+    "prompt": "The word 'expands' in paragraph 3 is closest in meaning to",
+    "options": [
+     "becomes colder",
+     "disappears",
+     "becomes bigger",
+     "becomes harder"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "expands with the steam",
+    "explain_kk": "expand – ұлғаю."
+   },
+   {
+    "prompt": "Why did popcorn become popular in cinemas in the 1930s?",
+    "options": [
+     "It was healthy",
+     "It was cheap",
+     "It was new",
+     "It was imported"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "It was cheap, so even poor families could buy it",
+    "explain_kk": "Арзан болған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Unpopped kernels are sometimes called 'old ___'. (1 word)",
+    "accept": [
+     "maids"
+    ],
+    "focus": "vocab",
+    "evidence": "are sometimes called 'old maids'",
+    "explain_kk": "old maids – ашылмаған дәндер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Popcorn should be stored in a closed ___. (1 word)",
+    "accept": [
+     "container"
+    ],
+    "focus": "vocab",
+    "evidence": "stored in a closed container",
+    "explain_kk": "container – ыдыс."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "snack",
+    "ipa": "/snæk/",
+    "pos": "noun",
+    "kk": "жеңіл тағам",
+    "example": "A healthy snack."
+   },
+   {
+    "word": "fluffy",
+    "ipa": "/ˈflʌfi/",
+    "pos": "adjective",
+    "kk": "үлпілдек",
+    "example": "A fluffy cat."
+   },
+   {
+    "word": "kernels",
+    "ipa": "/ˈkɜːnlz/",
+    "pos": "noun",
+    "kk": "дәндер",
+    "example": "Corn kernels."
+   },
+   {
+    "word": "starch",
+    "ipa": "/stɑːtʃ/",
+    "pos": "noun",
+    "kk": "крахмал",
+    "example": "Potato starch."
+   },
+   {
+    "word": "shell",
+    "ipa": "/ʃel/",
+    "pos": "noun",
+    "kk": "қабық",
+    "example": "An egg shell."
+   },
+   {
+    "word": "steam",
+    "ipa": "/stiːm/",
+    "pos": "noun",
+    "kk": "бу",
+    "example": "Steam from the kettle."
+   },
+   {
+    "word": "pressure",
+    "ipa": "/ˈpreʃə/",
+    "pos": "noun",
+    "kk": "қысым",
+    "example": "Air pressure."
+   },
+   {
+    "word": "foamy",
+    "ipa": "/ˈfəʊmi/",
+    "pos": "adjective",
+    "kk": "көбікті",
+    "example": "Foamy milk."
+   },
+   {
+    "word": "cracks",
+    "ipa": "/kræks/",
+    "pos": "noun",
+    "kk": "жарықтар",
+    "example": "Cracks in the wall."
+   },
+   {
+    "word": "archaeologists",
+    "ipa": "/ˌɑːkiˈɒlədʒɪsts/",
+    "pos": "noun",
+    "kk": "археологтар",
+    "example": "Archaeologists found bones."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Virot and Ponomarenko (2015) and archaeological finds in Peru"
+  }
+ }
+]

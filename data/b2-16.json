@@ -1,0 +1,1254 @@
+[
+ {
+  "id": "b2-r-176",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The marshmallow test, revisited",
+  "minutes": 11,
+  "text": [
+   "In the late 1960s, at a nursery school on the campus of Stanford University, the psychologist Walter Mischel began a series of experiments that would become famous far beyond psychology. A child aged around four or five was seated at a table with a treat, often a marshmallow. The researcher explained that he had to leave the room. If the child could wait until he returned, they would receive two treats; if they could not wait, they could ring a bell and eat the single treat immediately.",
+   "Some children ate the marshmallow almost at once. Others covered their eyes, sang to themselves or turned away, and managed to hold out for up to twenty minutes. The study was intended to explore how young children resist temptation, but its most celebrated results came years later. When Mischel and his colleagues followed up some of the original participants as teenagers, they found that those who had waited longer tended to have higher exam scores and were described by their parents as more competent.",
+   "The conclusion seemed irresistible: self-control in early childhood predicts success in life. The 'marshmallow test' entered popular books, business seminars and parenting advice, and some schools began programmes designed to teach young children to delay gratification.",
+   "However, later research has complicated the story. The original follow-up samples were small and consisted mainly of children of Stanford staff and students. In 2018, a team led by Tyler Watts repeated the study with a much larger and more diverse group of children. They did find a link between waiting and later achievement, but it was about half as strong as earlier studies suggested, and much of it disappeared once the researchers took into account factors such as family income and the mother's education.",
+   "Another study, at the University of Rochester in 2012, showed that a child's decision may depend on whether waiting seems worthwhile. Before the test, some children dealt with an adult who broke promises, while others dealt with one who kept them. Children in the reliable condition waited, on average, about four times longer. For a child growing up in an unpredictable environment, eating the marshmallow straight away may be a perfectly rational choice.",
+   "None of this means that self-control is unimportant. But the marshmallow test now looks less like a measure of a fixed personal trait and more like a window into the circumstances that shape children's choices."
+  ],
+  "questions": [
+   {
+    "prompt": "What could children do if they did not want to wait?",
+    "options": [
+     "Leave the room",
+     "Ring a bell and eat one treat",
+     "Ask for a different treat",
+     "Call their parents"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they could ring a bell and eat the single treat immediately",
+    "explain_kk": "Қоңырау соғып, біреуін жеу."
+   },
+   {
+    "prompt": "All children ate the marshmallow immediately.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі күтті.",
+    "evidence": "Others covered their eyes, sang to themselves or turned away"
+   },
+   {
+    "prompt": "What was the original purpose of the study?",
+    "options": [
+     "To explore how young children resist temptation",
+     "To predict exam results",
+     "To test new sweets",
+     "To train teachers"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The study was intended to explore how young children resist temptation",
+    "explain_kk": "Азғыруға қарсы тұру."
+   },
+   {
+    "prompt": "The most famous results came from follow-up research years later.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Кейінгі зерттеу.",
+    "evidence": "its most celebrated results came years later"
+   },
+   {
+    "prompt": "What does 'delay gratification' mean?",
+    "options": [
+     "Refuse all rewards",
+     "Share rewards with others",
+     "Forget about rewards",
+     "Wait for a bigger reward instead of taking a smaller one now"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "teach young children to delay gratification",
+    "explain_kk": "Үлкен сый үшін күту."
+   },
+   {
+    "prompt": "What was a weakness of the original follow-up samples?",
+    "options": [
+     "They were too large",
+     "They were only adults",
+     "They were small and not diverse",
+     "They were collected abroad"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The original follow-up samples were small and consisted mainly of children of Stanford staff and students",
+    "explain_kk": "Шағын, біркелкі."
+   },
+   {
+    "prompt": "The 2018 study found no link at all between waiting and achievement.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Байланыс бар, бірақ әлсіз.",
+    "evidence": "They did find a link between waiting and later achievement"
+   },
+   {
+    "prompt": "What reduced the link in the 2018 study?",
+    "options": [
+     "Using different sweets",
+     "Taking family income and mother's education into account",
+     "Testing older children",
+     "Shorter waiting times"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "once the researchers took into account factors such as family income and the mother's education",
+    "explain_kk": "Отбасы табысы мен білімі."
+   },
+   {
+    "prompt": "What did the Rochester study show?",
+    "options": [
+     "Children wait longer when the adult seems reliable",
+     "Children never trust adults",
+     "Sweets are bad for children",
+     "Older children wait longer"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Children in the reliable condition waited, on average, about four times longer",
+    "explain_kk": "Сенімді ересек – ұзақ күту."
+   },
+   {
+    "prompt": "Why might eating the marshmallow immediately be 'rational'?",
+    "options": [
+     "Marshmallows are healthy",
+     "Children are always hungry",
+     "Waiting is boring",
+     "In an unpredictable environment, promised rewards may never come"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "For a child growing up in an unpredictable environment",
+    "explain_kk": "Уәде орындалмауы мүмкін."
+   },
+   {
+    "prompt": "What is the main message of the final paragraph?",
+    "options": [
+     "Self-control does not matter",
+     "The test should be banned",
+     "The test reflects circumstances as much as fixed personality",
+     "Marshmallows predict success"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "more like a window into the circumstances that shape children's choices",
+    "explain_kk": "Жағдайлар әсер етеді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some children managed to hold out for up to ___ minutes. (1 word)",
+    "accept": [
+     "twenty"
+    ],
+    "focus": "vocab",
+    "evidence": "hold out for up to twenty minutes",
+    "explain_kk": "twenty – жиырма."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "campus",
+    "ipa": "/ˈkæmpəs/",
+    "pos": "noun",
+    "kk": "студенттік қалашық",
+    "example": "A university campus."
+   },
+   {
+    "word": "treat",
+    "ipa": "/triːt/",
+    "pos": "noun",
+    "kk": "тәттілік",
+    "example": "A sweet treat."
+   },
+   {
+    "word": "temptation",
+    "ipa": "/tempˈteɪʃn/",
+    "pos": "noun",
+    "kk": "азғыру",
+    "example": "Resist temptation."
+   },
+   {
+    "word": "participants",
+    "ipa": "/pɑːˈtɪsɪpənts/",
+    "pos": "noun",
+    "kk": "қатысушылар",
+    "example": "The study's participants."
+   },
+   {
+    "word": "competent",
+    "ipa": "/ˈkɒmpɪtənt/",
+    "pos": "adjective",
+    "kk": "қабілетті",
+    "example": "A competent student."
+   },
+   {
+    "word": "irresistible",
+    "ipa": "/ˌɪrɪˈzɪstəbl/",
+    "pos": "adjective",
+    "kk": "қарсы тұруға болмайтын",
+    "example": "An irresistible idea."
+   },
+   {
+    "word": "gratification",
+    "ipa": "/ˌɡrætɪfɪˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "қанағат, рахат",
+    "example": "Delay gratification."
+   },
+   {
+    "word": "diverse",
+    "ipa": "/daɪˈvɜːs/",
+    "pos": "adjective",
+    "kk": "алуан түрлі",
+    "example": "A diverse group."
+   },
+   {
+    "word": "worthwhile",
+    "ipa": "/ˌwɜːθˈwaɪl/",
+    "pos": "adjective",
+    "kk": "тұрарлық",
+    "example": "A worthwhile effort."
+   },
+   {
+    "word": "unpredictable",
+    "ipa": "/ˌʌnprɪˈdɪktəbl/",
+    "pos": "adjective",
+    "kk": "болжап болмайтын",
+    "example": "Unpredictable weather."
+   },
+   {
+    "word": "trait",
+    "ipa": "/treɪt/",
+    "pos": "noun",
+    "kk": "қасиет, белгі",
+    "example": "A personality trait."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published psychology research (Mischel; Watts et al. 2018; Kidd et al. 2012)"
+  }
+ },
+ {
+  "id": "b2-r-177",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The war of the currents",
+  "minutes": 11,
+  "text": [
+   "Today we plug in our phones without a second thought, but in the 1880s nobody knew what kind of electricity would power the modern world. Two systems competed. The result was a bitter commercial and public relations battle that became known as the 'war of the currents'.",
+   "On one side stood Thomas Edison, the most famous inventor in America. In 1882 his company opened the Pearl Street power station in New York, supplying direct current, or DC, in which electricity flows steadily in one direction. DC worked well for lamps, but it had a serious weakness: it could not easily be transmitted over long distances without losing much of its energy. Edison's system therefore required a power station every mile or two.",
+   "On the other side was alternating current, or AC, in which the flow of electricity changes direction many times a second. Its great advantage was that its voltage could be raised or lowered using a simple device called a transformer. Electricity could be sent over long distances at high voltage, which reduces losses, and then reduced to a safer level for homes. The Serbian-American engineer Nikola Tesla designed a practical motor that ran on AC, and in 1888 the businessman George Westinghouse bought his patents.",
+   "Edison, who had invested heavily in DC, campaigned fiercely against the rival system. His supporters argued that high-voltage AC was deadly, and public demonstrations were held in which animals were killed with AC electricity. When the state of New York adopted the electric chair as a method of execution, it used AC, and some in Edison's camp hoped the public would come to associate AC with death.",
+   "Despite these efforts, AC won. In 1893 Westinghouse lit the World's Fair in Chicago, and soon afterwards his company helped build a hydroelectric plant at Niagara Falls that sent AC power to the city of Buffalo, more than thirty kilometres away. Even Edison's own company eventually turned to AC.",
+   "Yet the story has an unexpected twist. Modern technology has given DC a second life. Computers, phones and LED lights all run on DC internally, and high-voltage DC lines are now used to carry electricity over very long distances and under the sea, where they can be more efficient than AC. The war of the currents, it seems, ended not in total victory but in a lasting partnership."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the 'war of the currents'?",
+    "options": [
+     "A military conflict",
+     "A competition between two electricity systems",
+     "A dispute over rivers",
+     "A war between countries"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Two systems competed",
+    "explain_kk": "Екі жүйе бәсекесі."
+   },
+   {
+    "prompt": "Edison's Pearl Street station supplied alternating current.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тұрақты ток.",
+    "evidence": "supplying direct current, or DC"
+   },
+   {
+    "prompt": "What was the main weakness of DC?",
+    "options": [
+     "It could not easily be sent over long distances",
+     "It was too bright",
+     "It was invented too late",
+     "It was illegal"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it could not easily be transmitted over long distances",
+    "explain_kk": "Алысқа жіберу қиын."
+   },
+   {
+    "prompt": "What does a transformer do?",
+    "options": [
+     "Generates electricity",
+     "Stores electricity",
+     "Changes AC into light",
+     "Raises or lowers voltage"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "its voltage could be raised or lowered using a simple device called a transformer",
+    "explain_kk": "Кернеуді өзгертеді."
+   },
+   {
+    "prompt": "Sending electricity at high voltage reduces losses.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шығын азаяды.",
+    "evidence": "at high voltage, which reduces losses"
+   },
+   {
+    "prompt": "What was Tesla's contribution?",
+    "options": [
+     "He opened Pearl Street",
+     "He invented the light bulb",
+     "He designed a practical AC motor",
+     "He built the electric chair"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "designed a practical motor that ran on AC",
+    "explain_kk": "Айнымалы ток қозғалтқышы."
+   },
+   {
+    "prompt": "Why did Edison campaign against AC?",
+    "options": [
+     "He worked for Westinghouse",
+     "He had invested heavily in DC",
+     "He had invented AC",
+     "He disliked Chicago"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Edison, who had invested heavily in DC",
+    "explain_kk": "DC-ге көп ақша салған."
+   },
+   {
+    "prompt": "Why did some of Edison's supporters welcome the AC electric chair?",
+    "options": [
+     "They hoped people would link AC with death",
+     "They opposed executions",
+     "It saved money",
+     "It used DC"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "hoped the public would come to associate AC with death",
+    "explain_kk": "AC-ны өліммен байланыстыру."
+   },
+   {
+    "prompt": "Edison's own company eventually adopted AC.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Even Edison's own company eventually turned to AC"
+   },
+   {
+    "prompt": "Tesla was paid more than Edison during his lifetime.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "What is the 'unexpected twist' in the final paragraph?",
+    "options": [
+     "AC is no longer used",
+     "Edison won the war",
+     "Electricity is now wireless",
+     "DC has become important again in modern technology"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Modern technology has given DC a second life",
+    "explain_kk": "DC қайта маңызды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Niagara Falls sent AC power to the city of ___. (1 word)",
+    "accept": [
+     "Buffalo"
+    ],
+    "focus": "vocab",
+    "evidence": "to the city of Buffalo",
+    "explain_kk": "Buffalo – Буффало қаласы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "commercial",
+    "ipa": "/kəˈmɜːʃl/",
+    "pos": "adjective",
+    "kk": "коммерциялық",
+    "example": "A commercial battle."
+   },
+   {
+    "word": "steadily",
+    "ipa": "/ˈstedɪli/",
+    "pos": "adverb",
+    "kk": "тұрақты түрде",
+    "example": "Flows steadily."
+   },
+   {
+    "word": "transmitted",
+    "ipa": "/trænzˈmɪtɪd/",
+    "pos": "verb",
+    "kk": "жеткізілді",
+    "example": "Transmitted over long distances."
+   },
+   {
+    "word": "voltage",
+    "ipa": "/ˈvəʊltɪdʒ/",
+    "pos": "noun",
+    "kk": "кернеу",
+    "example": "High voltage."
+   },
+   {
+    "word": "transformer",
+    "ipa": "/trænsˈfɔːmə/",
+    "pos": "noun",
+    "kk": "трансформатор",
+    "example": "A simple transformer."
+   },
+   {
+    "word": "patents",
+    "ipa": "/ˈpætnts/",
+    "pos": "noun",
+    "kk": "патенттер",
+    "example": "He bought the patents."
+   },
+   {
+    "word": "fiercely",
+    "ipa": "/ˈfɪəsli/",
+    "pos": "adverb",
+    "kk": "қатты, ызамен",
+    "example": "Campaigned fiercely."
+   },
+   {
+    "word": "rival",
+    "ipa": "/ˈraɪvl/",
+    "pos": "adjective",
+    "kk": "бәсекелес",
+    "example": "A rival system."
+   },
+   {
+    "word": "execution",
+    "ipa": "/ˌeksɪˈkjuːʃn/",
+    "pos": "noun",
+    "kk": "өлім жазасы",
+    "example": "A method of execution."
+   },
+   {
+    "word": "hydroelectric",
+    "ipa": "/ˌhaɪdrəʊɪˈlektrɪk/",
+    "pos": "adjective",
+    "kk": "су электр",
+    "example": "A hydroelectric plant."
+   },
+   {
+    "word": "twist",
+    "ipa": "/twɪst/",
+    "pos": "noun",
+    "kk": "күтпеген бетбұрыс",
+    "example": "An unexpected twist."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of electricity"
+  }
+ },
+ {
+  "id": "b2-r-178",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Hagia Sophia: one building, many lives",
+  "minutes": 11,
+  "text": [
+   "Few buildings have changed their identity as often as Hagia Sophia in Istanbul. Over nearly fifteen centuries it has been a cathedral, a mosque, a museum and then a mosque again. Its story reflects the history of the city itself, once known as Constantinople, and the empires that ruled it.",
+   "The present building was constructed between 532 and 537 on the orders of the Byzantine emperor Justinian, after an earlier church on the site had been destroyed during riots. Remarkably, it was designed not by professional builders but by two scholars of mathematics and physics, Anthemius of Tralles and Isidore of Miletus. Their great achievement was an enormous dome, more than thirty metres across, which seemed to float above the interior. A ring of windows at its base allowed light to pour in, creating the impression that the dome was suspended from heaven.",
+   "The design was daring, perhaps too daring. Earthquakes damaged the building, and in 558 part of the dome collapsed. It was rebuilt with a higher, more stable shape, and over the centuries massive supports were added to the outside walls. For nearly a thousand years Hagia Sophia was the largest cathedral in the world, and it served as the centre of the Eastern Orthodox Church.",
+   "In 1453 the Ottoman sultan Mehmed II conquered Constantinople. He converted Hagia Sophia into a mosque, and minarets were gradually added around it. Many of the Christian mosaics were covered with plaster, which, ironically, helped to protect them. Ottoman architects studied the building closely, and its influence can be seen in later mosques such as the famous Blue Mosque nearby.",
+   "After the fall of the Ottoman Empire, the new Turkish Republic, led by Mustafa Kemal Atatürk, turned the building into a museum, which opened in 1935. Restorers uncovered some of the hidden mosaics, and for decades visitors could see Christian and Islamic art side by side. In 2020, however, a Turkish court ruling allowed the building to be reconverted into a mosque. The decision was welcomed by many in Turkey but criticised by some governments and religious leaders abroad.",
+   "Today Hagia Sophia remains open to visitors outside prayer times. Whatever its official status, it continues to attract millions of people who come to stand beneath its dome and feel the weight of history."
+  ],
+  "questions": [
+   {
+    "prompt": "Hagia Sophia has been a cathedral, a mosque and a museum.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it has been a cathedral, a mosque, a museum and then a mosque again"
+   },
+   {
+    "prompt": "Why was a new church built on the site in 532?",
+    "options": [
+     "An earthquake destroyed the old one",
+     "The emperor wanted a bigger palace",
+     "The earlier church was destroyed during riots",
+     "A fire started by lightning"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "an earlier church on the site had been destroyed during riots",
+    "explain_kk": "Бүлік кезінде қираған."
+   },
+   {
+    "prompt": "What is unusual about the designers of Hagia Sophia?",
+    "options": [
+     "They were foreign kings",
+     "They were scholars of mathematics and physics, not professional builders",
+     "They were monks",
+     "They never saw the building"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "designed not by professional builders but by two scholars of mathematics and physics",
+    "explain_kk": "Математик пен физик ғалымдар."
+   },
+   {
+    "prompt": "What effect did the ring of windows create?",
+    "options": [
+     "It made the dome seem suspended from heaven",
+     "It made the building colder",
+     "It reduced the noise",
+     "It hid the mosaics"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "creating the impression that the dome was suspended from heaven",
+    "explain_kk": "Күмбез аспанда ілулі тұрғандай."
+   },
+   {
+    "prompt": "Part of the dome collapsed in 558.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "558 ж.",
+    "evidence": "in 558 part of the dome collapsed"
+   },
+   {
+    "prompt": "What does 'daring' suggest about the design?",
+    "options": [
+     "It was boring",
+     "It was cheap",
+     "It was copied",
+     "It was bold and risky"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "The design was daring, perhaps too daring",
+    "explain_kk": "Батыл, тәуекелді."
+   },
+   {
+    "prompt": "Why is it ironic that the mosaics were covered with plaster?",
+    "options": [
+     "The plaster destroyed them",
+     "The plaster was very expensive",
+     "The covering actually helped protect them",
+     "Nobody noticed"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "which, ironically, helped to protect them",
+    "explain_kk": "Сылақ оларды сақтап қалды."
+   },
+   {
+    "prompt": "Hagia Sophia influenced later Ottoman mosques.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Көк мешітке әсер етті.",
+    "evidence": "its influence can be seen in later mosques such as the famous Blue Mosque"
+   },
+   {
+    "prompt": "The museum opened before the fall of the Ottoman Empire.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Империя құлағаннан кейін.",
+    "evidence": "After the fall of the Ottoman Empire"
+   },
+   {
+    "prompt": "The 2020 decision was supported by every foreign government.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сынға ұшырады.",
+    "evidence": "criticised by some governments and religious leaders abroad"
+   },
+   {
+    "prompt": "The number of visitors fell sharply after 2020.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mehmed II converted the building into a mosque, and ___ were added around it. (1 word)",
+    "accept": [
+     "minarets"
+    ],
+    "focus": "vocab",
+    "evidence": "minarets were gradually added",
+    "explain_kk": "minaret – мұнара."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "identity",
+    "ipa": "/aɪˈdentəti/",
+    "pos": "noun",
+    "kk": "бірегейлік, болмыс",
+    "example": "Changed its identity."
+   },
+   {
+    "word": "riots",
+    "ipa": "/ˈraɪəts/",
+    "pos": "noun",
+    "kk": "бүліктер",
+    "example": "Destroyed during riots."
+   },
+   {
+    "word": "dome",
+    "ipa": "/dəʊm/",
+    "pos": "noun",
+    "kk": "күмбез",
+    "example": "An enormous dome."
+   },
+   {
+    "word": "interior",
+    "ipa": "/ɪnˈtɪəriə/",
+    "pos": "noun",
+    "kk": "ішкі кеңістік",
+    "example": "The interior of the building."
+   },
+   {
+    "word": "daring",
+    "ipa": "/ˈdeərɪŋ/",
+    "pos": "adjective",
+    "kk": "батыл",
+    "example": "A daring design."
+   },
+   {
+    "word": "collapsed",
+    "ipa": "/kəˈlæpst/",
+    "pos": "verb",
+    "kk": "опырылды",
+    "example": "The roof collapsed."
+   },
+   {
+    "word": "conquered",
+    "ipa": "/ˈkɒŋkəd/",
+    "pos": "verb",
+    "kk": "жаулап алды",
+    "example": "He conquered the city."
+   },
+   {
+    "word": "converted",
+    "ipa": "/kənˈvɜːtɪd/",
+    "pos": "verb",
+    "kk": "айналдырды",
+    "example": "Converted into a museum."
+   },
+   {
+    "word": "mosaics",
+    "ipa": "/məʊˈzeɪɪks/",
+    "pos": "noun",
+    "kk": "мозаикалар",
+    "example": "Christian mosaics."
+   },
+   {
+    "word": "plaster",
+    "ipa": "/ˈplɑːstə/",
+    "pos": "noun",
+    "kk": "сылақ",
+    "example": "Covered with plaster."
+   },
+   {
+    "word": "ruling",
+    "ipa": "/ˈruːlɪŋ/",
+    "pos": "noun",
+    "kk": "сот шешімі",
+    "example": "A court ruling."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Hagia Sophia"
+  }
+ },
+ {
+  "id": "b2-r-179",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Mendeleev's table and the elements no one had seen",
+  "minutes": 11,
+  "text": [
+   "By the 1860s chemists had identified more than sixty elements, but they had no satisfactory way of organising them. Several scientists noticed that elements with similar properties seemed to appear at regular intervals when arranged by atomic weight. It was the Russian chemist Dmitri Mendeleev, however, who turned this observation into one of the most powerful tools in science.",
+   "Mendeleev was writing a chemistry textbook in St Petersburg and needed a logical order in which to present the elements. According to a popular story, he wrote the name and properties of each element on a card and arranged them like a game of patience. Another legend claims that the final arrangement came to him in a dream. Whatever the truth, in 1869 he published a table in which elements were ordered by atomic weight and grouped in columns according to their chemical behaviour.",
+   "What made Mendeleev's table special was not just the order but his courage in leaving gaps. Where no known element fitted, he did not force one in; instead, he predicted that undiscovered elements would one day fill the spaces. He even described their likely properties in detail. For an element below aluminium, which he called 'eka-aluminium', he predicted the atomic weight, the density and the kind of compounds it would form.",
+   "In 1875 a French chemist discovered a new metal, gallium. Its properties closely matched Mendeleev's description of eka-aluminium, although the first measurement of its density did not. Mendeleev suggested that the sample had not been purified properly. When the experiment was repeated, his figure proved correct. Over the next decade, scandium and germanium were also discovered, again fitting his predictions remarkably well. Sceptics became believers.",
+   "Mendeleev was not the only scientist working on the problem; the German chemist Lothar Meyer developed a similar table at almost the same time. But Mendeleev's bold predictions convinced the scientific community. Later research added a deeper explanation. In 1913 the British physicist Henry Moseley showed that the correct order is based not on atomic weight but on atomic number, the number of protons in an atom's nucleus, which solved a few places where Mendeleev had been forced to break his own rule.",
+   "Today the periodic table contains 118 elements and hangs on the wall of almost every chemistry classroom. Element 101 is named mendelevium in honour of the man who saw the empty spaces not as failures but as invitations to discovery."
+  ],
+  "questions": [
+   {
+    "prompt": "What problem did chemists face in the 1860s?",
+    "options": [
+     "They had too few elements",
+     "They had no satisfactory way of organising the elements",
+     "They could not weigh atoms",
+     "They had lost their textbooks"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they had no satisfactory way of organising them",
+    "explain_kk": "Ретке келтіру жолы жоқ."
+   },
+   {
+    "prompt": "Why did Mendeleev need a logical order for the elements?",
+    "options": [
+     "He was writing a textbook",
+     "He was preparing for an exam",
+     "He wanted to win a prize",
+     "His students asked him"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Mendeleev was writing a chemistry textbook",
+    "explain_kk": "Оқулық жазды."
+   },
+   {
+    "prompt": "It is certain that Mendeleev discovered the table in a dream.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұл тек аңыз.",
+    "evidence": "Another legend claims that the final arrangement came to him in a dream"
+   },
+   {
+    "prompt": "What made Mendeleev's table special?",
+    "options": [
+     "Its colours",
+     "It was the first list of elements",
+     "It used atomic number",
+     "His courage in leaving gaps for undiscovered elements"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "his courage in leaving gaps",
+    "explain_kk": "Бос орын қалдыру."
+   },
+   {
+    "prompt": "Mendeleev described the likely properties of elements not yet discovered.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "He even described their likely properties in detail"
+   },
+   {
+    "prompt": "What happened with the first density measurement of gallium?",
+    "options": [
+     "It matched exactly",
+     "It was never repeated",
+     "It did not match, but a repeated test proved Mendeleev right",
+     "It proved Mendeleev wrong"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "When the experiment was repeated, his figure proved correct",
+    "explain_kk": "Қайталанғанда дұрыс шықты."
+   },
+   {
+    "prompt": "What does 'Sceptics became believers' mean?",
+    "options": [
+     "Scientists became religious",
+     "People who doubted were convinced",
+     "Believers became sceptics",
+     "Nobody accepted the table"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Sceptics became believers",
+    "explain_kk": "Күмәнданғандар сенді."
+   },
+   {
+    "prompt": "Lothar Meyer developed a similar table at about the same time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Lothar Meyer developed a similar table at almost the same time"
+   },
+   {
+    "prompt": "What did Moseley show?",
+    "options": [
+     "Elements should be ordered by atomic number",
+     "Atomic weight is always correct",
+     "There are only 60 elements",
+     "Gallium does not exist"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the correct order is based not on atomic weight but on atomic number",
+    "explain_kk": "Атомдық нөмір."
+   },
+   {
+    "prompt": "Moseley worked in Mendeleev's laboratory in St Petersburg.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "How did Mendeleev view the empty spaces in his table, according to the writer?",
+    "options": [
+     "As mistakes",
+     "As unimportant",
+     "As embarrassing",
+     "As invitations to discovery"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "not as failures but as invitations to discovery",
+    "explain_kk": "Ашылуға шақыру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Element 101 is named ___ in Mendeleev's honour. (1 word)",
+    "accept": [
+     "mendelevium"
+    ],
+    "focus": "vocab",
+    "evidence": "Element 101 is named mendelevium",
+    "explain_kk": "mendelevium – менделевий."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "satisfactory",
+    "ipa": "/ˌsætɪsˈfæktəri/",
+    "pos": "adjective",
+    "kk": "қанағаттанарлық",
+    "example": "A satisfactory answer."
+   },
+   {
+    "word": "intervals",
+    "ipa": "/ˈɪntəvlz/",
+    "pos": "noun",
+    "kk": "аралықтар",
+    "example": "At regular intervals."
+   },
+   {
+    "word": "properties",
+    "ipa": "/ˈprɒpətiz/",
+    "pos": "noun",
+    "kk": "қасиеттер",
+    "example": "Chemical properties."
+   },
+   {
+    "word": "patience",
+    "ipa": "/ˈpeɪʃns/",
+    "pos": "noun",
+    "kk": "пасьянс (карта ойыны)",
+    "example": "A game of patience."
+   },
+   {
+    "word": "courage",
+    "ipa": "/ˈkʌrɪdʒ/",
+    "pos": "noun",
+    "kk": "батылдық",
+    "example": "It takes courage."
+   },
+   {
+    "word": "undiscovered",
+    "ipa": "/ˌʌndɪˈskʌvəd/",
+    "pos": "adjective",
+    "kk": "әлі ашылмаған",
+    "example": "Undiscovered elements."
+   },
+   {
+    "word": "density",
+    "ipa": "/ˈdensəti/",
+    "pos": "noun",
+    "kk": "тығыздық",
+    "example": "The density of water."
+   },
+   {
+    "word": "compounds",
+    "ipa": "/ˈkɒmpaʊndz/",
+    "pos": "noun",
+    "kk": "қосылыстар",
+    "example": "Chemical compounds."
+   },
+   {
+    "word": "purified",
+    "ipa": "/ˈpjʊərɪfaɪd/",
+    "pos": "verb",
+    "kk": "тазартылды",
+    "example": "The sample was purified."
+   },
+   {
+    "word": "nucleus",
+    "ipa": "/ˈnjuːkliəs/",
+    "pos": "noun",
+    "kk": "ядро",
+    "example": "The atom's nucleus."
+   },
+   {
+    "word": "invitations",
+    "ipa": "/ˌɪnvɪˈteɪʃnz/",
+    "pos": "noun",
+    "kk": "шақырулар",
+    "example": "Invitations to discovery."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of chemistry"
+  }
+ },
+ {
+  "id": "b2-r-180",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "news",
+  "title": "Why false news travels faster than the truth",
+  "minutes": 11,
+  "text": [
+   "It is often said that a lie can travel halfway around the world while the truth is still putting on its shoes. In 2018, three researchers at the Massachusetts Institute of Technology decided to test whether this was literally true on social media. Their findings, published in the journal Science, were striking.",
+   "Soroush Vosoughi, Deb Roy and Sinan Aral examined around 126,000 stories that had spread on Twitter between 2006 and 2017, shared by about three million people. They used the judgements of independent fact-checking organisations to classify each story as true or false. Then they traced how far, how fast and how deeply each one spread.",
+   "The results were clear. False stories reached far more people than true ones. On average, false news was about 70 per cent more likely to be retweeted than the truth, and true stories took roughly six times longer than false ones to reach 1,500 people. The effect was strongest for false political news.",
+   "Many people assume that automated accounts, or bots, are mainly responsible for spreading misinformation. The researchers tested this idea. When they removed bot activity from their data, the pattern remained: bots spread true and false stories at roughly the same rate. The difference, the authors concluded, was caused by humans.",
+   "Why would people share false stories more readily? One answer is novelty. False news tends to be more surprising than real news, because it is not limited by what actually happened. People like to share new information, partly because it makes them look well informed. The researchers also found that false stories provoked more emotions of surprise and disgust in replies, while true stories were more often met with sadness, anticipation or trust.",
+   "These findings have implications for how we fight misinformation. Fact-checking after a story has spread is useful but often too slow. Some psychologists, including Sander van der Linden at the University of Cambridge, have experimented with 'prebunking': warning people in advance about common manipulation techniques, such as emotional language or fake experts. In online games designed to teach these tricks, players later became somewhat better at spotting misleading posts.",
+   "Perhaps the simplest lesson concerns our own behaviour. Before sharing a surprising headline, it is worth pausing for a moment to ask: is this true, or just new?"
+  ],
+  "questions": [
+   {
+    "prompt": "What did the MIT researchers want to test?",
+    "options": [
+     "Whether people read newspapers",
+     "How many people use Twitter",
+     "Whether false stories really spread faster than true ones online",
+     "Whether journalists tell the truth"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "decided to test whether this was literally true on social media",
+    "explain_kk": "Өтірік тезірек тарай ма."
+   },
+   {
+    "prompt": "The study was published in the journal Nature.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Science журналында.",
+    "evidence": "published in the journal Science"
+   },
+   {
+    "prompt": "How did the researchers decide whether a story was true or false?",
+    "options": [
+     "They guessed",
+     "They used independent fact-checking organisations",
+     "They asked Twitter users",
+     "They used artificial intelligence"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "They used the judgements of independent fact-checking organisations",
+    "explain_kk": "Тәуелсіз фактчекерлер."
+   },
+   {
+    "prompt": "False news was about 70 per cent more likely to be retweeted.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "false news was about 70 per cent more likely to be retweeted"
+   },
+   {
+    "prompt": "Which type of false news had the strongest effect?",
+    "options": [
+     "Political",
+     "Sports",
+     "Science",
+     "Celebrity"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "The effect was strongest for false political news",
+    "explain_kk": "Саяси."
+   },
+   {
+    "prompt": "Removing bots from the data changed the overall pattern.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өзгермеді.",
+    "evidence": "the pattern remained"
+   },
+   {
+    "prompt": "Who was mainly responsible for the faster spread of false news?",
+    "options": [
+     "Bots",
+     "Journalists",
+     "Governments",
+     "Humans"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The difference, the authors concluded, was caused by humans",
+    "explain_kk": "Адамдар."
+   },
+   {
+    "prompt": "Why does false news tend to be more surprising?",
+    "options": [
+     "It is written by experts",
+     "It is shorter",
+     "It is not limited by what actually happened",
+     "It uses pictures"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "because it is not limited by what actually happened",
+    "explain_kk": "Шындыққа байланбаған."
+   },
+   {
+    "prompt": "Which emotions did false stories provoke more often?",
+    "options": [
+     "Sadness and trust",
+     "Surprise and disgust",
+     "Joy and calm",
+     "Anger and boredom"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "false stories provoked more emotions of surprise and disgust",
+    "explain_kk": "Таңғалу мен жиіркеніш."
+   },
+   {
+    "prompt": "What is 'prebunking'?",
+    "options": [
+     "Warning people in advance about manipulation techniques",
+     "Correcting a story after it spreads",
+     "Deleting social media accounts",
+     "Writing true news only"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "warning people in advance about common manipulation techniques",
+    "explain_kk": "Алдын ала ескерту."
+   },
+   {
+    "prompt": "Prebunking games made players perfect at spotting false posts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сәл жақсарды.",
+    "evidence": "players later became somewhat better at spotting misleading posts"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "False news often spreads because of its ___: it is new and surprising. (1 word)",
+    "accept": [
+     "novelty"
+    ],
+    "focus": "vocab",
+    "evidence": "One answer is novelty",
+    "explain_kk": "novelty – жаңалық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "literally",
+    "ipa": "/ˈlɪtərəli/",
+    "pos": "adverb",
+    "kk": "сөзбе-сөз",
+    "example": "Literally true."
+   },
+   {
+    "word": "striking",
+    "ipa": "/ˈstraɪkɪŋ/",
+    "pos": "adjective",
+    "kk": "таңқаларлық",
+    "example": "Striking results."
+   },
+   {
+    "word": "classify",
+    "ipa": "/ˈklæsɪfaɪ/",
+    "pos": "verb",
+    "kk": "жіктеу",
+    "example": "Classify each story."
+   },
+   {
+    "word": "traced",
+    "ipa": "/treɪst/",
+    "pos": "verb",
+    "kk": "бақылады, ізіне түсті",
+    "example": "They traced the stories."
+   },
+   {
+    "word": "automated",
+    "ipa": "/ˈɔːtəmeɪtɪd/",
+    "pos": "adjective",
+    "kk": "автоматтандырылған",
+    "example": "Automated accounts."
+   },
+   {
+    "word": "misinformation",
+    "ipa": "/ˌmɪsɪnfəˈmeɪʃn/",
+    "pos": "noun",
+    "kk": "жалған ақпарат",
+    "example": "Spread misinformation."
+   },
+   {
+    "word": "readily",
+    "ipa": "/ˈredɪli/",
+    "pos": "adverb",
+    "kk": "оңай, тез",
+    "example": "Share more readily."
+   },
+   {
+    "word": "novelty",
+    "ipa": "/ˈnɒvlti/",
+    "pos": "noun",
+    "kk": "жаңалық",
+    "example": "The appeal of novelty."
+   },
+   {
+    "word": "provoked",
+    "ipa": "/prəˈvəʊkt/",
+    "pos": "verb",
+    "kk": "тудырды",
+    "example": "Provoked anger."
+   },
+   {
+    "word": "implications",
+    "ipa": "/ˌɪmplɪˈkeɪʃnz/",
+    "pos": "noun",
+    "kk": "салдарлар",
+    "example": "Important implications."
+   },
+   {
+    "word": "manipulation",
+    "ipa": "/məˌnɪpjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "айла-шарғы",
+    "example": "Manipulation techniques."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research (Vosoughi, Roy & Aral, Science, 2018)"
+  }
+ }
+]

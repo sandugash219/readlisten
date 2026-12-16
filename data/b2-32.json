@@ -1,0 +1,1315 @@
+[
+ {
+  "id": "b2-r-256",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "The Taj Mahal: a monument to love and power",
+  "minutes": 11,
+  "text": [
+   "Few buildings are as instantly recognisable as the Taj Mahal, the white marble tomb that stands beside the Yamuna River in the Indian city of Agra. Millions of visitors come every year to see it, and it is often described as the most beautiful building in the world. Behind its calm perfection lies a story of grief, power and remarkable craftsmanship.",
+   "In 1631, Mumtaz Mahal, the favourite wife of the Mughal emperor Shah Jahan, died while giving birth to their fourteenth child. The emperor was said to be overwhelmed with sorrow, and the following year he began work on a tomb worthy of her memory. Around twenty thousand workers, including masons, stone-cutters, painters and calligraphers from across the empire and beyond, are believed to have taken part. The main tomb was completed in about ten years, and the whole complex, with its gardens, mosque and gateway, took more than twenty years.",
+   "The building is made of white marble brought from Makrana in Rajasthan, more than three hundred kilometres away. Its surfaces are decorated with flowers and verses from the Quran made from semi-precious stones carefully set into the marble, a technique known as inlay. The colour of the marble seems to change during the day, appearing pink at dawn, white at midday and golden in the evening light.",
+   "Its design is based on careful symmetry. The tomb stands on a raised platform with four tall minarets at the corners. Interestingly, the minarets lean very slightly outwards. One common explanation is that, in the event of an earthquake, they would fall away from the tomb rather than onto it. The only element that breaks the perfect symmetry is the emperor's own grave, which was added beside his wife's after his death.",
+   "Many legends surround the monument. According to one story, Shah Jahan ordered the hands of the craftsmen to be cut off so that they could never build anything as beautiful again. Another claims that he planned a second, black Taj Mahal for himself on the other side of the river. Historians have found no reliable evidence for either story. What is certain is that his final years were unhappy: in 1658, his son Aurangzeb seized the throne and kept him confined in Agra Fort, from where, according to tradition, he could see the tomb of his wife.",
+   "Today the Taj Mahal faces modern threats. Air pollution from traffic and industry has turned parts of the white marble yellow and brown. The Indian government has restricted industrial activity in the surrounding area and banned most vehicles near the monument, and conservators regularly clean the stone with a special clay paste. Protecting it is a constant challenge for one of the world's most visited heritage sites."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to travel to Agra",
+     "The history, design and challenges of the Taj Mahal",
+     "The life of Aurangzeb",
+     "Marble mining in Rajasthan"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Behind its calm perfection lies a story of grief, power and remarkable craftsmanship",
+    "explain_kk": "Тәж-Махал тарихы."
+   },
+   {
+    "prompt": "Shah Jahan built the Taj Mahal as a tomb for his wife.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "he began work on a tomb worthy of her memory"
+   },
+   {
+    "prompt": "How long did the whole complex take to build?",
+    "options": [
+     "More than twenty years",
+     "About two years",
+     "About ten years",
+     "Fifty years"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "took more than twenty years",
+    "explain_kk": "20 жылдан астам."
+   },
+   {
+    "prompt": "Where did the marble come from?",
+    "options": [
+     "Agra",
+     "Italy",
+     "Persia",
+     "Makrana in Rajasthan"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "white marble brought from Makrana in Rajasthan",
+    "explain_kk": "Макрана."
+   },
+   {
+    "prompt": "What is 'inlay'?",
+    "options": [
+     "Painting on stone",
+     "Carving statues",
+     "Setting stones carefully into marble",
+     "Building minarets"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "semi-precious stones carefully set into the marble, a technique known as inlay",
+    "explain_kk": "Тасты мәрмәрға салу."
+   },
+   {
+    "prompt": "The word 'symmetry' in paragraph 4 is closest in meaning to",
+    "options": [
+     "colour",
+     "balance of matching parts",
+     "height",
+     "age"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Its design is based on careful symmetry",
+    "explain_kk": "symmetry – симметрия."
+   },
+   {
+    "prompt": "Why do the minarets lean outwards, according to one explanation?",
+    "options": [
+     "So they would fall away from the tomb in an earthquake",
+     "They were built badly",
+     "To look taller",
+     "Because of the river"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they would fall away from the tomb rather than onto it",
+    "explain_kk": "Жер сілкінісінде құлаған жағдайда."
+   },
+   {
+    "prompt": "The emperor's grave is placed in perfect symmetry with his wife's.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Симметрияны бұзады.",
+    "evidence": "The only element that breaks the perfect symmetry is the emperor's own grave"
+   },
+   {
+    "prompt": "Historians have confirmed that the workers' hands were cut off.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлел жоқ.",
+    "evidence": "Historians have found no reliable evidence for either story"
+   },
+   {
+    "prompt": "What happened to Shah Jahan in 1658?",
+    "options": [
+     "He died",
+     "He built the black Taj",
+     "He moved to Persia",
+     "His son took power and confined him"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "his son Aurangzeb seized the throne and kept him confined in Agra Fort",
+    "explain_kk": "Ұлы билікті тартып алды."
+   },
+   {
+    "prompt": "What has caused the marble to change colour?",
+    "options": [
+     "Sunlight",
+     "Rain",
+     "Air pollution",
+     "Tourists touching it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Air pollution from traffic and industry has turned parts of the white marble yellow",
+    "explain_kk": "Ауаның ластануы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Taj Mahal stands beside the ___ River. (1 word)",
+    "accept": [
+     "Yamuna"
+    ],
+    "focus": "vocab",
+    "evidence": "beside the Yamuna River",
+    "explain_kk": "Ямуна."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Conservators clean the stone with a special clay ___. (1 word)",
+    "accept": [
+     "paste"
+    ],
+    "focus": "vocab",
+    "evidence": "a special clay paste",
+    "explain_kk": "paste – паста."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "recognisable",
+    "ipa": "/ˈrekəɡnaɪzəbl/",
+    "pos": "adjective",
+    "kk": "оңай танылатын",
+    "example": "Instantly recognisable."
+   },
+   {
+    "word": "grief",
+    "ipa": "/ɡriːf/",
+    "pos": "noun",
+    "kk": "қайғы",
+    "example": "Overcome with grief."
+   },
+   {
+    "word": "sorrow",
+    "ipa": "/ˈsɒrəʊ/",
+    "pos": "noun",
+    "kk": "мұң, қасірет",
+    "example": "Deep sorrow."
+   },
+   {
+    "word": "masons",
+    "ipa": "/ˈmeɪsnz/",
+    "pos": "noun",
+    "kk": "тас қалаушылар",
+    "example": "Skilled masons."
+   },
+   {
+    "word": "calligraphers",
+    "ipa": "/kəˈlɪɡrəfəz/",
+    "pos": "noun",
+    "kk": "каллиграфтар",
+    "example": "Persian calligraphers."
+   },
+   {
+    "word": "inlay",
+    "ipa": "/ˈɪnleɪ/",
+    "pos": "noun",
+    "kk": "инкрустация",
+    "example": "Gold inlay."
+   },
+   {
+    "word": "symmetry",
+    "ipa": "/ˈsɪmətri/",
+    "pos": "noun",
+    "kk": "симметрия",
+    "example": "Perfect symmetry."
+   },
+   {
+    "word": "minarets",
+    "ipa": "/ˌmɪnəˈrets/",
+    "pos": "noun",
+    "kk": "мұнаралар",
+    "example": "Four minarets."
+   },
+   {
+    "word": "seized",
+    "ipa": "/siːzd/",
+    "pos": "verb",
+    "kk": "басып алды",
+    "example": "They seized power."
+   },
+   {
+    "word": "confined",
+    "ipa": "/kənˈfaɪnd/",
+    "pos": "adjective",
+    "kk": "қамалған",
+    "example": "Confined to bed."
+   },
+   {
+    "word": "conservators",
+    "ipa": "/kənˈsɜːvətəz/",
+    "pos": "noun",
+    "kk": "реставраторлар",
+    "example": "Museum conservators."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of the Taj Mahal and Indian conservation reports"
+  }
+ },
+ {
+  "id": "b2-r-257",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Nazca Lines: drawings for the sky?",
+  "minutes": 11,
+  "text": [
+   "In the dry plains of southern Peru, between the Andes and the Pacific Ocean, the ground is marked with hundreds of enormous lines and figures. Some are straight lines running for kilometres across the desert; others are geometric shapes; and dozens depict animals and plants, including a hummingbird, a monkey with a curled tail and a spider. Many are so large that they can only be fully appreciated from the air or from nearby hills.",
+   "These geoglyphs, or ground drawings, were made by the Nazca people, who lived in the region roughly between 500 BC and 500 AD, although some figures may be older. The technique was surprisingly simple. The desert surface is covered with reddish-brown stones, darkened over time by iron oxide. By removing these stones and piling them along the edges, the makers exposed the lighter ground beneath, creating clear lines that contrast with their surroundings.",
+   "The lines have survived for so long because of the region's exceptional climate. It is one of the driest places on Earth, with almost no rain, and there is little wind at ground level to disturb the surface.",
+   "Although local people had always known of the lines, they attracted international attention in the twentieth century, when aeroplanes began to fly over the region. A German mathematician, Maria Reiche, devoted most of her life to studying and protecting them, living in the desert from the 1940s and measuring the figures with simple tools. Her campaign helped to stop plans to build roads and farms across them, and in 1994 they were declared a UNESCO World Heritage Site.",
+   "Why were they made? This remains the central mystery. One early theory proposed that they formed a giant astronomical calendar, aligned with the rising and setting of the sun and stars, but later studies found that most lines do not match astronomical events better than chance. Many archaeologists now believe the lines were connected with rituals concerning water, which was precious in such a dry environment. Some lines may have been walked as sacred paths during ceremonies, and some may point towards sources of water.",
+   "More sensational explanations have also been proposed. In the 1960s, a popular writer suggested that the lines were landing strips for alien spacecraft. Archaeologists reject this idea, noting among other things that the soft ground would be completely unsuitable for landing anything, and that the theory ignores the skills of the Nazca people.",
+   "Discoveries continue. Using drones and artificial intelligence to analyse aerial images, a Japanese research team announced in 2024 that it had identified more than three hundred previously unknown figures, many of them small and located near paths. Yet the lines remain fragile. In 2014, activists who entered the site to place a message near the hummingbird left footprints that will remain visible for a very long time."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "Peru's mountain climate",
+     "The Nazca Lines: how they were made, studied and interpreted",
+     "Aliens in South America",
+     "The life of a Japanese scientist"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Why were they made? This remains the central mystery",
+    "explain_kk": "Наска сызықтары."
+   },
+   {
+    "prompt": "All the Nazca figures represent animals.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Түзу сызықтар мен пішіндер де бар.",
+    "evidence": "Some are straight lines running for kilometres across the desert; others are geometric shapes"
+   },
+   {
+    "prompt": "How were the lines created?",
+    "options": [
+     "By removing dark stones to expose lighter ground",
+     "By painting the ground",
+     "By digging deep trenches",
+     "By burning plants"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "By removing these stones and piling them along the edges",
+    "explain_kk": "Тастарды алып тастау."
+   },
+   {
+    "prompt": "Why have the lines lasted so long?",
+    "options": [
+     "They are protected by a roof",
+     "They are made of metal",
+     "They are repainted every year",
+     "The climate is extremely dry with little wind"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "one of the driest places on Earth",
+    "explain_kk": "Құрғақ, желсіз климат."
+   },
+   {
+    "prompt": "What did Maria Reiche do?",
+    "options": [
+     "She discovered the lines from a plane",
+     "She built roads across them",
+     "She studied and protected the lines for most of her life",
+     "She proved they were a calendar"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "devoted most of her life to studying and protecting them",
+    "explain_kk": "Зерттеп, қорғады."
+   },
+   {
+    "prompt": "Maria Reiche helped to prevent construction across the lines.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Her campaign helped to stop plans to build roads and farms across them"
+   },
+   {
+    "prompt": "What did later studies find about the astronomical calendar theory?",
+    "options": [
+     "It was fully confirmed",
+     "Most lines do not match astronomical events better than chance",
+     "The lines point only to the Moon",
+     "The calendar was used by the Incas"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "most lines do not match astronomical events better than chance",
+    "explain_kk": "Кездейсоқтықтан артық емес."
+   },
+   {
+    "prompt": "What do many archaeologists now believe?",
+    "options": [
+     "The lines were linked to water rituals",
+     "The lines were roads for trade",
+     "The lines were maps of cities",
+     "The lines had no purpose"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "connected with rituals concerning water",
+    "explain_kk": "Суға қатысты рәсімдер."
+   },
+   {
+    "prompt": "The word 'sensational' in paragraph 6 is closest in meaning to",
+    "options": [
+     "carefully proven",
+     "boring",
+     "traditional",
+     "designed to excite and shock"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "More sensational explanations have also been proposed",
+    "explain_kk": "sensational – дүрліктіретін."
+   },
+   {
+    "prompt": "Archaeologists accept the alien landing strip theory.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қабылдамайды.",
+    "evidence": "Archaeologists reject this idea"
+   },
+   {
+    "prompt": "The Japanese team used drones and artificial intelligence.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Using drones and artificial intelligence"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ground drawings like the Nazca Lines are called ___. (1 word)",
+    "accept": [
+     "geoglyphs"
+    ],
+    "focus": "vocab",
+    "evidence": "These geoglyphs, or ground drawings",
+    "explain_kk": "geoglyph – геоглиф."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The stones were darkened over time by iron ___. (1 word)",
+    "accept": [
+     "oxide"
+    ],
+    "focus": "vocab",
+    "evidence": "darkened over time by iron oxide",
+    "explain_kk": "oxide – оксид."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "plains",
+    "ipa": "/pleɪnz/",
+    "pos": "noun",
+    "kk": "жазықтар",
+    "example": "The great plains."
+   },
+   {
+    "word": "depict",
+    "ipa": "/dɪˈpɪkt/",
+    "pos": "verb",
+    "kk": "бейнелеу",
+    "example": "Paintings depict battles."
+   },
+   {
+    "word": "curled",
+    "ipa": "/kɜːld/",
+    "pos": "adjective",
+    "kk": "бұралған",
+    "example": "A curled tail."
+   },
+   {
+    "word": "piling",
+    "ipa": "/ˈpaɪlɪŋ/",
+    "pos": "verb",
+    "kk": "үю",
+    "example": "Piling up books."
+   },
+   {
+    "word": "contrast",
+    "ipa": "/kənˈtrɑːst/",
+    "pos": "verb",
+    "kk": "қарама-қарсы көріну",
+    "example": "Colours that contrast."
+   },
+   {
+    "word": "devoted",
+    "ipa": "/dɪˈvəʊtɪd/",
+    "pos": "verb",
+    "kk": "арнады",
+    "example": "She devoted her life to it."
+   },
+   {
+    "word": "aligned",
+    "ipa": "/əˈlaɪnd/",
+    "pos": "adjective",
+    "kk": "бір бағытқа түзілген",
+    "example": "Aligned with the sun."
+   },
+   {
+    "word": "sacred",
+    "ipa": "/ˈseɪkrɪd/",
+    "pos": "adjective",
+    "kk": "қасиетті",
+    "example": "A sacred place."
+   },
+   {
+    "word": "sensational",
+    "ipa": "/senˈseɪʃənl/",
+    "pos": "adjective",
+    "kk": "дүрліктіретін",
+    "example": "Sensational news."
+   },
+   {
+    "word": "aerial",
+    "ipa": "/ˈeəriəl/",
+    "pos": "adjective",
+    "kk": "әуеден түсірілген",
+    "example": "Aerial photographs."
+   },
+   {
+    "word": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "pos": "adjective",
+    "kk": "нәзік, осал",
+    "example": "A fragile ecosystem."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on archaeological research on the Nazca geoglyphs, including Yamagata University (2024)"
+  }
+ },
+ {
+  "id": "b2-r-258",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "art",
+  "title": "Walt Disney: failure, a mouse and the first animated feature",
+  "minutes": 11,
+  "text": [
+   "Walt Disney's name is now attached to one of the largest entertainment companies in the world, but his early career was marked by repeated failure. In the early 1920s, his first animation studio in Kansas City went bankrupt, and he moved to Hollywood with little more than a suitcase and an unfinished film.",
+   "With his brother Roy, Walt founded a new studio, and in 1927 they created a popular cartoon character, Oswald the Lucky Rabbit. Then came a painful lesson in business. When Walt travelled to New York in 1928 to negotiate a better deal, he discovered that the rights to Oswald belonged not to him but to the distributor, who had also hired away most of his animators. Disney left the meeting without his character and without most of his staff.",
+   "On the train journey home, according to the familiar story, he began to imagine a new character: a mouse. Working with the talented animator Ub Iwerks, who had remained loyal, he developed Mickey Mouse. Mickey's third film, 'Steamboat Willie', released in 1928, was one of the first cartoons with fully synchronised sound, in which music and effects matched the action on screen. It was a sensation, and Disney made sure that this time he owned the rights.",
+   "Disney's next ambition was even bolder. In the 1930s, cartoons were short films shown before the main feature. Disney decided to make a full-length animated film. Many people in the industry thought audiences would never sit through ninety minutes of drawings, and the project was nicknamed 'Disney's Folly'. Its budget grew far beyond the original estimate, and Disney had to borrow heavily to finish it. To make the images more realistic, his studio developed new techniques, including a camera that photographed several layers of artwork at different distances, creating an illusion of depth.",
+   "'Snow White and the Seven Dwarfs' opened in December 1937 and became one of the most successful films of its time. It proved that animation could tell long, emotional stories, and it financed the studio's expansion.",
+   "Disney's story also has darker chapters. In 1941, many of his animators went on strike over pay and working conditions, and the dispute left lasting bitterness. Some critics have also argued that Disney films simplified or distorted the folk tales and cultures they adapted.",
+   "After the Second World War, Disney turned to television and, in 1955, opened Disneyland in California, a theme park designed as an immersive world rather than a collection of rides. He died in 1966. Interestingly, the oldest version of Mickey Mouse, from 'Steamboat Willie', entered the public domain in the United States in 2024, meaning that anyone can now use that early version of the character. Disney's career remains a striking example of how failure, when followed by persistence and creative risk-taking, can lead to lasting success."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Disney never experienced failure",
+     "Mickey Mouse was created by Roy Disney",
+     "Disney overcame setbacks through persistence and creative risks",
+     "Animation is no longer popular"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "how failure, when followed by persistence and creative risk-taking, can lead to lasting success",
+    "explain_kk": "Сәтсіздіктен кейін табандылық."
+   },
+   {
+    "prompt": "Disney's first studio in Kansas City was a great success.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Банкрот болды.",
+    "evidence": "his first animation studio in Kansas City went bankrupt"
+   },
+   {
+    "prompt": "What did Disney discover in New York in 1928?",
+    "options": [
+     "Oswald was very popular",
+     "He did not own the rights to Oswald",
+     "He had won an award",
+     "Roy had left the company"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the rights to Oswald belonged not to him but to the distributor",
+    "explain_kk": "Құқығы өзінде болмаған."
+   },
+   {
+    "prompt": "Who helped Disney develop Mickey Mouse?",
+    "options": [
+     "Ub Iwerks",
+     "Roy Disney",
+     "The distributor",
+     "Snow White's director"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Working with the talented animator Ub Iwerks",
+    "explain_kk": "Аб Айверкс."
+   },
+   {
+    "prompt": "What was special about 'Steamboat Willie'?",
+    "options": [
+     "It was the first colour film",
+     "It was ninety minutes long",
+     "It was made in New York",
+     "It had fully synchronised sound"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "one of the first cartoons with fully synchronised sound",
+    "explain_kk": "Синхронды дыбыс."
+   },
+   {
+    "prompt": "Why was 'Snow White' nicknamed 'Disney's Folly'?",
+    "options": [
+     "It was very cheap",
+     "It had no music",
+     "People thought audiences would not watch a long cartoon",
+     "It was a comedy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "thought audiences would never sit through ninety minutes of drawings",
+    "explain_kk": "Ұзақ мультфильмге сенбеген."
+   },
+   {
+    "prompt": "The word 'folly' is closest in meaning to",
+    "options": [
+     "a success",
+     "a foolish project",
+     "a type of camera",
+     "a cartoon character"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the project was nicknamed 'Disney's Folly'",
+    "explain_kk": "folly – ақымақтық."
+   },
+   {
+    "prompt": "What did the new camera technique achieve?",
+    "options": [
+     "It created an illusion of depth",
+     "It made films cheaper",
+     "It added sound",
+     "It printed posters"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "creating an illusion of depth",
+    "explain_kk": "Тереңдік елесі."
+   },
+   {
+    "prompt": "The 1941 strike ended without any lasting effects.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ұзақ ренішке әкелді.",
+    "evidence": "the dispute left lasting bitterness"
+   },
+   {
+    "prompt": "Disneyland was designed simply as a collection of rides.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жай аттракциондар жиынтығы емес.",
+    "evidence": "designed as an immersive world rather than a collection of rides"
+   },
+   {
+    "prompt": "Disney won more Academy Awards than any other person.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Disney's first popular character was Oswald the Lucky ___. (1 word)",
+    "accept": [
+     "Rabbit"
+    ],
+    "focus": "vocab",
+    "evidence": "Oswald the Lucky Rabbit",
+    "explain_kk": "Rabbit – қоян."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The earliest Mickey Mouse entered the public ___ in 2024. (1 word)",
+    "accept": [
+     "domain"
+    ],
+    "focus": "vocab",
+    "evidence": "entered the public domain",
+    "explain_kk": "public domain – қоғамдық игілік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bankrupt",
+    "ipa": "/ˈbæŋkrʌpt/",
+    "pos": "adjective",
+    "kk": "банкрот",
+    "example": "The company went bankrupt."
+   },
+   {
+    "word": "negotiate",
+    "ipa": "/nɪˈɡəʊʃieɪt/",
+    "pos": "verb",
+    "kk": "келіссөз жүргізу",
+    "example": "Negotiate a deal."
+   },
+   {
+    "word": "distributor",
+    "ipa": "/dɪˈstrɪbjətə/",
+    "pos": "noun",
+    "kk": "таратушы",
+    "example": "A film distributor."
+   },
+   {
+    "word": "loyal",
+    "ipa": "/ˈlɔɪəl/",
+    "pos": "adjective",
+    "kk": "адал",
+    "example": "A loyal friend."
+   },
+   {
+    "word": "synchronised",
+    "ipa": "/ˈsɪŋkrənaɪzd/",
+    "pos": "adjective",
+    "kk": "синхрондалған",
+    "example": "Synchronised swimming."
+   },
+   {
+    "word": "bolder",
+    "ipa": "/ˈbəʊldə/",
+    "pos": "adjective",
+    "kk": "батылырақ",
+    "example": "A bolder plan."
+   },
+   {
+    "word": "folly",
+    "ipa": "/ˈfɒli/",
+    "pos": "noun",
+    "kk": "ақымақтық",
+    "example": "An act of folly."
+   },
+   {
+    "word": "illusion",
+    "ipa": "/ɪˈluːʒn/",
+    "pos": "noun",
+    "kk": "елес",
+    "example": "An optical illusion."
+   },
+   {
+    "word": "bitterness",
+    "ipa": "/ˈbɪtənəs/",
+    "pos": "noun",
+    "kk": "ащы реніш",
+    "example": "Years of bitterness."
+   },
+   {
+    "word": "immersive",
+    "ipa": "/ɪˈmɜːsɪv/",
+    "pos": "adjective",
+    "kk": "толық қамтитын",
+    "example": "An immersive game."
+   },
+   {
+    "word": "persistence",
+    "ipa": "/pəˈsɪstəns/",
+    "pos": "noun",
+    "kk": "табандылық",
+    "example": "Hard work and persistence."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on biographies of Walt Disney and histories of animation"
+  }
+ },
+ {
+  "id": "b2-r-259",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "When the Sahara was green",
+  "minutes": 11,
+  "text": [
+   "Today the Sahara is the largest hot desert in the world, covering much of North Africa with sand, rock and gravel. In many areas it receives almost no rain for years at a time. Yet scattered across this harsh landscape are clues that it was once very different: rock paintings of giraffes, elephants and cattle, the bones of crocodiles and hippopotamuses, and the remains of ancient lakes.",
+   "Scientists now know that between roughly eleven thousand and five thousand years ago, during a period known as the African Humid Period, much of the Sahara was covered with grassland, shrubs and trees, dotted with lakes and rivers. One of these lakes, known as Lake Mega-Chad, is thought to have been larger than the Caspian Sea, the largest lake in the world today. The modern Lake Chad is only a tiny remnant of it.",
+   "The cause of this green period lies in the sky. The Earth's orbit and the tilt of its axis change slowly over tens of thousands of years. Around ten thousand years ago, these changes meant that the Northern Hemisphere received more sunlight in summer. This strengthened the West African monsoon, pushing rain much further north than it reaches today.",
+   "People took advantage of the wetter conditions. At a site called Gobero, in Niger, archaeologists have found hundreds of human burials alongside fish bones, harpoons and the remains of crocodiles, evidence of communities who lived by a lake in what is now empty desert. Rock art in places such as the mountains of southern Algeria and south-western Egypt shows hunting scenes, herds of cattle and even people who appear to be swimming.",
+   "Gradually, as the Earth's orbit continued to change, the monsoon weakened and the rains retreated south. Scientists still debate how quickly the Sahara dried out. Some evidence suggests a relatively sudden change in some regions, possibly made faster by feedback effects: as plants disappeared, the ground reflected more sunlight and released less moisture, reducing rainfall further. A few researchers have also suggested that the grazing of cattle may have accelerated the process, although this idea is controversial.",
+   "As the land became drier, people moved towards more reliable sources of water, including the Nile Valley. Some historians believe this migration contributed to the rise of early Egyptian civilisation.",
+   "Even as a desert, the Sahara plays an important role in the planet's systems. Every year, winds carry millions of tonnes of dust across the Atlantic Ocean. Some of this dust, rich in minerals such as phosphorus, falls on the Amazon rainforest, helping to fertilise its soils. The story of the green Sahara is a reminder that climates can change dramatically and that landscapes which seem permanent may, over longer periods, be anything but."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "How to cross the Sahara",
+     "The history of Lake Chad's fishing industry",
+     "Egyptian pyramids",
+     "Evidence that the Sahara was once green and why it changed"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "much of the Sahara was covered with grassland, shrubs and trees",
+    "explain_kk": "Жасыл Сахара."
+   },
+   {
+    "prompt": "Which of these is evidence of a different Sahara in the past?",
+    "options": [
+     "Modern roads",
+     "Oil wells",
+     "Rock paintings of giraffes and elephants",
+     "Snow"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "rock paintings of giraffes, elephants and cattle",
+    "explain_kk": "Жартас суреттері."
+   },
+   {
+    "prompt": "Lake Mega-Chad may have been larger than today's Caspian Sea.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "is thought to have been larger than the Caspian Sea"
+   },
+   {
+    "prompt": "What caused the African Humid Period?",
+    "options": [
+     "Volcanic eruptions",
+     "Changes in the Earth's orbit and tilt that strengthened the monsoon",
+     "Human irrigation",
+     "Melting glaciers in Africa"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "these changes meant that the Northern Hemisphere received more sunlight in summer",
+    "explain_kk": "Орбита өзгерісі."
+   },
+   {
+    "prompt": "The word 'remnant' in paragraph 2 is closest in meaning to",
+    "options": [
+     "a small remaining part",
+     "a new lake",
+     "a copy",
+     "a river"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "only a tiny remnant of it",
+    "explain_kk": "remnant – қалдық."
+   },
+   {
+    "prompt": "What was found at Gobero?",
+    "options": [
+     "Pyramids",
+     "Ancient coins",
+     "Dinosaur bones",
+     "Human burials with fish bones and harpoons"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "hundreds of human burials alongside fish bones, harpoons",
+    "explain_kk": "Жерлеулер мен балық сүйектері."
+   },
+   {
+    "prompt": "Scientists agree that the Sahara dried out slowly everywhere.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Талас бар.",
+    "evidence": "Scientists still debate how quickly the Sahara dried out"
+   },
+   {
+    "prompt": "How could the disappearance of plants make the climate drier?",
+    "options": [
+     "Plants caused rain directly",
+     "Animals drank all the water",
+     "Bare ground reflected more sunlight and released less moisture",
+     "Wind stopped blowing"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the ground reflected more sunlight and released less moisture",
+    "explain_kk": "Кері байланыс әсері."
+   },
+   {
+    "prompt": "All researchers accept that cattle grazing sped up desertification.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Даулы.",
+    "evidence": "this idea is controversial"
+   },
+   {
+    "prompt": "Where did people move as the land dried out?",
+    "options": [
+     "To Europe",
+     "Towards reliable water sources such as the Nile Valley",
+     "To the Atlantic coast only",
+     "Into caves"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "people moved towards more reliable sources of water, including the Nile Valley",
+    "explain_kk": "Ніл аңғарына."
+   },
+   {
+    "prompt": "Saharan dust contains phosphorus that helps fertilise the Amazon.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "rich in minerals such as phosphorus, falls on the Amazon rainforest"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The wet period is known as the African ___ Period. (1 word)",
+    "accept": [
+     "Humid"
+    ],
+    "focus": "vocab",
+    "evidence": "the African Humid Period",
+    "explain_kk": "humid – ылғалды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The strengthened West African ___ pushed rain further north. (1 word)",
+    "accept": [
+     "monsoon"
+    ],
+    "focus": "vocab",
+    "evidence": "This strengthened the West African monsoon",
+    "explain_kk": "monsoon – муссон."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "gravel",
+    "ipa": "/ˈɡrævl/",
+    "pos": "noun",
+    "kk": "қиыршық тас",
+    "example": "A gravel path."
+   },
+   {
+    "word": "scattered",
+    "ipa": "/ˈskætəd/",
+    "pos": "adjective",
+    "kk": "шашыраңқы",
+    "example": "Scattered villages."
+   },
+   {
+    "word": "shrubs",
+    "ipa": "/ʃrʌbz/",
+    "pos": "noun",
+    "kk": "бұталар",
+    "example": "Small shrubs."
+   },
+   {
+    "word": "dotted",
+    "ipa": "/ˈdɒtɪd/",
+    "pos": "adjective",
+    "kk": "нүктелей орналасқан",
+    "example": "Dotted with lakes."
+   },
+   {
+    "word": "remnant",
+    "ipa": "/ˈremnənt/",
+    "pos": "noun",
+    "kk": "қалдық",
+    "example": "A remnant of the past."
+   },
+   {
+    "word": "axis",
+    "ipa": "/ˈæksɪs/",
+    "pos": "noun",
+    "kk": "ось",
+    "example": "The Earth's axis."
+   },
+   {
+    "word": "harpoons",
+    "ipa": "/hɑːˈpuːnz/",
+    "pos": "noun",
+    "kk": "гарпундар",
+    "example": "Fishing harpoons."
+   },
+   {
+    "word": "accelerated",
+    "ipa": "/əkˈseləreɪtɪd/",
+    "pos": "verb",
+    "kk": "жылдамдатты",
+    "example": "Growth accelerated."
+   },
+   {
+    "word": "migration",
+    "ipa": "/maɪˈɡreɪʃn/",
+    "pos": "noun",
+    "kk": "көші-қон",
+    "example": "Bird migration."
+   },
+   {
+    "word": "fertilise",
+    "ipa": "/ˈfɜːtəlaɪz/",
+    "pos": "verb",
+    "kk": "тыңайту",
+    "example": "Fertilise the soil."
+   },
+   {
+    "word": "permanent",
+    "ipa": "/ˈpɜːmənənt/",
+    "pos": "adjective",
+    "kk": "тұрақты, мәңгі",
+    "example": "A permanent change."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on palaeoclimate research on the African Humid Period and archaeological work at Gobero"
+  }
+ },
+ {
+  "id": "b2-r-260",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "work",
+  "title": "The influencer economy: dream job or harsh market?",
+  "minutes": 11,
+  "text": [
+   "Ask children what they want to be when they grow up, and many will no longer say doctor, teacher or astronaut. In a 2019 survey of children aged eight to twelve in the United States and the United Kingdom, being a YouTuber was a more popular choice than being an astronaut. Social media influencers, people who build large online audiences and earn money from them, have become some of the most visible figures of the digital age.",
+   "The so-called creator economy has grown rapidly. Successful influencers earn money in several ways: a share of advertising revenue from platforms, paid partnerships with brands that want to reach their followers, subscriptions and donations from fans, and sales of their own products. A few have built businesses worth hundreds of millions of dollars.",
+   "The reality for most creators, however, is very different. Income is extremely unequal. A small group at the top earns the majority of the money, while most people who post content earn little or nothing. Many have to combine content creation with other jobs. Because visibility depends on platforms' algorithms, which can change without warning, an influencer's income can fall sharply overnight.",
+   "The pressure to produce constantly also takes a toll. Many creators describe feeling unable to take breaks for fear that their audience will move on, and burnout is a common topic in interviews. Unlike employees, most influencers have no sick pay, holidays or pensions, and they bear all the risks of their business themselves.",
+   "Influencers' power over their audiences has raised questions for regulators. Followers often feel a personal connection with the people they watch, a one-sided relationship that psychologists call 'parasocial', a term first used in the 1950s to describe audiences' feelings towards television presenters. This trust can be used to sell products, sometimes without making clear that the content is paid advertising. In many countries, including the United States and the United Kingdom, rules require influencers to label sponsored posts clearly. In 2023, France passed a law specifically regulating influencers, banning the promotion of certain products, such as cosmetic surgery, and requiring warnings on edited photographs.",
+   "There are also concerns about young people. Some children become influencers themselves, often managed by their parents, raising questions about privacy, consent and child labour. Several governments are considering rules to protect child influencers' earnings and their right to have content about them removed later in life.",
+   "For all these problems, the influencer economy has opened real opportunities. It allows people without traditional connections to reach large audiences, build communities around shared interests and earn a living from creativity, education or entertainment. The challenge is to see it clearly: not as an easy route to fame and wealth, but as a demanding and unpredictable form of work."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the writer's main point?",
+    "options": [
+     "The influencer economy offers opportunities but is demanding and unequal",
+     "Becoming an influencer is an easy way to get rich",
+     "Children should not use social media",
+     "Influencers are not real workers"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "not as an easy route to fame and wealth, but as a demanding and unpredictable form of work",
+    "explain_kk": "Мүмкіндік бар, бірақ қиын жұмыс."
+   },
+   {
+    "prompt": "In the 2019 survey, more children wanted to be astronauts than YouTubers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Керісінше.",
+    "evidence": "being a YouTuber was a more popular choice than being an astronaut"
+   },
+   {
+    "prompt": "Which is one way influencers earn money?",
+    "options": [
+     "Government salaries",
+     "Selling their accounts every month",
+     "Tax refunds",
+     "Paid partnerships with brands"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "paid partnerships with brands",
+    "explain_kk": "Брендтермен серіктестік."
+   },
+   {
+    "prompt": "What does the text say about income among creators?",
+    "options": [
+     "It is shared equally",
+     "Everyone earns a good salary",
+     "It is extremely unequal",
+     "Platforms pay everyone the same"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Income is extremely unequal",
+    "explain_kk": "Өте тең емес."
+   },
+   {
+    "prompt": "Why can an influencer's income suddenly fall?",
+    "options": [
+     "Taxes are increased",
+     "Algorithms can change without warning",
+     "Followers ask for refunds",
+     "Brands are banned"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "which can change without warning",
+    "explain_kk": "Алгоритмдер өзгереді."
+   },
+   {
+    "prompt": "The phrase 'takes a toll' in paragraph 4 is closest in meaning to",
+    "options": [
+     "has a harmful effect",
+     "costs money",
+     "brings success",
+     "is enjoyable"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "also takes a toll",
+    "explain_kk": "take a toll – зиянын тигізу."
+   },
+   {
+    "prompt": "Most influencers receive sick pay and pensions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жоқ.",
+    "evidence": "most influencers have no sick pay, holidays or pensions"
+   },
+   {
+    "prompt": "What is a 'parasocial' relationship?",
+    "options": [
+     "A friendship between two influencers",
+     "A business partnership",
+     "A family relationship",
+     "A one-sided feeling of connection with a media figure"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a one-sided relationship that psychologists call 'parasocial'",
+    "explain_kk": "Бір жақты байланыс."
+   },
+   {
+    "prompt": "The term 'parasocial' was first used to describe social media.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Теледидар жүргізушілеріне қатысты.",
+    "evidence": "to describe audiences' feelings towards television presenters"
+   },
+   {
+    "prompt": "What did France's 2023 law require?",
+    "options": [
+     "Influencers to pay a special tax",
+     "Influencers to be over 30",
+     "Warnings on edited photographs",
+     "A ban on all advertising"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "requiring warnings on edited photographs",
+    "explain_kk": "Өңделген суретке ескерту."
+   },
+   {
+    "prompt": "France has banned children from becoming influencers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Many creators describe ___ as a common problem. (1 word)",
+    "accept": [
+     "burnout"
+    ],
+    "focus": "vocab",
+    "evidence": "burnout is a common topic",
+    "explain_kk": "burnout – күйзеліп шаршау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Rules require influencers to label ___ posts clearly. (1 word)",
+    "accept": [
+     "sponsored"
+    ],
+    "focus": "vocab",
+    "evidence": "to label sponsored posts clearly",
+    "explain_kk": "sponsored – демеушілік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "visible",
+    "ipa": "/ˈvɪzəbl/",
+    "pos": "adjective",
+    "kk": "көзге көрінетін",
+    "example": "Highly visible."
+   },
+   {
+    "word": "revenue",
+    "ipa": "/ˈrevənjuː/",
+    "pos": "noun",
+    "kk": "табыс, кіріс",
+    "example": "Advertising revenue."
+   },
+   {
+    "word": "partnerships",
+    "ipa": "/ˈpɑːtnəʃɪps/",
+    "pos": "noun",
+    "kk": "серіктестіктер",
+    "example": "Business partnerships."
+   },
+   {
+    "word": "donations",
+    "ipa": "/dəʊˈneɪʃnz/",
+    "pos": "noun",
+    "kk": "қайырымдылық жарналары",
+    "example": "Donations from fans."
+   },
+   {
+    "word": "algorithms",
+    "ipa": "/ˈælɡərɪðəmz/",
+    "pos": "noun",
+    "kk": "алгоритмдер",
+    "example": "Search algorithms."
+   },
+   {
+    "word": "toll",
+    "ipa": "/təʊl/",
+    "pos": "noun",
+    "kk": "зиян, шығын",
+    "example": "Stress takes a toll."
+   },
+   {
+    "word": "burnout",
+    "ipa": "/ˈbɜːnaʊt/",
+    "pos": "noun",
+    "kk": "күйіп кету, шаршау",
+    "example": "Teacher burnout."
+   },
+   {
+    "word": "regulators",
+    "ipa": "/ˈreɡjuleɪtəz/",
+    "pos": "noun",
+    "kk": "реттеушілер",
+    "example": "Financial regulators."
+   },
+   {
+    "word": "sponsored",
+    "ipa": "/ˈspɒnsəd/",
+    "pos": "adjective",
+    "kk": "демеушілік",
+    "example": "Sponsored content."
+   },
+   {
+    "word": "consent",
+    "ipa": "/kənˈsent/",
+    "pos": "noun",
+    "kk": "келісім",
+    "example": "Written consent."
+   },
+   {
+    "word": "unpredictable",
+    "ipa": "/ˌʌnprɪˈdɪktəbl/",
+    "pos": "adjective",
+    "kk": "болжап болмайтын",
+    "example": "Unpredictable results."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on surveys of children's career goals and reports on the creator economy and influencer regulation"
+  }
+ }
+]

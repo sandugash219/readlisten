@@ -1,0 +1,1310 @@
+[
+ {
+  "id": "b2-r-211",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Galileo and the Church: more than science versus religion",
+  "minutes": 11,
+  "text": [
+   "In June 1633, the sixty-nine-year-old Italian scientist Galileo Galilei knelt before a court of the Roman Inquisition and formally rejected the idea that the Earth moves around the Sun. He was sentenced to house arrest, where he remained until his death nine years later. The trial has often been told as a simple story of science against religion. The reality was more complicated.",
+   "The idea that the Earth orbits the Sun was not Galileo's. It had been proposed by the Polish astronomer Nicolaus Copernicus in a book published in 1543. For decades, the Catholic Church did not consider the theory dangerous, partly because it was presented as a mathematical model rather than a description of reality. What changed was the telescope. From 1609, Galileo used an improved version of the new instrument to observe mountains on the Moon, four moons circling Jupiter and the phases of Venus. These observations did not prove Copernicus right, but they made the traditional Earth-centred model much harder to defend.",
+   "Galileo was a brilliant writer and a sharp, sometimes arrogant debater, and he made powerful enemies. In 1616, the Church declared the Copernican theory 'foolish and absurd in philosophy' and contrary to Scripture, and Galileo was warned not to hold or defend it. For several years he obeyed.",
+   "In 1623, however, his friend and admirer Maffeo Barberini became Pope Urban VIII. Encouraged, Galileo wrote 'Dialogue Concerning the Two Chief World Systems', published in 1632. The book was supposed to present both views fairly, but it clearly favoured Copernicus. Worse, the defender of the traditional view was a character called Simplicio, a name that suggested 'simpleton', and some of the Pope's own arguments were put into his mouth. Urban felt personally betrayed. Political pressures, including the Thirty Years' War, also made him unwilling to appear weak on matters of faith.",
+   "Historians also point out that Galileo's scientific case was not as strong as he claimed. His favourite proof of the Earth's motion, an explanation of the tides, was wrong. A rival model proposed by the Danish astronomer Tycho Brahe, in which the planets orbit the Sun while the Sun orbits the Earth, also fitted the observations of the time.",
+   "Galileo continued to work under house arrest and wrote one of his most important books, on motion and the strength of materials, which was smuggled out and published in the Netherlands. In 1992, Pope John Paul II formally acknowledged that the Church had made mistakes in its treatment of Galileo."
+  ],
+  "questions": [
+   {
+    "prompt": "What point does the writer make in the first paragraph?",
+    "options": [
+     "Galileo was innocent",
+     "The trial was more complicated than a simple conflict",
+     "The Church was always against science",
+     "Galileo escaped punishment"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "The reality was more complicated",
+    "explain_kk": "Шындық күрделірек."
+   },
+   {
+    "prompt": "Galileo was the first to suggest that the Earth orbits the Sun.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Коперник ұсынған.",
+    "evidence": "The idea that the Earth orbits the Sun was not Galileo's"
+   },
+   {
+    "prompt": "Why did the Church at first not consider Copernicus's theory dangerous?",
+    "options": [
+     "It was presented as a mathematical model",
+     "It was written in Polish",
+     "Nobody read it",
+     "The Pope agreed with it"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it was presented as a mathematical model rather than a description of reality",
+    "explain_kk": "Математикалық модель ретінде ұсынылды."
+   },
+   {
+    "prompt": "Galileo's telescope observations proved Copernicus right.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлелдемеді.",
+    "evidence": "These observations did not prove Copernicus right"
+   },
+   {
+    "prompt": "How does the writer describe Galileo's personality?",
+    "options": [
+     "Shy and modest",
+     "Careless",
+     "Deeply religious and quiet",
+     "Brilliant but sometimes arrogant"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a brilliant writer and a sharp, sometimes arrogant debater",
+    "explain_kk": "Тапқыр, кейде менмен."
+   },
+   {
+    "prompt": "Galileo ignored the Church's 1616 warning immediately.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше жыл бағынды.",
+    "evidence": "For several years he obeyed"
+   },
+   {
+    "prompt": "Why did Urban VIII feel betrayed?",
+    "options": [
+     "Galileo left Italy",
+     "Galileo criticised the war",
+     "His own arguments were given to a foolish character",
+     "Galileo refused to visit him"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "some of the Pope's own arguments were put into his mouth",
+    "explain_kk": "Өз дәлелдері ақымақ кейіпкерге берілді."
+   },
+   {
+    "prompt": "The word 'simpleton' suggests a person who is",
+    "options": [
+     "wise",
+     "foolish",
+     "religious",
+     "old"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "a name that suggested 'simpleton'",
+    "explain_kk": "simpleton – ақымақ, аңқау."
+   },
+   {
+    "prompt": "Galileo's explanation of the tides was correct.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қате болды.",
+    "evidence": "an explanation of the tides, was wrong"
+   },
+   {
+    "prompt": "Why does the writer mention Tycho Brahe's model?",
+    "options": [
+     "To show that Galileo's evidence was not decisive",
+     "To praise Danish science",
+     "To explain the tides",
+     "To criticise Copernicus"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "also fitted the observations of the time",
+    "explain_kk": "Галилейдің дәлелі шешуші болмады."
+   },
+   {
+    "prompt": "Galileo stopped all scientific work after his trial.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жұмысын жалғастырды.",
+    "evidence": "Galileo continued to work under house arrest"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Galileo's last major book was ___ out and published in the Netherlands. (1 word)",
+    "accept": [
+     "smuggled"
+    ],
+    "focus": "vocab",
+    "evidence": "which was smuggled out",
+    "explain_kk": "smuggle – жасырын алып шығу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 1616, the Church called the Copernican theory 'foolish and ___ in philosophy'. (1 word)",
+    "accept": [
+     "absurd"
+    ],
+    "focus": "vocab",
+    "evidence": "'foolish and absurd in philosophy'",
+    "explain_kk": "absurd – ақылға қонымсыз."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "knelt",
+    "ipa": "/nelt/",
+    "pos": "verb",
+    "kk": "тізерлеп тұрды",
+    "example": "He knelt down."
+   },
+   {
+    "word": "sentenced",
+    "ipa": "/ˈsentənst/",
+    "pos": "verb",
+    "kk": "үкім шығарылды",
+    "example": "Sentenced to prison."
+   },
+   {
+    "word": "orbits",
+    "ipa": "/ˈɔːbɪts/",
+    "pos": "verb",
+    "kk": "айналады",
+    "example": "The Moon orbits the Earth."
+   },
+   {
+    "word": "phases",
+    "ipa": "/ˈfeɪzɪz/",
+    "pos": "noun",
+    "kk": "фазалар",
+    "example": "Phases of the Moon."
+   },
+   {
+    "word": "arrogant",
+    "ipa": "/ˈærəɡənt/",
+    "pos": "adjective",
+    "kk": "менмен",
+    "example": "An arrogant man."
+   },
+   {
+    "word": "contrary",
+    "ipa": "/ˈkɒntrəri/",
+    "pos": "adjective",
+    "kk": "қарама-қайшы",
+    "example": "Contrary to the rules."
+   },
+   {
+    "word": "obeyed",
+    "ipa": "/əˈbeɪd/",
+    "pos": "verb",
+    "kk": "бағынды",
+    "example": "He obeyed the law."
+   },
+   {
+    "word": "favoured",
+    "ipa": "/ˈfeɪvəd/",
+    "pos": "verb",
+    "kk": "қолдады",
+    "example": "The plan favoured the rich."
+   },
+   {
+    "word": "betrayed",
+    "ipa": "/bɪˈtreɪd/",
+    "pos": "adjective",
+    "kk": "опасыздыққа ұшыраған",
+    "example": "He felt betrayed."
+   },
+   {
+    "word": "smuggled",
+    "ipa": "/ˈsmʌɡld/",
+    "pos": "verb",
+    "kk": "жасырын алып өтті",
+    "example": "Goods were smuggled."
+   },
+   {
+    "word": "acknowledged",
+    "ipa": "/əkˈnɒlɪdʒd/",
+    "pos": "verb",
+    "kk": "мойындады",
+    "example": "She acknowledged the error."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical studies of the Galileo affair"
+  }
+ },
+ {
+  "id": "b2-r-212",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Tetris: the game that escaped the Soviet Union",
+  "minutes": 11,
+  "text": [
+   "In June 1984, Alexey Pajitnov, a software engineer at the Soviet Academy of Sciences in Moscow, was testing a new computer. To check its abilities, he wrote a simple puzzle game inspired by pentominoes, a board game with pieces made of five squares. He reduced the pieces to four squares each, called tetrominoes, and made them fall from the top of the screen. Players had to rotate and move them to complete horizontal lines, which then disappeared. He named the game Tetris, combining 'tetra', the Greek for four, with tennis, his favourite sport.",
+   "The game spread quickly among computer users in Moscow, copied from one machine to another on floppy disks. But in the Soviet Union, private individuals could not own or sell software; anything Pajitnov created at work belonged to the state. He earned no money from his invention for more than a decade.",
+   "The story of how Tetris reached the West reads like a spy novel. A British businessman, Robert Stein, saw a version of the game in Hungary and began selling the rights to Western companies before he had actually obtained them from the Soviets. Several companies ended up believing they owned the same rights. In 1989, a Dutch-American game designer, Henk Rogers, flew to Moscow without an official invitation and managed to meet the state agency that controlled software exports. He secured the rights for handheld consoles for Nintendo, which bundled Tetris with its new Game Boy. Tens of millions of copies were sold, making it one of the most successful games of all time.",
+   "Psychologists have studied the game's remarkable hold on players. Some people who play for hours report the 'Tetris effect': they continue to see falling blocks when they close their eyes, or imagine fitting real objects, such as cars or buildings, together. Research has also suggested more serious uses. In studies at the University of Oxford, people who played Tetris shortly after watching disturbing film scenes had fewer intrusive memories of them later, possibly because the game competes for the same visual processing resources in the brain. Researchers are exploring whether this could help prevent symptoms of post-traumatic stress.",
+   "Pajitnov moved to the United States in the 1990s and, in 1996, finally began receiving royalties when he and Rogers founded The Tetris Company. Decades later, the game continues to attract new players, and in 2023 a thirteen-year-old American player became the first person known to 'beat' the original Nintendo version by making it crash."
+  ],
+  "questions": [
+   {
+    "prompt": "What inspired Tetris?",
+    "options": [
+     "A Japanese video game",
+     "Tennis",
+     "A Soviet computer manual",
+     "A board game called pentominoes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "inspired by pentominoes, a board game",
+    "explain_kk": "Пентомино ойыны."
+   },
+   {
+    "prompt": "Each Tetris piece is made of five squares.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Төрт шаршыдан.",
+    "evidence": "He reduced the pieces to four squares each"
+   },
+   {
+    "prompt": "Where does the name 'Tetris' come from?",
+    "options": [
+     "A Russian city",
+     "The name of a computer",
+     "'Tetra' and tennis",
+     "Pajitnov's daughter"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "combining 'tetra', the Greek for four, with tennis",
+    "explain_kk": "Тетра + теннис."
+   },
+   {
+    "prompt": "Why did Pajitnov earn no money from Tetris for many years?",
+    "options": [
+     "The game was unpopular",
+     "Software created at work belonged to the state",
+     "He gave it away",
+     "He lost the files"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "anything Pajitnov created at work belonged to the state",
+    "explain_kk": "Мемлекетке тиесілі болды."
+   },
+   {
+    "prompt": "Robert Stein had obtained the rights before he started selling them.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Алдымен сатқан.",
+    "evidence": "before he had actually obtained them from the Soviets"
+   },
+   {
+    "prompt": "Why does the writer say the story 'reads like a spy novel'?",
+    "options": [
+     "It was full of confusion, secret deals and an uninvited trip to Moscow",
+     "It involved real spies",
+     "It was written by a novelist",
+     "It ended in a court case"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "flew to Moscow without an official invitation",
+    "explain_kk": "Құпия келісімдер мен шатасу."
+   },
+   {
+    "prompt": "What did Henk Rogers secure?",
+    "options": [
+     "Rights for personal computers",
+     "The right to change the game",
+     "A job in Moscow",
+     "Rights for handheld consoles for Nintendo"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "He secured the rights for handheld consoles for Nintendo",
+    "explain_kk": "Nintendo үшін құқық."
+   },
+   {
+    "prompt": "What is the 'Tetris effect'?",
+    "options": [
+     "Getting better at maths",
+     "Losing interest in games",
+     "Continuing to see falling blocks after playing",
+     "Feeling sleepy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "they continue to see falling blocks when they close their eyes",
+    "explain_kk": "Ойыннан кейін блоктарды көре беру."
+   },
+   {
+    "prompt": "What did the Oxford studies suggest?",
+    "options": [
+     "Tetris causes bad dreams",
+     "Playing Tetris after disturbing scenes reduced intrusive memories",
+     "Tetris improves eyesight",
+     "Films are more relaxing than games"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "had fewer intrusive memories of them later",
+    "explain_kk": "Мазасыз естеліктерді азайтты."
+   },
+   {
+    "prompt": "The word 'intrusive' in paragraph 4 is closest in meaning to",
+    "options": [
+     "unwanted and disturbing",
+     "pleasant",
+     "forgotten",
+     "clear"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "fewer intrusive memories",
+    "explain_kk": "intrusive – еріксіз келетін."
+   },
+   {
+    "prompt": "Pajitnov began receiving royalties in 1996.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "in 1996, finally began receiving royalties"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Tetris pieces are called ___. (1 word)",
+    "accept": [
+     "tetrominoes"
+    ],
+    "focus": "vocab",
+    "evidence": "called tetrominoes",
+    "explain_kk": "tetrominoes – тетромино."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Tetris was sold together with Nintendo's new Game ___. (1 word)",
+    "accept": [
+     "Boy"
+    ],
+    "focus": "vocab",
+    "evidence": "bundled Tetris with its new Game Boy",
+    "explain_kk": "Game Boy – портативті приставка."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "inspired",
+    "ipa": "/ɪnˈspaɪəd/",
+    "pos": "adjective",
+    "kk": "шабыттанған",
+    "example": "Inspired by nature."
+   },
+   {
+    "word": "rotate",
+    "ipa": "/rəʊˈteɪt/",
+    "pos": "verb",
+    "kk": "айналдыру",
+    "example": "Rotate the picture."
+   },
+   {
+    "word": "horizontal",
+    "ipa": "/ˌhɒrɪˈzɒntl/",
+    "pos": "adjective",
+    "kk": "көлденең",
+    "example": "A horizontal line."
+   },
+   {
+    "word": "floppy",
+    "ipa": "/ˈflɒpi/",
+    "pos": "adjective",
+    "kk": "иілгіш (дискета)",
+    "example": "Floppy disks."
+   },
+   {
+    "word": "obtained",
+    "ipa": "/əbˈteɪnd/",
+    "pos": "verb",
+    "kk": "алды",
+    "example": "He obtained permission."
+   },
+   {
+    "word": "exports",
+    "ipa": "/ˈekspɔːts/",
+    "pos": "noun",
+    "kk": "экспорт",
+    "example": "Oil exports."
+   },
+   {
+    "word": "consoles",
+    "ipa": "/ˈkɒnsəʊlz/",
+    "pos": "noun",
+    "kk": "ойын приставкалары",
+    "example": "Game consoles."
+   },
+   {
+    "word": "bundled",
+    "ipa": "/ˈbʌndld/",
+    "pos": "verb",
+    "kk": "бірге ұсынды",
+    "example": "Software bundled with a PC."
+   },
+   {
+    "word": "intrusive",
+    "ipa": "/ɪnˈtruːsɪv/",
+    "pos": "adjective",
+    "kk": "мазалайтын",
+    "example": "Intrusive thoughts."
+   },
+   {
+    "word": "symptoms",
+    "ipa": "/ˈsɪmptəmz/",
+    "pos": "noun",
+    "kk": "белгілер",
+    "example": "Flu symptoms."
+   },
+   {
+    "word": "royalties",
+    "ipa": "/ˈrɔɪəltiz/",
+    "pos": "noun",
+    "kk": "авторлық төлемдер",
+    "example": "Book royalties."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of Tetris and research by E. Holmes et al. (Oxford)"
+  }
+ },
+ {
+  "id": "b2-r-213",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "What twins tell us about nature and nurture",
+  "minutes": 11,
+  "text": [
+   "Are we shaped more by our genes or by our environment? This question, often called 'nature versus nurture', is one of the oldest in science. One of the most powerful tools for answering it has been the study of twins.",
+   "There are two kinds of twins. Identical twins develop from a single fertilised egg that splits in two, so they share almost all of their genes. Non-identical, or fraternal, twins develop from two separate eggs and share on average about half of their genes, like ordinary brothers and sisters. Because both types of twins usually grow up in the same family, at the same time, scientists can compare them. If identical twins are much more similar in a particular trait than fraternal twins, this suggests that genes play an important role in it.",
+   "Using this method, researchers estimate 'heritability': the proportion of differences between people in a population that can be linked to genetic differences. Height, for example, has a heritability of about eighty per cent in well-fed populations. Intelligence test scores, personality traits and even the risk of some mental illnesses also show significant heritability, often around forty to sixty per cent.",
+   "The most dramatic evidence came from twins who had been separated at birth and raised in different families. From 1979, the Minnesota Study of Twins Reared Apart examined more than a hundred such pairs. Some showed astonishing similarities. In the most famous case, two American men, both named Jim by their adoptive families, met for the first time at the age of thirty-nine. Both had married women called Linda, divorced them and married women called Betty. Both had a dog named Toy and worked part-time as deputy sheriffs.",
+   "However, scientists warn against misunderstanding these results. Heritability describes populations, not individuals; it does not mean that eighty per cent of your height comes from your genes. It can also change with the environment: when everyone has good nutrition, differences in height depend more on genes. Coincidences like those of the 'Jim twins' make good stories, but they can mislead, since any two people will share some surprising similarities by chance.",
+   "Modern research has also shown that genes and environment constantly interact. Genes can make a person more sensitive to certain experiences, and experiences can influence how genes are expressed. Most scientists now agree that the question is not nature or nurture, but how the two work together."
+  ],
+  "questions": [
+   {
+    "prompt": "Why are twins useful for studying nature and nurture?",
+    "options": [
+     "They always live apart",
+     "They have no environment",
+     "They are very common",
+     "Identical and fraternal twins share different amounts of genes"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Identical twins develop from a single fertilised egg",
+    "explain_kk": "Гендер үлесі әр түрлі."
+   },
+   {
+    "prompt": "Fraternal twins share almost all of their genes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жартысына жуығы.",
+    "evidence": "share on average about half of their genes"
+   },
+   {
+    "prompt": "What does it suggest if identical twins are much more similar than fraternal twins in a trait?",
+    "options": [
+     "The environment is more important",
+     "The test was wrong",
+     "Genes play an important role",
+     "The twins lived apart"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "this suggests that genes play an important role in it",
+    "explain_kk": "Гендер маңызды."
+   },
+   {
+    "prompt": "What does 'heritability' measure?",
+    "options": [
+     "How much of a person's trait comes from genes",
+     "The proportion of differences in a population linked to genetic differences",
+     "The number of genes a person has",
+     "How similar twins look"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the proportion of differences between people in a population that can be linked to genetic differences",
+    "explain_kk": "Популяциядағы айырмашылықтың генетикалық үлесі."
+   },
+   {
+    "prompt": "Height has a heritability of around eighty per cent in well-fed populations.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Height, for example, has a heritability of about eighty per cent in well-fed populations"
+   },
+   {
+    "prompt": "The Minnesota study examined more than a hundred pairs of twins raised apart.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "examined more than a hundred such pairs"
+   },
+   {
+    "prompt": "What is surprising about the 'Jim twins'?",
+    "options": [
+     "They had many similar life details despite growing up apart",
+     "They looked different",
+     "They were raised together",
+     "They became scientists"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Both had married women called Linda",
+    "explain_kk": "Бөлек өссе де, ұқсастықтары көп."
+   },
+   {
+    "prompt": "Heritability tells us how much of an individual's height comes from genes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жеке адамға емес, популяцияға қатысты.",
+    "evidence": "Heritability describes populations, not individuals"
+   },
+   {
+    "prompt": "Why can coincidences like the 'Jim twins' mislead?",
+    "options": [
+     "They are always invented",
+     "Twins usually lie",
+     "Names are inherited",
+     "Any two people share some surprising similarities by chance"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "any two people will share some surprising similarities by chance",
+    "explain_kk": "Кездейсоқ ұқсастық кез келгенде болады."
+   },
+   {
+    "prompt": "The word 'interact' in the last paragraph is closest in meaning to",
+    "options": [
+     "stay separate",
+     "compete",
+     "influence each other",
+     "disappear"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "genes and environment constantly interact",
+    "explain_kk": "interact – өзара әрекеттесу."
+   },
+   {
+    "prompt": "Most scientists now believe that only genes matter.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екеуі бірге.",
+    "evidence": "the question is not nature or nurture, but how the two work together"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Non-identical twins are also called ___ twins. (1 word)",
+    "accept": [
+     "fraternal"
+    ],
+    "focus": "vocab",
+    "evidence": "Non-identical, or fraternal, twins",
+    "explain_kk": "fraternal – егіз (бір жұмыртқадан емес)."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Both 'Jim twins' worked part-time as deputy ___. (1 word)",
+    "accept": [
+     "sheriffs"
+    ],
+    "focus": "vocab",
+    "evidence": "worked part-time as deputy sheriffs",
+    "explain_kk": "sheriff – шериф."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "nurture",
+    "ipa": "/ˈnɜːtʃə/",
+    "pos": "noun",
+    "kk": "тәрбие, орта",
+    "example": "Nature and nurture."
+   },
+   {
+    "word": "fertilised",
+    "ipa": "/ˈfɜːtəlaɪzd/",
+    "pos": "adjective",
+    "kk": "ұрықтанған",
+    "example": "A fertilised egg."
+   },
+   {
+    "word": "trait",
+    "ipa": "/treɪt/",
+    "pos": "noun",
+    "kk": "қасиет, белгі",
+    "example": "A personality trait."
+   },
+   {
+    "word": "heritability",
+    "ipa": "/ˌherɪtəˈbɪləti/",
+    "pos": "noun",
+    "kk": "тұқым қуалаушылық",
+    "example": "High heritability."
+   },
+   {
+    "word": "proportion",
+    "ipa": "/prəˈpɔːʃn/",
+    "pos": "noun",
+    "kk": "үлес",
+    "example": "A large proportion."
+   },
+   {
+    "word": "significant",
+    "ipa": "/sɪɡˈnɪfɪkənt/",
+    "pos": "adjective",
+    "kk": "маңызды, елеулі",
+    "example": "A significant change."
+   },
+   {
+    "word": "reared",
+    "ipa": "/rɪəd/",
+    "pos": "verb",
+    "kk": "тәрбиеленген",
+    "example": "Reared on a farm."
+   },
+   {
+    "word": "adoptive",
+    "ipa": "/əˈdɒptɪv/",
+    "pos": "adjective",
+    "kk": "асырап алған",
+    "example": "Adoptive parents."
+   },
+   {
+    "word": "nutrition",
+    "ipa": "/njuˈtrɪʃn/",
+    "pos": "noun",
+    "kk": "тамақтану",
+    "example": "Good nutrition."
+   },
+   {
+    "word": "coincidences",
+    "ipa": "/kəʊˈɪnsɪdənsɪz/",
+    "pos": "noun",
+    "kk": "кездейсоқ сәйкестіктер",
+    "example": "Strange coincidences."
+   },
+   {
+    "word": "expressed",
+    "ipa": "/ɪkˈsprest/",
+    "pos": "verb",
+    "kk": "көрініс тапты",
+    "example": "Genes are expressed."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on twin research, including the Minnesota Study of Twins Reared Apart"
+  }
+ },
+ {
+  "id": "b2-r-214",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Vikings in America: five hundred years before Columbus",
+  "minutes": 11,
+  "text": [
+   "For centuries, Christopher Columbus was celebrated as the European who 'discovered' America in 1492. Yet there is now firm evidence that Norse explorers, often called Vikings, reached North America around five hundred years earlier.",
+   "The first clues came from two Icelandic texts known as the Vinland sagas, written down in the thirteenth century but describing events from around the year 1000. They tell how Leif Erikson, the son of Erik the Red, who had founded Norse settlements in Greenland, sailed west and found new lands. One he called Helluland, 'land of flat stones'; another Markland, 'land of forests'; and a third Vinland, often translated as 'land of wine', where wild grapes were said to grow. The sagas also describe conflicts with local people, whom the Norse called Skraelings.",
+   "For a long time, many historians treated the sagas as legends. That changed in 1960, when the Norwegian explorer Helge Ingstad and his wife, the archaeologist Anne Stine Ingstad, followed clues from old maps and local knowledge to L'Anse aux Meadows, on the northern tip of the Canadian island of Newfoundland. Excavations there revealed the remains of eight buildings constructed in the Norse style from turf over wooden frames, together with objects such as a bronze cloak pin and iron nails. It remains the only confirmed Norse site in the Americas.",
+   "Dating the site precisely was difficult until 2021, when scientists used an unusual method. They knew that a powerful solar storm in the year 993 had left a sharp increase in a type of carbon in tree rings around the world. By finding this signal in wood cut by the Norse with metal tools, they could count the rings and show that the trees had been cut in the year 1021, exactly one thousand years before the study.",
+   "L'Anse aux Meadows does not appear to have been a permanent settlement. It was probably a base used for a few years by perhaps eighty to a hundred people, who repaired ships and explored further south. The discovery of butternuts, which do not grow that far north, suggests that they travelled at least as far as the Gulf of St Lawrence.",
+   "Why did the Norse not stay? Historians suggest several reasons: the distance from Greenland and Scandinavia, conflicts with indigenous peoples, and the small size of the Greenland colony, which could not supply many settlers. Their voyages left little lasting impact, unlike those of Columbus, which began centuries of European colonisation."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main claim of the first paragraph?",
+    "options": [
+     "Columbus never reached America",
+     "Norse explorers reached America about five centuries before Columbus",
+     "Vikings founded the USA",
+     "Columbus was a Viking"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Norse explorers, often called Vikings, reached North America around five hundred years earlier",
+    "explain_kk": "Викингтер 500 жыл бұрын жеткен."
+   },
+   {
+    "prompt": "The Vinland sagas were written down at the time of the events they describe.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейін жазылған.",
+    "evidence": "written down in the thirteenth century but describing events from around the year 1000"
+   },
+   {
+    "prompt": "What does 'Markland' mean?",
+    "options": [
+     "Land of forests",
+     "Land of flat stones",
+     "Land of wine",
+     "Land of ice"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Markland, 'land of forests'",
+    "explain_kk": "Орман жері."
+   },
+   {
+    "prompt": "Erik the Red founded settlements in Greenland.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Erik the Red, who had founded Norse settlements in Greenland"
+   },
+   {
+    "prompt": "How did many historians view the sagas before 1960?",
+    "options": [
+     "As reliable history",
+     "As forgeries",
+     "As religious texts",
+     "As legends"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "many historians treated the sagas as legends",
+    "explain_kk": "Аңыз деп санаған."
+   },
+   {
+    "prompt": "What was found at L'Anse aux Meadows?",
+    "options": [
+     "Gold coins",
+     "A Viking ship",
+     "Norse-style buildings and objects such as a cloak pin and nails",
+     "Written records"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the remains of eight buildings constructed in the Norse style",
+    "explain_kk": "Норвег үлгісіндегі үйлер мен заттар."
+   },
+   {
+    "prompt": "There are many confirmed Norse sites in the Americas.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жалғыз.",
+    "evidence": "It remains the only confirmed Norse site in the Americas"
+   },
+   {
+    "prompt": "How did scientists date the wood to 1021?",
+    "options": [
+     "Using written records",
+     "By finding a solar storm signal in tree rings and counting from it",
+     "By measuring the buildings",
+     "By testing the metal tools"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "By finding this signal in wood cut by the Norse with metal tools, they could count the rings",
+    "explain_kk": "Күн дауылының ізі бойынша."
+   },
+   {
+    "prompt": "What do the butternuts suggest?",
+    "options": [
+     "The Norse travelled further south",
+     "The Norse grew trees",
+     "The site was permanent",
+     "Butternuts grow in Greenland"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "suggests that they travelled at least as far as the Gulf of St Lawrence",
+    "explain_kk": "Оңтүстікке барған."
+   },
+   {
+    "prompt": "The word 'indigenous' in the last paragraph is closest in meaning to",
+    "options": [
+     "foreign",
+     "nomadic",
+     "hostile",
+     "native to the area"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "conflicts with indigenous peoples",
+    "explain_kk": "indigenous – жергілікті байырғы."
+   },
+   {
+    "prompt": "The Norse voyages had a lasting impact similar to that of Columbus.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әсері аз болды.",
+    "evidence": "Their voyages left little lasting impact, unlike those of Columbus"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Norse buildings were made from ___ over wooden frames. (1 word)",
+    "accept": [
+     "turf"
+    ],
+    "focus": "vocab",
+    "evidence": "constructed in the Norse style from turf over wooden frames",
+    "explain_kk": "turf – шымтезек, шым."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Leif Erikson called one land Vinland, where wild ___ were said to grow. (1 word)",
+    "accept": [
+     "grapes"
+    ],
+    "focus": "vocab",
+    "evidence": "where wild grapes were said to grow",
+    "explain_kk": "grapes – жүзім."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "explorers",
+    "ipa": "/ɪkˈsplɔːrəz/",
+    "pos": "noun",
+    "kk": "зерттеушілер",
+    "example": "Polar explorers."
+   },
+   {
+    "word": "sagas",
+    "ipa": "/ˈsɑːɡəz/",
+    "pos": "noun",
+    "kk": "сагалар, дастандар",
+    "example": "Icelandic sagas."
+   },
+   {
+    "word": "settlements",
+    "ipa": "/ˈsetlmənts/",
+    "pos": "noun",
+    "kk": "қоныстар",
+    "example": "Ancient settlements."
+   },
+   {
+    "word": "conflicts",
+    "ipa": "/ˈkɒnflɪkts/",
+    "pos": "noun",
+    "kk": "қақтығыстар",
+    "example": "Armed conflicts."
+   },
+   {
+    "word": "tip",
+    "ipa": "/tɪp/",
+    "pos": "noun",
+    "kk": "ұшы",
+    "example": "The northern tip."
+   },
+   {
+    "word": "excavations",
+    "ipa": "/ˌekskəˈveɪʃnz/",
+    "pos": "noun",
+    "kk": "қазба жұмыстары",
+    "example": "Archaeological excavations."
+   },
+   {
+    "word": "turf",
+    "ipa": "/tɜːf/",
+    "pos": "noun",
+    "kk": "шым",
+    "example": "Turf roofs."
+   },
+   {
+    "word": "cloak",
+    "ipa": "/kləʊk/",
+    "pos": "noun",
+    "kk": "жамылғы, шапан",
+    "example": "A wool cloak."
+   },
+   {
+    "word": "permanent",
+    "ipa": "/ˈpɜːmənənt/",
+    "pos": "adjective",
+    "kk": "тұрақты",
+    "example": "A permanent home."
+   },
+   {
+    "word": "indigenous",
+    "ipa": "/ɪnˈdɪdʒənəs/",
+    "pos": "adjective",
+    "kk": "байырғы",
+    "example": "Indigenous peoples."
+   },
+   {
+    "word": "colonisation",
+    "ipa": "/ˌkɒlənaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "отарлау",
+    "example": "European colonisation."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on archaeological research at L'Anse aux Meadows (including Kuitems et al. 2021)"
+  }
+ },
+ {
+  "id": "b2-r-215",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Terracotta Army: an emperor's guard for eternity",
+  "minutes": 11,
+  "text": [
+   "In March 1974, farmers digging a well near the city of Xi'an in central China found fragments of a clay figure. They had stumbled upon one of the greatest archaeological discoveries of the twentieth century: an army of life-sized soldiers made of terracotta, a type of baked clay, buried more than two thousand years ago to guard the tomb of China's first emperor.",
+   "Qin Shi Huang came to the throne of the state of Qin in 246 BC at the age of thirteen. Over the following decades, he conquered the six rival kingdoms and in 221 BC declared himself the first emperor of a unified China. He standardised weights, measures, coins and the written script, built roads and began connecting existing walls into an early version of the Great Wall. He was also a ruthless ruler, remembered for burning books and executing scholars who criticised him.",
+   "Like many rulers, he was obsessed with death and immortality. Work on his tomb began soon after he became king and, according to the historian Sima Qian, involved some seven hundred thousand workers. Sima Qian, writing about a century later, described an underground palace with rivers of mercury that flowed by machinery. Interestingly, modern scientists have found unusually high levels of mercury in the soil of the burial mound, suggesting that the description may contain some truth.",
+   "The army itself was not mentioned by Sima Qian, which is one reason its discovery was such a surprise. Archaeologists have so far uncovered around two thousand figures from three main pits, and estimate that there may be about eight thousand in total, along with horses, chariots and real bronze weapons. Each soldier was built from separate parts produced in workshops, but the faces and hairstyles vary, and no two appear exactly alike. Originally, all the figures were brightly painted. Unfortunately, when they are exposed to the dry air, the paint often curls and flakes off within minutes, which is one reason excavation has proceeded slowly.",
+   "The emperor's own burial chamber has never been opened. Chinese authorities have decided to wait until technology makes it possible to excavate without damaging what lies inside, and the possible danger from the mercury is another concern.",
+   "Qin Shi Huang's dynasty did not last long: it collapsed in 206 BC, only four years after his death. Yet the unified state he created, and the very name 'China', which may come from 'Qin', have endured. Today the Terracotta Army is a UNESCO World Heritage Site and attracts millions of visitors every year."
+  ],
+  "questions": [
+   {
+    "prompt": "How was the Terracotta Army discovered?",
+    "options": [
+     "By a team of archaeologists",
+     "From an old map",
+     "By farmers digging a well",
+     "By tourists"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "farmers digging a well",
+    "explain_kk": "Құдық қазған шаруалар."
+   },
+   {
+    "prompt": "Qin Shi Huang became king at the age of thirteen.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "at the age of thirteen"
+   },
+   {
+    "prompt": "Which of these did Qin Shi Huang NOT do, according to the text?",
+    "options": [
+     "Standardise coins",
+     "Introduce a new religion",
+     "Build roads",
+     "Standardise the written script"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "He standardised weights, measures, coins and the written script, built roads",
+    "explain_kk": "Дін енгізу айтылмаған."
+   },
+   {
+    "prompt": "What does the writer suggest about Qin Shi Huang's character?",
+    "options": [
+     "He was ruthless towards critics",
+     "He was gentle",
+     "He was uninterested in power",
+     "He loved books"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "He was also a ruthless ruler",
+    "explain_kk": "Қатыгез билеуші."
+   },
+   {
+    "prompt": "Why do scientists think Sima Qian's description may contain some truth?",
+    "options": [
+     "They found machinery",
+     "They opened the tomb",
+     "Other historians agreed",
+     "High levels of mercury were found in the soil"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "modern scientists have found unusually high levels of mercury in the soil",
+    "explain_kk": "Топырақта сынап көп."
+   },
+   {
+    "prompt": "Sima Qian described the Terracotta Army in detail.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Айтпаған.",
+    "evidence": "The army itself was not mentioned by Sima Qian"
+   },
+   {
+    "prompt": "How many figures may exist in total?",
+    "options": [
+     "About two thousand",
+     "About seven hundred thousand",
+     "About eight thousand",
+     "About two hundred"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "there may be about eight thousand in total",
+    "explain_kk": "8000-дай."
+   },
+   {
+    "prompt": "All the soldiers' faces are identical.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірдей емес.",
+    "evidence": "no two appear exactly alike"
+   },
+   {
+    "prompt": "Why has excavation proceeded slowly?",
+    "options": [
+     "There is no money",
+     "The paint flakes off when exposed to air",
+     "The government forbids it",
+     "The pits are flooded"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the paint often curls and flakes off within minutes",
+    "explain_kk": "Бояу тез түсіп қалады."
+   },
+   {
+    "prompt": "The word 'endured' in the last paragraph is closest in meaning to",
+    "options": [
+     "lasted",
+     "suffered",
+     "disappeared",
+     "changed"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "have endured",
+    "explain_kk": "endure – сақталу, төзу."
+   },
+   {
+    "prompt": "The emperor's burial chamber was opened in 1974.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ашылмаған.",
+    "evidence": "The emperor's own burial chamber has never been opened"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Terracotta is a type of baked ___. (1 word)",
+    "accept": [
+     "clay"
+    ],
+    "focus": "vocab",
+    "evidence": "a type of baked clay",
+    "explain_kk": "clay – саз балшық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "According to Sima Qian, the tomb had rivers of ___. (1 word)",
+    "accept": [
+     "mercury"
+    ],
+    "focus": "vocab",
+    "evidence": "rivers of mercury",
+    "explain_kk": "mercury – сынап."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fragments",
+    "ipa": "/ˈfræɡmənts/",
+    "pos": "noun",
+    "kk": "сынықтар",
+    "example": "Fragments of glass."
+   },
+   {
+    "word": "stumbled",
+    "ipa": "/ˈstʌmbld/",
+    "pos": "verb",
+    "kk": "кездейсоқ тап болды",
+    "example": "They stumbled upon a cave."
+   },
+   {
+    "word": "unified",
+    "ipa": "/ˈjuːnɪfaɪd/",
+    "pos": "adjective",
+    "kk": "біріккен",
+    "example": "A unified country."
+   },
+   {
+    "word": "standardised",
+    "ipa": "/ˈstændədaɪzd/",
+    "pos": "verb",
+    "kk": "біріздендірді",
+    "example": "Standardised tests."
+   },
+   {
+    "word": "ruthless",
+    "ipa": "/ˈruːθləs/",
+    "pos": "adjective",
+    "kk": "қатыгез",
+    "example": "A ruthless dictator."
+   },
+   {
+    "word": "immortality",
+    "ipa": "/ˌɪmɔːˈtæləti/",
+    "pos": "noun",
+    "kk": "мәңгілік өмір",
+    "example": "The search for immortality."
+   },
+   {
+    "word": "mercury",
+    "ipa": "/ˈmɜːkjəri/",
+    "pos": "noun",
+    "kk": "сынап",
+    "example": "Mercury is toxic."
+   },
+   {
+    "word": "mound",
+    "ipa": "/maʊnd/",
+    "pos": "noun",
+    "kk": "төбе, қорған",
+    "example": "A burial mound."
+   },
+   {
+    "word": "pits",
+    "ipa": "/pɪts/",
+    "pos": "noun",
+    "kk": "шұңқырлар",
+    "example": "Deep pits."
+   },
+   {
+    "word": "flakes",
+    "ipa": "/fleɪks/",
+    "pos": "verb",
+    "kk": "қабыршақтанып түседі",
+    "example": "The paint flakes off."
+   },
+   {
+    "word": "endured",
+    "ipa": "/ɪnˈdjʊəd/",
+    "pos": "verb",
+    "kk": "сақталды",
+    "example": "The tradition endured."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on archaeological reports on the Mausoleum of Qin Shi Huang"
+  }
+ }
+]

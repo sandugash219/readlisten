@@ -1,0 +1,1346 @@
+[
+ {
+  "id": "c1-r-171",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Hannah Arendt and the banality of evil",
+  "minutes": 13,
+  "text": [
+   "In 1961 Adolf Eichmann, one of the officials who had organised the deportation of millions of Jews to the Nazi death camps, stood trial in Jerusalem. He had been captured in Argentina the previous year by Israeli agents. Among the journalists in the courtroom was the German-Jewish political philosopher Hannah Arendt, who had herself fled Nazi Germany. Her reports for The New Yorker, later published as the book 'Eichmann in Jerusalem: A Report on the Banality of Evil', became one of the most controversial works of twentieth-century thought.",
+   "Arendt had expected to see a monster. Instead, she saw a man she found strikingly ordinary: a careerist bureaucrat who spoke in clichés, seemed obsessed with promotions and procedures, and insisted that he had merely followed orders and obeyed the law. What disturbed her was not any deep hatred she could detect but what she called his 'thoughtlessness', an inability to think from the standpoint of anyone else. Evil on a vast scale, she concluded, did not require demonic motives. It could be carried out by people who simply failed to reflect on what they were doing.",
+   "The phrase 'the banality of evil' provoked fierce criticism. Some readers believed that Arendt was trivialising the Holocaust or excusing Eichmann, although she explicitly argued that he deserved to be executed, as he was in 1962. Others were angered by her brief but harsh remarks about the role of Jewish community leaders, which many survivors found deeply wounding. Friendships were broken, and she was attacked in the press for years.",
+   "Later historical research has complicated her portrait of Eichmann himself. In her book 'Eichmann Before Jerusalem', the historian Bettina Stangneth examined interviews Eichmann had given in Argentina in the 1950s, before his capture. There he spoke proudly of his role and expressed regret only that the extermination had not been completed. The colourless functionary of the trial, it appears, was at least partly a performance designed to save his life.",
+   "Does this mean Arendt was wrong? Many scholars argue that, even if she misjudged Eichmann as an individual, her broader insight remains valuable. Large-scale atrocities depend on the participation of many ordinary people: clerks who process paperwork, engineers who design systems, officials who follow rules without asking where they lead. Arendt's warning is that the absence of reflection, the habit of doing one's job without considering its consequences, can be as dangerous as fanaticism.",
+   "Her work leaves a demanding question for every reader: in what situations might we ourselves stop thinking, and what would it take to start again?"
+  ],
+  "questions": [
+   {
+    "prompt": "Eichmann was captured in Argentina by Israeli agents.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "He had been captured in Argentina the previous year by Israeli agents"
+   },
+   {
+    "prompt": "For which publication did Arendt report on the trial?",
+    "options": [
+     "The Times",
+     "The New Yorker",
+     "Le Monde",
+     "A German newspaper"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Her reports for The New Yorker",
+    "explain_kk": "The New Yorker."
+   },
+   {
+    "prompt": "What surprised Arendt about Eichmann?",
+    "options": [
+     "He seemed strikingly ordinary",
+     "He was openly hateful",
+     "He refused to speak",
+     "He confessed immediately"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a man she found strikingly ordinary",
+    "explain_kk": "Қарапайым көрінді."
+   },
+   {
+    "prompt": "What did Arendt mean by Eichmann's 'thoughtlessness'?",
+    "options": [
+     "Lack of intelligence",
+     "Forgetfulness",
+     "Rudeness",
+     "An inability to think from the standpoint of others"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "an inability to think from the standpoint of anyone else",
+    "explain_kk": "Басқаның орнына қоя алмау."
+   },
+   {
+    "prompt": "What was Arendt's main conclusion?",
+    "options": [
+     "Evil always comes from hatred",
+     "Eichmann was innocent",
+     "Great evil can be done by people who fail to reflect",
+     "Laws prevent evil"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "It could be carried out by people who simply failed to reflect on what they were doing",
+    "explain_kk": "Ойланбау зұлымдыққа әкеледі."
+   },
+   {
+    "prompt": "Arendt argued that Eichmann should not be executed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өлім жазасын қолдады.",
+    "evidence": "she explicitly argued that he deserved to be executed"
+   },
+   {
+    "prompt": "Why were many survivors hurt by the book?",
+    "options": [
+     "It ignored the trial",
+     "It contained harsh remarks about Jewish community leaders",
+     "It praised Eichmann",
+     "It was written in German"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "her brief but harsh remarks about the role of Jewish community leaders",
+    "explain_kk": "Еврей қауым басшылары туралы пікір."
+   },
+   {
+    "prompt": "What did Stangneth's research reveal?",
+    "options": [
+     "In Argentina, Eichmann spoke proudly of his role",
+     "Eichmann was truly a mere bureaucrat",
+     "Eichmann never lived in Argentina",
+     "Arendt invented the trial"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "There he spoke proudly of his role",
+    "explain_kk": "Мақтанышпен айтқан."
+   },
+   {
+    "prompt": "What does the writer suggest about Eichmann's behaviour at the trial?",
+    "options": [
+     "It was sincere",
+     "It was caused by illness",
+     "It was forced by the court",
+     "It was partly a performance to save his life"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "at least partly a performance designed to save his life",
+    "explain_kk": "Өмірін сақтау үшін ойын."
+   },
+   {
+    "prompt": "Many scholars believe Arendt's broader insight remains valuable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "her broader insight remains valuable"
+   },
+   {
+    "prompt": "Arendt attended every day of the trial.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Arendt observed that Eichmann spoke in ___. (1 word)",
+    "accept": [
+     "clichés",
+     "cliches"
+    ],
+    "focus": "vocab",
+    "evidence": "spoke in clichés",
+    "explain_kk": "cliché – жауыр сөз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Arendt warns that absence of reflection can be as dangerous as ___. (1 word)",
+    "accept": [
+     "fanaticism"
+    ],
+    "focus": "vocab",
+    "evidence": "as dangerous as fanaticism",
+    "explain_kk": "fanaticism – фанатизм."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "deportation",
+    "ipa": "/ˌdiːpɔːˈteɪʃn/",
+    "pos": "noun",
+    "kk": "жер аудару",
+    "example": "Mass deportation."
+   },
+   {
+    "word": "controversial",
+    "ipa": "/ˌkɒntrəˈvɜːʃl/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "A controversial book."
+   },
+   {
+    "word": "bureaucrat",
+    "ipa": "/ˈbjʊərəkræt/",
+    "pos": "noun",
+    "kk": "бюрократ, шенеунік",
+    "example": "A careerist bureaucrat."
+   },
+   {
+    "word": "clichés",
+    "ipa": "/ˈkliːʃeɪz/",
+    "pos": "noun",
+    "kk": "жауыр сөздер",
+    "example": "He spoke in clichés."
+   },
+   {
+    "word": "demonic",
+    "ipa": "/diˈmɒnɪk/",
+    "pos": "adjective",
+    "kk": "жын-шайтандай",
+    "example": "Demonic motives."
+   },
+   {
+    "word": "trivialising",
+    "ipa": "/ˈtrɪviəlaɪzɪŋ/",
+    "pos": "verb",
+    "kk": "елеусіз ету",
+    "example": "Trivialising suffering."
+   },
+   {
+    "word": "wounding",
+    "ipa": "/ˈwuːndɪŋ/",
+    "pos": "adjective",
+    "kk": "жаралайтын",
+    "example": "Deeply wounding words."
+   },
+   {
+    "word": "extermination",
+    "ipa": "/ɪkˌstɜːmɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "жаппай қыру",
+    "example": "Planned extermination."
+   },
+   {
+    "word": "functionary",
+    "ipa": "/ˈfʌŋkʃənəri/",
+    "pos": "noun",
+    "kk": "шенеунік",
+    "example": "A colourless functionary."
+   },
+   {
+    "word": "atrocities",
+    "ipa": "/əˈtrɒsətiz/",
+    "pos": "noun",
+    "kk": "қатыгездіктер",
+    "example": "War atrocities."
+   },
+   {
+    "word": "participation",
+    "ipa": "/pɑːˌtɪsɪˈpeɪʃn/",
+    "pos": "noun",
+    "kk": "қатысу",
+    "example": "Mass participation."
+   },
+   {
+    "word": "fanaticism",
+    "ipa": "/fəˈnætɪsɪzəm/",
+    "pos": "noun",
+    "kk": "фанатизм",
+    "example": "Religious fanaticism."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-172",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Weimar 1923: when money lost its meaning",
+  "minutes": 13,
+  "text": [
+   "In January 1919, a loaf of bread in Berlin cost a fraction of a mark. By November 1923, the same loaf cost around 200 billion marks. At the peak of the crisis, one US dollar was worth more than four trillion German marks. The hyperinflation of the Weimar Republic has become the classic example of what happens when a currency collapses, and its memory has shaped German attitudes to money ever since.",
+   "The roots of the crisis lay in the First World War. Germany had financed the war largely by borrowing and printing money, expecting to repay its debts after victory. Instead it lost, and under the Treaty of Versailles it was required to pay large reparations to the Allies, much of it in gold or foreign currency. Weak governments, reluctant to raise taxes or cut spending in a politically unstable country, continued to cover deficits by creating money.",
+   "The crisis turned catastrophic in 1923. When Germany fell behind on reparation payments, French and Belgian troops occupied the Ruhr, the country's industrial heartland. The German government called on workers to go on strike in passive resistance and paid them, along with the region's businesses, with freshly printed money. Production collapsed while the supply of money exploded.",
+   "Daily life became surreal. Prices could double within days. Workers were paid twice a day and rushed to spend their wages before they lost value; some were paid in baskets or wheelbarrows of notes. People bartered goods, and banknotes were used as wallpaper or burned as fuel because they were cheaper than wood. Those with debts benefited, since their obligations became worthless, but people living on savings, pensions or fixed incomes, many of them from the middle classes, saw a lifetime of prudence wiped out.",
+   "Stabilisation came surprisingly quickly. In November 1923 the authorities introduced a new currency, the Rentenmark, worth one trillion old marks, and strictly limited how much could be issued. Together with a new agreement on reparations the following year, this restored confidence.",
+   "The social damage, however, was lasting. Many historians believe that the destruction of savings left the middle classes resentful and distrustful of democracy, although most emphasise that the Great Depression after 1929 played a more direct role in the rise of Nazism. In Germany, the experience helped to create a strong cultural fear of inflation, reflected decades later in the independence and caution of the German central bank."
+  ],
+  "questions": [
+   {
+    "prompt": "How much was one US dollar worth at the peak of the crisis?",
+    "options": [
+     "Four marks",
+     "Four thousand marks",
+     "More than four trillion marks",
+     "One billion marks"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "one US dollar was worth more than four trillion German marks",
+    "explain_kk": "4 триллионнан астам."
+   },
+   {
+    "prompt": "How had Germany mainly financed the First World War?",
+    "options": [
+     "Through taxes",
+     "By borrowing and printing money",
+     "With gold from colonies",
+     "With loans from France"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "largely by borrowing and printing money",
+    "explain_kk": "Қарыз алу және ақша басу."
+   },
+   {
+    "prompt": "The Treaty of Versailles required Germany to pay reparations.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it was required to pay large reparations"
+   },
+   {
+    "prompt": "Why did governments keep creating money?",
+    "options": [
+     "They were reluctant to raise taxes or cut spending",
+     "They wanted to punish the Allies",
+     "Economists advised it",
+     "Gold was cheap"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "reluctant to raise taxes or cut spending",
+    "explain_kk": "Салық көтеруден қашты."
+   },
+   {
+    "prompt": "What triggered the occupation of the Ruhr?",
+    "options": [
+     "A workers' revolution",
+     "A border dispute",
+     "The new currency",
+     "Germany falling behind on reparation payments"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "When Germany fell behind on reparation payments",
+    "explain_kk": "Төлемдердің кешігуі."
+   },
+   {
+    "prompt": "How did the government support passive resistance in the Ruhr?",
+    "options": [
+     "With food aid",
+     "By sending troops",
+     "By paying workers and businesses with printed money",
+     "By raising taxes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "paid them, along with the region's businesses, with freshly printed money",
+    "explain_kk": "Жаңа басылған ақшамен."
+   },
+   {
+    "prompt": "What does 'surreal' suggest about daily life?",
+    "options": [
+     "It was boring",
+     "It was strange and dreamlike",
+     "It was luxurious",
+     "It was peaceful"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Daily life became surreal",
+    "explain_kk": "Түстегідей оғаш."
+   },
+   {
+    "prompt": "Why did some people burn banknotes?",
+    "options": [
+     "They were cheaper than wood",
+     "As a protest",
+     "To destroy evidence",
+     "By law"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "because they were cheaper than wood",
+    "explain_kk": "Ағаштан арзан."
+   },
+   {
+    "prompt": "Who benefited from hyperinflation?",
+    "options": [
+     "Pensioners",
+     "Savers",
+     "Middle classes",
+     "People with debts"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Those with debts benefited",
+    "explain_kk": "Қарыздары барлар."
+   },
+   {
+    "prompt": "One Rentenmark was worth one trillion old marks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the Rentenmark, worth one trillion old marks"
+   },
+   {
+    "prompt": "According to most historians, what played a more direct role in the rise of Nazism?",
+    "options": [
+     "The hyperinflation alone",
+     "The Rentenmark",
+     "The Great Depression after 1929",
+     "The Ruhr strikes"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the Great Depression after 1929 played a more direct role",
+    "explain_kk": "Ұлы депрессия."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Savers saw a lifetime of ___ wiped out. (1 word)",
+    "accept": [
+     "prudence"
+    ],
+    "focus": "vocab",
+    "evidence": "a lifetime of prudence wiped out",
+    "explain_kk": "prudence – үнемшілдік, сақтық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "People ___ goods instead of using money. (1 word)",
+    "accept": [
+     "bartered"
+    ],
+    "focus": "vocab",
+    "evidence": "People bartered goods",
+    "explain_kk": "barter – айырбастау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "currency",
+    "ipa": "/ˈkʌrənsi/",
+    "pos": "noun",
+    "kk": "валюта",
+    "example": "A national currency."
+   },
+   {
+    "word": "reparations",
+    "ipa": "/ˌrepəˈreɪʃnz/",
+    "pos": "noun",
+    "kk": "репарациялар, өтемақы",
+    "example": "War reparations."
+   },
+   {
+    "word": "reluctant",
+    "ipa": "/rɪˈlʌktənt/",
+    "pos": "adjective",
+    "kk": "құлықсыз",
+    "example": "Reluctant to act."
+   },
+   {
+    "word": "deficits",
+    "ipa": "/ˈdefɪsɪts/",
+    "pos": "noun",
+    "kk": "тапшылықтар",
+    "example": "Budget deficits."
+   },
+   {
+    "word": "heartland",
+    "ipa": "/ˈhɑːtlænd/",
+    "pos": "noun",
+    "kk": "орталық аймақ",
+    "example": "The industrial heartland."
+   },
+   {
+    "word": "surreal",
+    "ipa": "/səˈrɪəl/",
+    "pos": "adjective",
+    "kk": "шынайы емес, оғаш",
+    "example": "A surreal experience."
+   },
+   {
+    "word": "bartered",
+    "ipa": "/ˈbɑːtəd/",
+    "pos": "verb",
+    "kk": "айырбастады",
+    "example": "They bartered goods."
+   },
+   {
+    "word": "obligations",
+    "ipa": "/ˌɒblɪˈɡeɪʃnz/",
+    "pos": "noun",
+    "kk": "міндеттемелер",
+    "example": "Financial obligations."
+   },
+   {
+    "word": "prudence",
+    "ipa": "/ˈpruːdns/",
+    "pos": "noun",
+    "kk": "сақтық, үнемшілдік",
+    "example": "Financial prudence."
+   },
+   {
+    "word": "stabilisation",
+    "ipa": "/ˌsteɪbəlaɪˈzeɪʃn/",
+    "pos": "noun",
+    "kk": "тұрақтандыру",
+    "example": "Economic stabilisation."
+   },
+   {
+    "word": "resentful",
+    "ipa": "/rɪˈzentfl/",
+    "pos": "adjective",
+    "kk": "өкпелі, ызалы",
+    "example": "Resentful citizens."
+   },
+   {
+    "word": "independence",
+    "ipa": "/ˌɪndɪˈpendəns/",
+    "pos": "noun",
+    "kk": "тәуелсіздік",
+    "example": "Central bank independence."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-173",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The microbiome: the ecosystem within",
+  "minutes": 13,
+  "text": [
+   "Each of us carries a vast population of microorganisms, most of them living in the large intestine. Bacteria, archaea, fungi and viruses together form what scientists call the human microbiome. For years, textbooks claimed that microbial cells outnumber human cells in the body by ten to one. A careful recalculation published in 2016 revised the figure: there are roughly 38 trillion bacteria in a typical adult compared with about 30 trillion human cells, a ratio closer to one to one. Even so, the microbes carry far more genes than we do.",
+   "These organisms are not passive passengers. Gut bacteria break down dietary fibre that our own enzymes cannot digest, producing short-chain fatty acids that nourish the cells lining the colon. They help synthesise certain vitamins, such as vitamin K, and they occupy space and resources that might otherwise be exploited by harmful microbes. Perhaps most importantly, they help train the immune system, teaching it to distinguish between threats and harmless substances.",
+   "The composition of the microbiome is shaped from the first moments of life. Babies born vaginally acquire microbes from their mothers that differ from those of babies delivered by Caesarean section, and breastfeeding, diet and antibiotics continue to influence the community throughout childhood. Industrialised populations tend to have less diverse gut microbiomes than traditional hunter-gatherer communities, a difference some researchers link to the rise of allergic and autoimmune conditions.",
+   "Laboratory studies have produced striking results. Mice raised in completely sterile conditions, without any microbes, develop abnormal immune systems. In a widely cited experiment, transferring gut bacteria from obese mice to lean, germ-free mice caused the recipients to gain more fat than those receiving bacteria from lean donors. Researchers have also reported links between the microbiome and mood, raising the possibility of a 'gut–brain axis'.",
+   "Translating these findings into medicine has proved harder. One clear success is faecal microbiota transplantation, the transfer of stool from a healthy donor, which cures most patients with recurrent infections by the bacterium Clostridioides difficile. Elsewhere, the evidence is more uncertain. Many commercial probiotic products make claims that go far beyond what has been demonstrated, and associations between particular microbes and diseases do not necessarily show which causes which.",
+   "The microbiome has thus become both a genuinely exciting frontier and a magnet for hype. What is beyond doubt is that the old picture of the body as a self-contained organism is incomplete. Each of us is, in a meaningful sense, an ecosystem."
+  ],
+  "questions": [
+   {
+    "prompt": "Most of the body's microorganisms live in the large intestine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тоқ ішекте.",
+    "evidence": "most of them living in the large intestine"
+   },
+   {
+    "prompt": "What did the 2016 recalculation show?",
+    "options": [
+     "Microbes outnumber human cells by 100 to 1",
+     "The ratio of bacteria to human cells is closer to one to one",
+     "There are no bacteria in adults",
+     "Human cells far outnumber bacteria"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a ratio closer to one to one",
+    "explain_kk": "Шамамен 1:1."
+   },
+   {
+    "prompt": "Human cells carry more genes than the microbes in the body.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Микробтарда көп.",
+    "evidence": "the microbes carry far more genes than we do"
+   },
+   {
+    "prompt": "What do gut bacteria produce from dietary fibre?",
+    "options": [
+     "Short-chain fatty acids",
+     "Vitamin C",
+     "Sugar",
+     "Proteins"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "producing short-chain fatty acids",
+    "explain_kk": "Қысқа тізбекті май қышқылдары."
+   },
+   {
+    "prompt": "How do gut bacteria help the immune system?",
+    "options": [
+     "By attacking all substances",
+     "By producing antibodies",
+     "By replacing it",
+     "By teaching it to distinguish threats from harmless substances"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "teaching it to distinguish between threats and harmless substances",
+    "explain_kk": "Қауіпті ажыратуды үйретеді."
+   },
+   {
+    "prompt": "The mode of birth affects which microbes babies acquire.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Babies born vaginally acquire microbes from their mothers that differ"
+   },
+   {
+    "prompt": "How do industrialised populations' microbiomes differ from hunter-gatherers'?",
+    "options": [
+     "They are more diverse",
+     "They are identical",
+     "They are less diverse",
+     "They contain no bacteria"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "tend to have less diverse gut microbiomes",
+    "explain_kk": "Әртүрлілігі аз."
+   },
+   {
+    "prompt": "What happened when bacteria from obese mice were transferred to germ-free mice?",
+    "options": [
+     "The recipients lost weight",
+     "The recipients gained more fat",
+     "Nothing happened",
+     "The recipients died"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "caused the recipients to gain more fat",
+    "explain_kk": "Көбірек май жинады."
+   },
+   {
+    "prompt": "What is faecal microbiota transplantation clearly effective for?",
+    "options": [
+     "Recurrent Clostridioides difficile infections",
+     "Obesity",
+     "Depression",
+     "Allergies"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "cures most patients with recurrent infections by the bacterium Clostridioides difficile",
+    "explain_kk": "C. difficile инфекциясы."
+   },
+   {
+    "prompt": "What is the writer's view of many probiotic products?",
+    "options": [
+     "They are fully proven",
+     "They are dangerous",
+     "They are free",
+     "Their claims often go beyond the evidence"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "make claims that go far beyond what has been demonstrated",
+    "explain_kk": "Дәлелден асып кетеді."
+   },
+   {
+    "prompt": "What is the main idea of the final paragraph?",
+    "options": [
+     "The microbiome is just hype",
+     "Bacteria should be eliminated",
+     "Humans are better seen as ecosystems than self-contained organisms",
+     "Research should stop"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Each of us is, in a meaningful sense, an ecosystem",
+    "explain_kk": "Адам – экожүйе."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Researchers have proposed a 'gut–brain ___'. (1 word)",
+    "accept": [
+     "axis"
+    ],
+    "focus": "vocab",
+    "evidence": "a 'gut–brain axis'",
+    "explain_kk": "axis – ось, байланыс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mice raised in completely ___ conditions develop abnormal immune systems. (1 word)",
+    "accept": [
+     "sterile"
+    ],
+    "focus": "vocab",
+    "evidence": "completely sterile conditions",
+    "explain_kk": "sterile – стерильді."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "microorganisms",
+    "ipa": "/ˌmaɪkrəʊˈɔːɡənɪzəmz/",
+    "pos": "noun",
+    "kk": "микроағзалар",
+    "example": "Tiny microorganisms."
+   },
+   {
+    "word": "intestine",
+    "ipa": "/ɪnˈtestɪn/",
+    "pos": "noun",
+    "kk": "ішек",
+    "example": "The large intestine."
+   },
+   {
+    "word": "outnumber",
+    "ipa": "/ˌaʊtˈnʌmbə/",
+    "pos": "verb",
+    "kk": "саны жағынан басым болу",
+    "example": "Bacteria outnumber cells."
+   },
+   {
+    "word": "enzymes",
+    "ipa": "/ˈenzaɪmz/",
+    "pos": "noun",
+    "kk": "ферменттер",
+    "example": "Digestive enzymes."
+   },
+   {
+    "word": "synthesise",
+    "ipa": "/ˈsɪnθəsaɪz/",
+    "pos": "verb",
+    "kk": "синтездеу",
+    "example": "Synthesise vitamins."
+   },
+   {
+    "word": "composition",
+    "ipa": "/ˌkɒmpəˈzɪʃn/",
+    "pos": "noun",
+    "kk": "құрам",
+    "example": "The composition of the gut."
+   },
+   {
+    "word": "autoimmune",
+    "ipa": "/ˌɔːtəʊɪˈmjuːn/",
+    "pos": "adjective",
+    "kk": "аутоиммунды",
+    "example": "Autoimmune diseases."
+   },
+   {
+    "word": "sterile",
+    "ipa": "/ˈsteraɪl/",
+    "pos": "adjective",
+    "kk": "стерильді",
+    "example": "Sterile conditions."
+   },
+   {
+    "word": "recipients",
+    "ipa": "/rɪˈsɪpiənts/",
+    "pos": "noun",
+    "kk": "алушылар",
+    "example": "The recipients gained weight."
+   },
+   {
+    "word": "recurrent",
+    "ipa": "/rɪˈkʌrənt/",
+    "pos": "adjective",
+    "kk": "қайталанатын",
+    "example": "Recurrent infections."
+   },
+   {
+    "word": "frontier",
+    "ipa": "/ˈfrʌntɪə/",
+    "pos": "noun",
+    "kk": "шекара, жаңа сала",
+    "example": "A scientific frontier."
+   },
+   {
+    "word": "hype",
+    "ipa": "/haɪp/",
+    "pos": "noun",
+    "kk": "жалған шу, әсірелеу",
+    "example": "Media hype."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-174",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Orwell's 'Nineteen Eighty-Four' and the politics of language",
+  "minutes": 13,
+  "text": [
+   "George Orwell wrote 'Nineteen Eighty-Four' in difficult circumstances. Seriously ill with tuberculosis, he worked on the novel in a remote farmhouse on the Scottish island of Jura, typing the final manuscript himself because he could not find a typist willing to make the journey. The book was published in June 1949; Orwell died seven months later, at the age of forty-six. He did not live to see it become one of the most influential novels of the century.",
+   "The novel depicts Oceania, a state ruled by the Party and its mysterious leader, Big Brother, whose face looks down from posters everywhere with the slogan 'Big Brother is watching you'. Citizens are monitored through telescreens that both broadcast and observe. The protagonist, Winston Smith, works at the Ministry of Truth, where his job is to rewrite old newspaper articles so that the historical record always agrees with the Party's current position.",
+   "Orwell's deepest concern was not surveillance alone but the manipulation of truth and language. The Party promotes 'doublethink', the ability to hold two contradictory beliefs at once and accept both. It is also developing 'Newspeak', a language designed to narrow the range of thought by eliminating words that could express rebellion. If there is no word for freedom, the reasoning goes, the idea of freedom will eventually become unthinkable.",
+   "These themes grew out of Orwell's own experience. Fighting in the Spanish Civil War in 1937, he saw how events he had witnessed were reported in completely false ways by newspapers of different political camps. In his essay 'Politics and the English Language', published in 1946, he argued that vague and inflated language allows people to defend the indefensible, and that clear writing is a form of political resistance.",
+   "The novel has often been misread. During the Cold War, it was widely presented as an attack on socialism in general. Orwell, however, described himself as a democratic socialist; his target was totalitarianism of any political colour, and he explicitly warned that such tendencies could appear in Western democracies too.",
+   "Its vocabulary has entered everyday speech: 'Big Brother', 'thought police' and 'Orwellian' are used to describe everything from government surveillance to corporate data collection. Some critics argue that Aldous Huxley's 'Brave New World', in which people are controlled through pleasure rather than fear, offers the more accurate prediction of modern society. Others suggest that the two visions are complementary. Either way, Orwell's warning about the fragility of truth continues to feel uncomfortably relevant."
+  ],
+  "questions": [
+   {
+    "prompt": "Why did Orwell type the final manuscript himself?",
+    "options": [
+     "He disliked typists",
+     "He could not find a typist willing to travel to Jura",
+     "He wanted to save money",
+     "His typist was ill"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "he could not find a typist willing to make the journey",
+    "explain_kk": "Машинистка келмеді."
+   },
+   {
+    "prompt": "Orwell lived to see the novel's great success.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көрмеді.",
+    "evidence": "He did not live to see it become one of the most influential novels"
+   },
+   {
+    "prompt": "What is special about the telescreens?",
+    "options": [
+     "They both broadcast and observe",
+     "They only show films",
+     "They are illegal",
+     "They are owned by citizens"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "telescreens that both broadcast and observe",
+    "explain_kk": "Көрсетеді әрі бақылайды."
+   },
+   {
+    "prompt": "What is Winston Smith's job?",
+    "options": [
+     "Police officer",
+     "Teacher",
+     "Soldier",
+     "Rewriting old newspaper articles"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "his job is to rewrite old newspaper articles",
+    "explain_kk": "Ескі мақалаларды қайта жазу."
+   },
+   {
+    "prompt": "What was Orwell's deepest concern, according to the text?",
+    "options": [
+     "Surveillance alone",
+     "Economic inequality",
+     "The manipulation of truth and language",
+     "Technology"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the manipulation of truth and language",
+    "explain_kk": "Шындық пен тілді бұрмалау."
+   },
+   {
+    "prompt": "What is 'doublethink'?",
+    "options": [
+     "Thinking twice before acting",
+     "Holding two contradictory beliefs and accepting both",
+     "A type of chess",
+     "A spy technique"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the ability to hold two contradictory beliefs at once and accept both",
+    "explain_kk": "Қарама-қайшы екі сенім."
+   },
+   {
+    "prompt": "What is the purpose of Newspeak?",
+    "options": [
+     "To narrow the range of thought",
+     "To make communication faster",
+     "To teach foreign languages",
+     "To replace writing"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "designed to narrow the range of thought",
+    "explain_kk": "Ой шеңберін тарылту."
+   },
+   {
+    "prompt": "What did Orwell learn from the Spanish Civil War?",
+    "options": [
+     "War is glorious",
+     "Spain was peaceful",
+     "Propaganda never works",
+     "Newspapers reported events he witnessed in false ways"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "were reported in completely false ways by newspapers",
+    "explain_kk": "Жалған хабарлар."
+   },
+   {
+    "prompt": "Orwell argued that clear writing is a form of political resistance.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "clear writing is a form of political resistance"
+   },
+   {
+    "prompt": "Orwell described himself as an opponent of all forms of socialism.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Демократиялық социалист.",
+    "evidence": "Orwell, however, described himself as a democratic socialist"
+   },
+   {
+    "prompt": "How does 'Brave New World' differ, according to some critics?",
+    "options": [
+     "It has no government",
+     "It is set in the past",
+     "People are controlled through pleasure rather than fear",
+     "It is a comedy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "people are controlled through pleasure rather than fear",
+    "explain_kk": "Ләззат арқылы бақылау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Orwell was seriously ill with ___ while writing the novel. (1 word)",
+    "accept": [
+     "tuberculosis"
+    ],
+    "focus": "vocab",
+    "evidence": "Seriously ill with tuberculosis",
+    "explain_kk": "tuberculosis – туберкулез."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Orwell's target was ___ of any political colour. (1 word)",
+    "accept": [
+     "totalitarianism"
+    ],
+    "focus": "vocab",
+    "evidence": "his target was totalitarianism",
+    "explain_kk": "totalitarianism – тоталитаризм."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tuberculosis",
+    "ipa": "/tjuːˌbɜːkjuˈləʊsɪs/",
+    "pos": "noun",
+    "kk": "туберкулез",
+    "example": "Ill with tuberculosis."
+   },
+   {
+    "word": "manuscript",
+    "ipa": "/ˈmænjuskrɪpt/",
+    "pos": "noun",
+    "kk": "қолжазба",
+    "example": "The final manuscript."
+   },
+   {
+    "word": "depicts",
+    "ipa": "/dɪˈpɪkts/",
+    "pos": "verb",
+    "kk": "бейнелейді",
+    "example": "The novel depicts a state."
+   },
+   {
+    "word": "protagonist",
+    "ipa": "/prəˈtæɡənɪst/",
+    "pos": "noun",
+    "kk": "басты кейіпкер",
+    "example": "The protagonist."
+   },
+   {
+    "word": "surveillance",
+    "ipa": "/sɜːˈveɪləns/",
+    "pos": "noun",
+    "kk": "бақылау, аңду",
+    "example": "Government surveillance."
+   },
+   {
+    "word": "contradictory",
+    "ipa": "/ˌkɒntrəˈdɪktəri/",
+    "pos": "adjective",
+    "kk": "қарама-қайшы",
+    "example": "Contradictory beliefs."
+   },
+   {
+    "word": "eliminating",
+    "ipa": "/ɪˈlɪmɪneɪtɪŋ/",
+    "pos": "verb",
+    "kk": "жою",
+    "example": "Eliminating words."
+   },
+   {
+    "word": "inflated",
+    "ipa": "/ɪnˈfleɪtɪd/",
+    "pos": "adjective",
+    "kk": "көпірме, әсірелі",
+    "example": "Inflated language."
+   },
+   {
+    "word": "indefensible",
+    "ipa": "/ˌɪndɪˈfensəbl/",
+    "pos": "adjective",
+    "kk": "ақтауға болмайтын",
+    "example": "Defend the indefensible."
+   },
+   {
+    "word": "totalitarianism",
+    "ipa": "/təʊˌtælɪˈteəriənɪzəm/",
+    "pos": "noun",
+    "kk": "тоталитаризм",
+    "example": "The dangers of totalitarianism."
+   },
+   {
+    "word": "complementary",
+    "ipa": "/ˌkɒmplɪˈmentri/",
+    "pos": "adjective",
+    "kk": "бірін-бірі толықтыратын",
+    "example": "Complementary views."
+   },
+   {
+    "word": "fragility",
+    "ipa": "/frəˈdʒɪləti/",
+    "pos": "noun",
+    "kk": "осалдық, нәзіктік",
+    "example": "The fragility of truth."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-175",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Golden Horde and the making of the steppe world",
+  "minutes": 13,
+  "text": [
+   "In the late 1230s, Mongol armies led by Batu, a grandson of Genghis Khan, swept westward across the steppes north of the Caspian and Black Seas, conquering the Kipchak tribes and sacking cities from Ryazan to Kyiv. From these conquests emerged one of the largest and longest-lived successor states of the Mongol Empire, stretching from the Irtysh river in the east to the Danube in the west. Russians would later call it the Golden Horde; contemporaries more often spoke of the Ulus of Jochi, after Batu's father, or of the Kipchak Khanate.",
+   "The khanate's centre lay on the lower Volga, where Batu founded the capital of Sarai. Though ruled by a Mongol dynasty, the state's population was overwhelmingly Turkic, and the Mongol elite gradually adopted the Kipchak language and customs. Under Özbeg Khan, who reigned from 1313 to 1341, Islam became the official religion, and Sarai grew into a cosmopolitan city of merchants, craftsmen and scholars.",
+   "The Horde's prosperity rested largely on trade. It controlled important sections of the routes linking China, Central Asia, the Middle East and Europe, and Italian merchants from Genoa and Venice maintained trading colonies on the Black Sea coast. Its relationship with the Russian principalities was less a direct occupation than a system of indirect rule: Russian princes kept their thrones but had to travel to the khan to receive a patent to rule, and their lands paid regular tribute.",
+   "How historians should describe this relationship remains disputed. Traditional Russian historiography spoke of a 'Tatar yoke' that held back Russia's development. Many modern scholars present a more nuanced picture, noting that Moscow's princes skilfully used their role as tribute collectors to strengthen their own position, and that Russian administration, military practice and vocabulary absorbed significant influences from the steppe.",
+   "From the mid-fourteenth century, the Horde suffered a series of blows: the Black Death, which devastated its cities; prolonged succession struggles; and, in the 1390s, the devastating campaigns of Timur, who destroyed Sarai. During the fifteenth century the state fragmented into several successor khanates, including those of Kazan, Crimea and Astrakhan. In 1480, a confrontation on the Ugra river, which ended without a major battle, is conventionally taken to mark the end of Moscow's subordination.",
+   "For Kazakh history, the Horde's legacy is especially significant. The Kazakh Khanate, traditionally dated to around 1465, was founded by Kerei and Zhanibek, descendants of Jochi, who broke away from the Uzbek ruler Abulkhair. Many institutions of steppe political life, including the principle that legitimate rulers should belong to the lineage of Genghis Khan, continued for centuries in the Kazakh steppe."
+  ],
+  "questions": [
+   {
+    "prompt": "Who led the Mongol armies westward in the late 1230s?",
+    "options": [
+     "Genghis Khan",
+     "Batu",
+     "Timur",
+     "Özbeg"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Mongol armies led by Batu",
+    "explain_kk": "Батый (Бату)."
+   },
+   {
+    "prompt": "Contemporaries usually called the state the 'Golden Horde'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жошы ұлысы деп атаған.",
+    "evidence": "contemporaries more often spoke of the Ulus of Jochi"
+   },
+   {
+    "prompt": "Where was the capital Sarai founded?",
+    "options": [
+     "On the lower Volga",
+     "On the Irtysh",
+     "On the Danube",
+     "In Crimea"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "lay on the lower Volga, where Batu founded the capital of Sarai",
+    "explain_kk": "Төменгі Еділ."
+   },
+   {
+    "prompt": "What happened to the Mongol elite over time?",
+    "options": [
+     "They returned to Mongolia",
+     "They converted to Christianity",
+     "They abandoned the steppe",
+     "They adopted the Kipchak language and customs"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the Mongol elite gradually adopted the Kipchak language and customs",
+    "explain_kk": "Қыпшақ тілін қабылдады."
+   },
+   {
+    "prompt": "Islam became the official religion under Özbeg Khan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Under Özbeg Khan, who reigned from 1313 to 1341, Islam became the official religion"
+   },
+   {
+    "prompt": "What was the main basis of the Horde's prosperity?",
+    "options": [
+     "Mining",
+     "Agriculture",
+     "Trade",
+     "Fishing"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The Horde's prosperity rested largely on trade",
+    "explain_kk": "Сауда."
+   },
+   {
+    "prompt": "How is the Horde's rule over Russian principalities described?",
+    "options": [
+     "Direct occupation with Mongol governors",
+     "Indirect rule with princes needing a patent and paying tribute",
+     "No relationship at all",
+     "An equal alliance"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "less a direct occupation than a system of indirect rule",
+    "explain_kk": "Жанама басқару."
+   },
+   {
+    "prompt": "What do many modern scholars emphasise?",
+    "options": [
+     "Moscow used its role as tribute collector to strengthen itself",
+     "The 'Tatar yoke' destroyed Russia",
+     "Russia was never influenced by the steppe",
+     "The Horde was very small"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Moscow's princes skilfully used their role as tribute collectors",
+    "explain_kk": "Мәскеу өз позициясын нығайтты."
+   },
+   {
+    "prompt": "What does 'nuanced' mean in paragraph 4?",
+    "options": [
+     "Simple",
+     "Angry",
+     "Outdated",
+     "Showing subtle differences"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a more nuanced picture",
+    "explain_kk": "Нәзік айырмашылықтары бар."
+   },
+   {
+    "prompt": "Timur destroyed Sarai in the 1390s.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "in the 1390s, the devastating campaigns of Timur, who destroyed Sarai"
+   },
+   {
+    "prompt": "The confrontation on the Ugra river involved a huge battle.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ірі шайқассыз.",
+    "evidence": "which ended without a major battle"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Kazakh Khanate was founded by Kerei and ___. (1 word)",
+    "accept": [
+     "Zhanibek"
+    ],
+    "focus": "vocab",
+    "evidence": "founded by Kerei and Zhanibek",
+    "explain_kk": "Жәнібек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Russian princes had to receive a ___ to rule from the khan. (1 word)",
+    "accept": [
+     "patent"
+    ],
+    "focus": "vocab",
+    "evidence": "to receive a patent to rule",
+    "explain_kk": "patent – жарлық (ярлық)."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sacking",
+    "ipa": "/ˈsækɪŋ/",
+    "pos": "verb",
+    "kk": "талан-таражға салу",
+    "example": "Sacking cities."
+   },
+   {
+    "word": "successor",
+    "ipa": "/səkˈsesə/",
+    "pos": "adjective",
+    "kk": "мұрагер",
+    "example": "Successor states."
+   },
+   {
+    "word": "dynasty",
+    "ipa": "/ˈdɪnəsti/",
+    "pos": "noun",
+    "kk": "әулет",
+    "example": "A Mongol dynasty."
+   },
+   {
+    "word": "overwhelmingly",
+    "ipa": "/ˌəʊvəˈwelmɪŋli/",
+    "pos": "adverb",
+    "kk": "басым түрде",
+    "example": "Overwhelmingly Turkic."
+   },
+   {
+    "word": "cosmopolitan",
+    "ipa": "/ˌkɒzməˈpɒlɪtən/",
+    "pos": "adjective",
+    "kk": "көпұлтты, космополит",
+    "example": "A cosmopolitan city."
+   },
+   {
+    "word": "principalities",
+    "ipa": "/ˌprɪnsɪˈpælətiz/",
+    "pos": "noun",
+    "kk": "княздіктер",
+    "example": "Russian principalities."
+   },
+   {
+    "word": "tribute",
+    "ipa": "/ˈtrɪbjuːt/",
+    "pos": "noun",
+    "kk": "алым-салық",
+    "example": "Paid tribute."
+   },
+   {
+    "word": "historiography",
+    "ipa": "/ˌhɪstɔːriˈɒɡrəfi/",
+    "pos": "noun",
+    "kk": "тарихнама",
+    "example": "Russian historiography."
+   },
+   {
+    "word": "nuanced",
+    "ipa": "/ˈnjuːɑːnst/",
+    "pos": "adjective",
+    "kk": "нәзік, жан-жақты",
+    "example": "A nuanced view."
+   },
+   {
+    "word": "fragmented",
+    "ipa": "/fræɡˈmentɪd/",
+    "pos": "verb",
+    "kk": "бөлшектенді",
+    "example": "The state fragmented."
+   },
+   {
+    "word": "subordination",
+    "ipa": "/səˌbɔːdɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "бағыныштылық",
+    "example": "Political subordination."
+   },
+   {
+    "word": "legitimate",
+    "ipa": "/lɪˈdʒɪtɪmət/",
+    "pos": "adjective",
+    "kk": "заңды",
+    "example": "Legitimate rulers."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

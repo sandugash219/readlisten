@@ -1,0 +1,1310 @@
+[
+ {
+  "id": "b2-r-231",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "1918: the flu that circled the world",
+  "minutes": 11,
+  "text": [
+   "In the final year of the First World War, a new enemy appeared that would kill more people than the fighting itself. Between 1918 and 1920, a new strain of influenza spread to almost every corner of the globe. Around five hundred million people, roughly a third of the world's population at the time, are thought to have been infected. Estimates of the number of deaths vary widely, from about seventeen million to fifty million or even more.",
+   "The disease became known as the 'Spanish flu', but it almost certainly did not start in Spain. During the war, newspapers in countries such as Britain, France, Germany and the United States were censored to protect morale, so reports of illness were kept quiet. Spain was neutral, and its press reported the epidemic freely, including the illness of the Spanish king. As a result, it seemed to the rest of the world that Spain had been hit especially hard. Where the virus really began is still debated; one theory points to military camps in the United States, where some of the earliest documented cases appeared in early 1918.",
+   "The pandemic came in three main waves. The first, in the spring of 1918, was relatively mild. The second, in the autumn, was by far the deadliest. A third wave followed in early 1919. The movement of troops, crowded camps and packed trains helped the virus travel quickly between continents.",
+   "One feature of this flu puzzled doctors. Ordinary influenza is most dangerous for babies and the elderly, but this strain also killed huge numbers of healthy young adults between the ages of twenty and forty. Some scientists believe that their strong immune systems overreacted to the virus, damaging their own lungs. Others point to bacterial infections, which could not be treated at the time because antibiotics had not yet been discovered.",
+   "Without vaccines or effective medicines, cities relied on measures that sound familiar today: closing schools, theatres and churches, banning public gatherings and encouraging people to wear masks. The timing of these measures mattered. Philadelphia went ahead with a large parade in September 1918, and within weeks its hospitals were overwhelmed. St. Louis acted more quickly to close public places and suffered a considerably lower death rate. Not everyone accepted the rules: in San Francisco, some residents formed an organisation to protest against compulsory masks.",
+   "For decades the cause of the pandemic remained a mystery. Only in 2005 did scientists manage to reconstruct the virus, using genetic material from preserved samples, including one taken from a victim buried in the frozen ground of Alaska. The research confirmed that it was an H1N1 influenza virus, and it continues to help experts prepare for future pandemics."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The history of Spain in the First World War",
+     "A deadly global flu pandemic and how societies responded",
+     "How antibiotics were discovered",
+     "Life in military camps"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "a new strain of influenza spread to almost every corner of the globe",
+    "explain_kk": "1918 жылғы тұмау пандемиясы."
+   },
+   {
+    "prompt": "Experts agree on the exact number of people who died.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бағалаулар әртүрлі.",
+    "evidence": "Estimates of the number of deaths vary widely"
+   },
+   {
+    "prompt": "Why was the pandemic called the 'Spanish flu'?",
+    "options": [
+     "Spanish newspapers reported it openly while others were censored",
+     "It definitely started in Spain",
+     "A Spanish doctor discovered it",
+     "Spain had the highest death rate"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Spain was neutral, and its press reported the epidemic freely",
+    "explain_kk": "Испания баспасөзі еркін жазған."
+   },
+   {
+    "prompt": "The word 'censored' in paragraph 2 is closest in meaning to",
+    "options": [
+     "printed more often",
+     "sold cheaply",
+     "translated",
+     "controlled so some information was removed"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "were censored to protect morale",
+    "explain_kk": "censor – цензуралау."
+   },
+   {
+    "prompt": "The origin of the virus is still uncertain.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Әлі де талас.",
+    "evidence": "Where the virus really began is still debated"
+   },
+   {
+    "prompt": "Which wave was the most deadly?",
+    "options": [
+     "The spring 1918 wave",
+     "The early 1919 wave",
+     "The autumn 1918 wave",
+     "All were equal"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The second, in the autumn, was by far the deadliest",
+    "explain_kk": "Күзгі толқын."
+   },
+   {
+    "prompt": "What helped the virus spread between continents?",
+    "options": [
+     "International air travel",
+     "Troop movements and crowded transport",
+     "Imported food",
+     "Migrating birds"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The movement of troops, crowded camps and packed trains",
+    "explain_kk": "Әскер қозғалысы, толы пойыздар."
+   },
+   {
+    "prompt": "What was unusual about this flu?",
+    "options": [
+     "It killed many healthy young adults",
+     "It only affected children",
+     "It did not affect the lungs",
+     "It could be treated with antibiotics"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "this strain also killed huge numbers of healthy young adults",
+    "explain_kk": "Жас ересектер көп өлген."
+   },
+   {
+    "prompt": "Antibiotics were widely used to treat bacterial infections in 1918.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі ашылмаған.",
+    "evidence": "antibiotics had not yet been discovered"
+   },
+   {
+    "prompt": "What does the comparison of Philadelphia and St. Louis show?",
+    "options": [
+     "Parades are good for health",
+     "Masks did not work",
+     "Both cities had similar results",
+     "Acting early to close public places reduced deaths"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "St. Louis acted more quickly to close public places and suffered a considerably lower death rate",
+    "explain_kk": "Ерте шара – өлім аз."
+   },
+   {
+    "prompt": "Everyone in San Francisco supported wearing masks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі қарсылық білдірген.",
+    "evidence": "some residents formed an organisation to protest against compulsory masks"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 2005 scientists managed to ___ the virus from preserved samples. (1 word)",
+    "accept": [
+     "reconstruct"
+    ],
+    "focus": "vocab",
+    "evidence": "did scientists manage to reconstruct the virus",
+    "explain_kk": "reconstruct – қайта құрастыру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "One sample came from a victim buried in the frozen ground of ___. (1 word)",
+    "accept": [
+     "Alaska"
+    ],
+    "focus": "vocab",
+    "evidence": "buried in the frozen ground of Alaska",
+    "explain_kk": "Аляска."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "strain",
+    "ipa": "/streɪn/",
+    "pos": "noun",
+    "kk": "штамм, түр",
+    "example": "A new strain of virus."
+   },
+   {
+    "word": "infected",
+    "ipa": "/ɪnˈfektɪd/",
+    "pos": "verb",
+    "kk": "жұқтырған",
+    "example": "Infected with flu."
+   },
+   {
+    "word": "censored",
+    "ipa": "/ˈsensəd/",
+    "pos": "verb",
+    "kk": "цензураланған",
+    "example": "The film was censored."
+   },
+   {
+    "word": "neutral",
+    "ipa": "/ˈnjuːtrəl/",
+    "pos": "adjective",
+    "kk": "бейтарап",
+    "example": "A neutral country."
+   },
+   {
+    "word": "documented",
+    "ipa": "/ˈdɒkjumentɪd/",
+    "pos": "adjective",
+    "kk": "құжатталған",
+    "example": "Documented cases."
+   },
+   {
+    "word": "pandemic",
+    "ipa": "/pænˈdemɪk/",
+    "pos": "noun",
+    "kk": "пандемия",
+    "example": "A global pandemic."
+   },
+   {
+    "word": "puzzled",
+    "ipa": "/ˈpʌzld/",
+    "pos": "verb",
+    "kk": "таң қалдырды",
+    "example": "The question puzzled me."
+   },
+   {
+    "word": "overreacted",
+    "ipa": "/ˌəʊvəriˈæktɪd/",
+    "pos": "verb",
+    "kk": "шамадан тыс әрекет етті",
+    "example": "She overreacted."
+   },
+   {
+    "word": "overwhelmed",
+    "ipa": "/ˌəʊvəˈwelmd/",
+    "pos": "adjective",
+    "kk": "шамадан тыс жүктелген",
+    "example": "Overwhelmed with work."
+   },
+   {
+    "word": "compulsory",
+    "ipa": "/kəmˈpʌlsəri/",
+    "pos": "adjective",
+    "kk": "міндетті",
+    "example": "Compulsory education."
+   },
+   {
+    "word": "preserved",
+    "ipa": "/prɪˈzɜːvd/",
+    "pos": "adjective",
+    "kk": "сақталған",
+    "example": "Preserved samples."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical and scientific accounts of the 1918–1920 influenza pandemic"
+  }
+ },
+ {
+  "id": "b2-r-232",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The night the Berlin Wall fell",
+  "minutes": 11,
+  "text": [
+   "On the morning of 13 August 1961, the people of Berlin woke up to find their city divided. Overnight, soldiers and workers of the German Democratic Republic, or East Germany, had laid barbed wire across streets and railway lines. Within days, the wire began to be replaced by concrete. The Berlin Wall would eventually stretch for about 155 kilometres around West Berlin, which was controlled by the Western powers, cutting families, friends and neighbourhoods apart.",
+   "The East German government called it an 'anti-fascist protective wall', but its real purpose was to stop its own citizens from leaving. Since 1949, millions of people had fled to the West, many of them young and highly educated, and the country was losing workers it could not afford to lose. Over the following twenty-eight years, at least 140 people were killed at the Wall while trying to escape, or in connection with it.",
+   "By 1989, however, the situation in Eastern Europe was changing rapidly. In the Soviet Union, Mikhail Gorbachev had introduced reforms and made it clear that Moscow would no longer use force to keep its allies in line. In the summer, Hungary opened its border with Austria, and thousands of East Germans used this route to escape. At home, huge peaceful demonstrations took place, especially in the city of Leipzig, where protesters gathered every Monday evening.",
+   "The end, when it came, was partly the result of a mistake. On the evening of 9 November, a government spokesman, Günter Schabowski, held a long press conference to announce new, relaxed travel rules. He had not been properly briefed. When a journalist asked when the rules would take effect, he looked through his notes and replied that, as far as he knew, they applied immediately. In fact, they were supposed to start the next day, with an orderly procedure for issuing visas.",
+   "The news spread rapidly on television, and thousands of East Berliners hurried to the border crossings. The guards had received no instructions. At the Bornholmer Strasse crossing, faced with an enormous and growing crowd, the officer in charge decided that opening the gate was the only way to avoid violence. Other crossings soon followed. That night, people climbed onto the Wall, embraced strangers and began chipping away pieces of concrete as souvenirs.",
+   "Less than a year later, on 3 October 1990, Germany was officially reunified. Today, only short sections of the Wall still stand, and a line of cobblestones marks its former route through the centre of Berlin, reminding visitors of a division that once seemed permanent."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "How Berlin became the capital",
+     "The life of Mikhail Gorbachev",
+     "The building and sudden fall of the Berlin Wall",
+     "Tourism in modern Berlin"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "The end, when it came, was partly the result of a mistake",
+    "explain_kk": "Берлин қабырғасы."
+   },
+   {
+    "prompt": "The Wall was built gradually over several years before 1961.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір түнде басталған.",
+    "evidence": "Overnight, soldiers and workers of the German Democratic Republic"
+   },
+   {
+    "prompt": "What was the real purpose of the Wall?",
+    "options": [
+     "To defend against fascists",
+     "To prevent East Germans from leaving",
+     "To protect West Berlin",
+     "To control trade"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "its real purpose was to stop its own citizens from leaving",
+    "explain_kk": "Азаматтарын шығармау."
+   },
+   {
+    "prompt": "Why was East Germany worried before 1961?",
+    "options": [
+     "It was losing many young, educated people",
+     "Too many tourists were arriving",
+     "The army was too small",
+     "Western soldiers were entering"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "many of them young and highly educated",
+    "explain_kk": "Жас, білімді адамдар кеткен."
+   },
+   {
+    "prompt": "Gorbachev made it clear the Soviet Union would not use force against its allies.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Күш қолданбайтынын айтқан.",
+    "evidence": "made it clear that Moscow would no longer use force to keep its allies in line"
+   },
+   {
+    "prompt": "How did Hungary contribute to the events of 1989?",
+    "options": [
+     "It invaded East Germany",
+     "It built a new wall",
+     "It closed its border with East Germany",
+     "It opened its border with Austria"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Hungary opened its border with Austria",
+    "explain_kk": "Австриямен шекарасын ашты."
+   },
+   {
+    "prompt": "What mistake did Schabowski make?",
+    "options": [
+     "He announced the Wall would be rebuilt",
+     "He forgot to hold the press conference",
+     "He said the new rules applied immediately",
+     "He opened the gate himself"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "they applied immediately",
+    "explain_kk": "Бірден күшіне енеді деп айтты."
+   },
+   {
+    "prompt": "The word 'briefed' in paragraph 4 is closest in meaning to",
+    "options": [
+     "paid",
+     "given the necessary information",
+     "interviewed",
+     "criticised"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "He had not been properly briefed",
+    "explain_kk": "brief – нұсқау беру, хабардар ету."
+   },
+   {
+    "prompt": "The border guards had clear orders about what to do that night.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нұсқау болмаған.",
+    "evidence": "The guards had received no instructions"
+   },
+   {
+    "prompt": "Why did the officer at Bornholmer Strasse open the gate?",
+    "options": [
+     "He wanted to prevent violence with the huge crowd",
+     "He received an order from Moscow",
+     "Journalists asked him to",
+     "His shift had ended"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "opening the gate was the only way to avoid violence",
+    "explain_kk": "Зорлық-зомбылықтан аулақ болу үшін."
+   },
+   {
+    "prompt": "Schabowski lost his job the day after the press conference.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "People took pieces of concrete as ___. (1 word)",
+    "accept": [
+     "souvenirs"
+    ],
+    "focus": "vocab",
+    "evidence": "chipping away pieces of concrete as souvenirs",
+    "explain_kk": "souvenir – естелік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A line of ___ marks where the Wall once stood. (1 word)",
+    "accept": [
+     "cobblestones"
+    ],
+    "focus": "vocab",
+    "evidence": "a line of cobblestones marks its former route",
+    "explain_kk": "cobblestone – жол тасы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "barbed wire",
+    "ipa": "/ˌbɑːbd ˈwaɪə/",
+    "pos": "noun",
+    "kk": "тікенек сым",
+    "example": "A fence of barbed wire."
+   },
+   {
+    "word": "concrete",
+    "ipa": "/ˈkɒŋkriːt/",
+    "pos": "noun",
+    "kk": "бетон",
+    "example": "A concrete wall."
+   },
+   {
+    "word": "fled",
+    "ipa": "/fled/",
+    "pos": "verb",
+    "kk": "қашып кетті",
+    "example": "They fled the war."
+   },
+   {
+    "word": "reforms",
+    "ipa": "/rɪˈfɔːmz/",
+    "pos": "noun",
+    "kk": "реформалар",
+    "example": "Economic reforms."
+   },
+   {
+    "word": "allies",
+    "ipa": "/ˈælaɪz/",
+    "pos": "noun",
+    "kk": "одақтастар",
+    "example": "Close allies."
+   },
+   {
+    "word": "demonstrations",
+    "ipa": "/ˌdemənˈstreɪʃnz/",
+    "pos": "noun",
+    "kk": "шерулер",
+    "example": "Peaceful demonstrations."
+   },
+   {
+    "word": "spokesman",
+    "ipa": "/ˈspəʊksmən/",
+    "pos": "noun",
+    "kk": "ресми өкіл",
+    "example": "A government spokesman."
+   },
+   {
+    "word": "briefed",
+    "ipa": "/briːft/",
+    "pos": "verb",
+    "kk": "нұсқау алған, хабардар етілген",
+    "example": "Fully briefed."
+   },
+   {
+    "word": "orderly",
+    "ipa": "/ˈɔːdəli/",
+    "pos": "adjective",
+    "kk": "ретті",
+    "example": "An orderly queue."
+   },
+   {
+    "word": "embraced",
+    "ipa": "/ɪmˈbreɪst/",
+    "pos": "verb",
+    "kk": "құшақтады",
+    "example": "They embraced."
+   },
+   {
+    "word": "reunified",
+    "ipa": "/riːˈjuːnɪfaɪd/",
+    "pos": "verb",
+    "kk": "қайта біріктірілді",
+    "example": "A reunified country."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of the Berlin Wall (1961–1989)"
+  }
+ },
+ {
+  "id": "b2-r-233",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Moore's law: the prediction that shaped the digital age",
+  "minutes": 11,
+  "text": [
+   "In 1965, an American engineer named Gordon Moore was asked by a magazine to predict what would happen in the electronics industry over the next ten years. Looking at the integrated circuits, or chips, that were being produced at the time, he noticed a remarkable trend: the number of components that could be placed on a single chip was doubling roughly every year. He predicted that this would continue for at least a decade.",
+   "Moore, who in 1968 co-founded the chip company Intel, later revised his estimate, suggesting in 1975 that the number would double about every two years. This observation became known as Moore's law, and it turned out to be astonishingly accurate for around half a century. Intel's first microprocessor, released in 1971, contained about 2,300 transistors, the tiny electronic switches that process information. Today, the most advanced chips contain tens of billions.",
+   "It is important to understand that Moore's law is not a law of nature like gravity. It is an observation about the pace of technological progress and the economics of manufacturing. In fact, it became something of a self-fulfilling prophecy. Chip companies used it as a target and planned their research to keep up with it, because they knew their competitors were doing the same.",
+   "The consequences have been enormous. As transistors became smaller, chips became faster, cheaper and more energy-efficient. A smartphone in your pocket is millions of times more powerful than the computers used to guide the Apollo missions to the Moon. Without this steady improvement, there would be no personal computers, internet search engines, digital cameras or modern artificial intelligence.",
+   "For more than a decade, however, many experts have warned that Moore's law is slowing down. Transistors are now so small that they are measured in nanometres, approaching the size of a few dozen atoms. At this scale, strange quantum effects make it harder to control the flow of electricity, and chips produce more heat. The factories needed to make the latest chips now cost tens of billions of dollars, and only a handful of companies in the world can build them.",
+   "Engineers are exploring other ways to keep progress going: stacking components in three dimensions, designing specialised chips for particular tasks, and experimenting with entirely new approaches such as quantum computing. Moore himself, who died in 2023, often said that no exponential trend can continue forever. Whatever happens next, his simple prediction from 1965 helped to shape the world we live in."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Gordon Moore invented the smartphone",
+     "Quantum computers have replaced ordinary chips",
+     "Intel is the largest company in the world",
+     "A prediction about chip development guided decades of progress and is now slowing"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "his simple prediction from 1965 helped to shape the world we live in",
+    "explain_kk": "Мур заңы және оның баяулауы."
+   },
+   {
+    "prompt": "Moore originally said the number of components would double roughly every year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Әуелі – жыл сайын.",
+    "evidence": "was doubling roughly every year"
+   },
+   {
+    "prompt": "What did Moore change in 1975?",
+    "options": [
+     "He said the trend had stopped",
+     "He moved to Japan",
+     "He said doubling would take about two years",
+     "He invented the transistor"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the number would double about every two years",
+    "explain_kk": "Екі жыл сайын."
+   },
+   {
+    "prompt": "What is a transistor, according to the text?",
+    "options": [
+     "A type of battery",
+     "A tiny electronic switch that processes information",
+     "A computer program",
+     "A magazine"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the tiny electronic switches that process information",
+    "explain_kk": "Кішкентай электрондық қосқыш."
+   },
+   {
+    "prompt": "Moore's law is a law of physics like gravity.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Табиғат заңы емес.",
+    "evidence": "Moore's law is not a law of nature like gravity"
+   },
+   {
+    "prompt": "Why is Moore's law described as a 'self-fulfilling prophecy'?",
+    "options": [
+     "Companies used it as a target, which helped make it come true",
+     "It was written in an old book",
+     "It was proved by mathematics",
+     "Nobody believed it"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Chip companies used it as a target",
+    "explain_kk": "Компаниялар мақсат етіп алған."
+   },
+   {
+    "prompt": "The word 'astonishingly' in paragraph 2 is closest in meaning to",
+    "options": [
+     "slightly",
+     "rarely",
+     "sadly",
+     "surprisingly"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "it turned out to be astonishingly accurate",
+    "explain_kk": "astonishingly – таңғаларлықтай."
+   },
+   {
+    "prompt": "What example does the writer use to show how powerful modern devices are?",
+    "options": [
+     "Comparing two laptops",
+     "Describing a supercomputer",
+     "Comparing a smartphone with Apollo computers",
+     "Describing early radios"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "A smartphone in your pocket is millions of times more powerful",
+    "explain_kk": "Смартфон мен Аполлон."
+   },
+   {
+    "prompt": "Quantum effects make it easier to control electricity in very small transistors.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қиындатады.",
+    "evidence": "strange quantum effects make it harder to control the flow of electricity"
+   },
+   {
+    "prompt": "Why can only a few companies build the latest chips?",
+    "options": [
+     "Governments ban other companies",
+     "The factories are extremely expensive",
+     "There are too few engineers",
+     "The chips are no longer needed"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The factories needed to make the latest chips now cost tens of billions of dollars",
+    "explain_kk": "Зауыттар өте қымбат."
+   },
+   {
+    "prompt": "Moore believed exponential growth could continue for ever.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мәңгі жалғаспайды деген.",
+    "evidence": "no exponential trend can continue forever"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Transistors are now measured in ___. (1 word)",
+    "accept": [
+     "nanometres"
+    ],
+    "focus": "vocab",
+    "evidence": "they are measured in nanometres",
+    "explain_kk": "nanometre – нанометр."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "One new approach engineers are exploring is ___ computing. (1 word)",
+    "accept": [
+     "quantum"
+    ],
+    "focus": "vocab",
+    "evidence": "such as quantum computing",
+    "explain_kk": "quantum – кванттық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "integrated",
+    "ipa": "/ˈɪntɪɡreɪtɪd/",
+    "pos": "adjective",
+    "kk": "біріктірілген, интегралды",
+    "example": "An integrated system."
+   },
+   {
+    "word": "components",
+    "ipa": "/kəmˈpəʊnənts/",
+    "pos": "noun",
+    "kk": "құрамдас бөліктер",
+    "example": "Electronic components."
+   },
+   {
+    "word": "revised",
+    "ipa": "/rɪˈvaɪzd/",
+    "pos": "verb",
+    "kk": "қайта қарады",
+    "example": "She revised her plan."
+   },
+   {
+    "word": "astonishingly",
+    "ipa": "/əˈstɒnɪʃɪŋli/",
+    "pos": "adverb",
+    "kk": "таңғаларлықтай",
+    "example": "Astonishingly fast."
+   },
+   {
+    "word": "transistors",
+    "ipa": "/trænˈzɪstəz/",
+    "pos": "noun",
+    "kk": "транзисторлар",
+    "example": "Billions of transistors."
+   },
+   {
+    "word": "prophecy",
+    "ipa": "/ˈprɒfəsi/",
+    "pos": "noun",
+    "kk": "болжам, пайғамбарлық",
+    "example": "A self-fulfilling prophecy."
+   },
+   {
+    "word": "consequences",
+    "ipa": "/ˈkɒnsɪkwənsɪz/",
+    "pos": "noun",
+    "kk": "салдары",
+    "example": "Serious consequences."
+   },
+   {
+    "word": "energy-efficient",
+    "ipa": "/ˈenədʒi ɪˌfɪʃnt/",
+    "pos": "adjective",
+    "kk": "энергия үнемдейтін",
+    "example": "Energy-efficient lamps."
+   },
+   {
+    "word": "approaching",
+    "ipa": "/əˈprəʊtʃɪŋ/",
+    "pos": "verb",
+    "kk": "жақындап келе жатқан",
+    "example": "Approaching the limit."
+   },
+   {
+    "word": "specialised",
+    "ipa": "/ˈspeʃəlaɪzd/",
+    "pos": "adjective",
+    "kk": "мамандандырылған",
+    "example": "Specialised equipment."
+   },
+   {
+    "word": "exponential",
+    "ipa": "/ˌekspəˈnenʃl/",
+    "pos": "adjective",
+    "kk": "экспоненциалды",
+    "example": "Exponential growth."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Gordon Moore's 1965 article and later accounts of semiconductor history"
+  }
+ },
+ {
+  "id": "b2-r-234",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "people",
+  "title": "Mansa Musa: the king whose gold changed a city's economy",
+  "minutes": 11,
+  "text": [
+   "In 1324, a remarkable caravan crossed the Sahara Desert on its way from West Africa to Mecca. At its head was Mansa Musa, the ruler of the Mali Empire, which at that time stretched across a vast area of West Africa, including parts of what are now Mali, Senegal, Guinea and Niger. According to accounts written by Arab historians, he travelled with thousands of followers and a large number of camels carrying gold. The exact figures, such as the claim that sixty thousand people joined him, are probably exaggerated, but there is no doubt that the journey was extraordinary.",
+   "Mali's wealth came largely from gold. West Africa was one of the main sources of gold for the medieval world, and the empire controlled important trade routes across the Sahara, where gold was exchanged for salt, cloth and other goods brought by North African merchants. Salt was so valuable in the region that it was sometimes traded almost weight for weight with gold.",
+   "The most famous part of Mansa Musa's pilgrimage was his stay in Cairo. There he spent and gave away such large quantities of gold that, according to the historian al-Umari, who visited the city about twelve years later, the value of gold in Egypt fell and had still not fully recovered. If this account is accurate, it is one of the earliest recorded examples of a single person's spending affecting prices across a whole economy.",
+   "The pilgrimage was not only a display of wealth. It also put Mali on the map, quite literally. In 1375, a famous map made in Spain, known as the Catalan Atlas, showed an African king seated on a throne, holding a large gold nugget. For European audiences, it was one of the first images of the wealth of West Africa.",
+   "Mansa Musa used his wealth to build. On his return, he brought scholars and architects with him, including an architect from Andalusia, in southern Spain. In Timbuktu, he ordered the construction of the Djinguereber Mosque, built largely of mud bricks and wood, which still stands today. Over the following centuries, Timbuktu grew into a major centre of Islamic learning, attracting students and scholars and collecting tens of thousands of manuscripts on subjects ranging from astronomy and mathematics to law and medicine.",
+   "Today, Mansa Musa is often described online as the richest person who ever lived. Historians are cautious about such claims, since it is almost impossible to compare a medieval ruler's wealth with modern fortunes. What is certain is that his reign marked a high point for one of Africa's great empires."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "A wealthy West African ruler and his influence",
+     "The geography of the Sahara",
+     "The history of the salt trade in Europe",
+     "How to make mud bricks"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "his reign marked a high point for one of Africa's great empires",
+    "explain_kk": "Мали билеушісі Манса Муса."
+   },
+   {
+    "prompt": "Historians are certain that exactly sixty thousand people travelled with Mansa Musa.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бәлкім асыра айтылған.",
+    "evidence": "are probably exaggerated"
+   },
+   {
+    "prompt": "Where did Mali's wealth mainly come from?",
+    "options": [
+     "Oil",
+     "Fishing",
+     "Tourism",
+     "Gold and control of trade routes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Mali's wealth came largely from gold",
+    "explain_kk": "Алтын және сауда жолдары."
+   },
+   {
+    "prompt": "Salt was highly valued in the region.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тұз өте қымбат болған.",
+    "evidence": "Salt was so valuable in the region"
+   },
+   {
+    "prompt": "What happened in Cairo, according to al-Umari?",
+    "options": [
+     "Mansa Musa lost all his gold",
+     "The city refused to accept his gold",
+     "The value of gold fell because of his spending",
+     "He built a mosque there"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the value of gold in Egypt fell",
+    "explain_kk": "Алтынның құны түскен."
+   },
+   {
+    "prompt": "Why is the Cairo story economically interesting?",
+    "options": [
+     "It shows how taxes were collected",
+     "It may be an early example of one person's spending changing prices",
+     "It proves gold has no value",
+     "It explains the invention of money"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "one of the earliest recorded examples of a single person's spending affecting prices",
+    "explain_kk": "Бір адамның шығыны бағаға әсер еткен."
+   },
+   {
+    "prompt": "What does the phrase 'put Mali on the map' mean here?",
+    "options": [
+     "Mali became famous, and it appeared on a European map",
+     "Mali was drawn for the first time ever",
+     "Mali gained new land",
+     "Mali produced maps"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "It also put Mali on the map, quite literally",
+    "explain_kk": "Әйгілі болды және картаға түсті."
+   },
+   {
+    "prompt": "The Catalan Atlas was made in Mali.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Испанияда жасалған.",
+    "evidence": "a famous map made in Spain"
+   },
+   {
+    "prompt": "The word 'cautious' in the last paragraph is closest in meaning to",
+    "options": [
+     "excited",
+     "angry",
+     "certain",
+     "careful"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Historians are cautious about such claims",
+    "explain_kk": "cautious – сақ."
+   },
+   {
+    "prompt": "What is true about the Djinguereber Mosque?",
+    "options": [
+     "It was destroyed in the 15th century",
+     "It was built of stone from Spain",
+     "It still exists today",
+     "It was built in Cairo"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "which still stands today",
+    "explain_kk": "Әлі де тұр."
+   },
+   {
+    "prompt": "Mansa Musa himself wrote many of Timbuktu's manuscripts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The architect Mansa Musa brought came from ___, in southern Spain. (1 word)",
+    "accept": [
+     "Andalusia"
+    ],
+    "focus": "vocab",
+    "evidence": "an architect from Andalusia",
+    "explain_kk": "Андалусия."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Timbuktu collected tens of thousands of ___. (1 word)",
+    "accept": [
+     "manuscripts"
+    ],
+    "focus": "vocab",
+    "evidence": "tens of thousands of manuscripts",
+    "explain_kk": "manuscript – қолжазба."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "caravan",
+    "ipa": "/ˈkærəvæn/",
+    "pos": "noun",
+    "kk": "керуен",
+    "example": "A camel caravan."
+   },
+   {
+    "word": "exaggerated",
+    "ipa": "/ɪɡˈzædʒəreɪtɪd/",
+    "pos": "adjective",
+    "kk": "асыра сілтенген",
+    "example": "An exaggerated story."
+   },
+   {
+    "word": "medieval",
+    "ipa": "/ˌmediˈiːvl/",
+    "pos": "adjective",
+    "kk": "ортағасырлық",
+    "example": "A medieval castle."
+   },
+   {
+    "word": "merchants",
+    "ipa": "/ˈmɜːtʃənts/",
+    "pos": "noun",
+    "kk": "саудагерлер",
+    "example": "Rich merchants."
+   },
+   {
+    "word": "pilgrimage",
+    "ipa": "/ˈpɪlɡrɪmɪdʒ/",
+    "pos": "noun",
+    "kk": "қажылық",
+    "example": "A pilgrimage to Mecca."
+   },
+   {
+    "word": "recovered",
+    "ipa": "/rɪˈkʌvəd/",
+    "pos": "verb",
+    "kk": "қалпына келді",
+    "example": "Prices recovered."
+   },
+   {
+    "word": "nugget",
+    "ipa": "/ˈnʌɡɪt/",
+    "pos": "noun",
+    "kk": "кесек (алтын)",
+    "example": "A gold nugget."
+   },
+   {
+    "word": "scholars",
+    "ipa": "/ˈskɒləz/",
+    "pos": "noun",
+    "kk": "ғалымдар",
+    "example": "Islamic scholars."
+   },
+   {
+    "word": "manuscripts",
+    "ipa": "/ˈmænjuskrɪpts/",
+    "pos": "noun",
+    "kk": "қолжазбалар",
+    "example": "Ancient manuscripts."
+   },
+   {
+    "word": "cautious",
+    "ipa": "/ˈkɔːʃəs/",
+    "pos": "adjective",
+    "kk": "сақ",
+    "example": "Be cautious."
+   },
+   {
+    "word": "reign",
+    "ipa": "/reɪn/",
+    "pos": "noun",
+    "kk": "билік құрған кезең",
+    "example": "During his reign."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on accounts by al-Umari and modern histories of the Mali Empire"
+  }
+ },
+ {
+  "id": "b2-r-235",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The IKEA effect: why we love what we build",
+  "minutes": 11,
+  "text": [
+   "Anyone who has spent an evening struggling to assemble a piece of flat-pack furniture knows the experience: confusing instructions, missing screws and a growing sense of frustration. Strangely, once the wardrobe or bookshelf is finally standing, many people feel unusually proud of it. Psychologists have given this phenomenon a name: the IKEA effect.",
+   "The term was introduced in 2011 by three researchers, Michael Norton, Daniel Mochon and Dan Ariely. In one experiment, participants were asked either to assemble a simple storage box themselves or to inspect one that had already been put together. They were then asked how much they would be willing to pay for it. Those who had built the box offered significantly more money than those who had not, even though the boxes were identical.",
+   "In another study, participants made origami frogs and cranes by folding paper. They were then asked to bid for their own creations and for models made by experienced origami experts. The amateurs valued their own rather clumsy models almost as highly as the experts' elegant ones. Other people, however, saw the amateur models as little more than crumpled paper and were willing to pay very little for them.",
+   "The researchers also identified an important condition. The effect only appeared when people successfully completed the task. When participants built something and then had to take it apart, or when they failed to finish, the extra value disappeared. In other words, it is not effort alone that makes us love our creations, but effort that leads to success.",
+   "Why does this happen? One explanation is that building something makes us feel competent and in control, and we transfer those positive feelings to the object itself. Another is that we tend to justify our efforts: if we have worked hard on something, we want to believe it was worth it.",
+   "The IKEA effect helps to explain a range of everyday behaviour. Businesses use it when they invite customers to design their own trainers or build their own soft toys. A popular story claims that cake mixes sold better in the 1950s once customers had to add a fresh egg themselves, although historians are not sure the story is true. The effect also has a darker side. Managers may overvalue projects they personally created and refuse to abandon them even when they are failing, while teams may reject good ideas simply because they came from outsiders.",
+   "For teachers, the lesson is encouraging. Students who build a model, design an experiment or solve a problem themselves may value that knowledge more than information they simply receive. The key, as the research suggests, is to make sure their effort ends in success."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "IKEA furniture is badly designed",
+     "People tend to value things more when they have successfully made them",
+     "Origami is difficult for beginners",
+     "Companies should stop selling flat-pack furniture"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Those who had built the box offered significantly more money",
+    "explain_kk": "Өзі жасағанды жоғары бағалау."
+   },
+   {
+    "prompt": "The storage boxes in the first experiment were different from each other.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірдей болған.",
+    "evidence": "even though the boxes were identical"
+   },
+   {
+    "prompt": "How did people who built the box behave?",
+    "options": [
+     "They were willing to pay more for it",
+     "They refused to buy it",
+     "They asked for a different box",
+     "They paid exactly the same as others"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "offered significantly more money than those who had not",
+    "explain_kk": "Көбірек төлеуге дайын."
+   },
+   {
+    "prompt": "What did other people think of the amateur origami models?",
+    "options": [
+     "They thought they were better than the experts' models",
+     "They wanted to buy them all",
+     "They could not tell the difference",
+     "They saw little value in them"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "saw the amateur models as little more than crumpled paper",
+    "explain_kk": "Мыжылған қағаз деп санаған."
+   },
+   {
+    "prompt": "The word 'clumsy' in paragraph 3 is closest in meaning to",
+    "options": [
+     "colourful",
+     "expensive",
+     "badly made",
+     "perfect"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "their own rather clumsy models",
+    "explain_kk": "clumsy – олақ, сәтсіз жасалған."
+   },
+   {
+    "prompt": "When did the IKEA effect disappear?",
+    "options": [
+     "When the task was too easy",
+     "When people did not complete the task successfully",
+     "When the products were expensive",
+     "When participants were experts"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "when they failed to finish, the extra value disappeared",
+    "explain_kk": "Аяқтамаса жоғалған."
+   },
+   {
+    "prompt": "According to the text, effort alone is enough to create the effect.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек күш жеткіліксіз.",
+    "evidence": "it is not effort alone that makes us love our creations"
+   },
+   {
+    "prompt": "Which is one explanation given for the effect?",
+    "options": [
+     "People want to justify the effort they made",
+     "People like flat-pack furniture",
+     "People cannot judge quality",
+     "Furniture is cheaper when built at home"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "we tend to justify our efforts",
+    "explain_kk": "Еңбекті ақтау."
+   },
+   {
+    "prompt": "Historians have confirmed the cake mix story.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сенімді емес.",
+    "evidence": "although historians are not sure the story is true"
+   },
+   {
+    "prompt": "What is the 'darker side' of the IKEA effect?",
+    "options": [
+     "Customers stop buying furniture",
+     "Children become lazy",
+     "Products become more expensive",
+     "Managers may keep failing projects and teams reject outside ideas"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "refuse to abandon them even when they are failing",
+    "explain_kk": "Сәтсіз жобаны тастамау."
+   },
+   {
+    "prompt": "Dan Ariely later wrote a book about the IKEA effect.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Building something can make us feel ___ and in control. (1 word)",
+    "accept": [
+     "competent"
+    ],
+    "focus": "vocab",
+    "evidence": "makes us feel competent and in control",
+    "explain_kk": "competent – қабілетті, білікті."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Teams may reject good ideas because they came from ___. (1 word)",
+    "accept": [
+     "outsiders"
+    ],
+    "focus": "vocab",
+    "evidence": "simply because they came from outsiders",
+    "explain_kk": "outsider – сырт адам."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "assemble",
+    "ipa": "/əˈsembl/",
+    "pos": "verb",
+    "kk": "құрастыру",
+    "example": "Assemble the furniture."
+   },
+   {
+    "word": "frustration",
+    "ipa": "/frʌˈstreɪʃn/",
+    "pos": "noun",
+    "kk": "ашу, көңіл қалу",
+    "example": "Tears of frustration."
+   },
+   {
+    "word": "phenomenon",
+    "ipa": "/fəˈnɒmɪnən/",
+    "pos": "noun",
+    "kk": "құбылыс",
+    "example": "A natural phenomenon."
+   },
+   {
+    "word": "identical",
+    "ipa": "/aɪˈdentɪkl/",
+    "pos": "adjective",
+    "kk": "бірдей",
+    "example": "Identical twins."
+   },
+   {
+    "word": "bid",
+    "ipa": "/bɪd/",
+    "pos": "verb",
+    "kk": "баға ұсыну",
+    "example": "Bid for a painting."
+   },
+   {
+    "word": "clumsy",
+    "ipa": "/ˈklʌmzi/",
+    "pos": "adjective",
+    "kk": "олақ",
+    "example": "A clumsy attempt."
+   },
+   {
+    "word": "crumpled",
+    "ipa": "/ˈkrʌmpld/",
+    "pos": "adjective",
+    "kk": "мыжылған",
+    "example": "Crumpled paper."
+   },
+   {
+    "word": "competent",
+    "ipa": "/ˈkɒmpɪtənt/",
+    "pos": "adjective",
+    "kk": "білікті, қабілетті",
+    "example": "A competent teacher."
+   },
+   {
+    "word": "justify",
+    "ipa": "/ˈdʒʌstɪfaɪ/",
+    "pos": "verb",
+    "kk": "ақтау",
+    "example": "Justify the cost."
+   },
+   {
+    "word": "overvalue",
+    "ipa": "/ˌəʊvəˈvæljuː/",
+    "pos": "verb",
+    "kk": "асыра бағалау",
+    "example": "Don't overvalue it."
+   },
+   {
+    "word": "abandon",
+    "ipa": "/əˈbændən/",
+    "pos": "verb",
+    "kk": "тастау, бас тарту",
+    "example": "Abandon the plan."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Norton, Mochon and Ariely (2011), 'The IKEA effect: when labor leads to love'"
+  }
+ }
+]

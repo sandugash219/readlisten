@@ -1,0 +1,1319 @@
+[
+ {
+  "id": "b2-r-291",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Beavers: nature's engineers",
+  "minutes": 11,
+  "text": [
+   "Very few animals change the landscape as dramatically as humans do. The beaver is one of them. By cutting down trees and building dams across streams, beavers turn fast-flowing water into ponds and wetlands, creating new habitats for countless other species. For this reason, ecologists call them 'ecosystem engineers'.",
+   "There are two species: the Eurasian beaver, found across Europe and northern Asia, and the North American beaver. Both are large rodents, weighing up to around thirty kilograms. Their front teeth never stop growing and are coloured orange by iron, which makes them extra strong, perfect for gnawing through tree trunks. Beavers can stay underwater for around fifteen minutes and build lodges, dome-shaped homes of sticks and mud, with entrances hidden below the water's surface to keep predators out.",
+   "Beaver dams can be enormous. In 2007, a researcher studying satellite images discovered a dam in Wood Buffalo National Park in Canada that is around 850 metres long, so large that it can be seen from space. It is thought to have been built and extended by several generations of beavers over decades.",
+   "The ponds that beavers create have many benefits. They hold back water during heavy rain, which can reduce flooding downstream, and release it slowly during dry periods, helping rivers to keep flowing in droughts. The wetlands filter pollution and soil from the water, and they provide homes for fish, frogs, insects, birds and plants. Some scientists also believe that beaver wetlands can slow the spread of wildfires, acting like natural firebreaks.",
+   "Unfortunately, beavers were hunted almost to extinction. Their thick fur was extremely valuable, especially for making hats, and a substance from their glands, called castoreum, was used in perfumes and medicine. By around 1900, only about a thousand Eurasian beavers are thought to have survived, in small isolated groups.",
+   "Thanks to protection and reintroduction programmes, beavers have made a remarkable comeback. Today there are over a million Eurasian beavers. In Britain, where they had disappeared for around four hundred years, beavers have returned to rivers in Scotland and England, first in official trials and also through escaped or illegally released animals.",
+   "Not everyone is happy about this. Farmers sometimes complain that beaver dams flood their fields and that the animals damage valuable trees. Conservationists argue that such conflicts can be managed, for example by installing pipes that control water levels in dams. The challenge, as with many returning species, is learning to live alongside an animal that reshapes the land to suit itself."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to build dams",
+     "Beavers, their impact on the landscape and their return",
+     "Fur hats in history",
+     "Satellite technology"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "By cutting down trees and building dams across streams",
+    "explain_kk": "Құндыздар және олардың әсері."
+   },
+   {
+    "prompt": "Why are beavers called 'ecosystem engineers'?",
+    "options": [
+     "They create new habitats by changing the landscape",
+     "They build bridges for humans",
+     "They study ecosystems",
+     "They clean rivers of plastic"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "creating new habitats for countless other species",
+    "explain_kk": "Жаңа мекендеу орталарын жасайды."
+   },
+   {
+    "prompt": "Beavers' teeth are orange because of iron.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "coloured orange by iron"
+   },
+   {
+    "prompt": "Why are lodge entrances hidden below the water?",
+    "options": [
+     "To catch fish",
+     "To keep warm",
+     "To store food",
+     "To keep predators out"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "to keep predators out",
+    "explain_kk": "Жыртқыштардан қорғану."
+   },
+   {
+    "prompt": "How was the huge dam in Canada discovered?",
+    "options": [
+     "By hikers",
+     "By a fisherman",
+     "By studying satellite images",
+     "By a beaver expert living nearby"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a researcher studying satellite images discovered a dam",
+    "explain_kk": "Спутник суреттерінен."
+   },
+   {
+    "prompt": "How can beaver ponds reduce flooding?",
+    "options": [
+     "They make rivers faster",
+     "They hold back water during heavy rain",
+     "They dry out the land",
+     "They push water into the sea"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "They hold back water during heavy rain",
+    "explain_kk": "Нөсерде суды ұстап қалады."
+   },
+   {
+    "prompt": "The word 'filter' in paragraph 4 is closest in meaning to",
+    "options": [
+     "clean by removing unwanted substances",
+     "heat",
+     "colour",
+     "freeze"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "The wetlands filter pollution",
+    "explain_kk": "filter – сүзу."
+   },
+   {
+    "prompt": "Beavers were hunted mainly for their meat.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Терісі үшін.",
+    "evidence": "Their thick fur was extremely valuable"
+   },
+   {
+    "prompt": "About how many Eurasian beavers survived around 1900?",
+    "options": [
+     "About a million",
+     "About a hundred thousand",
+     "None",
+     "About a thousand"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "only about a thousand Eurasian beavers",
+    "explain_kk": "Мыңдай."
+   },
+   {
+    "prompt": "Beavers disappeared from Britain for around four hundred years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "they had disappeared for around four hundred years"
+   },
+   {
+    "prompt": "How do conservationists suggest managing conflicts with farmers?",
+    "options": [
+     "Removing all beavers",
+     "Building fences around rivers",
+     "Installing pipes that control water levels in dams",
+     "Paying farmers to leave"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "installing pipes that control water levels in dams",
+    "explain_kk": "Су деңгейін реттейтін құбырлар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A substance from beavers' glands, called ___, was used in perfumes. (1 word)",
+    "accept": [
+     "castoreum"
+    ],
+    "focus": "vocab",
+    "evidence": "called castoreum",
+    "explain_kk": "castoreum – кастореум."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some scientists believe beaver wetlands can act like natural ___. (1 word)",
+    "accept": [
+     "firebreaks"
+    ],
+    "focus": "vocab",
+    "evidence": "acting like natural firebreaks",
+    "explain_kk": "firebreaks – өртке қарсы тосқауылдар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "dramatically",
+    "ipa": "/drəˈmætɪkli/",
+    "pos": "adverb",
+    "kk": "күрт",
+    "example": "Prices changed dramatically."
+   },
+   {
+    "word": "habitats",
+    "ipa": "/ˈhæbɪtæts/",
+    "pos": "noun",
+    "kk": "мекендеу орталары",
+    "example": "Natural habitats."
+   },
+   {
+    "word": "rodents",
+    "ipa": "/ˈrəʊdnts/",
+    "pos": "noun",
+    "kk": "кеміргіштер",
+    "example": "Mice are rodents."
+   },
+   {
+    "word": "gnawing",
+    "ipa": "/ˈnɔːɪŋ/",
+    "pos": "verb",
+    "kk": "кеміру",
+    "example": "A dog gnawing a bone."
+   },
+   {
+    "word": "lodges",
+    "ipa": "/ˈlɒdʒɪz/",
+    "pos": "noun",
+    "kk": "күркелер, ұялар",
+    "example": "Beaver lodges."
+   },
+   {
+    "word": "downstream",
+    "ipa": "/ˌdaʊnˈstriːm/",
+    "pos": "adverb",
+    "kk": "ағыс бойымен төмен",
+    "example": "Floating downstream."
+   },
+   {
+    "word": "droughts",
+    "ipa": "/draʊts/",
+    "pos": "noun",
+    "kk": "құрғақшылық",
+    "example": "Long droughts."
+   },
+   {
+    "word": "filter",
+    "ipa": "/ˈfɪltə/",
+    "pos": "verb",
+    "kk": "сүзу",
+    "example": "Filter the water."
+   },
+   {
+    "word": "extinction",
+    "ipa": "/ɪkˈstɪŋkʃn/",
+    "pos": "noun",
+    "kk": "жойылу",
+    "example": "Close to extinction."
+   },
+   {
+    "word": "comeback",
+    "ipa": "/ˈkʌmbæk/",
+    "pos": "noun",
+    "kk": "қайта оралу",
+    "example": "A great comeback."
+   },
+   {
+    "word": "conservationists",
+    "ipa": "/ˌkɒnsəˈveɪʃənɪsts/",
+    "pos": "noun",
+    "kk": "табиғат қорғаушылар",
+    "example": "Conservationists protect wildlife."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on ecological research on beavers and reintroduction programmes"
+  }
+ },
+ {
+  "id": "b2-r-292",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Seeds that wake up after thousands of years",
+  "minutes": 11,
+  "text": [
+   "A seed is a remarkable survival capsule. Inside its protective coat, a tiny plant embryo waits, together with a store of food, for the right conditions to grow. Most seeds survive for only a few years, but some have proved that they can wait far, far longer.",
+   "In 2005, scientists in Israel planted a date palm seed that had been found in the ruins of Masada, an ancient fortress built by King Herod near the Dead Sea. Radiocarbon dating showed the seed to be around two thousand years old. To the delight of the researchers, Sarah Sallon and Elaine Solowey, it sprouted. The young tree, nicknamed 'Methuselah' after the long-lived figure in the Bible, has since grown several metres tall and produced pollen. Later, the team grew several more ancient date palms from old seeds, and in 2019 one of them produced fruit, allowing people to taste dates of a type that had not existed for centuries.",
+   "An even more astonishing case came from Siberia. In 2012, Russian scientists reported that they had grown plants of a small flowering species called narrow-leafed campion from material found in the frozen burrows of ancient ground squirrels. The squirrels had buried seeds and fruits in the permafrost, ground that remains frozen all year, around 32,000 years ago. The seeds themselves would not grow, but the researchers used tissue from the fruits, growing it in the laboratory until it developed into whole plants. These plants flowered and produced seeds of their own.",
+   "There are long-running experiments too. In 1879, the American botanist William James Beal buried twenty bottles filled with sand and seeds of different weeds in Michigan, planning to dig up one bottle every few years to test how long the seeds could survive. The experiment has been continued by later scientists, with the intervals extended over time. When a bottle was opened in 2021, after 142 years, a few seeds still sprouted.",
+   "How do seeds survive so long? Cold, dry and stable conditions slow down the chemical processes that damage cells. Many seeds also have special proteins and sugars that protect their structures, and they can repair some damage when they begin to grow.",
+   "This knowledge has practical importance. Seed banks around the world, such as the Svalbard Global Seed Vault in Norway, store millions of seeds in cold, dry conditions as insurance against disasters, wars and climate change. Ancient seeds may also contain genetic traits, such as resistance to disease or drought, that modern crops have lost."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Seeds only survive a few months",
+     "Some seeds and plant material can survive for extraordinarily long periods",
+     "How to grow date palms at home",
+     "The history of Masada"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "some have proved that they can wait far, far longer",
+    "explain_kk": "Тұқымдар ұзақ сақталады."
+   },
+   {
+    "prompt": "How old was the Masada date palm seed?",
+    "options": [
+     "About two thousand years",
+     "About two hundred years",
+     "About 32,000 years",
+     "About twenty years"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "around two thousand years old",
+    "explain_kk": "Шамамен 2000 жыл."
+   },
+   {
+    "prompt": "One of the ancient date palms produced fruit in 2019.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "in 2019 one of them produced fruit"
+   },
+   {
+    "prompt": "Where was the material for the Siberian plants found?",
+    "options": [
+     "In a museum",
+     "Under the sea",
+     "In a cave painting",
+     "In the frozen burrows of ancient ground squirrels"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "found in the frozen burrows of ancient ground squirrels",
+    "explain_kk": "Тиін індерінен."
+   },
+   {
+    "prompt": "What is permafrost?",
+    "options": [
+     "A type of seed",
+     "A kind of squirrel",
+     "Ground that remains frozen all year",
+     "A laboratory method"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "ground that remains frozen all year",
+    "explain_kk": "Мәңгі тоң."
+   },
+   {
+    "prompt": "The Siberian plants were grown directly from 32,000-year-old seeds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жеміс тінінен өсірді.",
+    "evidence": "The seeds themselves would not grow, but the researchers used tissue from the fruits"
+   },
+   {
+    "prompt": "What was the purpose of Beal's experiment?",
+    "options": [
+     "To grow weeds faster",
+     "To test how long seeds could survive",
+     "To protect Michigan farms",
+     "To make bottles"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "to test how long the seeds could survive",
+    "explain_kk": "Тұқымның тіршілік ұзақтығын тексеру."
+   },
+   {
+    "prompt": "The word 'intervals' in paragraph 4 is closest in meaning to",
+    "options": [
+     "periods of time between events",
+     "bottles",
+     "seeds",
+     "results"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "with the intervals extended over time",
+    "explain_kk": "interval – аралық."
+   },
+   {
+    "prompt": "Which conditions help seeds survive a long time?",
+    "options": [
+     "Warm and wet",
+     "Bright light",
+     "Frequent watering",
+     "Cold, dry and stable"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Cold, dry and stable conditions",
+    "explain_kk": "Суық, құрғақ, тұрақты."
+   },
+   {
+    "prompt": "Why might ancient seeds be useful for agriculture?",
+    "options": [
+     "They grow faster",
+     "They are bigger",
+     "They may contain traits like disease or drought resistance",
+     "They taste sweeter"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "genetic traits, such as resistance to disease or drought",
+    "explain_kk": "Төзімділік белгілері."
+   },
+   {
+    "prompt": "Seeds from Beal's 1879 experiment have all died.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі өнді.",
+    "evidence": "a few seeds still sprouted"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The date palm tree was nicknamed '___'. (1 word)",
+    "accept": [
+     "Methuselah"
+    ],
+    "focus": "vocab",
+    "evidence": "nicknamed 'Methuselah'",
+    "explain_kk": "Methuselah – Мафусаил."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Inside the seed coat, a tiny plant ___ waits for the right conditions. (1 word)",
+    "accept": [
+     "embryo"
+    ],
+    "focus": "vocab",
+    "evidence": "a tiny plant embryo waits",
+    "explain_kk": "embryo – ұрық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "capsule",
+    "ipa": "/ˈkæpsjuːl/",
+    "pos": "noun",
+    "kk": "капсула",
+    "example": "A time capsule."
+   },
+   {
+    "word": "embryo",
+    "ipa": "/ˈembriəʊ/",
+    "pos": "noun",
+    "kk": "ұрық",
+    "example": "A plant embryo."
+   },
+   {
+    "word": "ruins",
+    "ipa": "/ˈruːɪnz/",
+    "pos": "noun",
+    "kk": "қирандылар",
+    "example": "Roman ruins."
+   },
+   {
+    "word": "fortress",
+    "ipa": "/ˈfɔːtrəs/",
+    "pos": "noun",
+    "kk": "қамал",
+    "example": "An ancient fortress."
+   },
+   {
+    "word": "sprouted",
+    "ipa": "/spraʊtɪd/",
+    "pos": "verb",
+    "kk": "өніп шықты",
+    "example": "The beans sprouted."
+   },
+   {
+    "word": "pollen",
+    "ipa": "/ˈpɒlən/",
+    "pos": "noun",
+    "kk": "тозаң",
+    "example": "Pollen from flowers."
+   },
+   {
+    "word": "burrows",
+    "ipa": "/ˈbʌrəʊz/",
+    "pos": "noun",
+    "kk": "індер",
+    "example": "Rabbit burrows."
+   },
+   {
+    "word": "permafrost",
+    "ipa": "/ˈpɜːməfrɒst/",
+    "pos": "noun",
+    "kk": "мәңгі тоң",
+    "example": "Siberian permafrost."
+   },
+   {
+    "word": "intervals",
+    "ipa": "/ˈɪntəvlz/",
+    "pos": "noun",
+    "kk": "аралықтар",
+    "example": "At regular intervals."
+   },
+   {
+    "word": "insurance",
+    "ipa": "/ɪnˈʃʊərəns/",
+    "pos": "noun",
+    "kk": "сақтандыру",
+    "example": "Travel insurance."
+   },
+   {
+    "word": "traits",
+    "ipa": "/treɪts/",
+    "pos": "noun",
+    "kk": "белгілер",
+    "example": "Genetic traits."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Sallon et al. (2008, 2020), Yashina et al. (2012) and the Beal seed experiment"
+  }
+ },
+ {
+  "id": "b2-r-293",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Motion sickness: when the brain gets confused",
+  "minutes": 11,
+  "text": [
+   "For some people, a long car journey, a boat trip or even a ride on a swing is enough to bring on dizziness, cold sweats and nausea. Motion sickness is extremely common, and it has troubled travellers for thousands of years; the word 'nausea' itself comes from the ancient Greek word for 'ship'. Yet it is not caused by anything wrong with the stomach. The problem is in the brain.",
+   "The most widely accepted explanation is called sensory conflict theory. Our brains judge movement using information from several sources: the eyes, the muscles and joints, and the vestibular system in the inner ear, which detects acceleration and changes in head position. Normally these signals agree. But imagine reading a book in the back seat of a car. Your eyes, focused on the page, tell the brain that you are still, while your inner ear senses every bend and bump. The brain receives conflicting messages, and motion sickness can follow.",
+   "But why should confusion lead to vomiting? In 1977, the psychologist Michel Treisman proposed an evolutionary explanation. Throughout history, one of the few situations in which our senses stopped agreeing was after eating something poisonous, since many toxins affect the brain and balance. Vomiting would have been a useful response to remove the poison. According to this idea, the brain mistakes the confusing signals of a moving vehicle for poisoning. The theory is attractive, although it is difficult to test directly.",
+   "Not everyone is equally affected. Babies and very young children rarely suffer, but children between about two and twelve are especially sensitive. Women tend to report it more often than men, and people who suffer from migraines are also more likely to experience it. Interestingly, drivers rarely feel sick, probably because they can predict the movements of the vehicle before they happen.",
+   "Modern technology has created new versions of the problem. About half of astronauts experience 'space sickness' during their first days in weightlessness. Virtual reality can cause 'cybersickness', which is the reverse of car sickness: the eyes see movement, but the inner ear reports that the body is still.",
+   "Fortunately, there are ways to reduce the symptoms. Looking at the horizon helps the eyes and inner ear to agree. Sitting in the front seat of a car, or in the middle of a boat where movement is smallest, can also help, as can fresh air and avoiding reading. Some studies suggest ginger may reduce nausea, and medicines are available. Many people also adapt with repeated exposure: sailors talk about getting their 'sea legs' after a few days on board."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to build safer cars",
+     "The causes of motion sickness and how to reduce it",
+     "Stomach diseases",
+     "The history of sailing"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "The problem is in the brain",
+    "explain_kk": "Жол ауруының себептері."
+   },
+   {
+    "prompt": "The word 'nausea' comes from the Greek word for 'ship'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "comes from the ancient Greek word for 'ship'"
+   },
+   {
+    "prompt": "What does the vestibular system detect?",
+    "options": [
+     "Acceleration and changes in head position",
+     "Colours",
+     "Smells",
+     "Sounds only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "which detects acceleration and changes in head position",
+    "explain_kk": "Жеделдеу мен бас қалпын."
+   },
+   {
+    "prompt": "Why might reading in a car cause motion sickness?",
+    "options": [
+     "Books are too heavy",
+     "The light is too bright",
+     "It makes you hungry",
+     "The eyes say you are still while the inner ear senses movement"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Your eyes, focused on the page, tell the brain that you are still",
+    "explain_kk": "Көз бен ішкі құлақ қайшы."
+   },
+   {
+    "prompt": "According to Treisman, why does confusion lead to vomiting?",
+    "options": [
+     "The stomach is too full",
+     "Cars produce toxic gas",
+     "The brain mistakes the signals for poisoning",
+     "Vomiting improves balance"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the brain mistakes the confusing signals of a moving vehicle for poisoning",
+    "explain_kk": "Ми уланды деп ойлайды."
+   },
+   {
+    "prompt": "How does the writer describe Treisman's theory?",
+    "options": [
+     "Proven by experiments",
+     "Attractive but difficult to test directly",
+     "Completely wrong",
+     "Too old to matter"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "The theory is attractive, although it is difficult to test directly",
+    "explain_kk": "Тартымды, бірақ тексеру қиын."
+   },
+   {
+    "prompt": "Babies suffer from motion sickness more than any other group.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек.",
+    "evidence": "Babies and very young children rarely suffer"
+   },
+   {
+    "prompt": "Why do drivers rarely feel sick?",
+    "options": [
+     "They can predict the vehicle's movements",
+     "They are stronger",
+     "They sit higher",
+     "They do not look outside"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they can predict the movements of the vehicle",
+    "explain_kk": "Қозғалысты алдын ала біледі."
+   },
+   {
+    "prompt": "How is cybersickness different from car sickness?",
+    "options": [
+     "It affects only children",
+     "It happens only in space",
+     "It has no symptoms",
+     "The eyes see movement but the inner ear reports stillness"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the eyes see movement, but the inner ear reports that the body is still",
+    "explain_kk": "Керісінше: көз қозғалысты көреді."
+   },
+   {
+    "prompt": "The word 'adapt' in paragraph 6 is closest in meaning to",
+    "options": [
+     "become ill",
+     "give up",
+     "get used to new conditions",
+     "travel"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "Many people also adapt with repeated exposure",
+    "explain_kk": "adapt – бейімделу."
+   },
+   {
+    "prompt": "About half of astronauts experience space sickness at first.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "About half of astronauts experience 'space sickness'"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some studies suggest ___ may reduce nausea. (1 word)",
+    "accept": [
+     "ginger"
+    ],
+    "focus": "vocab",
+    "evidence": "ginger may reduce nausea",
+    "explain_kk": "ginger – зімбір."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Sailors talk about getting their 'sea ___'. (1 word)",
+    "accept": [
+     "legs"
+    ],
+    "focus": "vocab",
+    "evidence": "'sea legs'",
+    "explain_kk": "legs – аяқтар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "dizziness",
+    "ipa": "/ˈdɪzinəs/",
+    "pos": "noun",
+    "kk": "бас айналу",
+    "example": "Feeling of dizziness."
+   },
+   {
+    "word": "nausea",
+    "ipa": "/ˈnɔːziə/",
+    "pos": "noun",
+    "kk": "жүрек айну",
+    "example": "Nausea and headache."
+   },
+   {
+    "word": "vestibular",
+    "ipa": "/veˈstɪbjələ/",
+    "pos": "adjective",
+    "kk": "вестибулярлық",
+    "example": "The vestibular system."
+   },
+   {
+    "word": "acceleration",
+    "ipa": "/əkˌseləˈreɪʃn/",
+    "pos": "noun",
+    "kk": "үдеу",
+    "example": "Rapid acceleration."
+   },
+   {
+    "word": "conflicting",
+    "ipa": "/kənˈflɪktɪŋ/",
+    "pos": "adjective",
+    "kk": "қайшы",
+    "example": "Conflicting reports."
+   },
+   {
+    "word": "vomiting",
+    "ipa": "/ˈvɒmɪtɪŋ/",
+    "pos": "noun",
+    "kk": "құсу",
+    "example": "Vomiting and fever."
+   },
+   {
+    "word": "toxins",
+    "ipa": "/ˈtɒksɪnz/",
+    "pos": "noun",
+    "kk": "улар",
+    "example": "Remove toxins."
+   },
+   {
+    "word": "migraines",
+    "ipa": "/ˈmiːɡreɪnz/",
+    "pos": "noun",
+    "kk": "ұстамалы бас ауруы",
+    "example": "She suffers from migraines."
+   },
+   {
+    "word": "weightlessness",
+    "ipa": "/ˈweɪtləsnəs/",
+    "pos": "noun",
+    "kk": "салмақсыздық",
+    "example": "Weightlessness in space."
+   },
+   {
+    "word": "adapt",
+    "ipa": "/əˈdæpt/",
+    "pos": "verb",
+    "kk": "бейімделу",
+    "example": "Adapt to change."
+   },
+   {
+    "word": "exposure",
+    "ipa": "/ɪkˈspəʊʒə/",
+    "pos": "noun",
+    "kk": "әсер ету",
+    "example": "Exposure to the sun."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on motion sickness, including Treisman (1977)"
+  }
+ },
+ {
+  "id": "b2-r-294",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The deepest hole on Earth",
+  "minutes": 11,
+  "text": [
+   "Humans have sent spacecraft beyond the edge of the solar system, yet we have barely scratched the surface of our own planet. The deepest hole ever dug by people goes down just over twelve kilometres, a tiny fraction of the more than six thousand kilometres to the Earth's centre. That hole is the Kola Superdeep Borehole, in the far north-west of Russia, near the border with Norway.",
+   "The project began in 1970, during the Cold War, when the Soviet Union and the United States competed not only in space but also in exploring the Earth's interior. The Americans had tried to drill through the thin crust under the ocean but had abandoned their project. Soviet scientists chose a site on the Kola Peninsula, where some of the oldest rocks in Europe lie close to the surface, and set out to drill as deep as possible to study the continental crust.",
+   "The borehole is surprisingly narrow, only about twenty-three centimetres wide, too small for a person to fit inside. Drilling was slow and difficult. The team used special drills that turned only at the bottom of the hole, powered by mud pumped down from the surface. Several times the drill broke and the scientists had to start new branches from higher up. In 1989, one branch reached a depth of 12,262 metres, the deepest artificial point on Earth, a record that still stands.",
+   "The scientists had hoped to reach fifteen kilometres, but they were stopped by heat. At the bottom, the temperature was around 180 degrees Celsius, much hotter than the 100 degrees they had predicted. At such temperatures, the rock behaved less like solid stone and more like a thick plastic, and the hole kept closing up.",
+   "The project still produced surprises. Geologists had expected to find a change from granite to a different rock called basalt at a depth of a few kilometres, but it was not there; the change they had detected from the surface turned out to be caused by rocks that had been transformed by heat and pressure. They also found water deep underground, squeezed out of minerals and trapped by solid rock. Most remarkably, at a depth of around six kilometres, they discovered microscopic fossils of tiny sea creatures, perfectly preserved inside the rock.",
+   "After funding ran out in the 1990s, the site was abandoned. Today the hole is sealed with a heavy metal cap, surrounded by ruined buildings. Interestingly, some oil wells are now longer than the Kola borehole, because they are drilled at an angle, but none goes deeper straight down. The Earth's interior remains, in many ways, less explored than the surface of the Moon."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Space exploration",
+     "The Kola Superdeep Borehole and what it revealed",
+     "Oil drilling in Russia",
+     "The Cold War"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "That hole is the Kola Superdeep Borehole",
+    "explain_kk": "Кола аса терең ұңғымасы."
+   },
+   {
+    "prompt": "The Kola borehole is just over twelve kilometres deep.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "goes down just over twelve kilometres"
+   },
+   {
+    "prompt": "Why did Soviet scientists choose the Kola Peninsula?",
+    "options": [
+     "Some of Europe's oldest rocks lie close to the surface there",
+     "It was warm",
+     "It was near Moscow",
+     "It had oil"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "where some of the oldest rocks in Europe lie close to the surface",
+    "explain_kk": "Ең көне жыныстар жер бетіне жақын."
+   },
+   {
+    "prompt": "How wide is the borehole?",
+    "options": [
+     "About two metres",
+     "About ten metres",
+     "Wide enough for a person",
+     "About twenty-three centimetres"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "only about twenty-three centimetres wide",
+    "explain_kk": "23 см."
+   },
+   {
+    "prompt": "The word 'abandoned' in paragraph 2 is closest in meaning to",
+    "options": [
+     "completed",
+     "started",
+     "given up",
+     "copied"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "had abandoned their project",
+    "explain_kk": "abandon – тастау, бас тарту."
+   },
+   {
+    "prompt": "Why did drilling stop before fifteen kilometres?",
+    "options": [
+     "The money ran out immediately",
+     "The heat made the rock behave like thick plastic",
+     "They hit water",
+     "The drill reached the mantle"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they were stopped by heat",
+    "explain_kk": "Ыстық кедергі болды."
+   },
+   {
+    "prompt": "The temperature at the bottom was lower than predicted.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлдеқайда ыстық.",
+    "evidence": "much hotter than the 100 degrees they had predicted"
+   },
+   {
+    "prompt": "What did geologists expect to find at a few kilometres deep?",
+    "options": [
+     "A change from granite to basalt",
+     "Gold",
+     "Oil",
+     "Diamonds"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a change from granite to a different rock called basalt",
+    "explain_kk": "Граниттен базальтқа ауысу."
+   },
+   {
+    "prompt": "What was found at a depth of about six kilometres?",
+    "options": [
+     "Ancient tools",
+     "Living animals",
+     "Ice",
+     "Microscopic fossils of sea creatures"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "microscopic fossils of tiny sea creatures",
+    "explain_kk": "Микроскопиялық қазбалар."
+   },
+   {
+    "prompt": "Some oil wells are longer than the Kola borehole.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "some oil wells are now longer than the Kola borehole"
+   },
+   {
+    "prompt": "What does the final sentence suggest?",
+    "options": [
+     "The Moon is closer than the Earth's centre",
+     "Drilling is easy",
+     "We know relatively little about the Earth's interior",
+     "Space is boring"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "The Earth's interior remains, in many ways, less explored than the surface of the Moon",
+    "explain_kk": "Жердің ішкі бөлігі аз зерттелген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The drill was powered by ___ pumped down from the surface. (1 word)",
+    "accept": [
+     "mud"
+    ],
+    "focus": "vocab",
+    "evidence": "powered by mud pumped down",
+    "explain_kk": "mud – балшық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Today the hole is sealed with a heavy metal ___. (1 word)",
+    "accept": [
+     "cap"
+    ],
+    "focus": "vocab",
+    "evidence": "sealed with a heavy metal cap",
+    "explain_kk": "cap – қақпақ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "barely",
+    "ipa": "/ˈbeəli/",
+    "pos": "adverb",
+    "kk": "әрең",
+    "example": "I barely know him."
+   },
+   {
+    "word": "fraction",
+    "ipa": "/ˈfrækʃn/",
+    "pos": "noun",
+    "kk": "үлес, бөлшек",
+    "example": "A small fraction."
+   },
+   {
+    "word": "interior",
+    "ipa": "/ɪnˈtɪəriə/",
+    "pos": "noun",
+    "kk": "ішкі бөлігі",
+    "example": "The Earth's interior."
+   },
+   {
+    "word": "abandoned",
+    "ipa": "/əˈbændənd/",
+    "pos": "verb",
+    "kk": "тастады",
+    "example": "They abandoned the plan."
+   },
+   {
+    "word": "peninsula",
+    "ipa": "/pəˈnɪnsjələ/",
+    "pos": "noun",
+    "kk": "түбек",
+    "example": "The Crimean peninsula."
+   },
+   {
+    "word": "branches",
+    "ipa": "/ˈbrɑːntʃɪz/",
+    "pos": "noun",
+    "kk": "тармақтар",
+    "example": "Branches of a tree."
+   },
+   {
+    "word": "artificial",
+    "ipa": "/ˌɑːtɪˈfɪʃl/",
+    "pos": "adjective",
+    "kk": "жасанды",
+    "example": "Artificial light."
+   },
+   {
+    "word": "transformed",
+    "ipa": "/trænsˈfɔːmd/",
+    "pos": "verb",
+    "kk": "өзгерген",
+    "example": "Transformed by heat."
+   },
+   {
+    "word": "squeezed",
+    "ipa": "/skwiːzd/",
+    "pos": "verb",
+    "kk": "сығылып шыққан",
+    "example": "Juice squeezed from oranges."
+   },
+   {
+    "word": "funding",
+    "ipa": "/ˈfʌndɪŋ/",
+    "pos": "noun",
+    "kk": "қаржыландыру",
+    "example": "Government funding."
+   },
+   {
+    "word": "sealed",
+    "ipa": "/siːld/",
+    "pos": "verb",
+    "kk": "бітелді",
+    "example": "The box was sealed."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on geological accounts of the Kola Superdeep Borehole"
+  }
+ },
+ {
+  "id": "b2-r-295",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Vanilla: the flavour that needed a helping hand",
+  "minutes": 11,
+  "text": [
+   "Vanilla is so common in ice cream, cakes and biscuits that its name has become an English word for 'plain' or 'ordinary'. Yet real vanilla is anything but ordinary. It is one of the most labour-intensive crops in the world and, after saffron, often the second most expensive spice.",
+   "Vanilla comes from the seed pods of an orchid, a climbing plant native to Mexico and Central America. The Totonac people of eastern Mexico cultivated it long before Europeans arrived, and the Aztecs used it to flavour a chocolate drink. Spanish conquerors brought vanilla to Europe in the sixteenth century, and it quickly became popular among the wealthy.",
+   "However, there was a puzzle. Vanilla plants taken to other tropical regions grew well, but they almost never produced pods. Each flower opens for only one day, and in Mexico it was pollinated by particular local insects, probably certain bees. Elsewhere, these insects did not exist, so the flowers simply died.",
+   "The solution was found in 1841 on the island of Réunion in the Indian Ocean, by a twelve-year-old enslaved boy named Edmond Albius. He discovered that by using a thin stick to lift a small flap inside the flower and pressing the parts together with his thumb, he could pollinate it by hand in seconds. His technique spread rapidly and made large-scale vanilla farming possible. Almost all vanilla in the world is still pollinated by hand in the same way today. Sadly, Albius received little reward for his discovery and died in poverty.",
+   "Even after pollination, producing vanilla takes great patience. The green pods take around nine months to grow, and they have no vanilla smell when picked. They must then be 'cured' for several months: heated, sweated in boxes, dried in the sun and stored. During this process, a substance called vanillin develops, giving vanilla its famous aroma.",
+   "Today, Madagascar produces most of the world's natural vanilla. Because the crop is so valuable, farmers sometimes guard their vines at night against thieves, and prices can rise sharply after cyclones damage plantations. In 2018, vanilla briefly became more expensive per kilogram than silver.",
+   "Because natural vanilla is so costly, the vast majority of vanilla flavour used in food is made artificially. Synthetic vanillin can be produced from substances such as wood pulp or chemicals derived from oil. It is much cheaper, but many cooks argue that it lacks the complex flavour of the real thing, which contains hundreds of other aromatic compounds."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "How to make ice cream",
+     "The history and production of vanilla",
+     "Plants of Madagascar",
+     "Life on Réunion"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "real vanilla is anything but ordinary",
+    "explain_kk": "Ванильдің тарихы мен өндірісі."
+   },
+   {
+    "prompt": "What does 'vanilla' mean as an ordinary English word?",
+    "options": [
+     "Plain or ordinary",
+     "Sweet",
+     "Expensive",
+     "Foreign"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "an English word for 'plain' or 'ordinary'",
+    "explain_kk": "Қарапайым."
+   },
+   {
+    "prompt": "Where does vanilla come from?",
+    "options": [
+     "The roots of a tree",
+     "Flower petals",
+     "A type of bean plant from Africa",
+     "The seed pods of an orchid"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the seed pods of an orchid",
+    "explain_kk": "Орхидея бұршағы."
+   },
+   {
+    "prompt": "The Aztecs used vanilla to flavour a chocolate drink.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "used it to flavour a chocolate drink"
+   },
+   {
+    "prompt": "Why did vanilla plants outside Mexico rarely produce pods?",
+    "options": [
+     "The climate was too cold",
+     "Farmers did not water them",
+     "The insects that pollinated them did not exist there",
+     "They were attacked by disease"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Elsewhere, these insects did not exist",
+    "explain_kk": "Тозаңдандыратын жәндіктер жоқ."
+   },
+   {
+    "prompt": "What did Edmond Albius discover?",
+    "options": [
+     "A new type of orchid",
+     "A way to pollinate vanilla flowers by hand",
+     "How to cure vanilla pods",
+     "Synthetic vanillin"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "he could pollinate it by hand in seconds",
+    "explain_kk": "Қолмен тозаңдандыру."
+   },
+   {
+    "prompt": "Albius became rich from his discovery.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кедейлікте өлді.",
+    "evidence": "Albius received little reward for his discovery and died in poverty"
+   },
+   {
+    "prompt": "The word 'aroma' in paragraph 5 is closest in meaning to",
+    "options": [
+     "a pleasant smell",
+     "a colour",
+     "a taste of salt",
+     "a sound"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "its famous aroma",
+    "explain_kk": "aroma – хош иіс."
+   },
+   {
+    "prompt": "Why do some farmers guard their vines at night?",
+    "options": [
+     "To protect them from cold",
+     "To pollinate them",
+     "To keep animals away",
+     "Against thieves"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "guard their vines at night against thieves",
+    "explain_kk": "Ұрылардан қорғау."
+   },
+   {
+    "prompt": "In 2018, vanilla was briefly more expensive than silver.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "vanilla briefly became more expensive per kilogram than silver"
+   },
+   {
+    "prompt": "What do many cooks say about synthetic vanillin?",
+    "options": [
+     "It tastes exactly like real vanilla",
+     "It is more expensive",
+     "It lacks the complex flavour of real vanilla",
+     "It is unhealthy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "it lacks the complex flavour of the real thing",
+    "explain_kk": "Күрделі дәмі жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "During curing, a substance called ___ develops. (1 word)",
+    "accept": [
+     "vanillin"
+    ],
+    "focus": "vocab",
+    "evidence": "a substance called vanillin develops",
+    "explain_kk": "vanillin – ванилин."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Today, ___ produces most of the world's natural vanilla. (1 word)",
+    "accept": [
+     "Madagascar"
+    ],
+    "focus": "vocab",
+    "evidence": "Madagascar produces most",
+    "explain_kk": "Madagascar – Мадагаскар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "labour-intensive",
+    "ipa": "/ˌleɪbər ɪnˈtensɪv/",
+    "pos": "adjective",
+    "kk": "көп еңбекті қажет ететін",
+    "example": "Labour-intensive work."
+   },
+   {
+    "word": "pods",
+    "ipa": "/pɒdz/",
+    "pos": "noun",
+    "kk": "бұршақ қауашақтары",
+    "example": "Pea pods."
+   },
+   {
+    "word": "orchid",
+    "ipa": "/ˈɔːkɪd/",
+    "pos": "noun",
+    "kk": "орхидея",
+    "example": "A white orchid."
+   },
+   {
+    "word": "conquerors",
+    "ipa": "/ˈkɒŋkərəz/",
+    "pos": "noun",
+    "kk": "жаулап алушылар",
+    "example": "Spanish conquerors."
+   },
+   {
+    "word": "pollinated",
+    "ipa": "/ˈpɒlɪneɪtɪd/",
+    "pos": "verb",
+    "kk": "тозаңдандырылды",
+    "example": "Flowers pollinated by bees."
+   },
+   {
+    "word": "enslaved",
+    "ipa": "/ɪnˈsleɪvd/",
+    "pos": "adjective",
+    "kk": "құлдыққа түскен",
+    "example": "Enslaved people."
+   },
+   {
+    "word": "flap",
+    "ipa": "/flæp/",
+    "pos": "noun",
+    "kk": "қақпақша",
+    "example": "A pocket flap."
+   },
+   {
+    "word": "poverty",
+    "ipa": "/ˈpɒvəti/",
+    "pos": "noun",
+    "kk": "кедейлік",
+    "example": "Living in poverty."
+   },
+   {
+    "word": "aroma",
+    "ipa": "/əˈrəʊmə/",
+    "pos": "noun",
+    "kk": "хош иіс",
+    "example": "The aroma of coffee."
+   },
+   {
+    "word": "cyclones",
+    "ipa": "/ˈsaɪkləʊnz/",
+    "pos": "noun",
+    "kk": "циклондар",
+    "example": "Tropical cyclones."
+   },
+   {
+    "word": "synthetic",
+    "ipa": "/sɪnˈθetɪk/",
+    "pos": "adjective",
+    "kk": "синтетикалық",
+    "example": "Synthetic fibres."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on botanical and historical sources on vanilla, including the story of Edmond Albius"
+  }
+ }
+]

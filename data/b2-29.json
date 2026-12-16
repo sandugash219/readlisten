@@ -1,0 +1,1310 @@
+[
+ {
+  "id": "b2-r-241",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Aspirin: from willow bark to the medicine cabinet",
+  "minutes": 11,
+  "text": [
+   "Aspirin is probably the most widely used medicine in history. Every year, people around the world take tens of billions of tablets to relieve headaches, reduce fevers and ease pain. Yet the story of aspirin began thousands of years ago, long before anyone understood how it worked, with the bark of the willow tree.",
+   "Ancient texts from Egypt and Mesopotamia mention willow as a remedy for pain, and Greek physicians associated with Hippocrates recommended it as well. In 1763, an English clergyman, Edward Stone, sent a report to the Royal Society in London describing how powdered willow bark had cured fevers among his parishioners. Interestingly, his reasoning was not scientific in the modern sense: he believed that remedies for illnesses were likely to grow in the same places where the illnesses occurred, and willows grew in damp areas where fevers were common.",
+   "In the nineteenth century, chemists identified the active substance in willow, a compound called salicin, and later produced a related chemical, salicylic acid. It was effective, but it had a serious drawback: it irritated the stomach so badly that many patients could not tolerate it. The breakthrough came in 1897 at the German company Bayer, where the chemist Felix Hoffmann produced a pure and stable form of acetylsalicylic acid, which was gentler on the stomach. Another Bayer chemist, Arthur Eichengrün, later claimed that he had directed the work, and historians still debate who deserves the credit.",
+   "Bayer launched the drug in 1899 under the brand name Aspirin. The 'a' came from acetyl, and 'spir' from Spiraea, the Latin name of a plant that also contains salicylic compounds. The product was a huge commercial success. However, after Germany's defeat in the First World War, the peace treaty forced Bayer to give up its trademark in several countries, including Britain, France and the United States, and 'aspirin' became a general word that any company could use.",
+   "Remarkably, nobody knew exactly how aspirin worked until 1971, when the British pharmacologist John Vane showed that it blocks the production of substances called prostaglandins, which play a role in pain, fever and inflammation. He later shared a Nobel Prize for this work. Researchers also discovered that aspirin reduces the ability of blood to form clots, and for decades doctors advised many older people to take a small daily dose to prevent heart attacks and strokes.",
+   "In recent years, however, that advice has changed. Large studies found that for healthy older people without heart disease, the benefits of daily aspirin were often outweighed by the risk of dangerous bleeding. Medical guidelines now recommend that such decisions be made individually with a doctor. Aspirin is also not given to children with viral infections because of the risk of a rare but serious condition. Even an ancient remedy, it seems, must be used with modern caution."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "How willow trees grow",
+     "The history, discovery and changing use of aspirin",
+     "The history of the Bayer company",
+     "Why headaches occur"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "the story of aspirin began thousands of years ago",
+    "explain_kk": "Аспирин тарихы."
+   },
+   {
+    "prompt": "People used willow to treat pain long before aspirin was invented.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Ancient texts from Egypt and Mesopotamia mention willow as a remedy for pain"
+   },
+   {
+    "prompt": "Why did Edward Stone think willow bark might cure fevers?",
+    "options": [
+     "He believed cures grow where illnesses occur",
+     "He had tested it in a laboratory",
+     "A doctor told him",
+     "He had read Hippocrates"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "remedies for illnesses were likely to grow in the same places where the illnesses occurred",
+    "explain_kk": "Ауру мен ем бір жерде өседі деп ойлаған."
+   },
+   {
+    "prompt": "What was the main problem with salicylic acid?",
+    "options": [
+     "It was too expensive",
+     "It did not reduce fever",
+     "It was illegal",
+     "It seriously irritated the stomach"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "it irritated the stomach so badly",
+    "explain_kk": "Асқазанды тітіркендірген."
+   },
+   {
+    "prompt": "The word 'drawback' in paragraph 3 is closest in meaning to",
+    "options": [
+     "benefit",
+     "ingredient",
+     "disadvantage",
+     "price"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "it had a serious drawback",
+    "explain_kk": "drawback – кемшілік."
+   },
+   {
+    "prompt": "Historians agree that Felix Hoffmann alone deserves the credit for aspirin.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Талас бар.",
+    "evidence": "historians still debate who deserves the credit"
+   },
+   {
+    "prompt": "Where does the 'spir' in Aspirin come from?",
+    "options": [
+     "The word 'spirit'",
+     "The Latin name of a plant",
+     "A German city",
+     "Hoffmann's surname"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "'spir' from Spiraea, the Latin name of a plant",
+    "explain_kk": "Өсімдік атауы."
+   },
+   {
+    "prompt": "Why did 'aspirin' become a general word in some countries?",
+    "options": [
+     "Bayer lost its trademark after the First World War",
+     "Bayer chose to share it",
+     "The drug was renamed",
+     "Doctors stopped using the name"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the peace treaty forced Bayer to give up its trademark",
+    "explain_kk": "Сауда белгісін жоғалтты."
+   },
+   {
+    "prompt": "Scientists understood how aspirin worked from the start.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1971 жылға дейін білмеген.",
+    "evidence": "nobody knew exactly how aspirin worked until 1971"
+   },
+   {
+    "prompt": "What has changed about daily aspirin for healthy older people?",
+    "options": [
+     "It is now recommended for everyone",
+     "It has been banned",
+     "It is now given to children",
+     "Its risks of bleeding may outweigh the benefits"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the benefits of daily aspirin were often outweighed by the risk of dangerous bleeding",
+    "explain_kk": "Қан кету қаупі."
+   },
+   {
+    "prompt": "John Vane received the Nobel Prize alone.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бөліскен.",
+    "evidence": "He later shared a Nobel Prize for this work"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Aspirin blocks the production of substances called ___. (1 word)",
+    "accept": [
+     "prostaglandins"
+    ],
+    "focus": "vocab",
+    "evidence": "blocks the production of substances called prostaglandins",
+    "explain_kk": "prostaglandins – простагландиндер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Aspirin reduces the ability of blood to form ___. (1 word)",
+    "accept": [
+     "clots"
+    ],
+    "focus": "vocab",
+    "evidence": "reduces the ability of blood to form clots",
+    "explain_kk": "clot – қан ұйығы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "relieve",
+    "ipa": "/rɪˈliːv/",
+    "pos": "verb",
+    "kk": "жеңілдету, басу",
+    "example": "Relieve pain."
+   },
+   {
+    "word": "remedy",
+    "ipa": "/ˈremədi/",
+    "pos": "noun",
+    "kk": "ем, дәру",
+    "example": "A home remedy."
+   },
+   {
+    "word": "parishioners",
+    "ipa": "/pəˈrɪʃənəz/",
+    "pos": "noun",
+    "kk": "приход мүшелері",
+    "example": "The priest and his parishioners."
+   },
+   {
+    "word": "compound",
+    "ipa": "/ˈkɒmpaʊnd/",
+    "pos": "noun",
+    "kk": "қосылыс",
+    "example": "A chemical compound."
+   },
+   {
+    "word": "drawback",
+    "ipa": "/ˈdrɔːbæk/",
+    "pos": "noun",
+    "kk": "кемшілік",
+    "example": "The main drawback."
+   },
+   {
+    "word": "tolerate",
+    "ipa": "/ˈtɒləreɪt/",
+    "pos": "verb",
+    "kk": "көтеру, шыдау",
+    "example": "Tolerate the drug."
+   },
+   {
+    "word": "trademark",
+    "ipa": "/ˈtreɪdmɑːk/",
+    "pos": "noun",
+    "kk": "сауда белгісі",
+    "example": "A registered trademark."
+   },
+   {
+    "word": "inflammation",
+    "ipa": "/ˌɪnfləˈmeɪʃn/",
+    "pos": "noun",
+    "kk": "қабыну",
+    "example": "Reduce inflammation."
+   },
+   {
+    "word": "strokes",
+    "ipa": "/strəʊks/",
+    "pos": "noun",
+    "kk": "инсульттер",
+    "example": "Heart attacks and strokes."
+   },
+   {
+    "word": "outweighed",
+    "ipa": "/ˌaʊtˈweɪd/",
+    "pos": "verb",
+    "kk": "басым түсті",
+    "example": "Benefits outweighed costs."
+   },
+   {
+    "word": "caution",
+    "ipa": "/ˈkɔːʃn/",
+    "pos": "noun",
+    "kk": "сақтық",
+    "example": "Use with caution."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on histories of aspirin and current medical guidance"
+  }
+ },
+ {
+  "id": "b2-r-242",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "space",
+  "title": "Total solar eclipses: a cosmic coincidence",
+  "minutes": 11,
+  "text": [
+   "A total solar eclipse is one of the most extraordinary sights in nature. As the Moon slides in front of the Sun, daylight fades, the temperature drops, birds fall silent and stars appear in the middle of the day. For a few minutes, the Sun's glowing outer atmosphere, the corona, becomes visible as a pale crown of light around a black disc. People who have seen one often describe it as a life-changing experience.",
+   "Total eclipses are possible only because of a remarkable coincidence. The Sun is about four hundred times wider than the Moon, but it is also about four hundred times further away. As a result, the two appear almost exactly the same size in our sky, so the Moon can cover the Sun precisely. No other planet in the solar system has a moon that matches its sun so neatly.",
+   "Eclipses do not happen every month, because the Moon's orbit is slightly tilted compared with the Earth's orbit around the Sun. Usually the Moon passes a little above or below the Sun. When the alignment is perfect, the Moon's shadow falls on a narrow strip of the Earth's surface, often less than two hundred kilometres wide. Totality, the period when the Sun is completely covered, lasts a maximum of about seven and a half minutes, and usually much less. Any particular place on Earth sees a total eclipse, on average, only once every few hundred years.",
+   "Throughout history, eclipses have inspired fear and wonder. According to the Greek historian Herodotus, a war between two ancient kingdoms ended when the sky suddenly darkened during a battle, and the soldiers, alarmed, agreed to make peace. Astronomers believe this eclipse took place in 585 BC.",
+   "Eclipses have also advanced science. In 1868, observers studying the light of the Sun's outer layers during an eclipse noticed a mysterious yellow line in its spectrum. It belonged to a previously unknown element, later named helium after the Greek word for the Sun. In 1919, the British astronomer Arthur Eddington led expeditions to photograph stars near the Sun during an eclipse. The stars appeared slightly shifted, exactly as Einstein's theory of general relativity predicted, because the Sun's gravity bends light. The result made Einstein world-famous almost overnight.",
+   "The coincidence that allows total eclipses will not last for ever. The Moon is slowly moving away from the Earth, at about four centimetres a year. In several hundred million years, it will appear too small to cover the Sun completely, and only ring-shaped eclipses will be possible. Until then, eclipse chasers will continue to travel across the world to stand in the Moon's shadow. One warning, however, is essential: except during the brief moment of totality, looking directly at the Sun without proper protection can permanently damage the eyes."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Eclipses are dangerous and should be avoided",
+     "The Moon is getting larger",
+     "Total solar eclipses depend on a coincidence and have mattered to history and science",
+     "Eclipses happen every month"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Total eclipses are possible only because of a remarkable coincidence",
+    "explain_kk": "Кездейсоқтық және маңызы."
+   },
+   {
+    "prompt": "During a total eclipse, stars can be seen in daytime.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "stars appear in the middle of the day"
+   },
+   {
+    "prompt": "Why do the Sun and Moon look almost the same size?",
+    "options": [
+     "They are the same size",
+     "The Sun is 400 times larger but also 400 times further away",
+     "The Moon is closer to the Sun",
+     "The atmosphere makes them look equal"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "it is also about four hundred times further away",
+    "explain_kk": "Қашықтық пен көлем арақатынасы."
+   },
+   {
+    "prompt": "Several other planets have moons that cover their sun perfectly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешбірі жоқ.",
+    "evidence": "No other planet in the solar system has a moon that matches its sun so neatly"
+   },
+   {
+    "prompt": "Why is there not an eclipse every month?",
+    "options": [
+     "The Moon's orbit is tilted",
+     "The Sun moves too fast",
+     "Clouds hide it",
+     "The Moon is too small"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the Moon's orbit is slightly tilted",
+    "explain_kk": "Орбита көлбеу."
+   },
+   {
+    "prompt": "The word 'alignment' in paragraph 3 is closest in meaning to",
+    "options": [
+     "distance",
+     "brightness",
+     "speed",
+     "arrangement in a straight line"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "When the alignment is perfect",
+    "explain_kk": "alignment – бір сызыққа түзелу."
+   },
+   {
+    "prompt": "Totality can last for up to half an hour.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең көбі 7,5 минут.",
+    "evidence": "lasts a maximum of about seven and a half minutes"
+   },
+   {
+    "prompt": "According to Herodotus, what was the result of the eclipse in 585 BC?",
+    "options": [
+     "A new temple was built",
+     "A king died",
+     "A battle ended and peace was made",
+     "The war began"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "agreed to make peace",
+    "explain_kk": "Бейбітшілік жасалды."
+   },
+   {
+    "prompt": "How was helium discovered?",
+    "options": [
+     "In a mine",
+     "From a line in the Sun's spectrum during an eclipse",
+     "In seawater",
+     "By Einstein"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "noticed a mysterious yellow line in its spectrum",
+    "explain_kk": "Спектрдегі сызық."
+   },
+   {
+    "prompt": "What did Eddington's observations support?",
+    "options": [
+     "Einstein's prediction that gravity bends light",
+     "Newton's theory of colour",
+     "The idea that stars do not move",
+     "The existence of helium"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "exactly as Einstein's theory of general relativity predicted",
+    "explain_kk": "Гравитация жарықты майыстырады."
+   },
+   {
+    "prompt": "Eddington travelled to Kazakhstan to observe the eclipse.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Sun's glowing outer atmosphere is called the ___. (1 word)",
+    "accept": [
+     "corona"
+    ],
+    "focus": "vocab",
+    "evidence": "the corona, becomes visible",
+    "explain_kk": "corona – тәж."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Moon is moving away from the Earth at about four ___ a year. (1 word)",
+    "accept": [
+     "centimetres"
+    ],
+    "focus": "vocab",
+    "evidence": "at about four centimetres a year",
+    "explain_kk": "centimetre – сантиметр."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "slides",
+    "ipa": "/slaɪdz/",
+    "pos": "verb",
+    "kk": "сырғиды",
+    "example": "The door slides open."
+   },
+   {
+    "word": "fades",
+    "ipa": "/feɪdz/",
+    "pos": "verb",
+    "kk": "сөнеді, әлсірейді",
+    "example": "The light fades."
+   },
+   {
+    "word": "coincidence",
+    "ipa": "/kəʊˈɪnsɪdəns/",
+    "pos": "noun",
+    "kk": "кездейсоқ сәйкестік",
+    "example": "What a coincidence!"
+   },
+   {
+    "word": "tilted",
+    "ipa": "/ˈtɪltɪd/",
+    "pos": "adjective",
+    "kk": "көлбеу",
+    "example": "A tilted axis."
+   },
+   {
+    "word": "alignment",
+    "ipa": "/əˈlaɪnmənt/",
+    "pos": "noun",
+    "kk": "бір сызыққа түзілу",
+    "example": "Planetary alignment."
+   },
+   {
+    "word": "strip",
+    "ipa": "/strɪp/",
+    "pos": "noun",
+    "kk": "жолақ",
+    "example": "A narrow strip of land."
+   },
+   {
+    "word": "alarmed",
+    "ipa": "/əˈlɑːmd/",
+    "pos": "adjective",
+    "kk": "үрейленген",
+    "example": "Alarmed by the noise."
+   },
+   {
+    "word": "spectrum",
+    "ipa": "/ˈspektrəm/",
+    "pos": "noun",
+    "kk": "спектр",
+    "example": "The colour spectrum."
+   },
+   {
+    "word": "shifted",
+    "ipa": "/ˈʃɪftɪd/",
+    "pos": "adjective",
+    "kk": "ығысқан",
+    "example": "A shifted position."
+   },
+   {
+    "word": "chasers",
+    "ipa": "/ˈtʃeɪsəz/",
+    "pos": "noun",
+    "kk": "қуушылар, іздеушілер",
+    "example": "Storm chasers."
+   },
+   {
+    "word": "permanently",
+    "ipa": "/ˈpɜːmənəntli/",
+    "pos": "adverb",
+    "kk": "біржола",
+    "example": "Permanently closed."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on information from NASA and histories of astronomy"
+  }
+ },
+ {
+  "id": "b2-r-243",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "money",
+  "title": "The spice trade: how nutmeg and pepper shaped the world",
+  "minutes": 11,
+  "text": [
+   "Today, pepper sits on almost every kitchen table and nutmeg costs very little. Five hundred years ago, however, spices were among the most valuable goods on Earth. In medieval Europe, they were used not only to flavour food but also as medicines, perfumes and symbols of wealth. Rich households displayed them proudly, and rents were sometimes paid in pepper.",
+   "Much of the value came from geography. Black pepper grew mainly on the south-western coast of India. Cloves and nutmeg were even more restricted: for centuries, they grew only on a few small islands in what is now eastern Indonesia, known to Europeans as the Spice Islands. Before reaching Europe, spices passed through the hands of many traders, including Indian, Arab and Venetian merchants, and each added their profit. By the time they reached a market in London or Paris, their price could be many times higher than at the source.",
+   "European rulers and merchants dreamed of reaching the spice-producing lands directly. This ambition was one of the main motives behind the great voyages of the late fifteenth century. Christopher Columbus sailed west in 1492 hoping to reach Asia, and in 1498 the Portuguese navigator Vasco da Gama reached India by sailing around Africa. His return with a cargo of spices proved that the sea route could be enormously profitable.",
+   "The competition soon became violent. In the seventeenth century, the Dutch East India Company, founded in 1602 and often described as one of the first multinational corporations, fought to establish a monopoly over nutmeg and cloves. In 1621, Dutch forces conquered the Banda Islands, the only source of nutmeg, killing or enslaving most of the local population and replacing them with plantation workers. It is one of the darkest episodes in the history of the trade.",
+   "One tiny Banda island, Run, was controlled by the English, and it led to one of history's most surprising exchanges. In 1667, after a war between England and the Netherlands, a peace treaty allowed the Dutch to keep Run, while the English kept a small colony in North America that they had captured from the Dutch: New Amsterdam, which they renamed New York. At the time, many thought the Dutch had made the better deal.",
+   "Eventually, the monopolies collapsed. In the eighteenth century, a French official smuggled seedlings of nutmeg and cloves out of the Spice Islands and planted them in French colonies. As spices were grown in more places, prices fell, and they gradually became ordinary household items. The story shows how the value of a product can depend less on what it is than on how difficult it is to obtain."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the text?",
+    "options": [
+     "Spices are healthy",
+     "Nutmeg grows easily everywhere",
+     "New York was founded by the English",
+     "The search for valuable spices shaped exploration, conflict and trade"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "how the value of a product can depend less on what it is than on how difficult it is to obtain",
+    "explain_kk": "Дәмдеуіштер тарихты өзгертті."
+   },
+   {
+    "prompt": "In medieval Europe, spices were used only in cooking.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек тамақ үшін емес.",
+    "evidence": "not only to flavour food but also as medicines, perfumes and symbols of wealth"
+   },
+   {
+    "prompt": "Why were spices so expensive in Europe?",
+    "options": [
+     "They were difficult to grow in gardens",
+     "European kings taxed them heavily",
+     "They passed through many traders who each added profit",
+     "They spoiled quickly"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "each added their profit",
+    "explain_kk": "Көп делдал."
+   },
+   {
+    "prompt": "Where did nutmeg originally grow?",
+    "options": [
+     "Across all of India",
+     "Only on a few small islands in eastern Indonesia",
+     "In Venice",
+     "In Africa"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they grew only on a few small islands in what is now eastern Indonesia",
+    "explain_kk": "Бірнеше арал."
+   },
+   {
+    "prompt": "What was one major motive for the voyages of Columbus and da Gama?",
+    "options": [
+     "To reach the spice-producing lands directly",
+     "To find gold in Africa",
+     "To escape war",
+     "To study the stars"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "European rulers and merchants dreamed of reaching the spice-producing lands directly",
+    "explain_kk": "Тікелей жету."
+   },
+   {
+    "prompt": "Vasco da Gama reached India by sailing west across the Atlantic.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Африканы айналып.",
+    "evidence": "reached India by sailing around Africa"
+   },
+   {
+    "prompt": "The word 'monopoly' in paragraph 4 is closest in meaning to",
+    "options": [
+     "a type of ship",
+     "a peace treaty",
+     "a small island",
+     "complete control of a market"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "fought to establish a monopoly over nutmeg and cloves",
+    "explain_kk": "monopoly – монополия."
+   },
+   {
+    "prompt": "How does the writer describe the conquest of the Banda Islands?",
+    "options": [
+     "As a great success",
+     "As a peaceful agreement",
+     "As one of the darkest episodes of the trade",
+     "As a legend"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "It is one of the darkest episodes in the history of the trade",
+    "explain_kk": "Ең қара беттің бірі."
+   },
+   {
+    "prompt": "What happened under the 1667 treaty?",
+    "options": [
+     "The English gave New York to the Dutch",
+     "The Dutch kept Run and the English kept New Amsterdam",
+     "Both sides lost their colonies",
+     "France gained Run"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "allowed the Dutch to keep Run, while the English kept a small colony",
+    "explain_kk": "Ран – голландтарға, Нью-Йорк – ағылшындарға."
+   },
+   {
+    "prompt": "Most people in 1667 believed the English had made the better deal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Голландтар ұтты деп ойлаған.",
+    "evidence": "many thought the Dutch had made the better deal"
+   },
+   {
+    "prompt": "The Dutch East India Company still exists today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A French official ___ seedlings out of the Spice Islands. (1 word)",
+    "accept": [
+     "smuggled"
+    ],
+    "focus": "vocab",
+    "evidence": "a French official smuggled seedlings",
+    "explain_kk": "smuggle – жасырын алып шығу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The English renamed New Amsterdam as New ___. (1 word)",
+    "accept": [
+     "York"
+    ],
+    "focus": "vocab",
+    "evidence": "which they renamed New York",
+    "explain_kk": "Нью-Йорк."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "flavour",
+    "ipa": "/ˈfleɪvə/",
+    "pos": "verb",
+    "kk": "дәм беру",
+    "example": "Flavour the soup."
+   },
+   {
+    "word": "restricted",
+    "ipa": "/rɪˈstrɪktɪd/",
+    "pos": "adjective",
+    "kk": "шектелген",
+    "example": "Restricted access."
+   },
+   {
+    "word": "motives",
+    "ipa": "/ˈməʊtɪvz/",
+    "pos": "noun",
+    "kk": "себептер, ниеттер",
+    "example": "Hidden motives."
+   },
+   {
+    "word": "navigator",
+    "ipa": "/ˈnævɪɡeɪtə/",
+    "pos": "noun",
+    "kk": "теңіз саяхатшысы, штурман",
+    "example": "A Portuguese navigator."
+   },
+   {
+    "word": "cargo",
+    "ipa": "/ˈkɑːɡəʊ/",
+    "pos": "noun",
+    "kk": "жүк",
+    "example": "A cargo ship."
+   },
+   {
+    "word": "monopoly",
+    "ipa": "/məˈnɒpəli/",
+    "pos": "noun",
+    "kk": "монополия",
+    "example": "A state monopoly."
+   },
+   {
+    "word": "enslaving",
+    "ipa": "/ɪnˈsleɪvɪŋ/",
+    "pos": "verb",
+    "kk": "құлдыққа айналдыру",
+    "example": "Enslaving people."
+   },
+   {
+    "word": "plantation",
+    "ipa": "/plænˈteɪʃn/",
+    "pos": "noun",
+    "kk": "плантация",
+    "example": "A tea plantation."
+   },
+   {
+    "word": "treaty",
+    "ipa": "/ˈtriːti/",
+    "pos": "noun",
+    "kk": "шарт, келісім",
+    "example": "A peace treaty."
+   },
+   {
+    "word": "smuggled",
+    "ipa": "/ˈsmʌɡld/",
+    "pos": "verb",
+    "kk": "контрабандамен алып өтті",
+    "example": "Smuggled goods."
+   },
+   {
+    "word": "seedlings",
+    "ipa": "/ˈsiːdlɪŋz/",
+    "pos": "noun",
+    "kk": "көшеттер",
+    "example": "Tomato seedlings."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on histories of the spice trade and the Dutch East India Company"
+  }
+ },
+ {
+  "id": "b2-r-244",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "Wimbledon: tradition and change on the grass",
+  "minutes": 11,
+  "text": [
+   "Every summer, for two weeks, the attention of the tennis world turns to a quiet suburb in south-west London. Wimbledon, the oldest tennis tournament in the world, is famous not only for its matches but for its traditions: grass courts, players dressed almost entirely in white, and spectators eating strawberries and cream.",
+   "The tournament began in 1877, in surprisingly modest circumstances. The All England Croquet Club, which had recently added lawn tennis to its activities, needed money to repair a roller used to flatten its lawns. It decided to organise a tennis competition. Twenty-two men took part, and around two hundred spectators paid to watch the final, which was won by a local player named Spencer Gore. Ironically, Gore was not convinced that the new sport had much of a future. A women's competition followed in 1884.",
+   "The all-white dress code is one of Wimbledon's most recognisable features. It originated in the late nineteenth century, partly because sweat stains were considered less visible on white clothing. Over time, the rules became stricter, and today players must wear almost entirely white, including shoes and headbands. In 2023, the rule was relaxed slightly to allow women to wear dark-coloured undershorts, after players raised concerns about competing during their periods.",
+   "Wimbledon has also had to adapt to wider changes in sport. For decades, only amateurs were allowed to compete in the major tournaments, while the best professional players were excluded. In 1968, the beginning of the so-called Open Era, Wimbledon opened its doors to professionals, transforming the sport into a global business. Another important change came in 2007, when Wimbledon finally agreed to pay men and women equal prize money, following a long campaign led by players such as Billie Jean King and Venus Williams.",
+   "Even the famous English weather has been partly defeated. Rain delays were once a regular part of the tournament, but since 2009 the Centre Court has had a retractable roof, and a second court received one in 2019. Some traditionalists complained, but most spectators and broadcasters welcomed the change.",
+   "Over the years, the tournament has produced many legends. Martina Navratilova won the women's singles title nine times, and Roger Federer won the men's title eight times. In 2022, Elena Rybakina, representing Kazakhstan, won the women's singles, becoming the first player from Kazakhstan to win a Grand Slam singles title. Her victory attracted great attention in her country and inspired many young players.",
+   "Wimbledon's success seems to come from a careful balance. It protects the traditions that make it unique while accepting, sometimes slowly, the changes needed to remain relevant in a modern sport."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Wimbledon combines long traditions with gradual change",
+     "Grass is the best surface for tennis",
+     "Wimbledon has never changed",
+     "Tennis was invented in Kazakhstan"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "It protects the traditions that make it unique while accepting, sometimes slowly, the changes",
+    "explain_kk": "Дәстүр мен өзгерістің тепе-теңдігі."
+   },
+   {
+    "prompt": "Why was the first tournament organised?",
+    "options": [
+     "To celebrate the Queen",
+     "To choose a national team",
+     "To promote croquet",
+     "To raise money to repair a lawn roller"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "needed money to repair a roller used to flatten its lawns",
+    "explain_kk": "Каток жөндеуге ақша."
+   },
+   {
+    "prompt": "Spencer Gore was confident that tennis would become very popular.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сенбеген.",
+    "evidence": "Gore was not convinced that the new sport had much of a future"
+   },
+   {
+    "prompt": "Women competed at Wimbledon from the very first year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1884 жылдан.",
+    "evidence": "A women's competition followed in 1884"
+   },
+   {
+    "prompt": "Why did players originally wear white?",
+    "options": [
+     "It was cheaper",
+     "The Queen preferred it",
+     "Sweat was thought to be less visible on white",
+     "It was easier to see the ball"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "sweat stains were considered less visible on white clothing",
+    "explain_kk": "Тер дақтары көрінбейді."
+   },
+   {
+    "prompt": "What change was made to the dress code in 2023?",
+    "options": [
+     "Players can wear any colour",
+     "Women may wear dark undershorts",
+     "Shoes may be coloured",
+     "Headbands were banned"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "allow women to wear dark-coloured undershorts",
+    "explain_kk": "Қара түсті іш шорт."
+   },
+   {
+    "prompt": "What did the Open Era change?",
+    "options": [
+     "Professionals were allowed to compete",
+     "Matches became shorter",
+     "Wimbledon moved to a new site",
+     "Grass courts were replaced"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Wimbledon opened its doors to professionals",
+    "explain_kk": "Кәсіпқойларға рұқсат."
+   },
+   {
+    "prompt": "The word 'excluded' in paragraph 4 is closest in meaning to",
+    "options": [
+     "paid",
+     "trained",
+     "praised",
+     "kept out"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "the best professional players were excluded",
+    "explain_kk": "exclude – шеттету."
+   },
+   {
+    "prompt": "Equal prize money at Wimbledon was introduced in 2007.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Another important change came in 2007, when Wimbledon finally agreed to pay men and women equal prize money"
+   },
+   {
+    "prompt": "Everyone welcomed the new roof on Centre Court.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі наразы болған.",
+    "evidence": "Some traditionalists complained"
+   },
+   {
+    "prompt": "Elena Rybakina has also won the French Open.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Since 2009 the Centre Court has had a ___ roof. (1 word)",
+    "accept": [
+     "retractable"
+    ],
+    "focus": "vocab",
+    "evidence": "has had a retractable roof",
+    "explain_kk": "retractable – жиналмалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Rybakina was the first player from Kazakhstan to win a Grand ___ singles title. (1 word)",
+    "accept": [
+     "Slam"
+    ],
+    "focus": "vocab",
+    "evidence": "to win a Grand Slam singles title",
+    "explain_kk": "Үлкен дулыға турнирі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "suburb",
+    "ipa": "/ˈsʌbɜːb/",
+    "pos": "noun",
+    "kk": "қала маңы",
+    "example": "A quiet suburb."
+   },
+   {
+    "word": "spectators",
+    "ipa": "/spekˈteɪtəz/",
+    "pos": "noun",
+    "kk": "көрермендер",
+    "example": "Thousands of spectators."
+   },
+   {
+    "word": "modest",
+    "ipa": "/ˈmɒdɪst/",
+    "pos": "adjective",
+    "kk": "қарапайым",
+    "example": "Modest beginnings."
+   },
+   {
+    "word": "flatten",
+    "ipa": "/ˈflætn/",
+    "pos": "verb",
+    "kk": "тегістеу",
+    "example": "Flatten the ground."
+   },
+   {
+    "word": "recognisable",
+    "ipa": "/ˈrekəɡnaɪzəbl/",
+    "pos": "adjective",
+    "kk": "оңай танылатын",
+    "example": "A recognisable face."
+   },
+   {
+    "word": "stains",
+    "ipa": "/steɪnz/",
+    "pos": "noun",
+    "kk": "дақтар",
+    "example": "Coffee stains."
+   },
+   {
+    "word": "relaxed",
+    "ipa": "/rɪˈlækst/",
+    "pos": "verb",
+    "kk": "жұмсартылды",
+    "example": "The rules were relaxed."
+   },
+   {
+    "word": "amateurs",
+    "ipa": "/ˈæmətəz/",
+    "pos": "noun",
+    "kk": "әуесқойлар",
+    "example": "Amateurs and professionals."
+   },
+   {
+    "word": "excluded",
+    "ipa": "/ɪkˈskluːdɪd/",
+    "pos": "verb",
+    "kk": "шеттетілді",
+    "example": "He was excluded from the team."
+   },
+   {
+    "word": "retractable",
+    "ipa": "/rɪˈtræktəbl/",
+    "pos": "adjective",
+    "kk": "жиналмалы",
+    "example": "A retractable roof."
+   },
+   {
+    "word": "traditionalists",
+    "ipa": "/trəˈdɪʃənəlɪsts/",
+    "pos": "noun",
+    "kk": "дәстүршілдер",
+    "example": "Traditionalists objected."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the Wimbledon Championships"
+  }
+ },
+ {
+  "id": "b2-r-245",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Daylight saving time: why do we change the clocks?",
+  "minutes": 11,
+  "text": [
+   "Twice a year, in many countries, people move their clocks forward or back by one hour. In spring, they lose an hour of sleep; in autumn, they gain one back. This practice, known as daylight saving time, or summer time, affects well over a billion people. Yet it is far more controversial than its simple purpose might suggest.",
+   "The idea is often credited to Benjamin Franklin, who in 1784 published a humorous letter suggesting that Parisians could save money on candles by getting up earlier. He proposed taxing window shutters and firing cannons at sunrise to wake people up. Franklin, however, was joking. The first serious proposals came more than a century later, from a New Zealand scientist who wanted more daylight after work to collect insects, and from a British builder, William Willett, who was annoyed that people slept through bright summer mornings.",
+   "The idea was first adopted during the First World War. In 1916, Germany moved its clocks forward to save coal used for lighting, and Britain and many other countries soon followed. The argument was simple: if people woke up earlier relative to the sun, they would use less artificial light in the evening. After the war, some countries abandoned the system, and others kept it or reintroduced it during later energy crises.",
+   "Today, the energy argument looks much weaker. Lighting is now a small part of household energy use, and some studies suggest that any savings are cancelled out by extra heating in the morning or air conditioning in the evening. A study of the US state of Indiana, which adopted daylight saving across the whole state in 2006, even found that electricity use slightly increased.",
+   "Health researchers have raised further concerns. The change in spring disrupts the body's internal clock, and several studies have found a small but measurable rise in heart attacks and road accidents in the days immediately afterwards. Sleep scientists generally argue that permanent standard time, which keeps clocks more closely in line with the sun, would be healthier than permanent summer time.",
+   "Supporters, however, point out that lighter evenings encourage outdoor activity, sport and shopping, and may reduce some kinds of crime. In 2019, the European Parliament voted to end seasonal clock changes, but member states could not agree on which time to keep, and the plan has not been put into practice.",
+   "Kazakhstan offers an interesting example. The country stopped changing its clocks in 2005, and in 2024 it moved to a single time zone across its whole territory. The debate about the change, which shifted daylight hours in some regions, showed once again that decisions about time are not purely technical. They affect sleep, work, business and how people feel about their day."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "How clocks work",
+     "Benjamin Franklin's inventions",
+     "The history of and debate about changing the clocks",
+     "How to sleep better"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Yet it is far more controversial than its simple purpose might suggest",
+    "explain_kk": "Сағатты ауыстыру даулары."
+   },
+   {
+    "prompt": "Benjamin Franklin seriously proposed changing the clocks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әзілдеген.",
+    "evidence": "Franklin, however, was joking"
+   },
+   {
+    "prompt": "Why did the New Zealand scientist want more daylight after work?",
+    "options": [
+     "To play sport",
+     "To collect insects",
+     "To save candles",
+     "To read books"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "wanted more daylight after work to collect insects",
+    "explain_kk": "Жәндік жинау үшін."
+   },
+   {
+    "prompt": "Why did Germany introduce the system in 1916?",
+    "options": [
+     "To save coal used for lighting",
+     "To help farmers",
+     "To improve health",
+     "To copy Britain"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "to save coal used for lighting",
+    "explain_kk": "Көмір үнемдеу."
+   },
+   {
+    "prompt": "The phrase 'cancelled out' in paragraph 4 is closest in meaning to",
+    "options": [
+     "increased",
+     "explained",
+     "measured",
+     "balanced by an opposite effect"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "any savings are cancelled out by extra heating",
+    "explain_kk": "cancel out – жоққа шығару, теңестіру."
+   },
+   {
+    "prompt": "The Indiana study found that daylight saving reduced electricity use.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аздап өскен.",
+    "evidence": "found that electricity use slightly increased"
+   },
+   {
+    "prompt": "What health effect is linked to the spring clock change?",
+    "options": [
+     "Fewer accidents",
+     "Better sleep",
+     "A small rise in heart attacks and road accidents",
+     "Lower stress"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a small but measurable rise in heart attacks and road accidents",
+    "explain_kk": "Инфаркт пен апаттың аздап өсуі."
+   },
+   {
+    "prompt": "What do sleep scientists generally prefer?",
+    "options": [
+     "Permanent summer time",
+     "Permanent standard time",
+     "Changing clocks four times a year",
+     "No clocks at all"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "permanent standard time",
+    "explain_kk": "Тұрақты стандарт уақыт."
+   },
+   {
+    "prompt": "Which is an argument used by supporters of daylight saving?",
+    "options": [
+     "Light evenings encourage outdoor activity",
+     "It improves sleep",
+     "It saves large amounts of energy",
+     "It reduces heating costs"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "lighter evenings encourage outdoor activity, sport and shopping",
+    "explain_kk": "Кешке белсенділік."
+   },
+   {
+    "prompt": "The European Union ended seasonal clock changes in 2019.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Іске аспаған.",
+    "evidence": "the plan has not been put into practice"
+   },
+   {
+    "prompt": "Kazakhstan has not changed its clocks seasonally since 2005.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "The country stopped changing its clocks in 2005"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The British builder who proposed the idea was William ___. (1 word)",
+    "accept": [
+     "Willett"
+    ],
+    "focus": "vocab",
+    "evidence": "a British builder, William Willett",
+    "explain_kk": "Уиллетт."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 2024 Kazakhstan moved to a single time ___. (1 word)",
+    "accept": [
+     "zone"
+    ],
+    "focus": "vocab",
+    "evidence": "a single time zone",
+    "explain_kk": "time zone – уақыт белдеуі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "controversial",
+    "ipa": "/ˌkɒntrəˈvɜːʃl/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "A controversial law."
+   },
+   {
+    "word": "credited",
+    "ipa": "/ˈkredɪtɪd/",
+    "pos": "verb",
+    "kk": "еңбегі берілген",
+    "example": "He is credited with the idea."
+   },
+   {
+    "word": "humorous",
+    "ipa": "/ˈhjuːmərəs/",
+    "pos": "adjective",
+    "kk": "әзіл",
+    "example": "A humorous story."
+   },
+   {
+    "word": "shutters",
+    "ipa": "/ˈʃʌtəz/",
+    "pos": "noun",
+    "kk": "терезе жапқыштары",
+    "example": "Close the shutters."
+   },
+   {
+    "word": "proposals",
+    "ipa": "/prəˈpəʊzlz/",
+    "pos": "noun",
+    "kk": "ұсыныстар",
+    "example": "New proposals."
+   },
+   {
+    "word": "adopted",
+    "ipa": "/əˈdɒptɪd/",
+    "pos": "verb",
+    "kk": "қабылданды",
+    "example": "The plan was adopted."
+   },
+   {
+    "word": "abandoned",
+    "ipa": "/əˈbændənd/",
+    "pos": "verb",
+    "kk": "бас тартты",
+    "example": "They abandoned the idea."
+   },
+   {
+    "word": "disrupts",
+    "ipa": "/dɪsˈrʌpts/",
+    "pos": "verb",
+    "kk": "бұзады",
+    "example": "Noise disrupts sleep."
+   },
+   {
+    "word": "measurable",
+    "ipa": "/ˈmeʒərəbl/",
+    "pos": "adjective",
+    "kk": "өлшенетін",
+    "example": "Measurable results."
+   },
+   {
+    "word": "seasonal",
+    "ipa": "/ˈsiːzənl/",
+    "pos": "adjective",
+    "kk": "маусымдық",
+    "example": "Seasonal work."
+   },
+   {
+    "word": "territory",
+    "ipa": "/ˈterətri/",
+    "pos": "noun",
+    "kk": "аумақ",
+    "example": "National territory."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on histories of daylight saving time and published research on its effects"
+  }
+ }
+]

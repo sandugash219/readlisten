@@ -1,0 +1,1351 @@
+[
+ {
+  "id": "c1-r-221",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Spinoza: God, nature and the freedom of understanding",
+  "minutes": 13,
+  "text": [
+   "In July 1656, the Portuguese Jewish community of Amsterdam issued one of the harshest decrees of expulsion in its history. Its target was a 23-year-old merchant's son named Baruch Spinoza. The document cursed him by day and by night and forbade anyone to speak to him, stay under the same roof or read anything he had written. It did not specify exactly what his offences were, but he had evidently been expressing opinions about God, the soul and scripture that the community's leaders found intolerable.",
+   "Spinoza never returned. He adopted the Latin form of his name, Benedictus, and earned a modest living by grinding optical lenses, a skilled craft that brought him into contact with leading scientists. He lived simply, corresponded with some of the finest minds in Europe and, in 1673, turned down a professorship at the University of Heidelberg, fearing that an official post would restrict his freedom to philosophise. He died in 1677, aged only forty-four, of a lung disease that may have been worsened by the glass dust he inhaled at work.",
+   "His masterpiece, the 'Ethics', was published only after his death. It is written in the manner of a geometry textbook, proceeding from definitions and axioms to numbered propositions and proofs, because Spinoza believed that truths about God and human life could be demonstrated as rigorously as truths about triangles.",
+   "Its central claim is radical. There is, Spinoza argued, only one substance, which is infinite and exists necessarily, and which he called 'God or Nature'. Everything that exists, including minds and bodies, is a part or expression of this single reality. God, in this view, is not a person who stands outside the world, makes plans, rewards and punishes, but the world itself understood in its totality. Unsurprisingly, many contemporaries regarded this as atheism disguised in religious language.",
+   "Spinoza was also a thoroughgoing determinist. Everything happens by necessity, according to the laws of nature, and human beings are no exception. People believe themselves free, he remarked, only because they are conscious of their desires but ignorant of the causes that determine them. Yet this did not lead him to despair. True freedom, for Spinoza, consists not in escaping necessity but in understanding it. The more clearly we grasp the causes of our emotions, the less we are driven by them as passive 'passions', and the more we act from reason.",
+   "His earlier 'Theological-Political Treatise', published anonymously in 1670, made him notorious across Europe. In it he analysed the Bible as a historical document written by human authors, and he defended freedom of thought and expression as essential to a peaceful state. Banned in many places, it was nevertheless widely read.",
+   "Spinoza's reputation was transformed in later centuries. German Romantic writers called him 'God-intoxicated', and when Albert Einstein was asked in 1929 whether he believed in God, he replied that he believed in Spinoza's God, revealed in the orderly harmony of what exists, rather than in a God concerned with human fates and actions."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To describe the Jewish community of Amsterdam",
+     "To present Spinoza's life and key philosophical ideas",
+     "To explain how optical lenses are made",
+     "To compare Spinoza and Einstein as scientists"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Its central claim is radical",
+    "explain_kk": "Спиноза өмірі мен идеялары."
+   },
+   {
+    "prompt": "The decree against Spinoza clearly listed the opinions he was accused of holding.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нақты көрсетпеген.",
+    "evidence": "It did not specify exactly what his offences were"
+   },
+   {
+    "prompt": "Why did Spinoza refuse the professorship at Heidelberg?",
+    "options": [
+     "He feared losing his freedom to think and write",
+     "The salary was too low",
+     "He could not speak German",
+     "He was too ill"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "fearing that an official post would restrict his freedom to philosophise",
+    "explain_kk": "Еркіндігін сақтау."
+   },
+   {
+    "prompt": "Spinoza's work may have contributed to his early death.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шыны шаңы.",
+    "evidence": "may have been worsened by the glass dust he inhaled at work"
+   },
+   {
+    "prompt": "Why is the 'Ethics' written like a geometry textbook?",
+    "options": [
+     "Spinoza taught mathematics",
+     "His publisher required it",
+     "To make it easier for children",
+     "He believed philosophical truths could be strictly demonstrated"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "could be demonstrated as rigorously as truths about triangles",
+    "explain_kk": "Дәлелдеуге болады деп сенген."
+   },
+   {
+    "prompt": "What does Spinoza mean by 'God or Nature'?",
+    "options": [
+     "A personal God who judges people",
+     "Nature as opposed to God",
+     "The single infinite reality of which everything is a part",
+     "A god of the forests"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Everything that exists, including minds and bodies, is a part or expression of this single reality",
+    "explain_kk": "Бір ғана шексіз субстанция."
+   },
+   {
+    "prompt": "Why did many contemporaries see Spinoza's view as atheism?",
+    "options": [
+     "He denied that anything exists",
+     "His God was not a person outside the world who rewards and punishes",
+     "He openly declared himself an atheist",
+     "He rejected science"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "not a person who stands outside the world, makes plans, rewards and punishes",
+    "explain_kk": "Тұлға ретіндегі Құдай емес."
+   },
+   {
+    "prompt": "According to Spinoza, why do people believe they are free?",
+    "options": [
+     "Because they know their desires but not their causes",
+     "Because they are free",
+     "Because the Bible says so",
+     "Because they act from reason"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "conscious of their desires but ignorant of the causes that determine them",
+    "explain_kk": "Себептерді білмейді."
+   },
+   {
+    "prompt": "The word 'thoroughgoing' in paragraph 5 is closest in meaning to",
+    "options": [
+     "reluctant",
+     "occasional",
+     "confused",
+     "complete and consistent"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a thoroughgoing determinist",
+    "explain_kk": "thoroughgoing – толық, дәйекті."
+   },
+   {
+    "prompt": "For Spinoza, true freedom means escaping the laws of nature.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Түсіну арқылы.",
+    "evidence": "True freedom, for Spinoza, consists not in escaping necessity but in understanding it"
+   },
+   {
+    "prompt": "Spinoza published the 'Theological-Political Treatise' under his own name.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Анонимді.",
+    "evidence": "published anonymously in 1670"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Spinoza earned a living by grinding optical ___. (1 word)",
+    "accept": [
+     "lenses"
+    ],
+    "focus": "vocab",
+    "evidence": "by grinding optical lenses",
+    "explain_kk": "lens – линза."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "German Romantic writers called Spinoza 'God-___'. (1 word)",
+    "accept": [
+     "intoxicated"
+    ],
+    "focus": "vocab",
+    "evidence": "'God-intoxicated'",
+    "explain_kk": "intoxicated – мас, елітілген."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "decrees",
+    "ipa": "/dɪˈkriːz/",
+    "pos": "noun",
+    "kk": "жарлықтар, үкімдер",
+    "example": "Royal decrees."
+   },
+   {
+    "word": "expulsion",
+    "ipa": "/ɪkˈspʌlʃn/",
+    "pos": "noun",
+    "kk": "қуып шығару",
+    "example": "Expulsion from school."
+   },
+   {
+    "word": "intolerable",
+    "ipa": "/ɪnˈtɒlərəbl/",
+    "pos": "adjective",
+    "kk": "төзгісіз",
+    "example": "An intolerable situation."
+   },
+   {
+    "word": "grinding",
+    "ipa": "/ˈɡraɪndɪŋ/",
+    "pos": "verb",
+    "kk": "ұнтақтау, тегістеу",
+    "example": "Grinding coffee beans."
+   },
+   {
+    "word": "inhaled",
+    "ipa": "/ɪnˈheɪld/",
+    "pos": "verb",
+    "kk": "жұтты (тыныспен)",
+    "example": "She inhaled the smoke."
+   },
+   {
+    "word": "axioms",
+    "ipa": "/ˈæksiəmz/",
+    "pos": "noun",
+    "kk": "аксиомалар",
+    "example": "Basic axioms."
+   },
+   {
+    "word": "rigorously",
+    "ipa": "/ˈrɪɡərəsli/",
+    "pos": "adverb",
+    "kk": "қатаң, дәл",
+    "example": "Rigorously tested."
+   },
+   {
+    "word": "contemporaries",
+    "ipa": "/kənˈtemprəriz/",
+    "pos": "noun",
+    "kk": "замандастар",
+    "example": "His contemporaries admired him."
+   },
+   {
+    "word": "thoroughgoing",
+    "ipa": "/ˈθʌrəɡəʊɪŋ/",
+    "pos": "adjective",
+    "kk": "толық, түбегейлі",
+    "example": "A thoroughgoing reform."
+   },
+   {
+    "word": "passive",
+    "ipa": "/ˈpæsɪv/",
+    "pos": "adjective",
+    "kk": "енжар",
+    "example": "A passive role."
+   },
+   {
+    "word": "notorious",
+    "ipa": "/nəʊˈtɔːriəs/",
+    "pos": "adjective",
+    "kk": "жаман атағы шыққан",
+    "example": "A notorious criminal."
+   },
+   {
+    "word": "harmony",
+    "ipa": "/ˈhɑːməni/",
+    "pos": "noun",
+    "kk": "үйлесім",
+    "example": "Living in harmony."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-222",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Was there really a Renaissance?",
+  "minutes": 13,
+  "text": [
+   "Few labels in history are as familiar or as glamorous as 'the Renaissance'. The word, French for 'rebirth', conjures images of Leonardo da Vinci and Michelangelo, of Florence under the Medici, of brilliant artists and scholars rediscovering the wisdom of ancient Greece and Rome after a long, dark interval. Yet many historians now treat the term with considerable caution, and some question whether it describes a distinct period at all.",
+   "The idea of rebirth was first promoted by people who believed they were living through it. In the fourteenth century, the Italian poet Petrarch contrasted the glories of classical antiquity with what he saw as the darkness of the centuries that followed. In 1550, the painter and writer Giorgio Vasari used the Italian word 'rinascita' to describe the revival of the arts that he traced from Giotto to Michelangelo. These writers had an interest in presenting their own age as exceptional, and in portraying the preceding centuries as barbarous.",
+   "The modern concept of the Renaissance as an entire historical period is more recent still. It was popularised in the nineteenth century, above all by the French historian Jules Michelet and the Swiss historian Jacob Burckhardt, whose influential book of 1860 portrayed Renaissance Italy as the birthplace of the modern individual. Burckhardt's vision was powerful, but it also reflected the values of his own time, including a nineteenth-century admiration for individual genius.",
+   "Critics have pointed to several problems. First, classical learning had never entirely disappeared. Medieval monasteries had copied and preserved many Latin texts, and much ancient Greek science and philosophy had been preserved, translated and developed by scholars in the Byzantine Empire and the Islamic world, from which it later reached Western Europe. Historians have identified earlier periods of intellectual revival, notably under Charlemagne around 800 and during what one American scholar called the 'renaissance of the twelfth century', when universities emerged and Aristotle's works were translated into Latin.",
+   "Second, the image of a bright, rational age conceals much that does not fit. The fifteenth and sixteenth centuries saw recurrent plague, religious wars and the most intense period of witch trials in European history, which peaked roughly between 1560 and 1630. Astrology flourished alongside astronomy, and the achievements of a small elite meant little to the peasants who made up the vast majority of the population.",
+   "None of this means that nothing changed. The period did see remarkable artistic innovations, such as the systematic use of linear perspective, a new enthusiasm for classical models in architecture and literature, and, after the invention of printing in the mid-fifteenth century, a dramatic increase in the circulation of texts. Most historians therefore continue to use the term, but as a convenient label rather than as a description of a sudden awakening. The 'Renaissance', in this view, was less a single rebirth than one important phase in a long, uneven process of cultural exchange and transformation."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main argument of the text?",
+    "options": [
+     "The Renaissance never produced great art",
+     "The Middle Ages were more advanced than the Renaissance",
+     "The idea of the Renaissance as a sudden rebirth is questionable, though the term remains useful",
+     "Burckhardt invented printing"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "as a convenient label rather than as a description of a sudden awakening",
+    "explain_kk": "Термин пайдалы, бірақ кенет қайта туу емес."
+   },
+   {
+    "prompt": "Why does the writer mention Petrarch and Vasari?",
+    "options": [
+     "To prove the Middle Ages were dark",
+     "To show that people at the time promoted the idea of rebirth",
+     "To describe their paintings",
+     "To criticise Michelangelo"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The idea of rebirth was first promoted by people who believed they were living through it",
+    "explain_kk": "Замандастары өздері насихаттаған."
+   },
+   {
+    "prompt": "According to the writer, Petrarch and Vasari were completely neutral observers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мүдделі болған.",
+    "evidence": "These writers had an interest in presenting their own age as exceptional"
+   },
+   {
+    "prompt": "The word 'barbarous' in paragraph 2 is closest in meaning to",
+    "options": [
+     "uncivilised",
+     "religious",
+     "wealthy",
+     "peaceful"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "portraying the preceding centuries as barbarous",
+    "explain_kk": "barbarous – жабайы, мәдениетсіз."
+   },
+   {
+    "prompt": "What does the writer suggest about Burckhardt's view?",
+    "options": [
+     "It was free of bias",
+     "It was rejected immediately",
+     "It focused on peasants",
+     "It reflected the values of his own century"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "it also reflected the values of his own time",
+    "explain_kk": "Өз заманының құндылықтары."
+   },
+   {
+    "prompt": "What is the first criticism mentioned?",
+    "options": [
+     "Renaissance art was poor",
+     "There were no universities",
+     "Classical learning had never completely disappeared",
+     "Italy was too small"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "classical learning had never entirely disappeared",
+    "explain_kk": "Классикалық білім жоғалмаған."
+   },
+   {
+    "prompt": "Islamic and Byzantine scholars helped to preserve ancient Greek knowledge.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "preserved, translated and developed by scholars in the Byzantine Empire and the Islamic world"
+   },
+   {
+    "prompt": "What happened during the 'renaissance of the twelfth century'?",
+    "options": [
+     "Printing was invented",
+     "Universities emerged and Aristotle was translated into Latin",
+     "Michelangelo was born",
+     "The plague ended"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "when universities emerged and Aristotle's works were translated into Latin",
+    "explain_kk": "Университеттер мен Аристотель аудармалары."
+   },
+   {
+    "prompt": "Witch trials became less common during the Renaissance period.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең қарқынды кезең.",
+    "evidence": "the most intense period of witch trials in European history"
+   },
+   {
+    "prompt": "Why does the writer mention peasants?",
+    "options": [
+     "To show that Renaissance achievements affected only a small elite",
+     "To explain the economy",
+     "To praise their art",
+     "To describe the plague"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "meant little to the peasants who made up the vast majority",
+    "explain_kk": "Тек элитаға әсер еткен."
+   },
+   {
+    "prompt": "What is the writer's final position?",
+    "options": [
+     "The term should be abandoned",
+     "The Renaissance was a single sudden rebirth",
+     "Only art changed",
+     "The term is useful if understood as a label for one phase of change"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "one important phase in a long, uneven process",
+    "explain_kk": "Ұзақ процестің бір кезеңі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Vasari used the Italian word '___' to describe the revival of the arts. (1 word)",
+    "accept": [
+     "rinascita"
+    ],
+    "focus": "vocab",
+    "evidence": "the Italian word 'rinascita'",
+    "explain_kk": "rinascita – қайта туу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "One artistic innovation was the systematic use of linear ___. (1 word)",
+    "accept": [
+     "perspective"
+    ],
+    "focus": "vocab",
+    "evidence": "the systematic use of linear perspective",
+    "explain_kk": "perspective – перспектива."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "glamorous",
+    "ipa": "/ˈɡlæmərəs/",
+    "pos": "adjective",
+    "kk": "сәнді, тартымды",
+    "example": "A glamorous life."
+   },
+   {
+    "word": "conjures",
+    "ipa": "/ˈkʌndʒəz/",
+    "pos": "verb",
+    "kk": "көз алдыңа әкеледі",
+    "example": "The word conjures memories."
+   },
+   {
+    "word": "interval",
+    "ipa": "/ˈɪntəvl/",
+    "pos": "noun",
+    "kk": "аралық",
+    "example": "A long interval."
+   },
+   {
+    "word": "antiquity",
+    "ipa": "/ænˈtɪkwəti/",
+    "pos": "noun",
+    "kk": "көне дәуір",
+    "example": "Classical antiquity."
+   },
+   {
+    "word": "revival",
+    "ipa": "/rɪˈvaɪvl/",
+    "pos": "noun",
+    "kk": "қайта жандану",
+    "example": "A cultural revival."
+   },
+   {
+    "word": "barbarous",
+    "ipa": "/ˈbɑːbərəs/",
+    "pos": "adjective",
+    "kk": "жабайы",
+    "example": "A barbarous act."
+   },
+   {
+    "word": "popularised",
+    "ipa": "/ˈpɒpjələraɪzd/",
+    "pos": "verb",
+    "kk": "кең таратылды",
+    "example": "Popularised by television."
+   },
+   {
+    "word": "monasteries",
+    "ipa": "/ˈmɒnəstriz/",
+    "pos": "noun",
+    "kk": "монастырьлар",
+    "example": "Medieval monasteries."
+   },
+   {
+    "word": "conceals",
+    "ipa": "/kənˈsiːlz/",
+    "pos": "verb",
+    "kk": "жасырады",
+    "example": "The smile conceals pain."
+   },
+   {
+    "word": "recurrent",
+    "ipa": "/rɪˈkʌrənt/",
+    "pos": "adjective",
+    "kk": "қайталанатын",
+    "example": "Recurrent problems."
+   },
+   {
+    "word": "peasants",
+    "ipa": "/ˈpeznts/",
+    "pos": "noun",
+    "kk": "шаруалар",
+    "example": "Poor peasants."
+   },
+   {
+    "word": "circulation",
+    "ipa": "/ˌsɜːkjəˈleɪʃn/",
+    "pos": "noun",
+    "kk": "таралым, айналым",
+    "example": "In circulation."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-223",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Heisenberg's uncertainty principle: what it really says",
+  "minutes": 13,
+  "text": [
+   "In 1927, the 25-year-old German physicist Werner Heisenberg published a paper containing one of the most famous and most misunderstood results in modern science. The uncertainty principle states that certain pairs of physical properties, most famously the position and the momentum of a particle, cannot both be known with unlimited precision at the same time. The more precisely one is determined, the less precisely the other can be.",
+   "The principle can be expressed as a simple mathematical inequality: the uncertainty in position multiplied by the uncertainty in momentum can never be smaller than a tiny fixed quantity related to Planck's constant. Because this quantity is so small, the effect is completely unnoticeable for everyday objects such as footballs or cars. For electrons and other subatomic particles, however, it is fundamental.",
+   "A common explanation, which Heisenberg himself offered at first, is that measurement disturbs what is being measured. To locate an electron, you must bounce light off it, and the light gives the electron an unpredictable kick, altering its momentum. This 'observer effect' is real, but most physicists today regard it as an incomplete account. The uncertainty principle is not merely a limitation of our instruments; it reflects something about the nature of particles themselves.",
+   "In quantum mechanics, particles also behave like waves. A wave that is sharply concentrated in one place must be built from a combination of many different wavelengths, and since a particle's momentum is linked to its wavelength, its momentum is spread out. Conversely, a wave with a single, precise wavelength must extend over a large region of space. A useful analogy comes from sound: a very short click has no clear pitch, whereas a pure musical note with a precise pitch must last for some time. The uncertainty is built into the mathematics of waves, not into the clumsiness of our measurements.",
+   "The consequences are far from abstract. The principle helps to explain why atoms are stable. If an electron were to fall into the nucleus, its position would become extremely well defined, which would require a huge spread in momentum and therefore energy. The balance between these effects fixes the size of atoms and, ultimately, the structure of all ordinary matter. The principle also implies that even at absolute zero, particles retain a minimum 'zero-point' energy and can never be completely at rest.",
+   "Heisenberg's result troubled some of the greatest physicists of the age. Albert Einstein, uncomfortable with the idea that nature might be fundamentally indeterminate, famously insisted that God 'does not play dice'. Yet a century of experiments has consistently confirmed the predictions of quantum mechanics.",
+   "The principle has also suffered in popular culture, where it is sometimes invoked to suggest that nothing can be known for certain, or that the observer creates reality. Such claims stretch the physics far beyond what it supports. The uncertainty principle is a precise, quantitative statement about specific pairs of quantities, and, paradoxically, it allows physicists to make some of the most accurate predictions in all of science."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To tell the life story of Heisenberg",
+     "To prove that Einstein was right",
+     "To explain what the uncertainty principle states and correct common misunderstandings",
+     "To describe how microscopes work"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "one of the most famous and most misunderstood results in modern science",
+    "explain_kk": "Принципті түсіндіру және қате түсініктерді түзету."
+   },
+   {
+    "prompt": "The uncertainty principle applies to pairs of properties such as position and momentum.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "most famously the position and the momentum of a particle"
+   },
+   {
+    "prompt": "Why is the uncertainty principle not noticeable for footballs?",
+    "options": [
+     "Footballs are not made of particles",
+     "The fixed quantity involved is extremely small",
+     "Footballs move too fast",
+     "It only applies to light"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Because this quantity is so small",
+    "explain_kk": "Шама өте кішкентай."
+   },
+   {
+    "prompt": "How do most physicists today view the 'observer effect' explanation?",
+    "options": [
+     "As real but incomplete",
+     "As completely wrong",
+     "As the full explanation",
+     "As a mathematical error"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "This 'observer effect' is real, but most physicists today regard it as an incomplete account",
+    "explain_kk": "Шын, бірақ толық емес."
+   },
+   {
+    "prompt": "The uncertainty principle is mainly a result of imperfect measuring instruments.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек құралдардың шектеуі емес.",
+    "evidence": "The uncertainty principle is not merely a limitation of our instruments"
+   },
+   {
+    "prompt": "What does the sound analogy illustrate?",
+    "options": [
+     "That music is a type of wave particle",
+     "That electrons make noise",
+     "That pitch depends on volume",
+     "That a short signal cannot have a precise pitch, just as a localised wave has spread-out momentum"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a very short click has no clear pitch",
+    "explain_kk": "Қысқа дыбыстың нақты биіктігі жоқ."
+   },
+   {
+    "prompt": "The word 'conversely' in paragraph 4 is closest in meaning to",
+    "options": [
+     "as a result",
+     "for example",
+     "on the other hand, in the opposite case",
+     "in addition"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "Conversely, a wave with a single, precise wavelength",
+    "explain_kk": "conversely – керісінше."
+   },
+   {
+    "prompt": "How does the principle help explain the stability of atoms?",
+    "options": [
+     "Electrons are too heavy to fall",
+     "Confining an electron in the nucleus would require enormous momentum and energy",
+     "The nucleus repels electrons",
+     "Atoms are always at absolute zero"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "which would require a huge spread in momentum and therefore energy",
+    "explain_kk": "Үлкен импульс пен энергия қажет."
+   },
+   {
+    "prompt": "At absolute zero, particles can be completely still.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешқашан толық тыныштықта емес.",
+    "evidence": "can never be completely at rest"
+   },
+   {
+    "prompt": "Why did Einstein object to quantum mechanics?",
+    "options": [
+     "He disliked the idea that nature is fundamentally indeterminate",
+     "He thought it was too simple",
+     "He disagreed with Planck",
+     "He preferred chemistry"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "uncomfortable with the idea that nature might be fundamentally indeterminate",
+    "explain_kk": "Табиғаттың анықталмағандығы."
+   },
+   {
+    "prompt": "What is the writer's attitude to popular uses of the principle?",
+    "options": [
+     "Supportive",
+     "Indifferent",
+     "Confused",
+     "Critical, because they exaggerate what the physics says"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "Such claims stretch the physics far beyond what it supports",
+    "explain_kk": "Сын көзбен."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The minimum energy particles keep at absolute zero is called ___ energy. (1 word)",
+    "accept": [
+     "zero-point"
+    ],
+    "focus": "vocab",
+    "evidence": "a minimum 'zero-point' energy",
+    "explain_kk": "zero-point – нөлдік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The fixed quantity in the inequality is related to ___ constant. (1 word)",
+    "accept": [
+     "Planck's"
+    ],
+    "focus": "vocab",
+    "evidence": "related to Planck's constant",
+    "explain_kk": "Планк тұрақтысы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "momentum",
+    "ipa": "/məˈmentəm/",
+    "pos": "noun",
+    "kk": "импульс, қозғалыс мөлшері",
+    "example": "Linear momentum."
+   },
+   {
+    "word": "precision",
+    "ipa": "/prɪˈsɪʒn/",
+    "pos": "noun",
+    "kk": "дәлдік",
+    "example": "With great precision."
+   },
+   {
+    "word": "inequality",
+    "ipa": "/ˌɪnɪˈkwɒləti/",
+    "pos": "noun",
+    "kk": "теңсіздік",
+    "example": "A mathematical inequality."
+   },
+   {
+    "word": "subatomic",
+    "ipa": "/ˌsʌbəˈtɒmɪk/",
+    "pos": "adjective",
+    "kk": "атомнан кіші",
+    "example": "Subatomic particles."
+   },
+   {
+    "word": "altering",
+    "ipa": "/ˈɔːltərɪŋ/",
+    "pos": "verb",
+    "kk": "өзгерту",
+    "example": "Altering the plan."
+   },
+   {
+    "word": "conversely",
+    "ipa": "/ˈkɒnvɜːsli/",
+    "pos": "adverb",
+    "kk": "керісінше",
+    "example": "Conversely, prices fell."
+   },
+   {
+    "word": "clumsiness",
+    "ipa": "/ˈklʌmzinəs/",
+    "pos": "noun",
+    "kk": "олақтық",
+    "example": "Forgive my clumsiness."
+   },
+   {
+    "word": "abstract",
+    "ipa": "/ˈæbstrækt/",
+    "pos": "adjective",
+    "kk": "абстрактілі, дерексіз",
+    "example": "An abstract idea."
+   },
+   {
+    "word": "retain",
+    "ipa": "/rɪˈteɪn/",
+    "pos": "verb",
+    "kk": "сақтау",
+    "example": "Retain heat."
+   },
+   {
+    "word": "indeterminate",
+    "ipa": "/ˌɪndɪˈtɜːmɪnət/",
+    "pos": "adjective",
+    "kk": "анықталмаған",
+    "example": "An indeterminate number."
+   },
+   {
+    "word": "invoked",
+    "ipa": "/ɪnˈvəʊkt/",
+    "pos": "verb",
+    "kk": "сілтеме жасалды",
+    "example": "The law was invoked."
+   },
+   {
+    "word": "paradoxically",
+    "ipa": "/ˌpærəˈdɒksɪkli/",
+    "pos": "adverb",
+    "kk": "парадоксальды түрде",
+    "example": "Paradoxically, it worked."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-224",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Simone de Beauvoir and 'The Second Sex'",
+  "minutes": 13,
+  "text": [
+   "In 1949, the French philosopher Simone de Beauvoir published a long, dense book that would become one of the founding texts of modern feminism. 'The Second Sex' sold more than twenty thousand copies in its first week, provoked outrage among conservative critics and was soon placed on the Vatican's Index of Forbidden Books. Its most famous sentence, which opens the second volume, is still quoted constantly: 'One is not born, but rather becomes, a woman.'",
+   "Beauvoir was already a well-known writer and intellectual, closely associated with Jean-Paul Sartre, her lifelong companion, and with the philosophy of existentialism. Existentialists held that human beings have no fixed essence determined in advance; we create ourselves through our choices and actions. Beauvoir applied this idea to the situation of women. If there is no predetermined human nature, then there can be no predetermined 'feminine nature' either. What society calls femininity, she argued, is largely the product of upbringing, education, economic dependence and cultural expectations.",
+   "At the heart of the book is the concept of the 'Other'. Throughout history, Beauvoir argued, man has defined himself as the subject, the essential and the universal, while woman has been defined in relation to him, as what he is not. Man is regarded as the norm and woman as the deviation. This asymmetry, she suggested, runs through law, religion, literature, science and everyday language.",
+   "The book is remarkably wide-ranging. In the first volume, Beauvoir examined what biology, psychoanalysis and historical materialism had said about women, and analysed myths about women in literature. In the second, she described women's lived experience from childhood through marriage and motherhood to old age, drawing on memoirs, novels and case studies. Her central conclusion was that women's oppression was neither natural nor inevitable, and that genuine liberation required economic independence and access to meaningful work.",
+   "The book's reception in the English-speaking world was complicated by translation. The first English version, published in 1953, was produced by a zoologist with limited knowledge of philosophy, and it cut a substantial part of the original text and blurred many of Beauvoir's technical terms. A complete new translation appeared only in 2009.",
+   "'The Second Sex' deeply influenced the women's movement of the 1960s and 1970s, even though Beauvoir did not describe herself as a feminist activist until later in life. It has also been criticised. Some later thinkers argued that it treated the experience of educated, middle-class European women as universal, while others questioned its sometimes negative descriptions of the female body and of motherhood.",
+   "Even so, its central insight has proved extraordinarily durable. The distinction it helped to establish between biological sex and the social roles constructed around it shaped decades of research in sociology, psychology and history. Whether one agrees with all of its conclusions or not, it changed the questions that people ask."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To tell the story of Sartre's career",
+     "To review a modern novel",
+     "To introduce 'The Second Sex', its ideas, influence and criticisms",
+     "To explain the history of the Vatican"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "would become one of the founding texts of modern feminism",
+    "explain_kk": "«Екінші жыныс» кітабы."
+   },
+   {
+    "prompt": "'The Second Sex' sold poorly when it was first published.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жақсы сатылған.",
+    "evidence": "sold more than twenty thousand copies in its first week"
+   },
+   {
+    "prompt": "What existentialist idea did Beauvoir apply to women?",
+    "options": [
+     "Human beings have a fixed nature",
+     "People create themselves through their choices",
+     "Biology decides everything",
+     "Freedom is impossible"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "we create ourselves through our choices and actions",
+    "explain_kk": "Адам өзін таңдау арқылы жасайды."
+   },
+   {
+    "prompt": "According to Beauvoir, what is femininity largely the result of?",
+    "options": [
+     "Social factors such as upbringing and expectations",
+     "Genetics alone",
+     "Religious law only",
+     "Personal choice only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "largely the product of upbringing, education, economic dependence and cultural expectations",
+    "explain_kk": "Әлеуметтік факторлар."
+   },
+   {
+    "prompt": "What does Beauvoir mean by calling woman the 'Other'?",
+    "options": [
+     "Women are a different species",
+     "Women are foreigners",
+     "Women are superior",
+     "Women have been defined in relation to men, who are treated as the norm"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Man is regarded as the norm and woman as the deviation",
+    "explain_kk": "Ер – норма, әйел – ауытқу."
+   },
+   {
+    "prompt": "The word 'asymmetry' in paragraph 3 is closest in meaning to",
+    "options": [
+     "agreement",
+     "beauty",
+     "imbalance",
+     "history"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "This asymmetry",
+    "explain_kk": "asymmetry – теңсіздік, асимметрия."
+   },
+   {
+    "prompt": "The second volume focuses on women's lived experience at different stages of life.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "she described women's lived experience from childhood through marriage and motherhood to old age"
+   },
+   {
+    "prompt": "What did Beauvoir consider necessary for women's liberation?",
+    "options": [
+     "Marriage",
+     "Economic independence and meaningful work",
+     "Religious reform",
+     "Avoiding education"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "genuine liberation required economic independence and access to meaningful work",
+    "explain_kk": "Экономикалық тәуелсіздік."
+   },
+   {
+    "prompt": "What was wrong with the 1953 English translation?",
+    "options": [
+     "It was shortened and blurred technical terms",
+     "It added new chapters",
+     "It was written by Beauvoir herself",
+     "It was never published"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "cut a substantial part of the original text and blurred many of Beauvoir's technical terms",
+    "explain_kk": "Қысқартылған, терминдер бұрмаланған."
+   },
+   {
+    "prompt": "Beauvoir always called herself a feminist activist.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейін ғана.",
+    "evidence": "Beauvoir did not describe herself as a feminist activist until later in life"
+   },
+   {
+    "prompt": "Which criticism of the book is mentioned?",
+    "options": [
+     "It was too short",
+     "It ignored literature",
+     "It was too positive about motherhood",
+     "It treated a particular group of women's experience as universal"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "treated the experience of educated, middle-class European women as universal",
+    "explain_kk": "Бір топтың тәжірибесін жалпыға тән деп санау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The book was placed on the Vatican's Index of ___ Books. (1 word)",
+    "accept": [
+     "Forbidden"
+    ],
+    "focus": "vocab",
+    "evidence": "the Vatican's Index of Forbidden Books",
+    "explain_kk": "forbidden – тыйым салынған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A complete new English translation appeared in ___. (1 number)",
+    "accept": [
+     "2009"
+    ],
+    "focus": "vocab",
+    "evidence": "A complete new translation appeared only in 2009",
+    "explain_kk": "2009."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "dense",
+    "ipa": "/dens/",
+    "pos": "adjective",
+    "kk": "тығыз, күрделі",
+    "example": "A dense text."
+   },
+   {
+    "word": "provoked",
+    "ipa": "/prəˈvəʊkt/",
+    "pos": "verb",
+    "kk": "тудырды, арандатты",
+    "example": "It provoked anger."
+   },
+   {
+    "word": "outrage",
+    "ipa": "/ˈaʊtreɪdʒ/",
+    "pos": "noun",
+    "kk": "ызалану",
+    "example": "Public outrage."
+   },
+   {
+    "word": "companion",
+    "ipa": "/kəmˈpænjən/",
+    "pos": "noun",
+    "kk": "серік",
+    "example": "A lifelong companion."
+   },
+   {
+    "word": "essence",
+    "ipa": "/ˈesns/",
+    "pos": "noun",
+    "kk": "мән, болмыс",
+    "example": "The essence of the problem."
+   },
+   {
+    "word": "predetermined",
+    "ipa": "/ˌpriːdɪˈtɜːmɪnd/",
+    "pos": "adjective",
+    "kk": "алдын ала белгіленген",
+    "example": "A predetermined path."
+   },
+   {
+    "word": "deviation",
+    "ipa": "/ˌdiːviˈeɪʃn/",
+    "pos": "noun",
+    "kk": "ауытқу",
+    "example": "A deviation from the norm."
+   },
+   {
+    "word": "asymmetry",
+    "ipa": "/eɪˈsɪmətri/",
+    "pos": "noun",
+    "kk": "асимметрия, теңсіздік",
+    "example": "Power asymmetry."
+   },
+   {
+    "word": "oppression",
+    "ipa": "/əˈpreʃn/",
+    "pos": "noun",
+    "kk": "езгі",
+    "example": "Political oppression."
+   },
+   {
+    "word": "reception",
+    "ipa": "/rɪˈsepʃn/",
+    "pos": "noun",
+    "kk": "қабылдану",
+    "example": "A warm reception."
+   },
+   {
+    "word": "blurred",
+    "ipa": "/blɜːd/",
+    "pos": "verb",
+    "kk": "бұлдыратты",
+    "example": "Tears blurred her vision."
+   },
+   {
+    "word": "durable",
+    "ipa": "/ˈdjʊərəbl/",
+    "pos": "adjective",
+    "kk": "берік, ұзаққа созылатын",
+    "example": "A durable idea."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-225",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Mill's harm principle: where should freedom end?",
+  "minutes": 13,
+  "text": [
+   "In 1859, the English philosopher John Stuart Mill published 'On Liberty', a short book that remains one of the most influential defences of individual freedom ever written. Mill dedicated it to the memory of Harriet Taylor, his wife and intellectual partner, who had died the previous year and whom he credited with shaping much of its argument. At its centre is a single principle that has been debated by philosophers, lawyers and politicians ever since.",
+   "The principle, now usually called the harm principle, states that the only purpose for which power can rightfully be exercised over any member of a civilised community, against his will, is to prevent harm to others. A person's own good, physical or moral, is not, according to Mill, a sufficient reason. Society may advise, persuade or warn individuals about choices that damage only themselves, but it may not compel them.",
+   "Strikingly, Mill was not concerned only with governments. He warned of a subtler danger that he called the 'tyranny of the majority'. In democratic societies, he argued, the pressure of public opinion and social custom could be more oppressive than many legal penalties, because it penetrates deeply into the details of life and enslaves the soul itself. People might conform not because they were forced to, but because they feared disapproval.",
+   "Mill's defence of free expression is particularly famous. Silencing an opinion, he argued, is wrong in every case. If the opinion is true, we lose the chance to exchange error for truth. If it is false, we lose the clearer understanding of truth that comes from its collision with error. Most often, opinions contain part of the truth, and only open debate allows the parts to be combined. Even a true belief, if never challenged, risks becoming a 'dead dogma', held without understanding.",
+   "He also valued what he called 'experiments of living'. Individuality, in his view, is essential to human well-being and progress. Societies benefit when people are free to live in unconventional ways, because the results show others what is possible.",
+   "The harm principle has been both admired and criticised. One difficulty is defining harm. Does offence count? Does damage to oneself that places burdens on family or public health services count as harm to others? Debates about seat belts, smoking, drug laws and online speech often turn on precisely these questions. Mill also made exceptions that sit uncomfortably with modern readers. The principle, he wrote, applied only to adults in what he called civilised societies, and he accepted that despotism could be a legitimate form of government for so-called 'barbarians', a view connected to his long career at the East India Company, which administered British rule in India.",
+   "Despite these limitations, the core of Mill's argument continues to shape liberal democracies. Whenever a law is challenged on the grounds that it interferes with private choices that harm no one else, Mill's question is being asked again: by what right does society intervene?"
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main focus of the text?",
+    "options": [
+     "The life of Harriet Taylor",
+     "The history of the East India Company",
+     "Mill's harm principle and related ideas about freedom",
+     "Seat belt laws"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "At its centre is a single principle",
+    "explain_kk": "Зиян принципі."
+   },
+   {
+    "prompt": "Mill credited Harriet Taylor with contributing to the ideas in 'On Liberty'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "whom he credited with shaping much of its argument"
+   },
+   {
+    "prompt": "According to the harm principle, when can power be used against someone's will?",
+    "options": [
+     "To make them healthier",
+     "To prevent harm to others",
+     "To improve their morals",
+     "Whenever the majority agrees"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "is to prevent harm to others",
+    "explain_kk": "Басқаларға зиянның алдын алу."
+   },
+   {
+    "prompt": "What may society do about choices that harm only the individual?",
+    "options": [
+     "Advise and persuade, but not compel",
+     "Force them to stop",
+     "Imprison them",
+     "Ignore them completely"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Society may advise, persuade or warn individuals",
+    "explain_kk": "Кеңес беру, бірақ мәжбүрлемеу."
+   },
+   {
+    "prompt": "What is the 'tyranny of the majority'?",
+    "options": [
+     "Government by a single ruler",
+     "Rule by the wealthy",
+     "A type of election",
+     "Oppressive pressure from public opinion and custom"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the pressure of public opinion and social custom could be more oppressive",
+    "explain_kk": "Қоғамдық пікірдің қысымы."
+   },
+   {
+    "prompt": "The word 'conform' in paragraph 3 is closest in meaning to",
+    "options": [
+     "rebel",
+     "vote",
+     "behave as others expect",
+     "travel"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "People might conform",
+    "explain_kk": "conform – бағыну, ыңғайласу."
+   },
+   {
+    "prompt": "Why does Mill think silencing a false opinion is harmful?",
+    "options": [
+     "False opinions are always useful",
+     "We lose the clearer understanding of truth that comes from debate",
+     "Everyone will believe it",
+     "It is illegal"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "we lose the clearer understanding of truth that comes from its collision with error",
+    "explain_kk": "Шындықты анығырақ түсінуден айырыламыз."
+   },
+   {
+    "prompt": "Mill believed true beliefs never need to be challenged.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тексерілмесе – өлі догма.",
+    "evidence": "Even a true belief, if never challenged, risks becoming a 'dead dogma'"
+   },
+   {
+    "prompt": "Why did Mill value 'experiments of living'?",
+    "options": [
+     "They show others what ways of life are possible",
+     "They made people rich",
+     "They were required by law",
+     "They reduced crime"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "because the results show others what is possible",
+    "explain_kk": "Басқаларға мүмкіндікті көрсетеді."
+   },
+   {
+    "prompt": "What problem with the harm principle does the writer mention?",
+    "options": [
+     "It is too short",
+     "Nobody has discussed it",
+     "It only applies to governments",
+     "It is difficult to define what counts as harm"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "One difficulty is defining harm",
+    "explain_kk": "Зиянды анықтау қиын."
+   },
+   {
+    "prompt": "How does the writer view Mill's exceptions for 'barbarians'?",
+    "options": [
+     "As admirable",
+     "As irrelevant",
+     "As uncomfortable for modern readers and linked to his colonial career",
+     "As a mistranslation"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "Mill also made exceptions that sit uncomfortably with modern readers",
+    "explain_kk": "Ыңғайсыз, отаршылдықпен байланысты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mill warned that an unchallenged true belief could become a 'dead ___'. (1 word)",
+    "accept": [
+     "dogma"
+    ],
+    "focus": "vocab",
+    "evidence": "a 'dead dogma'",
+    "explain_kk": "dogma – догма."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mill accepted ___ as legitimate government for so-called barbarians. (1 word)",
+    "accept": [
+     "despotism"
+    ],
+    "focus": "vocab",
+    "evidence": "he accepted that despotism could be a legitimate form of government",
+    "explain_kk": "despotism – деспотизм."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "dedicated",
+    "ipa": "/ˈdedɪkeɪtɪd/",
+    "pos": "verb",
+    "kk": "арнады",
+    "example": "She dedicated the book to him."
+   },
+   {
+    "word": "rightfully",
+    "ipa": "/ˈraɪtfəli/",
+    "pos": "adverb",
+    "kk": "заңды түрде, әділ",
+    "example": "Rightfully hers."
+   },
+   {
+    "word": "compel",
+    "ipa": "/kəmˈpel/",
+    "pos": "verb",
+    "kk": "мәжбүрлеу",
+    "example": "Compel them to pay."
+   },
+   {
+    "word": "tyranny",
+    "ipa": "/ˈtɪrəni/",
+    "pos": "noun",
+    "kk": "тирания, зорлық",
+    "example": "Political tyranny."
+   },
+   {
+    "word": "penetrates",
+    "ipa": "/ˈpenətreɪts/",
+    "pos": "verb",
+    "kk": "енеді",
+    "example": "Light penetrates water."
+   },
+   {
+    "word": "conform",
+    "ipa": "/kənˈfɔːm/",
+    "pos": "verb",
+    "kk": "бейімделу, бағыну",
+    "example": "Pressure to conform."
+   },
+   {
+    "word": "collision",
+    "ipa": "/kəˈlɪʒn/",
+    "pos": "noun",
+    "kk": "соқтығыс",
+    "example": "A collision of ideas."
+   },
+   {
+    "word": "dogma",
+    "ipa": "/ˈdɒɡmə/",
+    "pos": "noun",
+    "kk": "догма",
+    "example": "Religious dogma."
+   },
+   {
+    "word": "unconventional",
+    "ipa": "/ˌʌnkənˈvenʃənl/",
+    "pos": "adjective",
+    "kk": "әдеттен тыс",
+    "example": "An unconventional choice."
+   },
+   {
+    "word": "burdens",
+    "ipa": "/ˈbɜːdnz/",
+    "pos": "noun",
+    "kk": "ауыртпалықтар",
+    "example": "Financial burdens."
+   },
+   {
+    "word": "despotism",
+    "ipa": "/ˈdespətɪzəm/",
+    "pos": "noun",
+    "kk": "деспотизм",
+    "example": "Enlightened despotism."
+   },
+   {
+    "word": "legitimate",
+    "ipa": "/lɪˈdʒɪtɪmət/",
+    "pos": "adjective",
+    "kk": "заңды",
+    "example": "A legitimate reason."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,1317 @@
+[
+ {
+  "id": "b2-r-296",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The long journey home of the salmon",
+  "minutes": 11,
+  "text": [
+   "Every autumn, in rivers across Alaska, Canada and Russia, an extraordinary event takes place. Millions of salmon swim upstream, leaping over rocks and waterfalls, to reach the exact stream where they were born years earlier. Some travel more than a thousand kilometres inland, and chinook salmon in the Yukon River swim close to three thousand kilometres against the current.",
+   "The life of a Pacific salmon begins in a nest of gravel in a cold, clear stream. After hatching, the young fish spend months or even years in fresh water before swimming downriver to the ocean. There they feed and grow for between one and five years, depending on the species, and may wander thousands of kilometres across the open sea. Then, at the right moment, they turn around and head for home.",
+   "How do they find the way? For decades, the main explanation has come from smell. In the 1950s, the American biologist Arthur Hasler suggested that young salmon memorise the unique chemical 'smell' of their home stream, a process known as imprinting. Experiments supported his idea: salmon whose noses were blocked had much more difficulty choosing the right branch of a river. But smell only works near the coast. To cross the ocean, salmon appear to use the Earth's magnetic field. A study of sockeye salmon in Canada found that their routes back to the Fraser River shifted as the magnetic field gradually changed, suggesting that the fish carry a kind of magnetic map.",
+   "The journey upstream is exhausting. Once they enter fresh water, most salmon stop eating and live on their stored fat. Their bodies change colour and shape: sockeye turn bright red with green heads, and males develop hooked jaws. They can jump up waterfalls around three metres high. After the females lay their eggs and the males fertilise them, Pacific salmon die within days or weeks. Atlantic salmon are different: some survive and return to the sea to spawn again.",
+   "Even in death, salmon are important. Bears, eagles and wolves feed on them, often carrying the bodies into the forest. As the remains decay, they release nutrients from the ocean into the soil. Scientists have found ocean-derived nitrogen in trees growing near salmon streams, and some studies suggest these trees grow faster as a result. In a sense, the sea feeds the forest through the salmon.",
+   "Today many salmon populations are in trouble. Dams block their routes, warmer rivers stress the fish, and overfishing has reduced their numbers. Fish ladders, a series of small pools that let salmon climb past dams step by step, help in some places, and several dams have even been removed to reopen rivers to these remarkable travellers."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To give advice on fishing",
+     "To describe the salmon's journey and why it matters",
+     "To compare Pacific and Atlantic oceans",
+     "To argue that all dams should be removed"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Millions of salmon swim upstream",
+    "explain_kk": "Лосось саяхаты және оның маңызы."
+   },
+   {
+    "prompt": "Chinook salmon in the Yukon River swim almost three thousand kilometres upstream.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "swim close to three thousand kilometres against the current"
+   },
+   {
+    "prompt": "How long do salmon usually stay in the ocean?",
+    "options": [
+     "Between one and five years",
+     "A few weeks",
+     "Ten to twenty years",
+     "Their whole life"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "for between one and five years, depending on the species",
+    "explain_kk": "1–5 жыл."
+   },
+   {
+    "prompt": "According to Hasler, what do young salmon memorise?",
+    "options": [
+     "The shape of the river",
+     "The position of the stars",
+     "The sound of waterfalls",
+     "The chemical smell of their home stream"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "memorise the unique chemical 'smell' of their home stream",
+    "explain_kk": "Туған өзенінің иісі."
+   },
+   {
+    "prompt": "What happened to salmon whose noses were blocked?",
+    "options": [
+     "They could not swim",
+     "They stayed in the ocean",
+     "They found it harder to choose the right branch of a river",
+     "They became faster"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "had much more difficulty choosing the right branch of a river",
+    "explain_kk": "Дұрыс тармақты таңдау қиындады."
+   },
+   {
+    "prompt": "What does the study of sockeye salmon suggest?",
+    "options": [
+     "Salmon ignore the magnetic field",
+     "Salmon may use a kind of magnetic map",
+     "Salmon only follow other fish",
+     "Smell works across the whole ocean"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "suggesting that the fish carry a kind of magnetic map",
+    "explain_kk": "Магниттік карта."
+   },
+   {
+    "prompt": "Salmon eat a lot during their journey upstream.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жемейді.",
+    "evidence": "most salmon stop eating and live on their stored fat"
+   },
+   {
+    "prompt": "The word 'exhausting' in paragraph 4 is closest in meaning to",
+    "options": [
+     "very tiring",
+     "very short",
+     "exciting",
+     "dangerous"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "The journey upstream is exhausting",
+    "explain_kk": "exhausting – қатты шаршататын."
+   },
+   {
+    "prompt": "All Atlantic salmon die after laying eggs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі тірі қалады.",
+    "evidence": "some survive and return to the sea to spawn again"
+   },
+   {
+    "prompt": "How do salmon help forests?",
+    "options": [
+     "They eat harmful insects",
+     "They plant seeds",
+     "They clean the air",
+     "Their remains add ocean nutrients to the soil"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they release nutrients from the ocean into the soil",
+    "explain_kk": "Қоректік заттар топыраққа түседі."
+   },
+   {
+    "prompt": "Some dams have been taken down to help salmon.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "several dams have even been removed"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The process of memorising the smell of the home stream is known as ___. (1 word)",
+    "accept": [
+     "imprinting"
+    ],
+    "focus": "vocab",
+    "evidence": "a process known as imprinting",
+    "explain_kk": "imprinting – таңбалану."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A series of small pools that help salmon climb past dams is called a fish ___. (1 word)",
+    "accept": [
+     "ladder",
+     "ladders"
+    ],
+    "focus": "vocab",
+    "evidence": "Fish ladders, a series of small pools",
+    "explain_kk": "ladder – саты."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "upstream",
+    "ipa": "/ˌʌpˈstriːm/",
+    "pos": "adverb",
+    "kk": "ағысқа қарсы",
+    "example": "Swim upstream."
+   },
+   {
+    "word": "leaping",
+    "ipa": "/ˈliːpɪŋ/",
+    "pos": "verb",
+    "kk": "секіру",
+    "example": "Fish leaping out of the water."
+   },
+   {
+    "word": "gravel",
+    "ipa": "/ˈɡrævl/",
+    "pos": "noun",
+    "kk": "қиыршық тас",
+    "example": "A gravel path."
+   },
+   {
+    "word": "hatching",
+    "ipa": "/ˈhætʃɪŋ/",
+    "pos": "verb",
+    "kk": "жұмыртқадан шығу",
+    "example": "Chicks hatching."
+   },
+   {
+    "word": "memorise",
+    "ipa": "/ˈmeməraɪz/",
+    "pos": "verb",
+    "kk": "есте сақтау",
+    "example": "Memorise the words."
+   },
+   {
+    "word": "exhausting",
+    "ipa": "/ɪɡˈzɔːstɪŋ/",
+    "pos": "adjective",
+    "kk": "шаршататын",
+    "example": "An exhausting day."
+   },
+   {
+    "word": "fertilise",
+    "ipa": "/ˈfɜːtəlaɪz/",
+    "pos": "verb",
+    "kk": "ұрықтандыру",
+    "example": "Bees fertilise flowers."
+   },
+   {
+    "word": "spawn",
+    "ipa": "/spɔːn/",
+    "pos": "verb",
+    "kk": "уылдырық шашу",
+    "example": "Fish spawn in rivers."
+   },
+   {
+    "word": "decay",
+    "ipa": "/dɪˈkeɪ/",
+    "pos": "verb",
+    "kk": "шіру",
+    "example": "Leaves decay in autumn."
+   },
+   {
+    "word": "nutrients",
+    "ipa": "/ˈnjuːtriənts/",
+    "pos": "noun",
+    "kk": "қоректік заттар",
+    "example": "Plants need nutrients."
+   },
+   {
+    "word": "overfishing",
+    "ipa": "/ˌəʊvəˈfɪʃɪŋ/",
+    "pos": "noun",
+    "kk": "шектен тыс балық аулау",
+    "example": "Overfishing harms the sea."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on salmon migration (Hasler; studies of sockeye navigation)"
+  }
+ },
+ {
+  "id": "b2-r-297",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The platypus: nature's strangest mammal",
+  "minutes": 11,
+  "text": [
+   "When the first platypus specimen arrived in Britain from Australia at the end of the eighteenth century, the scientist George Shaw is said to have checked it carefully for stitches. With the bill of a duck, the tail of a beaver, the feet of an otter and fur all over its body, the creature looked as if someone had sewn parts of different animals together as a joke. But the platypus was real, and it has puzzled scientists ever since.",
+   "The platypus is one of only a handful of mammals that lay eggs. Together with the echidnas, it belongs to a group called monotremes. A female usually lays one or two small, leathery eggs in a burrow and curls around them to keep them warm. Once the babies hatch, she feeds them milk, but in an unusual way: she has no nipples, so the milk seeps out through patches of skin on her belly, and the young lick it up.",
+   "Its famous bill is not hard like a bird's beak. It is soft, rubbery and full of sensors. When a platypus dives, it closes its eyes, ears and nostrils completely, so it hunts almost blind and deaf. Instead, it relies on tens of thousands of special receptors in its bill that detect the tiny electric signals produced by the muscles of moving prey, such as shrimps and insect larvae. Only a few mammals have this ability, called electroreception.",
+   "There are more surprises. Male platypuses have a sharp spur on each back leg that delivers venom. It is not deadly to humans, but people who have been stung describe the pain as extreme and long-lasting, and ordinary painkillers barely help. The platypus also has no stomach: its food passes almost directly from the throat to the intestine. And in 2020, researchers reported that platypus fur glows blue-green under ultraviolet light, although nobody yet knows why.",
+   "When scientists decoded the platypus genome in 2008, they found a remarkable mixture of genes, some similar to those of birds and reptiles and others typical of mammals. This makes the animal a valuable window into how mammals evolved from reptile-like ancestors more than two hundred million years ago.",
+   "Despite its fame, the platypus is shy and rarely seen in the wild. It lives only in eastern Australia, including Tasmania, in rivers and lakes. Its numbers appear to be falling because of droughts, land clearing and dams, and since 2016 it has been listed as near threatened. Protecting the rivers it depends on may be the key to keeping this unique animal alive."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Australian rivers",
+     "How museums prepare animals",
+     "The unusual features of the platypus",
+     "Why ducks have bills"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "it has puzzled scientists ever since",
+    "explain_kk": "Үйректұмсықтың ерекшеліктері."
+   },
+   {
+    "prompt": "Why did George Shaw check the specimen for stitches?",
+    "options": [
+     "It was damaged on the journey",
+     "He thought it might be a fake made from different animals",
+     "He wanted to repair it",
+     "It had been operated on"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "looked as if someone had sewn parts of different animals together as a joke",
+    "explain_kk": "Жасанды деп ойлады."
+   },
+   {
+    "prompt": "The platypus is the only mammal that lays eggs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ехидналар да салады.",
+    "evidence": "one of only a handful of mammals that lay eggs"
+   },
+   {
+    "prompt": "How do baby platypuses get milk?",
+    "options": [
+     "From patches of skin on the mother's belly",
+     "From nipples",
+     "From the mother's bill",
+     "They do not drink milk"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the milk seeps out through patches of skin on her belly",
+    "explain_kk": "Терідегі дақтардан."
+   },
+   {
+    "prompt": "What happens when a platypus dives?",
+    "options": [
+     "It opens its eyes wider",
+     "It stops using its bill",
+     "It makes loud sounds",
+     "It closes its eyes, ears and nostrils"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "it closes its eyes, ears and nostrils completely",
+    "explain_kk": "Көзін, құлағын, танауын жабады."
+   },
+   {
+    "prompt": "How does the platypus find its prey underwater?",
+    "options": [
+     "By smell",
+     "By eyesight",
+     "By sensing tiny electric signals",
+     "By listening carefully"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "detect the tiny electric signals produced by the muscles of moving prey",
+    "explain_kk": "Электр сигналдары арқылы."
+   },
+   {
+    "prompt": "The word 'relies' in paragraph 3 is closest in meaning to",
+    "options": [
+     "hides",
+     "depends",
+     "refuses",
+     "pays"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "it relies on tens of thousands of special receptors",
+    "explain_kk": "relies on – сүйенеді."
+   },
+   {
+    "prompt": "Platypus venom can easily kill a person.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Өлтірмейді.",
+    "evidence": "It is not deadly to humans"
+   },
+   {
+    "prompt": "Ordinary painkillers work well against a platypus sting.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көмектеспейді.",
+    "evidence": "ordinary painkillers barely help"
+   },
+   {
+    "prompt": "What is still unknown about platypus fur?",
+    "options": [
+     "Why it glows under ultraviolet light",
+     "Its colour",
+     "How thick it is",
+     "Whether it is waterproof"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "although nobody yet knows why",
+    "explain_kk": "Неге жарқырайтыны белгісіз."
+   },
+   {
+    "prompt": "The platypus genome contains genes similar to those of birds and reptiles.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "some similar to those of birds and reptiles"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The platypus and echidnas belong to a group called ___. (1 word)",
+    "accept": [
+     "monotremes"
+    ],
+    "focus": "vocab",
+    "evidence": "a group called monotremes",
+    "explain_kk": "monotremes – біртесіктілер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The ability to detect electric signals is called ___. (1 word)",
+    "accept": [
+     "electroreception"
+    ],
+    "focus": "vocab",
+    "evidence": "called electroreception",
+    "explain_kk": "electroreception – электрсезгіштік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "specimen",
+    "ipa": "/ˈspesɪmən/",
+    "pos": "noun",
+    "kk": "үлгі, экспонат",
+    "example": "A museum specimen."
+   },
+   {
+    "word": "stitches",
+    "ipa": "/ˈstɪtʃɪz/",
+    "pos": "noun",
+    "kk": "тігістер",
+    "example": "The cut needed stitches."
+   },
+   {
+    "word": "sewn",
+    "ipa": "/səʊn/",
+    "pos": "verb",
+    "kk": "тігілген",
+    "example": "A button sewn on."
+   },
+   {
+    "word": "burrow",
+    "ipa": "/ˈbʌrəʊ/",
+    "pos": "noun",
+    "kk": "ін",
+    "example": "A rabbit burrow."
+   },
+   {
+    "word": "seeps",
+    "ipa": "/siːps/",
+    "pos": "verb",
+    "kk": "сызып шығады",
+    "example": "Water seeps through."
+   },
+   {
+    "word": "nostrils",
+    "ipa": "/ˈnɒstrəlz/",
+    "pos": "noun",
+    "kk": "танау",
+    "example": "Breathe through your nostrils."
+   },
+   {
+    "word": "prey",
+    "ipa": "/preɪ/",
+    "pos": "noun",
+    "kk": "олжа, жем",
+    "example": "The owl caught its prey."
+   },
+   {
+    "word": "venom",
+    "ipa": "/ˈvenəm/",
+    "pos": "noun",
+    "kk": "у",
+    "example": "Snake venom."
+   },
+   {
+    "word": "intestine",
+    "ipa": "/ɪnˈtestɪn/",
+    "pos": "noun",
+    "kk": "ішек",
+    "example": "The small intestine."
+   },
+   {
+    "word": "genome",
+    "ipa": "/ˈdʒiːnəʊm/",
+    "pos": "noun",
+    "kk": "геном",
+    "example": "The human genome."
+   },
+   {
+    "word": "ancestors",
+    "ipa": "/ˈænsestəz/",
+    "pos": "noun",
+    "kk": "ата-тектер",
+    "example": "Our distant ancestors."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on zoological research on the platypus (genome 2008; biofluorescence 2020; IUCN)"
+  }
+ },
+ {
+  "id": "b2-r-298",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Icebergs: giants of the cold seas",
+  "minutes": 11,
+  "text": [
+   "We use the phrase 'the tip of the iceberg' to describe a small, visible part of a much larger problem. The expression is based on a real fact. Because ice is only slightly less dense than seawater, about ninety per cent of an iceberg floats below the surface. What a sailor sees is just a small part of the danger.",
+   "Icebergs are born when large pieces of ice break off glaciers or floating ice shelves and fall into the sea, a process called calving. Most come from Greenland in the north and Antarctica in the south. The ice in them can be very old: snow that fell thousands of years ago was slowly pressed into solid ice. When this ancient ice melts in a glass of water, it often fizzes and crackles as tiny bubbles of trapped air escape.",
+   "The most famous iceberg in history is the one that sank the Titanic in April 1912, killing more than 1,500 people. After the disaster, countries agreed to set up the International Ice Patrol, which still watches the North Atlantic today, now using aircraft and satellites instead of lookouts in ships.",
+   "Some icebergs are astonishingly large. In 2000, an iceberg known as B-15 broke away from Antarctica's Ross Ice Shelf. It covered around 11,000 square kilometres, an area larger than Jamaica. Another giant, A23a, broke off in 1986 and then sat stuck on the sea floor for more than thirty years before finally starting to drift north in the 2020s, watched closely by scientists.",
+   "Icebergs are not always white. Dense ice with few air bubbles absorbs red light and looks deep blue. In parts of Antarctica, sailors have reported green icebergs, and researchers have suggested that iron-rich dust in the ice may help to explain their colour. This iron matters: as icebergs melt, they release minerals that feed tiny ocean plants called plankton, which in turn support fish, penguins and whales.",
+   "Because icebergs are made of fresh water, people have long dreamed of using them. Over the years, engineers have proposed towing icebergs to dry regions such as the Middle East or South Africa to supply drinking water. The idea is technically possible in theory, but the cost and the risk of the ice melting on the way have so far kept it on the drawing board.",
+   "Scientists are watching icebergs more closely than ever. As the climate warms, ice shelves are becoming less stable, and calving may become more frequent. Each iceberg is a reminder that what happens at the poles can affect sea levels and coastlines around the world."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The sinking of the Titanic",
+     "How to make drinking water",
+     "The history of Jamaica",
+     "Facts about how icebergs form and why they matter"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Icebergs are born when large pieces of ice break off",
+    "explain_kk": "Айсбергтер туралы деректер."
+   },
+   {
+    "prompt": "Why is most of an iceberg hidden below the surface?",
+    "options": [
+     "Because it is attached to the sea floor",
+     "Because waves push it down",
+     "Because ice is only slightly less dense than seawater",
+     "Because it is very cold"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Because ice is only slightly less dense than seawater",
+    "explain_kk": "Тығыздығы теңіз суынан сәл ғана аз."
+   },
+   {
+    "prompt": "Most icebergs come from Greenland and Antarctica.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Most come from Greenland in the north and Antarctica in the south"
+   },
+   {
+    "prompt": "Why does ancient iceberg ice fizz when it melts?",
+    "options": [
+     "It contains gas from volcanoes",
+     "Trapped air bubbles escape",
+     "It contains salt",
+     "It reacts with the glass"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "as tiny bubbles of trapped air escape",
+    "explain_kk": "Ішіндегі ауа шығады."
+   },
+   {
+    "prompt": "What was set up after the Titanic disaster?",
+    "options": [
+     "The International Ice Patrol",
+     "A new shipping company",
+     "A rescue school",
+     "A museum of icebergs"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "countries agreed to set up the International Ice Patrol",
+    "explain_kk": "Халықаралық мұз патрулі."
+   },
+   {
+    "prompt": "Today the Ice Patrol relies only on lookouts in ships.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ұшақ пен спутник.",
+    "evidence": "now using aircraft and satellites instead of lookouts in ships"
+   },
+   {
+    "prompt": "How large was the iceberg B-15?",
+    "options": [
+     "About the size of a football pitch",
+     "Smaller than a city",
+     "Exactly the size of Antarctica",
+     "Around 11,000 square kilometres"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "It covered around 11,000 square kilometres",
+    "explain_kk": "~11 000 км²."
+   },
+   {
+    "prompt": "What is unusual about the iceberg A23a?",
+    "options": [
+     "It melted in one day",
+     "It was pink",
+     "It stayed stuck on the sea floor for over thirty years",
+     "It sank a ship"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "sat stuck on the sea floor for more than thirty years",
+    "explain_kk": "30 жылдан астам тұрып қалды."
+   },
+   {
+    "prompt": "The word 'drift' in paragraph 4 is closest in meaning to",
+    "options": [
+     "sink quickly",
+     "move slowly with the water",
+     "break apart",
+     "freeze"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "starting to drift north",
+    "explain_kk": "drift – ағыспен баяу жылжу."
+   },
+   {
+    "prompt": "Why do some icebergs look deep blue?",
+    "options": [
+     "Dense ice with few bubbles absorbs red light",
+     "They are painted by algae",
+     "They reflect the sky",
+     "They contain copper"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Dense ice with few air bubbles absorbs red light",
+    "explain_kk": "Тығыз мұз қызыл жарықты сіңіреді."
+   },
+   {
+    "prompt": "Icebergs have already been towed to the Middle East for drinking water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі жүзеге асқан жоқ.",
+    "evidence": "have so far kept it on the drawing board"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When pieces of ice break off glaciers into the sea, the process is called ___. (1 word)",
+    "accept": [
+     "calving"
+    ],
+    "focus": "vocab",
+    "evidence": "a process called calving",
+    "explain_kk": "calving – мұздың сынып түсуі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Melting icebergs release minerals that feed tiny ocean plants called ___. (1 word)",
+    "accept": [
+     "plankton"
+    ],
+    "focus": "vocab",
+    "evidence": "tiny ocean plants called plankton",
+    "explain_kk": "plankton – планктон."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "dense",
+    "ipa": "/dens/",
+    "pos": "adjective",
+    "kk": "тығыз",
+    "example": "Dense fog."
+   },
+   {
+    "word": "glaciers",
+    "ipa": "/ˈɡlæsiəz/",
+    "pos": "noun",
+    "kk": "мұздықтар",
+    "example": "Glaciers are melting."
+   },
+   {
+    "word": "shelves",
+    "ipa": "/ʃelvz/",
+    "pos": "noun",
+    "kk": "сөрелер; (мұз) қалқандары",
+    "example": "Floating ice shelves."
+   },
+   {
+    "word": "fizzes",
+    "ipa": "/ˈfɪzɪz/",
+    "pos": "verb",
+    "kk": "көпіршиді",
+    "example": "The drink fizzes."
+   },
+   {
+    "word": "crackles",
+    "ipa": "/ˈkræklz/",
+    "pos": "verb",
+    "kk": "шытырлайды",
+    "example": "The fire crackles."
+   },
+   {
+    "word": "disaster",
+    "ipa": "/dɪˈzɑːstə/",
+    "pos": "noun",
+    "kk": "апат",
+    "example": "A natural disaster."
+   },
+   {
+    "word": "astonishingly",
+    "ipa": "/əˈstɒnɪʃɪŋli/",
+    "pos": "adverb",
+    "kk": "таңғаларлықтай",
+    "example": "Astonishingly fast."
+   },
+   {
+    "word": "drift",
+    "ipa": "/drɪft/",
+    "pos": "verb",
+    "kk": "ағып жылжу",
+    "example": "Boats drift on the lake."
+   },
+   {
+    "word": "absorbs",
+    "ipa": "/əbˈzɔːbz/",
+    "pos": "verb",
+    "kk": "сіңіреді",
+    "example": "A sponge absorbs water."
+   },
+   {
+    "word": "towing",
+    "ipa": "/ˈtəʊɪŋ/",
+    "pos": "verb",
+    "kk": "сүйреу",
+    "example": "Towing a car."
+   },
+   {
+    "word": "frequent",
+    "ipa": "/ˈfriːkwənt/",
+    "pos": "adjective",
+    "kk": "жиі",
+    "example": "Frequent visits."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on glaciology sources and records of the International Ice Patrol"
+  }
+ },
+ {
+  "id": "b2-r-299",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The truth about quicksand",
+  "minutes": 11,
+  "text": [
+   "In old adventure films, quicksand was everywhere. A hero would step onto innocent-looking sand, begin to sink, and disappear completely unless someone threw him a rope just in time. Many children grew up believing that quicksand was one of the greatest dangers in the natural world. Science tells a rather different story.",
+   "Quicksand is not a special kind of sand. It is ordinary sand, or a mixture of sand, clay and salt water, that is so full of water that the grains are only loosely packed. It looks solid, but when it is disturbed, for example by a person's foot, the structure suddenly collapses and the mixture behaves like a liquid. This is why people start to sink. Quicksand forms in places such as riverbanks, beaches, marshes and near underground springs.",
+   "In 2005, the physicist Daniel Bonn and his colleagues in Amsterdam studied quicksand from a lake in Iran and made their own in the laboratory. They found that it is impossible for a person to be completely swallowed. Quicksand is about twice as dense as the human body, so a person floats in it, like a swimmer in very salty water. Typically, someone who falls in will sink only to around the waist.",
+   "So what is the real danger? Once you stop moving, the sand grains settle to the bottom and pack together tightly, trapping your legs. The researchers calculated that pulling a foot out quickly would require an enormous force, comparable to lifting a medium-sized car. Trying to escape by pulling hard can even injure the person. Meanwhile, the real threats are other things: exhaustion, heat or cold, and, on coasts, the rising tide. In places like Morecambe Bay in England, people have been trapped in soft sand and then caught by fast incoming water.",
+   "Fortunately, there is a simple way out. Experts advise moving the legs slowly in small circles. This lets water flow into the gaps around them, loosening the sand. At the same time, you should lean back to spread your weight over a larger area, as if floating in a swimming pool, and then gently work your way towards firm ground. Patience, not panic, is the key.",
+   "Interestingly, as quicksand became less common in films, it also seems to have become less feared. Researchers who studied old movies found that it was most popular in the 1960s, when almost three per cent of all films included a scene with someone sinking. Today we know that the danger has been greatly exaggerated, although it is still wise to treat soft sand on tidal beaches with respect."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the text?",
+    "options": [
+     "Quicksand is the deadliest danger in nature",
+     "Quicksand only exists in films",
+     "Sand is a good building material",
+     "Popular ideas about quicksand are mostly wrong"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Science tells a rather different story",
+    "explain_kk": "Танымал түсінік көбіне қате."
+   },
+   {
+    "prompt": "Quicksand is a special kind of sand found only in deserts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кәдімгі құм.",
+    "evidence": "Quicksand is not a special kind of sand"
+   },
+   {
+    "prompt": "Why do people start to sink in quicksand?",
+    "options": [
+     "The sand is hot",
+     "Animals pull them down",
+     "When disturbed, its structure collapses and it behaves like a liquid",
+     "The sand is magnetic"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the structure suddenly collapses and the mixture behaves like a liquid",
+    "explain_kk": "Құрылымы бұзылып, сұйықтай болады."
+   },
+   {
+    "prompt": "Where did Bonn's team get quicksand for their study?",
+    "options": [
+     "From a beach in England",
+     "From a lake in Iran",
+     "From a desert in Africa",
+     "From a film studio"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "studied quicksand from a lake in Iran",
+    "explain_kk": "Ирандағы көл."
+   },
+   {
+    "prompt": "Why can't a person be completely swallowed by quicksand?",
+    "options": [
+     "Quicksand is about twice as dense as the human body",
+     "People always grab a rope",
+     "The sand is too shallow",
+     "Quicksand dries quickly"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Quicksand is about twice as dense as the human body",
+    "explain_kk": "Тығыздығы адамнан екі есе көп."
+   },
+   {
+    "prompt": "A person who falls into quicksand usually sinks to around the waist.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "will sink only to around the waist"
+   },
+   {
+    "prompt": "What happens when a trapped person stops moving?",
+    "options": [
+     "The sand becomes softer",
+     "The water evaporates",
+     "The person sinks completely",
+     "The grains settle and trap the legs"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the sand grains settle to the bottom and pack together tightly, trapping your legs",
+    "explain_kk": "Құм тығыздалып, аяқты қысады."
+   },
+   {
+    "prompt": "According to the text, what are the real threats?",
+    "options": [
+     "Snakes and insects",
+     "Poisonous gases",
+     "Exhaustion, temperature and rising tides",
+     "The sand itself"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "exhaustion, heat or cold, and, on coasts, the rising tide",
+    "explain_kk": "Шаршау, ыстық/суық, су көтерілуі."
+   },
+   {
+    "prompt": "The word 'exaggerated' in paragraph 6 is closest in meaning to",
+    "options": [
+     "hidden",
+     "made to seem bigger than it is",
+     "proved",
+     "forgotten"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the danger has been greatly exaggerated",
+    "explain_kk": "exaggerated – асыра айтылған."
+   },
+   {
+    "prompt": "Why should you move your legs slowly in small circles?",
+    "options": [
+     "To let water flow in and loosen the sand",
+     "To keep warm",
+     "To attract attention",
+     "To dig deeper"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "This lets water flow into the gaps around them, loosening the sand",
+    "explain_kk": "Су кіріп, құм босайды."
+   },
+   {
+    "prompt": "Quicksand scenes were most common in films of the 1960s.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it was most popular in the 1960s"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "You should lean back to ___ your weight over a larger area. (1 word)",
+    "accept": [
+     "spread"
+    ],
+    "focus": "vocab",
+    "evidence": "lean back to spread your weight",
+    "explain_kk": "spread – тарату."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "___, not panic, is the key. (1 word)",
+    "accept": [
+     "patience"
+    ],
+    "focus": "vocab",
+    "evidence": "Patience, not panic, is the key",
+    "explain_kk": "patience – сабыр."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "innocent-looking",
+    "ipa": "/ˈɪnəsnt ˈlʊkɪŋ/",
+    "pos": "adjective",
+    "kk": "қауіпсіз көрінетін",
+    "example": "An innocent-looking plant."
+   },
+   {
+    "word": "grains",
+    "ipa": "/ɡreɪnz/",
+    "pos": "noun",
+    "kk": "түйіршіктер",
+    "example": "Grains of sand."
+   },
+   {
+    "word": "disturbed",
+    "ipa": "/dɪˈstɜːbd/",
+    "pos": "verb",
+    "kk": "бұзылған, қозғалған",
+    "example": "Do not be disturbed."
+   },
+   {
+    "word": "collapses",
+    "ipa": "/kəˈlæpsɪz/",
+    "pos": "verb",
+    "kk": "құлайды",
+    "example": "The bridge collapses."
+   },
+   {
+    "word": "marshes",
+    "ipa": "/ˈmɑːʃɪz/",
+    "pos": "noun",
+    "kk": "батпақтар",
+    "example": "Birds live in marshes."
+   },
+   {
+    "word": "swallowed",
+    "ipa": "/ˈswɒləʊd/",
+    "pos": "verb",
+    "kk": "жұтылған",
+    "example": "Swallowed by the sea."
+   },
+   {
+    "word": "settle",
+    "ipa": "/ˈsetl/",
+    "pos": "verb",
+    "kk": "тұнып қалу",
+    "example": "Let the dust settle."
+   },
+   {
+    "word": "trapping",
+    "ipa": "/ˈtræpɪŋ/",
+    "pos": "verb",
+    "kk": "қамау, қысып қалу",
+    "example": "Trapping animals."
+   },
+   {
+    "word": "tide",
+    "ipa": "/taɪd/",
+    "pos": "noun",
+    "kk": "су тасуы",
+    "example": "The tide is coming in."
+   },
+   {
+    "word": "loosening",
+    "ipa": "/ˈluːsnɪŋ/",
+    "pos": "verb",
+    "kk": "босату",
+    "example": "Loosening a knot."
+   },
+   {
+    "word": "exaggerated",
+    "ipa": "/ɪɡˈzædʒəreɪtɪd/",
+    "pos": "adjective",
+    "kk": "асыра айтылған",
+    "example": "An exaggerated story."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Bonn et al. (Nature, 2005) and studies of quicksand in films"
+  }
+ },
+ {
+  "id": "b2-r-300",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why are allergies becoming more common?",
+  "minutes": 11,
+  "text": [
+   "Every spring and summer, millions of people suffer from sneezing, itchy eyes and a runny nose when the air fills with pollen. Others must avoid certain foods, pets or medicines. Allergies are among the most common health problems in the world, and in many countries they have become far more widespread over the past few decades.",
+   "An allergy is a mistake by the immune system. Normally, the body's defences attack dangerous invaders such as viruses and bacteria. In an allergic person, the immune system wrongly treats a harmless substance, such as pollen, dust mites or peanuts, as a threat. It produces antibodies called IgE, and when the substance appears again, cells release a chemical called histamine. Histamine causes the familiar symptoms: swelling, itching and extra mucus. In rare, serious cases, a reaction called anaphylaxis can make breathing difficult and needs emergency treatment.",
+   "Hay fever was first described in medical writing in 1819 by the English doctor John Bostock, who suffered from it himself. At that time it was considered rare. Later in the nineteenth century, another doctor, Charles Blackley, showed through experiments on himself that pollen was the cause. Since then, hay fever and other allergies have grown much more common, especially in wealthy, industrialised countries.",
+   "Why? One influential idea is the hygiene hypothesis. In 1989, the British researcher David Strachan noticed that children with many older brothers and sisters were less likely to develop hay fever. He suggested that early exposure to infections might train the immune system properly. Today many scientists prefer a refined version, sometimes called the 'old friends' idea: our immune systems evolved alongside a rich variety of microbes from soil, animals and other people, and modern, urban lives may deprive them of this contact. Supporting this, studies have found that children who grow up on traditional farms, around animals, tend to have fewer allergies.",
+   "Diet and timing also matter. For years, parents were advised to keep babies away from peanuts. But a major study published in 2015 found the opposite: giving peanut-containing foods to high-risk infants early in life reduced their chances of developing a peanut allergy by around eighty per cent. Medical advice in several countries changed as a result.",
+   "The environment plays a role too. Warmer climates mean longer pollen seasons, and air pollution may make pollen grains more irritating. There is still no single explanation for the rise in allergies, and scientists believe several causes work together. What is clear is that our immune systems are shaped not only by our genes, but also by the world we live in."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to cure hay fever",
+     "The life of John Bostock",
+     "Why peanuts are dangerous",
+     "What allergies are and why they may be increasing"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "in many countries they have become far more widespread",
+    "explain_kk": "Аллергия және оның көбеюі."
+   },
+   {
+    "prompt": "According to the text, what is an allergy?",
+    "options": [
+     "An infection caused by pollen",
+     "A lack of vitamins",
+     "The immune system wrongly reacting to a harmless substance",
+     "A type of virus"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the immune system wrongly treats a harmless substance",
+    "explain_kk": "Иммундық жүйенің қателігі."
+   },
+   {
+    "prompt": "What does histamine do?",
+    "options": [
+     "It kills viruses",
+     "It causes symptoms such as swelling and itching",
+     "It produces pollen",
+     "It cures allergies"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Histamine causes the familiar symptoms",
+    "explain_kk": "Белгілерін тудырады."
+   },
+   {
+    "prompt": "Anaphylaxis is a mild reaction that needs no treatment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шұғыл ем керек.",
+    "evidence": "needs emergency treatment"
+   },
+   {
+    "prompt": "John Bostock had hay fever himself.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "who suffered from it himself"
+   },
+   {
+    "prompt": "How did Charles Blackley show that pollen caused hay fever?",
+    "options": [
+     "Through experiments on himself",
+     "By studying old books",
+     "By asking farmers",
+     "By using a microscope only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "through experiments on himself",
+    "explain_kk": "Өзіне тәжірибе жасап."
+   },
+   {
+    "prompt": "What did David Strachan notice?",
+    "options": [
+     "Only children never got allergies",
+     "Farmers had more allergies",
+     "Hay fever was caused by milk",
+     "Children with many older siblings had less hay fever"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "children with many older brothers and sisters were less likely to develop hay fever",
+    "explain_kk": "Үлкен бауырлары көп балаларда аз."
+   },
+   {
+    "prompt": "The word 'deprive' in paragraph 4 is closest in meaning to",
+    "options": [
+     "give more",
+     "protect",
+     "take away from",
+     "describe"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "may deprive them of this contact",
+    "explain_kk": "deprive – айыру."
+   },
+   {
+    "prompt": "What does the 'old friends' idea suggest?",
+    "options": [
+     "Old people have fewer allergies",
+     "Modern life may reduce our contact with microbes the immune system needs",
+     "Friends spread allergies",
+     "Pets cause most allergies"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "modern, urban lives may deprive them of this contact",
+    "explain_kk": "Микробтармен байланыстың азаюы."
+   },
+   {
+    "prompt": "The 2015 study found that giving peanuts early increased peanut allergy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Азайтты.",
+    "evidence": "reduced their chances of developing a peanut allergy by around eighty per cent"
+   },
+   {
+    "prompt": "According to the text, how might the environment affect allergies?",
+    "options": [
+     "Longer pollen seasons and pollution may make things worse",
+     "Cold winters cause allergies",
+     "Clean air causes allergies",
+     "The environment has no effect"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Warmer climates mean longer pollen seasons",
+    "explain_kk": "Ұзақ тозаң маусымы, ластану."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Allergic people produce antibodies called ___. (1 word)",
+    "accept": [
+     "IgE"
+    ],
+    "focus": "vocab",
+    "evidence": "It produces antibodies called IgE",
+    "explain_kk": "IgE – иммуноглобулин E."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Strachan's idea is known as the ___ hypothesis. (1 word)",
+    "accept": [
+     "hygiene"
+    ],
+    "focus": "vocab",
+    "evidence": "the hygiene hypothesis",
+    "explain_kk": "hygiene – гигиена."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "itchy",
+    "ipa": "/ˈɪtʃi/",
+    "pos": "adjective",
+    "kk": "қышитын",
+    "example": "Itchy skin."
+   },
+   {
+    "word": "pollen",
+    "ipa": "/ˈpɒlən/",
+    "pos": "noun",
+    "kk": "тозаң",
+    "example": "Bees collect pollen."
+   },
+   {
+    "word": "widespread",
+    "ipa": "/ˈwaɪdspred/",
+    "pos": "adjective",
+    "kk": "кең таралған",
+    "example": "A widespread problem."
+   },
+   {
+    "word": "invaders",
+    "ipa": "/ɪnˈveɪdəz/",
+    "pos": "noun",
+    "kk": "басқыншылар",
+    "example": "Defend against invaders."
+   },
+   {
+    "word": "antibodies",
+    "ipa": "/ˈæntibɒdiz/",
+    "pos": "noun",
+    "kk": "антиденелер",
+    "example": "Vaccines create antibodies."
+   },
+   {
+    "word": "symptoms",
+    "ipa": "/ˈsɪmptəmz/",
+    "pos": "noun",
+    "kk": "белгілер, симптомдар",
+    "example": "Flu symptoms."
+   },
+   {
+    "word": "mucus",
+    "ipa": "/ˈmjuːkəs/",
+    "pos": "noun",
+    "kk": "шырыш",
+    "example": "Mucus in the nose."
+   },
+   {
+    "word": "exposure",
+    "ipa": "/ɪkˈspəʊʒə/",
+    "pos": "noun",
+    "kk": "әсерге ұшырау",
+    "example": "Exposure to the sun."
+   },
+   {
+    "word": "deprive",
+    "ipa": "/dɪˈpraɪv/",
+    "pos": "verb",
+    "kk": "айыру",
+    "example": "Deprive of sleep."
+   },
+   {
+    "word": "infants",
+    "ipa": "/ˈɪnfənts/",
+    "pos": "noun",
+    "kk": "нәрестелер",
+    "example": "Food for infants."
+   },
+   {
+    "word": "irritating",
+    "ipa": "/ˈɪrɪteɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "тітіркендіретін",
+    "example": "An irritating noise."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on immunology research (Bostock 1819; Strachan 1989; LEAP study 2015)"
+  }
+ }
+]

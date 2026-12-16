@@ -1,0 +1,1239 @@
+[
+ {
+  "id": "b2-r-131",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why can't you tickle yourself?",
+  "minutes": 11,
+  "text": [
+   "Try it now: run your fingers lightly across the sole of your foot or along your ribs. For most people, nothing much happens. Yet if a friend did exactly the same thing, you might be squirming with laughter. The puzzle of why we cannot tickle ourselves turns out to reveal something important about how the brain works.",
+   "The key lies in prediction. Every time we move, the brain sends a command to the muscles. At the same time, a part of the brain at the back of the skull, the cerebellum, produces a copy of that command and uses it to predict what sensations the movement will cause. When the actual sensation arrives, the brain compares it with the prediction. If the two match, the sensation is treated as unimportant and its intensity is turned down. This is why you do not constantly notice the feeling of your own clothes as you walk, or the pressure of your tongue against your teeth.",
+   "In a well-known series of experiments around the year 2000, the neuroscientist Sarah-Jayne Blakemore and her colleagues in London tested this idea with a robot. Volunteers moved a handle that controlled a soft piece of foam touching their palm. When the foam moved at the same time as their hand, they rated the sensation as weak and not ticklish. But when the researchers introduced a tiny delay of just a fifth of a second, or changed the direction of the movement, the sensation suddenly felt much more ticklish. Once the brain's prediction no longer matched reality, the touch was treated as if it came from someone else.",
+   "This mechanism has an obvious evolutionary advantage. A sensation we cause ourselves is rarely dangerous, while an unexpected touch might signal an insect, a predator or another person. By filtering out self-produced sensations, the brain can focus its attention on events in the outside world.",
+   "Interestingly, the system does not work equally well in everyone. Studies have found that some people with schizophrenia, a condition that can involve difficulty distinguishing one's own thoughts and actions from external events, rate self-produced touch as more ticklish than other people do. Researchers believe this may be connected to problems with the same prediction system.",
+   "So the next time someone tickles you, you can blame the gap between what your brain expects and what actually happens. Tickling, it seems, is the price of surprise."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the first paragraph?",
+    "options": [
+     "To explain how to tickle someone",
+     "To introduce a puzzle the text will explain",
+     "To describe a medical condition",
+     "To give advice about exercise"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "The puzzle of why we cannot tickle ourselves",
+    "explain_kk": "Жұмбақты таныстыру."
+   },
+   {
+    "prompt": "What does the cerebellum do, according to the text?",
+    "options": [
+     "It predicts the sensations caused by our movements",
+     "It controls breathing",
+     "It produces laughter",
+     "It stores memories"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "uses it to predict what sensations the movement will cause",
+    "explain_kk": "Қозғалыс сезімін болжайды."
+   },
+   {
+    "prompt": "When a sensation matches the prediction, the brain makes it feel stronger.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлсіретеді.",
+    "evidence": "its intensity is turned down"
+   },
+   {
+    "prompt": "Why don't we constantly notice our clothes?",
+    "options": [
+     "Clothes are too light",
+     "Our skin stops working",
+     "We are always distracted",
+     "The brain predicts and reduces expected sensations"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "If the two match, the sensation is treated as unimportant",
+    "explain_kk": "Болжанған сезімді мида әлсірейді."
+   },
+   {
+    "prompt": "Blakemore's experiments used a robot.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Роботпен сынаған.",
+    "evidence": "tested this idea with a robot"
+   },
+   {
+    "prompt": "What made the foam feel more ticklish?",
+    "options": [
+     "Using softer foam",
+     "Moving the hand faster",
+     "A short delay or change in direction",
+     "Closing the eyes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "introduced a tiny delay of just a fifth of a second, or changed the direction",
+    "explain_kk": "Кідіріс немесе бағыт өзгерісі."
+   },
+   {
+    "prompt": "The delay in the experiment was about one second.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Секундтың бестен бірі.",
+    "evidence": "a tiny delay of just a fifth of a second"
+   },
+   {
+    "prompt": "What is the evolutionary advantage of this mechanism?",
+    "options": [
+     "It saves energy for muscles",
+     "It helps the brain focus on events outside the body",
+     "It makes us laugh more",
+     "It protects the skin"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "the brain can focus its attention on events in the outside world",
+    "explain_kk": "Сыртқы оқиғаларға назар аудару."
+   },
+   {
+    "prompt": "Some people with schizophrenia find their own touch more ticklish.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Өз жанасуын қытықтырақ сезеді.",
+    "evidence": "rate self-produced touch as more ticklish than other people do"
+   },
+   {
+    "prompt": "Scientists have found a cure for schizophrenia through tickling research.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "By ___ out self-produced sensations, the brain can focus on the outside world. (1 word)",
+    "accept": [
+     "filtering"
+    ],
+    "focus": "vocab",
+    "evidence": "By filtering out self-produced sensations",
+    "explain_kk": "filter out – сүзіп тастау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Tickling, it seems, is the price of ___. (1 word)",
+    "accept": [
+     "surprise"
+    ],
+    "focus": "vocab",
+    "evidence": "Tickling, it seems, is the price of surprise.",
+    "explain_kk": "surprise – тосынсый."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ribs",
+    "ipa": "/rɪbz/",
+    "pos": "noun",
+    "kk": "қабырға сүйектер",
+    "example": "He broke two ribs."
+   },
+   {
+    "word": "squirming",
+    "ipa": "/ˈskwɜːmɪŋ/",
+    "pos": "verb",
+    "kk": "бұралаңдау",
+    "example": "The child was squirming in his seat."
+   },
+   {
+    "word": "cerebellum",
+    "ipa": "/ˌserəˈbeləm/",
+    "pos": "noun",
+    "kk": "мишық",
+    "example": "The cerebellum controls balance."
+   },
+   {
+    "word": "sensations",
+    "ipa": "/senˈseɪʃnz/",
+    "pos": "noun",
+    "kk": "түйсіктер, сезімдер",
+    "example": "Pain and heat are sensations."
+   },
+   {
+    "word": "intensity",
+    "ipa": "/ɪnˈtensəti/",
+    "pos": "noun",
+    "kk": "қарқындылық",
+    "example": "The storm grew in intensity."
+   },
+   {
+    "word": "palm",
+    "ipa": "/pɑːm/",
+    "pos": "noun",
+    "kk": "алақан",
+    "example": "She held the coin in her palm."
+   },
+   {
+    "word": "ticklish",
+    "ipa": "/ˈtɪklɪʃ/",
+    "pos": "adjective",
+    "kk": "қытықшыл",
+    "example": "My feet are very ticklish."
+   },
+   {
+    "word": "evolutionary",
+    "ipa": "/ˌiːvəˈluːʃənri/",
+    "pos": "adjective",
+    "kk": "эволюциялық",
+    "example": "Fear has an evolutionary purpose."
+   },
+   {
+    "word": "predator",
+    "ipa": "/ˈpredətə/",
+    "pos": "noun",
+    "kk": "жыртқыш",
+    "example": "The wolf is a predator."
+   },
+   {
+    "word": "filtering",
+    "ipa": "/ˈfɪltərɪŋ/",
+    "pos": "verb",
+    "kk": "сүзу",
+    "example": "The app is filtering spam."
+   },
+   {
+    "word": "distinguishing",
+    "ipa": "/dɪˈstɪŋɡwɪʃɪŋ/",
+    "pos": "verb",
+    "kk": "ажырату",
+    "example": "He had trouble distinguishing the twins."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-132",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Why so many prices end in 99",
+  "minutes": 11,
+  "text": [
+   "Walk into almost any shop and you will see it: 4,990 tenge instead of 5,000, $19.99 instead of $20. The practice is so common that we barely notice it. Yet the difference of a single unit is tiny, so why do sellers bother? The answer lies in the way our brains process numbers.",
+   "When we read a price, we read it from left to right, and the first digit makes the strongest impression. A price of 4.99 is mentally filed under 'four-something', while 5.00 feels like 'five'. Economists call this the left-digit effect. In a frequently cited study published in 2005, researchers Manoj Thomas and Vicki Morwitz showed that people judged a price of $2.99 to be noticeably cheaper than $3.00, but did not show the same effect when comparing $3.59 and $3.60, where the first digit stays the same.",
+   "Real-world data supports the laboratory findings. Studies of used-car sales, for example, have found that cars with just under 50,000 kilometres on the clock sell for noticeably more than cars with slightly over 50,000, even though the actual difference in condition is negligible. Buyers seem to pay attention to the leading digits and largely ignore the rest.",
+   "There is also a second message in a 99 ending. Over time, shoppers have learned to associate such prices with discounts and good value. A price ending in 99 can signal 'this is a bargain', whether or not it really is.",
+   "That signal is not always desirable. Luxury brands and expensive restaurants often prefer round numbers, such as 200 or 5,000, precisely because they want to avoid any association with cheapness. A round price suggests quality and confidence; it feels easier to process and, for emotional purchases, more 'right'. Some research suggests that round prices work better for products bought for pleasure, while precise, odd prices work better for practical purchases where people think carefully.",
+   "The history of the practice is unclear. A popular story claims that odd prices were introduced to force cashiers to open the till and give change, making theft harder, but there is little evidence for this. What is clear is that the strategy works, at least a little, and that knowing about it is the first step to resisting it. A useful habit is to round prices up in your head: that 9,990-tenge jacket really costs ten thousand."
+  ],
+  "questions": [
+   {
+    "prompt": "Why does the writer say sellers' behaviour is puzzling?",
+    "options": [
+     "The difference in price is very small",
+     "Customers complain about it",
+     "It is illegal",
+     "It only happens online"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "the difference of a single unit is tiny, so why do sellers bother",
+    "explain_kk": "Айырмашылық өте аз."
+   },
+   {
+    "prompt": "What is the left-digit effect?",
+    "options": [
+     "Reading prices from right to left",
+     "Preferring even numbers",
+     "Ignoring the first digit",
+     "The first digit strongly influences how we judge a price"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "the first digit makes the strongest impression",
+    "explain_kk": "Бірінші цифр әсері."
+   },
+   {
+    "prompt": "In the 2005 study, $3.59 seemed much cheaper than $3.60.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірінші цифр бірдей – әсер жоқ.",
+    "evidence": "did not show the same effect when comparing $3.59 and $3.60"
+   },
+   {
+    "prompt": "What did studies of used cars show?",
+    "options": [
+     "Cars with high mileage sold for more",
+     "Mileage had no effect",
+     "Cars just under 50,000 km sold for noticeably more",
+     "Buyers checked every digit carefully"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "cars with just under 50,000 kilometres on the clock sell for noticeably more",
+    "explain_kk": "50 000-нан сәл төмендері қымбатырақ сатылған."
+   },
+   {
+    "prompt": "The real condition of cars with 49,900 and 50,100 km is very different.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Айырмашылық шамалы.",
+    "evidence": "the actual difference in condition is negligible"
+   },
+   {
+    "prompt": "What second message can a 99 ending send?",
+    "options": [
+     "High quality",
+     "A bargain or discount",
+     "Luxury",
+     "A new product"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "can signal 'this is a bargain'",
+    "explain_kk": "Арзандық, жеңілдік белгісі."
+   },
+   {
+    "prompt": "Why do luxury brands prefer round numbers?",
+    "options": [
+     "To avoid seeming cheap",
+     "They are easier to print",
+     "Because of tax rules",
+     "Customers demand them"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "they want to avoid any association with cheapness",
+    "explain_kk": "Арзандықпен байланыстырмау үшін."
+   },
+   {
+    "prompt": "Round prices may work better for products bought for pleasure.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ләззат үшін сатып алынатын тауарға.",
+    "evidence": "round prices work better for products bought for pleasure"
+   },
+   {
+    "prompt": "There is strong evidence that odd prices were invented to stop theft by cashiers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлел аз.",
+    "evidence": "there is little evidence for this"
+   },
+   {
+    "prompt": "What does the writer advise shoppers to do?",
+    "options": [
+     "Always buy items ending in 99",
+     "Avoid luxury shops",
+     "Pay only in cash",
+     "Round prices up in their heads"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "A useful habit is to round prices up in your head",
+    "explain_kk": "Бағаны ойша дөңгелектеу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The difference in condition between the cars is ___, meaning very small. (1 word)",
+    "accept": [
+     "negligible"
+    ],
+    "focus": "vocab",
+    "evidence": "is negligible",
+    "explain_kk": "negligible – елеусіз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Knowing about the strategy is the first step to ___ it. (1 word)",
+    "accept": [
+     "resisting"
+    ],
+    "focus": "vocab",
+    "evidence": "the first step to resisting it",
+    "explain_kk": "resist – қарсы тұру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bother",
+    "ipa": "/ˈbɒðə/",
+    "pos": "verb",
+    "kk": "әуре болу",
+    "example": "Don't bother to call."
+   },
+   {
+    "word": "digit",
+    "ipa": "/ˈdɪdʒɪt/",
+    "pos": "noun",
+    "kk": "цифр",
+    "example": "Enter a four-digit code."
+   },
+   {
+    "word": "impression",
+    "ipa": "/ɪmˈpreʃn/",
+    "pos": "noun",
+    "kk": "әсер",
+    "example": "She made a good impression."
+   },
+   {
+    "word": "negligible",
+    "ipa": "/ˈneɡlɪdʒəbl/",
+    "pos": "adjective",
+    "kk": "елеусіз",
+    "example": "The cost is negligible."
+   },
+   {
+    "word": "associate",
+    "ipa": "/əˈsəʊʃieɪt/",
+    "pos": "verb",
+    "kk": "байланыстыру",
+    "example": "I associate summer with the sea."
+   },
+   {
+    "word": "bargain",
+    "ipa": "/ˈbɑːɡɪn/",
+    "pos": "noun",
+    "kk": "арзан, тиімді сауда",
+    "example": "This coat was a real bargain."
+   },
+   {
+    "word": "luxury",
+    "ipa": "/ˈlʌkʃəri/",
+    "pos": "noun",
+    "kk": "сән-салтанат",
+    "example": "They live in luxury."
+   },
+   {
+    "word": "precisely",
+    "ipa": "/prɪˈsaɪsli/",
+    "pos": "adverb",
+    "kk": "дәл, нақ",
+    "example": "That is precisely the problem."
+   },
+   {
+    "word": "cashiers",
+    "ipa": "/kæˈʃɪəz/",
+    "pos": "noun",
+    "kk": "кассирлер",
+    "example": "The cashiers were very fast."
+   },
+   {
+    "word": "till",
+    "ipa": "/tɪl/",
+    "pos": "noun",
+    "kk": "касса жәшігі",
+    "example": "The money is in the till."
+   },
+   {
+    "word": "resisting",
+    "ipa": "/rɪˈzɪstɪŋ/",
+    "pos": "verb",
+    "kk": "қарсы тұру",
+    "example": "She is resisting the temptation."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-133",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Black Death and the Silk Road",
+  "minutes": 11,
+  "text": [
+   "In the middle of the fourteenth century, a disease swept across Asia, the Middle East and Europe that would kill on a scale almost unimaginable today. Between 1346 and 1353, the pandemic later known as the Black Death killed perhaps a third to a half of Europe's population, along with millions more elsewhere. Historians still debate many details, but its route offers a powerful example of how trade connects the world, for better and for worse.",
+   "The disease was plague, caused by the bacterium Yersinia pestis. It normally lives among wild rodents, such as marmots and gerbils, and spreads through the fleas that feed on them. When infected fleas move to rats living near humans, or directly to people, the disease can jump into human populations. Untreated, it kills a high proportion of those it infects, often within days.",
+   "For a long time, the exact origin of the Black Death was uncertain. In 2022, however, an international team of researchers published a remarkable study. They examined skeletons from two medieval cemeteries near Lake Issyk-Kul in present-day Kyrgyzstan, where gravestones recorded an unusual number of deaths in 1338 and 1339, some of them attributed to 'pestilence'. Ancient DNA extracted from the teeth of several individuals contained Yersinia pestis, and its genetic features suggested that this strain was very close to the ancestor of the strains that later devastated Europe. Central Asia, in other words, may have been where the catastrophe began.",
+   "From there, the disease seems to have travelled along the trade routes of the Silk Road and the territories of the Golden Horde. In 1346, it reached the Black Sea, where the Golden Horde's army was besieging the trading port of Caffa in Crimea. According to a famous account by an Italian writer, the attackers catapulted the bodies of plague victims over the city walls. Whether or not this happened, Genoese ships leaving Caffa and other ports carried the infection to Constantinople, Sicily and beyond.",
+   "The consequences went far beyond the immediate deaths. In parts of Europe, the shortage of workers gave surviving peasants more bargaining power and helped weaken old feudal obligations. Fear and ignorance also produced terrible violence: in many places, Jewish communities were falsely blamed and massacred. Religious movements, art and literature of the period show a new preoccupation with death.",
+   "Today plague still exists in wild animal populations in several regions, including parts of Central Asia, but it can be treated with antibiotics if diagnosed early. The story of the Black Death remains a reminder that the networks which carry goods and ideas can also carry disease, a lesson the world relearned during the COVID-19 pandemic."
+  ],
+  "questions": [
+   {
+    "prompt": "The Black Death took place in the fourteenth century.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "XIV ғасыр.",
+    "evidence": "In the middle of the fourteenth century"
+   },
+   {
+    "prompt": "How does plague usually spread to humans?",
+    "options": [
+     "Through contaminated water",
+     "Through the air from birds",
+     "Through fleas from infected rodents",
+     "Through cooked food"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "spreads through the fleas that feed on them",
+    "explain_kk": "Бүргелер арқылы."
+   },
+   {
+    "prompt": "Without treatment, plague is usually mild.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Емдемесе өлім көп.",
+    "evidence": "Untreated, it kills a high proportion of those it infects"
+   },
+   {
+    "prompt": "Why were the cemeteries near Issyk-Kul important?",
+    "options": [
+     "They contained gold",
+     "Their gravestones recorded unusual deaths and DNA revealed plague",
+     "They were the largest in Asia",
+     "They belonged to Marco Polo"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Ancient DNA extracted from the teeth of several individuals contained Yersinia pestis",
+    "explain_kk": "ДНҚ-да оба табылған."
+   },
+   {
+    "prompt": "The study showed that the Issyk-Kul strain was unrelated to the European outbreak.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ата-тегіне өте жақын.",
+    "evidence": "very close to the ancestor of the strains that later devastated Europe"
+   },
+   {
+    "prompt": "Where did researchers find the ancient DNA?",
+    "options": [
+     "In the teeth",
+     "In bones of the arms",
+     "In hair",
+     "In clothing"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "extracted from the teeth",
+    "explain_kk": "Тістерден."
+   },
+   {
+    "prompt": "What does the writer say about the story of catapulted bodies?",
+    "options": [
+     "It is definitely true",
+     "It was invented in 2022",
+     "It happened in Constantinople",
+     "It may or may not have happened"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Whether or not this happened",
+    "explain_kk": "Болған-болмағаны белгісіз."
+   },
+   {
+    "prompt": "Ships from Caffa helped spread the disease to other places.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Кемелер таратқан.",
+    "evidence": "Genoese ships leaving Caffa and other ports carried the infection"
+   },
+   {
+    "prompt": "How did the Black Death affect surviving peasants in parts of Europe?",
+    "options": [
+     "They lost all their land",
+     "They had to work for free",
+     "They gained more bargaining power",
+     "They moved to Asia"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "gave surviving peasants more bargaining power",
+    "explain_kk": "Келіссөз күші артты."
+   },
+   {
+    "prompt": "Plague has completely disappeared from the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі бар.",
+    "evidence": "Today plague still exists in wild animal populations"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Plague normally lives among wild ___, such as marmots. (1 word)",
+    "accept": [
+     "rodents"
+    ],
+    "focus": "vocab",
+    "evidence": "among wild rodents",
+    "explain_kk": "rodents – кеміргіштер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some gravestones attributed deaths to '___'. (1 word)",
+    "accept": [
+     "pestilence"
+    ],
+    "focus": "vocab",
+    "evidence": "attributed to 'pestilence'",
+    "explain_kk": "pestilence – індет, оба."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "swept",
+    "ipa": "/swept/",
+    "pos": "verb",
+    "kk": "жайпап өтті",
+    "example": "A storm swept across the country."
+   },
+   {
+    "word": "pandemic",
+    "ipa": "/pænˈdemɪk/",
+    "pos": "noun",
+    "kk": "пандемия",
+    "example": "The pandemic changed our lives."
+   },
+   {
+    "word": "rodents",
+    "ipa": "/ˈrəʊdnts/",
+    "pos": "noun",
+    "kk": "кеміргіштер",
+    "example": "Mice and rats are rodents."
+   },
+   {
+    "word": "fleas",
+    "ipa": "/fliːz/",
+    "pos": "noun",
+    "kk": "бүргелер",
+    "example": "The dog has fleas."
+   },
+   {
+    "word": "cemeteries",
+    "ipa": "/ˈsemətriz/",
+    "pos": "noun",
+    "kk": "зираттар",
+    "example": "Old cemeteries tell us about history."
+   },
+   {
+    "word": "attributed",
+    "ipa": "/əˈtrɪbjuːtɪd/",
+    "pos": "verb",
+    "kk": "жатқызылды, байланыстырылды",
+    "example": "The poem is attributed to Abai."
+   },
+   {
+    "word": "strain",
+    "ipa": "/streɪn/",
+    "pos": "noun",
+    "kk": "штамм",
+    "example": "A new strain of flu appeared."
+   },
+   {
+    "word": "besieging",
+    "ipa": "/bɪˈsiːdʒɪŋ/",
+    "pos": "verb",
+    "kk": "қоршауға алу",
+    "example": "The army was besieging the castle."
+   },
+   {
+    "word": "catapulted",
+    "ipa": "/ˈkætəpʌltɪd/",
+    "pos": "verb",
+    "kk": "лақтырды (катапультпен)",
+    "example": "They catapulted stones at the walls."
+   },
+   {
+    "word": "peasants",
+    "ipa": "/ˈpezənts/",
+    "pos": "noun",
+    "kk": "шаруалар",
+    "example": "The peasants worked in the fields."
+   },
+   {
+    "word": "preoccupation",
+    "ipa": "/priˌɒkjuˈpeɪʃn/",
+    "pos": "noun",
+    "kk": "алаңдау, басты ой",
+    "example": "His preoccupation with money worried us."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-134",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "Why marathon records keep falling",
+  "minutes": 11,
+  "text": [
+   "For decades, running a marathon in under two hours was considered something close to impossible. The distance, 42.195 kilometres, requires an average speed of more than 21 kilometres per hour, sustained for the entire race. Yet over the past decade, times that once seemed fantastic have become almost normal at the top level. What changed?",
+   "The most famous attempt came in 2019, when the Kenyan runner Eliud Kipchoge ran the distance in 1 hour 59 minutes and 40 seconds in Vienna. It was an extraordinary achievement, but it was not recognised as an official world record. The event was specially designed for speed: Kipchoge was surrounded by rotating teams of pacemakers in a formation that protected him from the wind, a car projected a laser line on the road to show the target pace, and drinks were delivered by bicycle. Official races do not allow these advantages.",
+   "Even in regular competition, however, records have tumbled. In 2023, another Kenyan, Kelvin Kiptum, ran 2:00:35 in Chicago, an official world record. A year later, Ruth Chepngetich, also from Kenya, broke the women's record in the same city by almost two minutes, finishing in 2:09:56, a time that many experts had thought decades away.",
+   "A major factor has been technology. Since around 2016, elite runners have worn so-called 'super shoes', which combine a thick layer of light, springy foam with a stiff carbon-fibre plate. Laboratory tests have suggested that such shoes can reduce the energy needed to run at a given speed by around four per cent, a huge difference at this level. Their arrival triggered a wave of personal bests and led World Athletics to introduce rules limiting the thickness of soles.",
+   "Shoes are not the whole story. Training has become more scientific, with careful monitoring of heart rate, blood levels and recovery. Nutrition strategies allow runners to take in more carbohydrate during races. Race organisers choose flat courses and cool seasons, and professional pacemakers help leading runners maintain an even speed.",
+   "Critics worry that technology makes it harder to compare athletes from different eras and risks turning records into contests between manufacturers. Others answer that sport has always changed with equipment, from better tracks to lighter bicycles, and that the athletes still have to do the running. Either way, the story of the marathon shows how human limits are shaped not only by bodies but also by tools, knowledge and organisation."
+  ],
+  "questions": [
+   {
+    "prompt": "Why was a sub-two-hour marathon once considered almost impossible?",
+    "options": [
+     "The course was too hilly",
+     "It requires a very high average speed for the whole distance",
+     "Runners were not allowed",
+     "Shoes were banned"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "requires an average speed of more than 21 kilometres per hour",
+    "explain_kk": "Бүкіл қашықтықта өте жоғары жылдамдық."
+   },
+   {
+    "prompt": "Kipchoge's 2019 run is an official world record.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ресми рекорд емес.",
+    "evidence": "it was not recognised as an official world record"
+   },
+   {
+    "prompt": "Which advantage did Kipchoge have in Vienna?",
+    "options": [
+     "A laser line showing the target pace",
+     "A shorter course",
+     "A downhill road",
+     "Fewer competitors"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a car projected a laser line on the road",
+    "explain_kk": "Лазер сызығы."
+   },
+   {
+    "prompt": "Kelvin Kiptum's time is an official world record.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ресми рекорд.",
+    "evidence": "an official world record"
+   },
+   {
+    "prompt": "Ruth Chepngetich's record surprised many experts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сарапшылар ондаған жылдан кейін деп ойлаған.",
+    "evidence": "a time that many experts had thought decades away"
+   },
+   {
+    "prompt": "What makes 'super shoes' special?",
+    "options": [
+     "They are very heavy",
+     "They have metal spikes",
+     "They are made of leather",
+     "They combine springy foam with a carbon plate"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "combine a thick layer of light, springy foam with a stiff carbon-fibre plate",
+    "explain_kk": "Серпімді көбік пен көміртекті пластина."
+   },
+   {
+    "prompt": "How much energy can super shoes save, according to laboratory tests?",
+    "options": [
+     "About 1 per cent",
+     "About 20 per cent",
+     "About 4 per cent",
+     "About 40 per cent"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "by around four per cent",
+    "explain_kk": "Шамамен 4%."
+   },
+   {
+    "prompt": "How did World Athletics respond to the new shoes?",
+    "options": [
+     "It banned all running shoes",
+     "It limited the thickness of soles",
+     "It cancelled records",
+     "It ignored them"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "introduce rules limiting the thickness of soles",
+    "explain_kk": "Табан қалыңдығын шектеді."
+   },
+   {
+    "prompt": "Which factor is NOT mentioned as helping runners?",
+    "options": [
+     "Higher altitude races",
+     "Scientific training",
+     "Race nutrition",
+     "Flat courses"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Race organisers choose flat courses and cool seasons",
+    "explain_kk": "Биіктікте жарыс аталмаған."
+   },
+   {
+    "prompt": "Critics worry that technology makes it harder to compare athletes from different eras.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Дәуірлерді салыстыру қиындайды.",
+    "evidence": "makes it harder to compare athletes from different eras"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kipchoge was protected from the wind by teams of ___. (1 word)",
+    "accept": [
+     "pacemakers"
+    ],
+    "focus": "vocab",
+    "evidence": "rotating teams of pacemakers",
+    "explain_kk": "pacemakers – қарқын ұстаушылар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The speed must be ___ for the entire race, meaning kept up. (1 word)",
+    "accept": [
+     "sustained"
+    ],
+    "focus": "vocab",
+    "evidence": "sustained for the entire race",
+    "explain_kk": "sustain – сақтап тұру."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sustained",
+    "ipa": "/səˈsteɪnd/",
+    "pos": "verb",
+    "kk": "сақталған, ұсталған",
+    "example": "The effort must be sustained."
+   },
+   {
+    "word": "fantastic",
+    "ipa": "/fænˈtæstɪk/",
+    "pos": "adjective",
+    "kk": "керемет; қиял-ғажайып",
+    "example": "That's a fantastic result."
+   },
+   {
+    "word": "recognised",
+    "ipa": "/ˈrekəɡnaɪzd/",
+    "pos": "verb",
+    "kk": "мойындалды",
+    "example": "The degree is recognised abroad."
+   },
+   {
+    "word": "pacemakers",
+    "ipa": "/ˈpeɪsmeɪkəz/",
+    "pos": "noun",
+    "kk": "қарқын ұстаушылар",
+    "example": "Pacemakers led the race for 30 km."
+   },
+   {
+    "word": "formation",
+    "ipa": "/fɔːˈmeɪʃn/",
+    "pos": "noun",
+    "kk": "құрылым, сап",
+    "example": "The birds flew in formation."
+   },
+   {
+    "word": "tumbled",
+    "ipa": "/ˈtʌmbld/",
+    "pos": "verb",
+    "kk": "құлады",
+    "example": "Prices tumbled last month."
+   },
+   {
+    "word": "elite",
+    "ipa": "/eɪˈliːt/",
+    "pos": "adjective",
+    "kk": "үздік, элиталық",
+    "example": "She is an elite athlete."
+   },
+   {
+    "word": "springy",
+    "ipa": "/ˈsprɪŋi/",
+    "pos": "adjective",
+    "kk": "серпімді",
+    "example": "The grass felt springy."
+   },
+   {
+    "word": "monitoring",
+    "ipa": "/ˈmɒnɪtərɪŋ/",
+    "pos": "noun",
+    "kk": "бақылау",
+    "example": "Monitoring sleep helps athletes."
+   },
+   {
+    "word": "manufacturers",
+    "ipa": "/ˌmænjuˈfæktʃərəz/",
+    "pos": "noun",
+    "kk": "өндірушілер",
+    "example": "Car manufacturers are going electric."
+   },
+   {
+    "word": "eras",
+    "ipa": "/ˈɪərəz/",
+    "pos": "noun",
+    "kk": "дәуірлер",
+    "example": "Music from different eras."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-135",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Why 'Don Quixote' still matters",
+  "minutes": 11,
+  "text": [
+   "More than four hundred years after its publication, Miguel de Cervantes's 'Don Quixote' regularly appears near the top of lists of the greatest novels ever written. Many critics call it the first modern novel. For a book about an elderly gentleman who believes he is a knight, that is an extraordinary reputation. What gives it such lasting power?",
+   "The story begins in a village in La Mancha, in central Spain. A minor nobleman, middle-aged and with too much free time, has read so many romances of chivalry, popular adventure stories about heroic knights, that he loses his grip on reality. Renaming himself Don Quixote, he puts on old armour, chooses a thin horse he calls Rocinante, and sets out to right the wrongs of the world. He persuades a simple farmer, Sancho Panza, to join him as his squire with the promise of making him governor of an island.",
+   "The most famous episode shows Don Quixote charging at windmills, which he believes are giants. The image has entered many languages: to 'tilt at windmills' means to fight imaginary enemies or pursue hopeless causes. But the book is much more than a series of comic misadventures. As the two travellers talk across hundreds of pages, they change each other. Sancho, at first practical and greedy, absorbs some of his master's idealism, while Don Quixote gradually comes to doubt his own fantasies.",
+   "Cervantes also played games with the very idea of a book. The first part was published in 1605 and became a bestseller. When an unknown author published an unauthorised sequel, Cervantes responded in his own second part, published in 1615, by having his characters discuss the fake sequel and mock it. Characters even meet people who have read about their earlier adventures. This awareness of fiction as fiction, which critics call metafiction, feels surprisingly modern.",
+   "Readers have interpreted the novel in very different ways. Early audiences mainly saw it as a comedy that ridiculed outdated stories. Later, Romantic writers in the nineteenth century reimagined Don Quixote as a tragic hero, a dreamer who refuses to accept a world without ideals. Fyodor Dostoevsky called it the saddest and greatest book ever written.",
+   "Perhaps the novel endures because it asks a question that never goes away: is it better to see the world as it is, or as it should be? Don Quixote is ridiculous, but his madness is also a kind of courage, and readers in every century have recognised something of themselves in both the knight and his squire."
+  ],
+  "questions": [
+   {
+    "prompt": "Many critics consider 'Don Quixote' the first modern novel.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Алғашқы заманауи роман.",
+    "evidence": "Many critics call it the first modern novel"
+   },
+   {
+    "prompt": "Why does the main character lose touch with reality?",
+    "options": [
+     "He is ill",
+     "He is very poor",
+     "He lives alone in the mountains",
+     "He has read too many stories about knights"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "has read so many romances of chivalry",
+    "explain_kk": "Рыцарлар туралы кітапты тым көп оқыған."
+   },
+   {
+    "prompt": "Sancho Panza is a wealthy nobleman.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қарапайым шаруа.",
+    "evidence": "a simple farmer, Sancho Panza"
+   },
+   {
+    "prompt": "What does Don Quixote promise Sancho?",
+    "options": [
+     "Gold",
+     "A horse",
+     "To make him governor of an island",
+     "A castle"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "with the promise of making him governor of an island",
+    "explain_kk": "Арал губернаторы."
+   },
+   {
+    "prompt": "What does 'tilt at windmills' mean?",
+    "options": [
+     "To build mills",
+     "To fight imaginary enemies or pursue hopeless causes",
+     "To travel far",
+     "To ride a horse well"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "to fight imaginary enemies or pursue hopeless causes",
+    "explain_kk": "Жалған жаумен күресу."
+   },
+   {
+    "prompt": "How do the two main characters change?",
+    "options": [
+     "They influence each other",
+     "They both become richer",
+     "Neither changes",
+     "They become enemies"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "they change each other",
+    "explain_kk": "Бір-біріне әсер етеді."
+   },
+   {
+    "prompt": "The second part of the novel was published in 1615.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1615 жылы.",
+    "evidence": "his own second part, published in 1615"
+   },
+   {
+    "prompt": "How did Cervantes respond to the fake sequel?",
+    "options": [
+     "He sued the author",
+     "He stopped writing",
+     "He bought all copies",
+     "His characters discussed and mocked it"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "having his characters discuss the fake sequel and mock it",
+    "explain_kk": "Кейіпкерлері мазақ етеді."
+   },
+   {
+    "prompt": "What is 'metafiction'?",
+    "options": [
+     "Fiction about science",
+     "Very long fiction",
+     "Fiction that is aware of itself as fiction",
+     "True stories"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "This awareness of fiction as fiction, which critics call metafiction",
+    "explain_kk": "Өзін көркем шығарма ретінде сезетін әдебиет."
+   },
+   {
+    "prompt": "Romantic writers saw Don Quixote as a purely comic figure.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Трагедиялық қаһарман деп қараған.",
+    "evidence": "reimagined Don Quixote as a tragic hero"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Early audiences saw the book as a comedy that ___ outdated stories. (1 word)",
+    "accept": [
+     "ridiculed"
+    ],
+    "focus": "vocab",
+    "evidence": "a comedy that ridiculed outdated stories",
+    "explain_kk": "ridicule – мазақтау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Don Quixote's madness is also a kind of ___. (1 word)",
+    "accept": [
+     "courage"
+    ],
+    "focus": "vocab",
+    "evidence": "a kind of courage",
+    "explain_kk": "courage – батылдық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "gentleman",
+    "ipa": "/ˈdʒentlmən/",
+    "pos": "noun",
+    "kk": "мырза, ақсүйек",
+    "example": "He was a true gentleman."
+   },
+   {
+    "word": "knight",
+    "ipa": "/naɪt/",
+    "pos": "noun",
+    "kk": "рыцарь",
+    "example": "The knight rode a white horse."
+   },
+   {
+    "word": "chivalry",
+    "ipa": "/ˈʃɪvlri/",
+    "pos": "noun",
+    "kk": "рыцарлық",
+    "example": "Stories of chivalry were popular."
+   },
+   {
+    "word": "armour",
+    "ipa": "/ˈɑːmə/",
+    "pos": "noun",
+    "kk": "сауыт",
+    "example": "Knights wore heavy armour."
+   },
+   {
+    "word": "squire",
+    "ipa": "/skwaɪə/",
+    "pos": "noun",
+    "kk": "нөкер, рыцарь серігі",
+    "example": "The squire carried his master's shield."
+   },
+   {
+    "word": "misadventures",
+    "ipa": "/ˌmɪsədˈventʃəz/",
+    "pos": "noun",
+    "kk": "сәтсіз оқиғалар",
+    "example": "The film shows his comic misadventures."
+   },
+   {
+    "word": "idealism",
+    "ipa": "/aɪˈdɪəlɪzəm/",
+    "pos": "noun",
+    "kk": "идеализм",
+    "example": "Her idealism inspired others."
+   },
+   {
+    "word": "unauthorised",
+    "ipa": "/ʌnˈɔːθəraɪzd/",
+    "pos": "adjective",
+    "kk": "рұқсатсыз",
+    "example": "An unauthorised copy was sold."
+   },
+   {
+    "word": "mock",
+    "ipa": "/mɒk/",
+    "pos": "verb",
+    "kk": "мазақтау",
+    "example": "Don't mock other people."
+   },
+   {
+    "word": "ridiculed",
+    "ipa": "/ˈrɪdɪkjuːld/",
+    "pos": "verb",
+    "kk": "мазақ етті",
+    "example": "They ridiculed his idea."
+   },
+   {
+    "word": "endures",
+    "ipa": "/ɪnˈdjʊəz/",
+    "pos": "verb",
+    "kk": "сақталып келеді",
+    "example": "Their friendship endures."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

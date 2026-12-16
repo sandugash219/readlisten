@@ -1,0 +1,1314 @@
+[
+ {
+  "id": "b2-r-251",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "travel",
+  "title": "Petra: the rose-red city of the desert",
+  "minutes": 11,
+  "text": [
+   "After walking for more than a kilometre through the Siq, a narrow canyon whose walls rise up to eighty metres on either side, visitors to Petra in southern Jordan suddenly see a breathtaking sight. Carved directly into the pink sandstone cliff is a vast, elaborate façade of columns and statues, around forty metres high. It is known as the Treasury, although it almost certainly never held any treasure.",
+   "Petra was the capital of the Nabataeans, an Arab people who grew wealthy from trade. From around the fourth century BC, they controlled important caravan routes along which incense, spices and other luxury goods travelled between Arabia, Egypt and the Mediterranean. Petra's position, hidden among mountains yet close to these routes, made it both a secure base and a profitable meeting point.",
+   "The Treasury was probably built in the first century AD as a tomb, perhaps for a Nabataean king. Its popular name comes from a local legend that a pharaoh or a band of pirates had hidden treasure in the stone urn at the top of the façade. Over the years, people fired guns at the urn in the hope of breaking it open, and the marks of their bullets can still be seen today.",
+   "Perhaps the Nabataeans' most impressive achievement was invisible to most visitors: their mastery of water. Petra lies in a dry region, but it receives occasional violent rainstorms that cause dangerous flash floods. The Nabataeans built dams, channels and underground cisterns that captured and stored this water, allowing a city of perhaps twenty thousand people to flourish in the desert, with fountains and even gardens.",
+   "In 106 AD, the Nabataean kingdom was absorbed into the Roman Empire. Petra remained important for a time, but trade routes shifted, and a major earthquake in 363 AD destroyed many buildings. Gradually the city declined, and for centuries it was known only to local Bedouin.",
+   "In 1812, a Swiss explorer, Johann Ludwig Burckhardt, became the first European in modern times to visit it. Disguised as a Muslim scholar, he persuaded a local guide to take him there by claiming he wished to sacrifice a goat at a nearby shrine. A few decades later, an English poet who had never visited the site described it as 'a rose-red city half as old as time', a line that is still quoted in travel guides.",
+   "Today Petra is a UNESCO World Heritage Site and Jordan's most popular attraction; it also appeared in the film 'Indiana Jones and the Last Crusade'. Archaeologists estimate that only a small part of the ancient city has been excavated, so many of its secrets still lie beneath the sand. Mass tourism, however, brings challenges, as wind, rain and millions of visitors slowly wear away the soft stone."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to travel to Jordan",
+     "The history and features of the ancient city of Petra",
+     "The life of Burckhardt",
+     "Film locations in the Middle East"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Petra was the capital of the Nabataeans",
+    "explain_kk": "Петра тарихы."
+   },
+   {
+    "prompt": "The Treasury probably contained great wealth.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қазына болмаған.",
+    "evidence": "although it almost certainly never held any treasure"
+   },
+   {
+    "prompt": "How did the Nabataeans become wealthy?",
+    "options": [
+     "By controlling trade routes for luxury goods",
+     "Through farming",
+     "By mining gold",
+     "By conquering Egypt"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "controlled important caravan routes",
+    "explain_kk": "Сауда жолдары."
+   },
+   {
+    "prompt": "Why are there bullet marks on the Treasury?",
+    "options": [
+     "Battles were fought there",
+     "Soldiers used it for practice",
+     "It was damaged in a film",
+     "People shot at the urn hoping to find treasure"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "people fired guns at the urn in the hope of breaking it open",
+    "explain_kk": "Қазына іздеп атқан."
+   },
+   {
+    "prompt": "The phrase 'mastery of water' in paragraph 4 refers to",
+    "options": [
+     "swimming skills",
+     "a water god",
+     "skilful control and storage of water",
+     "sea trade"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "their mastery of water",
+    "explain_kk": "Суды шебер басқару."
+   },
+   {
+    "prompt": "Petra receives regular, gentle rainfall.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек, қатты нөсер.",
+    "evidence": "occasional violent rainstorms that cause dangerous flash floods"
+   },
+   {
+    "prompt": "What did the water system make possible?",
+    "options": [
+     "Fishing",
+     "A city of thousands, with fountains and gardens",
+     "Ship building",
+     "Rice farming"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "allowing a city of perhaps twenty thousand people to flourish in the desert",
+    "explain_kk": "Шөлде қала гүлдеді."
+   },
+   {
+    "prompt": "Which factors contributed to Petra's decline?",
+    "options": [
+     "Changing trade routes and an earthquake",
+     "A plague and a fire",
+     "Floods and war with Egypt",
+     "Volcanic eruptions"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "trade routes shifted, and a major earthquake in 363 AD",
+    "explain_kk": "Сауда жолдары және жер сілкінісі."
+   },
+   {
+    "prompt": "How did Burckhardt reach Petra?",
+    "options": [
+     "He was invited by the king",
+     "He found it on a map",
+     "He followed a film crew",
+     "He disguised himself and gave a religious reason"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Disguised as a Muslim scholar",
+    "explain_kk": "Бүркеніп барған."
+   },
+   {
+    "prompt": "The poet who wrote 'a rose-red city' had visited Petra.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бармаған.",
+    "evidence": "an English poet who had never visited the site"
+   },
+   {
+    "prompt": "Jordan plans to close Petra to tourists.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Visitors reach Petra through a narrow canyon called the ___. (1 word)",
+    "accept": [
+     "Siq"
+    ],
+    "focus": "vocab",
+    "evidence": "through the Siq",
+    "explain_kk": "Сик шатқалы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Nabataeans built underground ___ to store water. (1 word)",
+    "accept": [
+     "cisterns"
+    ],
+    "focus": "vocab",
+    "evidence": "underground cisterns",
+    "explain_kk": "cistern – су қоймасы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "canyon",
+    "ipa": "/ˈkænjən/",
+    "pos": "noun",
+    "kk": "шатқал",
+    "example": "A deep canyon."
+   },
+   {
+    "word": "breathtaking",
+    "ipa": "/ˈbreθteɪkɪŋ/",
+    "pos": "adjective",
+    "kk": "таңғаларлық",
+    "example": "A breathtaking view."
+   },
+   {
+    "word": "sandstone",
+    "ipa": "/ˈsændstəʊn/",
+    "pos": "noun",
+    "kk": "құмтас",
+    "example": "Red sandstone."
+   },
+   {
+    "word": "façade",
+    "ipa": "/fəˈsɑːd/",
+    "pos": "noun",
+    "kk": "қасбет",
+    "example": "The building's façade."
+   },
+   {
+    "word": "incense",
+    "ipa": "/ˈɪnsens/",
+    "pos": "noun",
+    "kk": "хош иісті шайыр",
+    "example": "Burning incense."
+   },
+   {
+    "word": "urn",
+    "ipa": "/ɜːn/",
+    "pos": "noun",
+    "kk": "құмыра",
+    "example": "A stone urn."
+   },
+   {
+    "word": "mastery",
+    "ipa": "/ˈmɑːstəri/",
+    "pos": "noun",
+    "kk": "шеберлік",
+    "example": "Mastery of the language."
+   },
+   {
+    "word": "flash floods",
+    "ipa": "/ˈflæʃ flʌdz/",
+    "pos": "noun",
+    "kk": "кенет су тасқыны",
+    "example": "Danger of flash floods."
+   },
+   {
+    "word": "absorbed",
+    "ipa": "/əbˈzɔːbd/",
+    "pos": "verb",
+    "kk": "қосып алынды",
+    "example": "The company was absorbed."
+   },
+   {
+    "word": "disguised",
+    "ipa": "/dɪsˈɡaɪzd/",
+    "pos": "verb",
+    "kk": "бүркенген",
+    "example": "Disguised as a guard."
+   },
+   {
+    "word": "excavated",
+    "ipa": "/ˈekskəveɪtɪd/",
+    "pos": "verb",
+    "kk": "қазылды",
+    "example": "The site was excavated."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on archaeological and historical accounts of Petra"
+  }
+ },
+ {
+  "id": "b2-r-252",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "news",
+  "title": "Why false news spreads faster than the truth",
+  "minutes": 11,
+  "text": [
+   "In 2018, researchers at the Massachusetts Institute of Technology published one of the largest studies ever made of how news spreads online. They analysed around 126,000 stories shared on Twitter between 2006 and 2017 by about three million people, comparing stories that independent fact-checking organisations had judged true with those judged false. The results were troubling. False stories travelled further, faster and more widely than true ones in every category, from politics to science. Falsehoods were about seventy per cent more likely to be shared, and true stories took around six times as long to reach the same number of people.",
+   "Many people assumed that automated accounts, or bots, were responsible. However, when the researchers removed bot activity from their data, the pattern remained. Bots, it turned out, spread true and false stories at similar rates. The difference was caused mainly by human beings.",
+   "Why do people share falsehoods? The researchers found that false stories tended to be more novel, offering information that seemed new and surprising. They also provoked stronger emotional reactions, such as surprise, fear and disgust. Novel and emotional information attracts attention, and sharing it can make people feel well informed or socially important.",
+   "Psychology offers further explanations. One is the illusory truth effect: the more often people encounter a statement, the more likely they are to believe it, even if they were told it was false. Repetition makes a claim feel familiar, and familiarity is easily mistaken for truth. Another factor is that people often share content without reading it carefully. Studies by the psychologists Gordon Pennycook and David Rand suggest that many people share false headlines not because they believe them, but because they are not thinking about accuracy at that moment. Simply asking users to rate the accuracy of a headline before sharing can reduce the spread of misinformation.",
+   "Correcting false information after it has spread is difficult, so researchers have also explored prevention. One approach, known as 'prebunking', works like a vaccine. People are exposed in advance to weakened examples of manipulation techniques, such as emotional language, fake experts or false choices, and shown how they work. Researchers at the University of Cambridge developed an online game in which players take the role of a fake news producer, and found that playing it improved their ability to recognise misleading content. Short prebunking videos have since been tested on a large scale on video platforms.",
+   "None of these methods is a complete solution. Platforms' design, which often rewards content that generates strong reactions, plays a major role, and debates continue about how far companies and governments should go in controlling online speech. But the research offers individuals some practical advice: pause before sharing, check the source, and be especially careful with stories that make you feel strongly."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "How Twitter was founded",
+     "The history of newspapers",
+     "Why false information spreads and how it might be reduced",
+     "How bots are built"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Why do people share falsehoods?",
+    "explain_kk": "Жалған ақпарат және оған қарсы әдістер."
+   },
+   {
+    "prompt": "The MIT study found that false stories spread more widely than true ones in every category.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "False stories travelled further, faster and more widely than true ones in every category"
+   },
+   {
+    "prompt": "What did the researchers find about bots?",
+    "options": [
+     "Bots spread mainly false stories",
+     "Bots spread true and false stories at similar rates",
+     "Bots did not share news",
+     "Bots caused the whole difference"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Bots, it turned out, spread true and false stories at similar rates",
+    "explain_kk": "Бірдей тарататын."
+   },
+   {
+    "prompt": "Which features made false stories more likely to be shared?",
+    "options": [
+     "They were novel and emotional",
+     "They were shorter",
+     "They came from famous people",
+     "They contained pictures"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "false stories tended to be more novel",
+    "explain_kk": "Жаңа әрі эмоционалды."
+   },
+   {
+    "prompt": "What is the illusory truth effect?",
+    "options": [
+     "Forgetting false information",
+     "Trusting only experts",
+     "Disliking repeated news",
+     "Believing a claim more after repeated exposure"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the more often people encounter a statement, the more likely they are to believe it",
+    "explain_kk": "Қайталану сенімді арттырады."
+   },
+   {
+    "prompt": "According to Pennycook and Rand, people always share false headlines because they believe them.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлдік туралы ойламайды.",
+    "evidence": "not because they believe them, but because they are not thinking about accuracy"
+   },
+   {
+    "prompt": "What simple step can reduce sharing of misinformation?",
+    "options": [
+     "Deleting social media",
+     "Paying users",
+     "Asking users to rate a headline's accuracy first",
+     "Showing more advertisements"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Simply asking users to rate the accuracy of a headline before sharing",
+    "explain_kk": "Дәлдікті бағалау."
+   },
+   {
+    "prompt": "Why is prebunking compared to a vaccine?",
+    "options": [
+     "It is injected",
+     "It exposes people to weak examples of manipulation in advance",
+     "It cures misinformation after it spreads",
+     "It was invented by doctors"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "People are exposed in advance to weakened examples of manipulation techniques",
+    "explain_kk": "Алдын ала әлсіз үлгілер."
+   },
+   {
+    "prompt": "The word 'troubling' in paragraph 1 is closest in meaning to",
+    "options": [
+     "worrying",
+     "boring",
+     "encouraging",
+     "surprising in a good way"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "The results were troubling",
+    "explain_kk": "troubling – алаңдатарлық."
+   },
+   {
+    "prompt": "Players of the Cambridge game act as fake news producers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "players take the role of a fake news producer"
+   },
+   {
+    "prompt": "What is the writer's view of the methods described?",
+    "options": [
+     "They completely solve the problem",
+     "They are useless",
+     "They should be banned",
+     "They help but are not a complete solution"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "None of these methods is a complete solution",
+    "explain_kk": "Толық шешім емес."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "True stories took around ___ times as long to reach the same number of people. (1 word)",
+    "accept": [
+     "six"
+    ],
+    "focus": "vocab",
+    "evidence": "true stories took around six times as long",
+    "explain_kk": "six – алты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The prevention method that works like a vaccine is called '___'. (1 word)",
+    "accept": [
+     "prebunking"
+    ],
+    "focus": "vocab",
+    "evidence": "known as 'prebunking'",
+    "explain_kk": "prebunking – алдын ала әшкерелеу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "analysed",
+    "ipa": "/ˈænəlaɪzd/",
+    "pos": "verb",
+    "kk": "талдады",
+    "example": "They analysed the data."
+   },
+   {
+    "word": "troubling",
+    "ipa": "/ˈtrʌblɪŋ/",
+    "pos": "adjective",
+    "kk": "алаңдатарлық",
+    "example": "Troubling news."
+   },
+   {
+    "word": "falsehoods",
+    "ipa": "/ˈfɔːlshʊdz/",
+    "pos": "noun",
+    "kk": "жалған сөздер",
+    "example": "Spreading falsehoods."
+   },
+   {
+    "word": "automated",
+    "ipa": "/ˈɔːtəmeɪtɪd/",
+    "pos": "adjective",
+    "kk": "автоматтандырылған",
+    "example": "Automated systems."
+   },
+   {
+    "word": "novel",
+    "ipa": "/ˈnɒvl/",
+    "pos": "adjective",
+    "kk": "жаңа, бұрын болмаған",
+    "example": "A novel idea."
+   },
+   {
+    "word": "disgust",
+    "ipa": "/dɪsˈɡʌst/",
+    "pos": "noun",
+    "kk": "жиіркеніш",
+    "example": "A look of disgust."
+   },
+   {
+    "word": "illusory",
+    "ipa": "/ɪˈluːsəri/",
+    "pos": "adjective",
+    "kk": "жалған, елес",
+    "example": "An illusory benefit."
+   },
+   {
+    "word": "encounter",
+    "ipa": "/ɪnˈkaʊntə/",
+    "pos": "verb",
+    "kk": "кездесу",
+    "example": "Encounter problems."
+   },
+   {
+    "word": "misinformation",
+    "ipa": "/ˌmɪsɪnfəˈmeɪʃn/",
+    "pos": "noun",
+    "kk": "жалған ақпарат",
+    "example": "Spreading misinformation."
+   },
+   {
+    "word": "manipulation",
+    "ipa": "/məˌnɪpjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "манипуляция",
+    "example": "Emotional manipulation."
+   },
+   {
+    "word": "misleading",
+    "ipa": "/ˌmɪsˈliːdɪŋ/",
+    "pos": "adjective",
+    "kk": "адастыратын",
+    "example": "Misleading content."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Vosoughi, Roy and Aral (2018), research by Pennycook and Rand, and Cambridge prebunking studies"
+  }
+ },
+ {
+  "id": "b2-r-253",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Lithium: the metal powering the battery age",
+  "minutes": 11,
+  "text": [
+   "Lithium is the lightest metal on Earth, so light that it can float on water. For most of the twentieth century it had relatively modest uses, in glass, ceramics, lubricants and some medicines. Today, however, it is often called 'white gold', because it is a key ingredient in the rechargeable batteries that power smartphones, laptops and, above all, electric vehicles.",
+   "Lithium-ion batteries were developed between the 1970s and the 1990s, and in 2019 three scientists who contributed to them, John Goodenough, Stanley Whittingham and Akira Yoshino, shared the Nobel Prize in Chemistry. The batteries work by moving lithium ions between two electrodes as they charge and discharge. Because lithium is so light and reactive, these batteries can store a large amount of energy for their weight, which makes them ideal for portable devices and cars.",
+   "As sales of electric vehicles have risen, demand for lithium has increased dramatically. The metal is produced in two main ways. In Australia, currently the world's largest producer, it is mined from hard rock. In South America, much of it comes from salt flats high in the Andes, in an area of Chile, Argentina and Bolivia known as the 'lithium triangle', which holds more than half of the world's known resources. There, salty water called brine is pumped from underground into huge evaporation ponds, where the sun gradually concentrates the lithium over a period of many months.",
+   "This process is cheaper than hard-rock mining, but it raises environmental concerns. The Atacama region of Chile is one of the driest places on Earth, and local indigenous communities and farmers worry that pumping brine may reduce the water available for people, crops and wildlife such as flamingos. Scientists are still studying the long-term effects, and companies are testing new methods that extract lithium directly from brine and return the water underground.",
+   "The lithium market has also proved extremely unstable. Prices rose sharply in 2021 and 2022 as manufacturers rushed to secure supplies, then fell steeply when production increased faster than demand. Such swings make planning difficult for both mining companies and car makers. Governments, too, have become involved: some producing countries want a greater share of the profits, and consuming countries are worried about depending on a small number of suppliers and processing facilities.",
+   "Two developments may reduce the pressure in the future. First, recycling: lithium and other valuable metals can be recovered from used batteries, although recycling systems are still developing. Second, alternative technologies, such as sodium-ion batteries, which use a far more abundant element, are being introduced for some vehicles and energy storage. Whatever happens, the race for lithium shows that the shift to clean energy depends not only on new technology but also on the resources, and the communities, that supply it."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Lithium is used mainly in glass",
+     "Lithium will soon run out",
+     "Lithium is vital for batteries, but its production raises economic and environmental challenges",
+     "Electric cars do not need lithium"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the race for lithium shows that the shift to clean energy depends not only on new technology",
+    "explain_kk": "Литийдің маңызы мен қиындықтары."
+   },
+   {
+    "prompt": "Lithium is heavier than water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Суда қалқиды.",
+    "evidence": "so light that it can float on water"
+   },
+   {
+    "prompt": "Why are lithium-ion batteries good for cars and portable devices?",
+    "options": [
+     "They are very cheap",
+     "They store a lot of energy for their weight",
+     "They never need charging",
+     "They are made from glass"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "can store a large amount of energy for their weight",
+    "explain_kk": "Салмағына қарай энергия көп."
+   },
+   {
+    "prompt": "Which country is currently the world's largest lithium producer?",
+    "options": [
+     "Australia",
+     "Chile",
+     "Bolivia",
+     "Argentina"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "In Australia, currently the world's largest producer",
+    "explain_kk": "Австралия."
+   },
+   {
+    "prompt": "How is lithium produced from brine?",
+    "options": [
+     "It is burned",
+     "It is mined from rock",
+     "It is taken from seawater by ships",
+     "Brine is evaporated in ponds by the sun"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "pumped from underground into huge evaporation ponds",
+    "explain_kk": "Буландыру тоғандары."
+   },
+   {
+    "prompt": "The word 'concentrates' in paragraph 3 is closest in meaning to",
+    "options": [
+     "cools",
+     "colours",
+     "makes stronger by removing water",
+     "spreads out"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the sun gradually concentrates the lithium",
+    "explain_kk": "concentrate – қоюлату."
+   },
+   {
+    "prompt": "Brine extraction is more expensive than hard-rock mining.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Арзанырақ.",
+    "evidence": "This process is cheaper than hard-rock mining"
+   },
+   {
+    "prompt": "What worries communities in the Atacama region?",
+    "options": [
+     "Noise from factories",
+     "Reduced water for people, crops and wildlife",
+     "Too many tourists",
+     "Rising lithium prices"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "pumping brine may reduce the water available",
+    "explain_kk": "Су азаюы."
+   },
+   {
+    "prompt": "What happened to lithium prices after 2022?",
+    "options": [
+     "They fell steeply",
+     "They continued to rise",
+     "They stayed the same",
+     "They were fixed by law"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "then fell steeply",
+    "explain_kk": "Күрт түсті."
+   },
+   {
+    "prompt": "The text says sodium-ion batteries have completely replaced lithium-ion batteries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбір жерде ғана.",
+    "evidence": "are being introduced for some vehicles and energy storage"
+   },
+   {
+    "prompt": "Akira Yoshino was born in Bolivia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Salty underground water is called ___. (1 word)",
+    "accept": [
+     "brine"
+    ],
+    "focus": "vocab",
+    "evidence": "salty water called brine",
+    "explain_kk": "brine – тұзды су."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Lithium and other metals can be recovered from used batteries through ___. (1 word)",
+    "accept": [
+     "recycling"
+    ],
+    "focus": "vocab",
+    "evidence": "First, recycling",
+    "explain_kk": "recycling – қайта өңдеу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "lubricants",
+    "ipa": "/ˈluːbrɪkənts/",
+    "pos": "noun",
+    "kk": "майлағыш заттар",
+    "example": "Engine lubricants."
+   },
+   {
+    "word": "rechargeable",
+    "ipa": "/ˌriːˈtʃɑːdʒəbl/",
+    "pos": "adjective",
+    "kk": "қайта зарядталатын",
+    "example": "Rechargeable batteries."
+   },
+   {
+    "word": "electrodes",
+    "ipa": "/ɪˈlektrəʊdz/",
+    "pos": "noun",
+    "kk": "электродтар",
+    "example": "Two electrodes."
+   },
+   {
+    "word": "portable",
+    "ipa": "/ˈpɔːtəbl/",
+    "pos": "adjective",
+    "kk": "тасымалы",
+    "example": "A portable speaker."
+   },
+   {
+    "word": "salt flats",
+    "ipa": "/ˈsɔːlt flæts/",
+    "pos": "noun",
+    "kk": "тұзды жазықтар",
+    "example": "The salt flats of Bolivia."
+   },
+   {
+    "word": "evaporation",
+    "ipa": "/ɪˌvæpəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "булану",
+    "example": "Evaporation of water."
+   },
+   {
+    "word": "concentrates",
+    "ipa": "/ˈkɒnsntreɪts/",
+    "pos": "verb",
+    "kk": "қоюлатады",
+    "example": "Heat concentrates the sauce."
+   },
+   {
+    "word": "indigenous",
+    "ipa": "/ɪnˈdɪdʒənəs/",
+    "pos": "adjective",
+    "kk": "байырғы",
+    "example": "Indigenous people."
+   },
+   {
+    "word": "extract",
+    "ipa": "/ɪkˈstrækt/",
+    "pos": "verb",
+    "kk": "алу, шығару",
+    "example": "Extract oil."
+   },
+   {
+    "word": "swings",
+    "ipa": "/swɪŋz/",
+    "pos": "noun",
+    "kk": "күрт ауытқулар",
+    "example": "Price swings."
+   },
+   {
+    "word": "abundant",
+    "ipa": "/əˈbʌndənt/",
+    "pos": "adjective",
+    "kk": "мол",
+    "example": "Abundant resources."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on reports by the International Energy Agency and the US Geological Survey"
+  }
+ },
+ {
+  "id": "b2-r-254",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "How clever are dolphins?",
+  "minutes": 11,
+  "text": [
+   "Dolphins have long fascinated people. Ancient Greek writers told stories of dolphins rescuing sailors, and today dolphin shows and swimming trips attract millions of tourists. Behind the friendly image, however, lies a serious scientific question: how intelligent are these animals, and in what ways?",
+   "One clue is the size of their brains. Relative to their body size, bottlenose dolphins have some of the largest brains in the animal kingdom, larger than those of any other animal except humans. Brain size alone does not prove intelligence, but dolphins also show a range of complex behaviours that suggest advanced mental abilities.",
+   "Communication is one example. Each bottlenose dolphin develops its own 'signature whistle', a distinctive sound that seems to function rather like a name. Research has shown that dolphins respond when they hear their own whistle played back to them, and that they sometimes copy the signature whistles of companions, as if calling them. Dolphins can recognise the whistles of former companions even after being separated for many years.",
+   "Dolphins have also passed the mirror test, often used as a sign of self-awareness. In a 2001 study, researchers marked dolphins with ink on parts of their bodies they could not see directly. When given access to a mirror, the dolphins swam to it and twisted their bodies to examine the marks, suggesting that they recognised the reflection as themselves. Only a few species, including great apes, elephants and magpies, have shown similar behaviour.",
+   "Some dolphins even use tools. In Shark Bay, Western Australia, a small number of bottlenose dolphins carry sea sponges on their beaks while searching for food on the rocky sea floor, apparently to protect themselves from sharp stones. Most of these 'sponging' dolphins are female, and the skill appears to be passed from mothers to their young, which suggests a form of culture: learned behaviour shared within a group.",
+   "Dolphins' cooperation can extend to humans. In the town of Laguna in southern Brazil, fishermen and wild dolphins have worked together for generations. The dolphins drive fish towards the shore and signal with a sudden movement when the fishermen should throw their nets. A study published in 2023 found that both sides benefit: the fishermen catch more fish, and the dolphins appear to find it easier to catch the scattered fish.",
+   "Scientists are careful, however, not to rank animal minds on a single scale. Dolphins are intelligent in ways suited to their environment, such as using echolocation to 'see' with sound, and comparing them directly with humans or chimpanzees can be misleading. What seems clear is that they are social, communicative and capable of learning, which raises important questions about keeping them in captivity and about protecting them from pollution, noise and fishing nets in the wild."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To advertise dolphin shows",
+     "To explain how to swim with dolphins",
+     "To compare dolphins and sharks",
+     "To describe evidence of dolphin intelligence"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "how intelligent are these animals, and in what ways?",
+    "explain_kk": "Дельфиндердің ақылы."
+   },
+   {
+    "prompt": "Bottlenose dolphins have larger brains relative to body size than any other animal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Адамнан кейін.",
+    "evidence": "larger than those of any other animal except humans"
+   },
+   {
+    "prompt": "What does the writer say about brain size?",
+    "options": [
+     "It proves intelligence",
+     "It is unrelated to behaviour",
+     "It is not enough on its own to prove intelligence",
+     "It is smaller in dolphins than in fish"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Brain size alone does not prove intelligence",
+    "explain_kk": "Өзі жеткіліксіз."
+   },
+   {
+    "prompt": "What is a 'signature whistle'?",
+    "options": [
+     "A song for finding food",
+     "A distinctive sound that works like a name",
+     "A warning about sharks",
+     "A human training signal"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a distinctive sound that seems to function rather like a name",
+    "explain_kk": "Есім сияқты."
+   },
+   {
+    "prompt": "Dolphins forget their companions' whistles after a short separation.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көп жылдан кейін де таниды.",
+    "evidence": "even after being separated for many years"
+   },
+   {
+    "prompt": "What did the dolphins do in the mirror test?",
+    "options": [
+     "They examined the marks on their bodies in the mirror",
+     "They ignored the mirror",
+     "They attacked the reflection",
+     "They tried to remove the ink with sponges"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "twisted their bodies to examine the marks",
+    "explain_kk": "Белгілерді қарады."
+   },
+   {
+    "prompt": "Why do some dolphins in Shark Bay carry sponges?",
+    "options": [
+     "To play",
+     "To clean their skin",
+     "To attract partners",
+     "Apparently to protect themselves while searching for food"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "apparently to protect themselves from sharp stones",
+    "explain_kk": "Өткір тастан қорғану."
+   },
+   {
+    "prompt": "Why is sponging described as a form of culture?",
+    "options": [
+     "It is practised by all dolphins",
+     "It was taught by humans",
+     "It is learned and passed from mothers to young",
+     "It appears in ancient stories"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the skill appears to be passed from mothers to their young",
+    "explain_kk": "Анасынан үйренеді."
+   },
+   {
+    "prompt": "The word 'scattered' in paragraph 6 is closest in meaning to",
+    "options": [
+     "frozen",
+     "spread over a wide area",
+     "hidden",
+     "large"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the scattered fish",
+    "explain_kk": "scattered – шашыраңқы."
+   },
+   {
+    "prompt": "In Laguna, only the fishermen benefit from the cooperation.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екі жаққа да пайда.",
+    "evidence": "both sides benefit"
+   },
+   {
+    "prompt": "What warning do scientists give in the last paragraph?",
+    "options": [
+     "Ranking animal minds on one scale can be misleading",
+     "Dolphins are smarter than humans",
+     "Dolphins cannot learn",
+     "Echolocation is a myth"
+    ],
+    "answer": 0,
+    "focus": "attitude",
+    "evidence": "comparing them directly with humans or chimpanzees can be misleading",
+    "explain_kk": "Бір шкаламен салыстыру қате."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Dolphins use ___ to 'see' with sound. (1 word)",
+    "accept": [
+     "echolocation"
+    ],
+    "focus": "vocab",
+    "evidence": "using echolocation",
+    "explain_kk": "echolocation – эхолокация."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The findings raise questions about keeping dolphins in ___. (1 word)",
+    "accept": [
+     "captivity"
+    ],
+    "focus": "vocab",
+    "evidence": "keeping them in captivity",
+    "explain_kk": "captivity – тұтқында ұстау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fascinated",
+    "ipa": "/ˈfæsɪneɪtɪd/",
+    "pos": "verb",
+    "kk": "қызықтырды",
+    "example": "Space has always fascinated me."
+   },
+   {
+    "word": "relative",
+    "ipa": "/ˈrelətɪv/",
+    "pos": "adjective",
+    "kk": "салыстырмалы",
+    "example": "Relative to size."
+   },
+   {
+    "word": "distinctive",
+    "ipa": "/dɪˈstɪŋktɪv/",
+    "pos": "adjective",
+    "kk": "өзіндік, ерекше",
+    "example": "A distinctive voice."
+   },
+   {
+    "word": "companions",
+    "ipa": "/kəmˈpænjənz/",
+    "pos": "noun",
+    "kk": "серіктер",
+    "example": "Travel companions."
+   },
+   {
+    "word": "self-awareness",
+    "ipa": "/ˌself əˈweənəs/",
+    "pos": "noun",
+    "kk": "өзін-өзі тану",
+    "example": "Self-awareness in animals."
+   },
+   {
+    "word": "reflection",
+    "ipa": "/rɪˈflekʃn/",
+    "pos": "noun",
+    "kk": "бейне, шағылыс",
+    "example": "Her reflection in the mirror."
+   },
+   {
+    "word": "beaks",
+    "ipa": "/biːks/",
+    "pos": "noun",
+    "kk": "тұмсықтар",
+    "example": "Birds' beaks."
+   },
+   {
+    "word": "scattered",
+    "ipa": "/ˈskætəd/",
+    "pos": "adjective",
+    "kk": "шашыраңқы",
+    "example": "Scattered clouds."
+   },
+   {
+    "word": "rank",
+    "ipa": "/ræŋk/",
+    "pos": "verb",
+    "kk": "дәрежелеу",
+    "example": "Rank the students."
+   },
+   {
+    "word": "captivity",
+    "ipa": "/kæpˈtɪvəti/",
+    "pos": "noun",
+    "kk": "тұтқындық",
+    "example": "Animals in captivity."
+   },
+   {
+    "word": "pollution",
+    "ipa": "/pəˈluːʃn/",
+    "pos": "noun",
+    "kk": "ластану",
+    "example": "Air pollution."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research on dolphin cognition, including Reiss and Marino (2001) and the Laguna study (2023)"
+  }
+ },
+ {
+  "id": "b2-r-255",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "society",
+  "title": "What really happens to the plastic we recycle?",
+  "minutes": 11,
+  "text": [
+   "Many of us feel a small sense of satisfaction when we drop a plastic bottle into a recycling bin. We imagine it being cleaned, melted down and turned into a new bottle, again and again. The reality is far less reassuring. According to a widely cited study published in 2017, of all the plastic waste generated in the world up to 2015, only around nine per cent had been recycled. About twelve per cent had been burned, and the rest, roughly seventy-nine per cent, had ended up in landfills or the natural environment.",
+   "Part of the problem is that 'plastic' is not one material but many, with different chemical structures. The small numbers inside a triangle printed on many plastic items identify the type of resin, but they do not mean that the item can be recycled. In practice, only a few types, especially the plastic used for drinks bottles and some milk containers, are widely recycled. Many others, such as yoghurt pots, crisp packets and items made from mixed materials, are difficult or uneconomic to process.",
+   "Even when plastic is recycled, it usually cannot be recycled for ever. Each time it is melted and reprocessed, its quality declines. As a result, much recycled plastic is turned into lower-value products, such as fibres for clothing or park benches, a process sometimes called 'downcycling'. Eventually it becomes waste.",
+   "For many years, wealthy countries solved part of their recycling problem by exporting it. Large quantities of plastic waste were shipped to China, where they were sorted and processed, often in poor conditions. In 2018, China banned the import of most plastic waste. Shipments were diverted to countries in South-East Asia, several of which then introduced their own restrictions. The episode revealed how much of the West's 'recycling' had in fact been sent abroad.",
+   "Consumers can also make the system less efficient. 'Wishcycling', putting items into recycling bins in the hope that they can be recycled, may seem harmless, but contaminated or unsuitable materials can spoil entire batches and increase costs.",
+   "None of this means that recycling is pointless. Recycling some materials, such as aluminium, saves large amounts of energy, and well-designed systems can work effectively. Germany's deposit return scheme, for example, in which customers pay a small deposit on bottles and cans and get it back when they return them, achieves return rates of more than ninety per cent. Clear labelling and consistent rules also help.",
+   "However, environmental experts emphasise that recycling is the last option in the well-known sequence 'reduce, reuse, recycle', not the first. The most effective ways to cut plastic waste are to produce and use less of it, for instance by designing products that can be refilled, repaired or reused. Recycling, in other words, is a useful part of the solution, but it cannot carry the burden alone."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main point of the text?",
+    "options": [
+     "Recycling solves the plastic problem",
+     "All plastic can be recycled for ever",
+     "China recycles most of the world's plastic",
+     "Recycling is useful but limited, so reducing plastic use is essential"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Recycling, in other words, is a useful part of the solution, but it cannot carry the burden alone",
+    "explain_kk": "Пайдалы, бірақ жеткіліксіз."
+   },
+   {
+    "prompt": "Most of the plastic ever produced has been recycled.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек 9 пайыз.",
+    "evidence": "only around nine per cent had been recycled"
+   },
+   {
+    "prompt": "What do the numbers in triangles on plastic items show?",
+    "options": [
+     "That the item is recyclable",
+     "The price",
+     "The type of resin",
+     "The year of production"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "identify the type of resin, but they do not mean that the item can be recycled",
+    "explain_kk": "Шайыр түрі."
+   },
+   {
+    "prompt": "Which items are widely recycled, according to the text?",
+    "options": [
+     "Crisp packets",
+     "Drinks bottles and some milk containers",
+     "Yoghurt pots",
+     "Mixed-material items"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "especially the plastic used for drinks bottles and some milk containers",
+    "explain_kk": "Сусын бөтелкелері."
+   },
+   {
+    "prompt": "What is 'downcycling'?",
+    "options": [
+     "Turning recycled plastic into lower-value products",
+     "Recycling plastic into better products",
+     "Burning plastic",
+     "Exporting plastic"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "much recycled plastic is turned into lower-value products",
+    "explain_kk": "Құны төмен өнімге айналдыру."
+   },
+   {
+    "prompt": "Plastic can be recycled an unlimited number of times without losing quality.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сапасы төмендейді.",
+    "evidence": "Each time it is melted and reprocessed, its quality declines"
+   },
+   {
+    "prompt": "What did China's 2018 ban reveal?",
+    "options": [
+     "That China produced most plastic",
+     "That recycling was illegal",
+     "That South-East Asia had no waste",
+     "That much Western 'recycling' had actually been exported"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "how much of the West's 'recycling' had in fact been sent abroad",
+    "explain_kk": "Шетелге жіберілген."
+   },
+   {
+    "prompt": "The word 'diverted' in paragraph 4 is closest in meaning to",
+    "options": [
+     "cancelled",
+     "destroyed",
+     "sent in a different direction",
+     "delayed"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "Shipments were diverted",
+    "explain_kk": "divert – бағытын өзгерту."
+   },
+   {
+    "prompt": "Why can 'wishcycling' be harmful?",
+    "options": [
+     "It wastes consumers' time",
+     "Unsuitable items can spoil whole batches",
+     "It increases plastic production",
+     "It is illegal"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "can spoil entire batches and increase costs",
+    "explain_kk": "Бүкіл партияны бүлдіреді."
+   },
+   {
+    "prompt": "Germany's deposit return scheme achieves return rates above ninety per cent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "achieves return rates of more than ninety per cent"
+   },
+   {
+    "prompt": "Germany has banned all plastic bottles.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Recycling ___ saves large amounts of energy. (1 word)",
+    "accept": [
+     "aluminium"
+    ],
+    "focus": "vocab",
+    "evidence": "such as aluminium, saves large amounts of energy",
+    "explain_kk": "aluminium – алюминий."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Recycling is the last option in the sequence 'reduce, ___, recycle'. (1 word)",
+    "accept": [
+     "reuse"
+    ],
+    "focus": "vocab",
+    "evidence": "'reduce, reuse, recycle'",
+    "explain_kk": "reuse – қайта пайдалану."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "satisfaction",
+    "ipa": "/ˌsætɪsˈfækʃn/",
+    "pos": "noun",
+    "kk": "қанағат",
+    "example": "A sense of satisfaction."
+   },
+   {
+    "word": "reassuring",
+    "ipa": "/ˌriːəˈʃʊərɪŋ/",
+    "pos": "adjective",
+    "kk": "көңіл жұбататын",
+    "example": "A reassuring smile."
+   },
+   {
+    "word": "landfills",
+    "ipa": "/ˈlændfɪlz/",
+    "pos": "noun",
+    "kk": "қоқыс полигондары",
+    "example": "Waste in landfills."
+   },
+   {
+    "word": "resin",
+    "ipa": "/ˈrezɪn/",
+    "pos": "noun",
+    "kk": "шайыр",
+    "example": "Plastic resin."
+   },
+   {
+    "word": "uneconomic",
+    "ipa": "/ˌʌniːkəˈnɒmɪk/",
+    "pos": "adjective",
+    "kk": "тиімсіз",
+    "example": "An uneconomic process."
+   },
+   {
+    "word": "fibres",
+    "ipa": "/ˈfaɪbəz/",
+    "pos": "noun",
+    "kk": "талшықтар",
+    "example": "Synthetic fibres."
+   },
+   {
+    "word": "diverted",
+    "ipa": "/daɪˈvɜːtɪd/",
+    "pos": "verb",
+    "kk": "бағыты өзгертілді",
+    "example": "Traffic was diverted."
+   },
+   {
+    "word": "contaminated",
+    "ipa": "/kənˈtæmɪneɪtɪd/",
+    "pos": "adjective",
+    "kk": "ластанған",
+    "example": "Contaminated water."
+   },
+   {
+    "word": "batches",
+    "ipa": "/ˈbætʃɪz/",
+    "pos": "noun",
+    "kk": "партиялар",
+    "example": "Small batches."
+   },
+   {
+    "word": "deposit",
+    "ipa": "/dɪˈpɒzɪt/",
+    "pos": "noun",
+    "kk": "кепіл ақы",
+    "example": "Pay a deposit."
+   },
+   {
+    "word": "burden",
+    "ipa": "/ˈbɜːdn/",
+    "pos": "noun",
+    "kk": "ауыртпалық",
+    "example": "A heavy burden."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Geyer, Jambeck and Law (2017) and OECD reports on plastic waste"
+  }
+ }
+]

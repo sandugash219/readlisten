@@ -1,0 +1,1313 @@
+[
+ {
+  "id": "b2-r-246",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "travel",
+  "title": "Angkor: the city hidden beneath the forest",
+  "minutes": 11,
+  "text": [
+   "Every morning before dawn, thousands of visitors gather beside a long pool in northern Cambodia to watch the sun rise behind the five towers of Angkor Wat. It is the largest religious monument in the world, and its image is so important to the nation that it appears on Cambodia's flag. Yet the temple is only one part of a much larger story.",
+   "Angkor Wat was built in the first half of the twelfth century by King Suryavarman II, ruler of the Khmer Empire, which at its height controlled much of mainland South-East Asia. It was originally dedicated to the Hindu god Vishnu, and later became a Buddhist site, which it remains today. Unusually, the temple faces west, a direction associated in Hindu tradition with death, which has led some scholars to suggest that it was intended partly as the king's tomb. Its walls are covered with nearly two kilometres of detailed carvings showing battles, gods and scenes from ancient epics.",
+   "For a long time, historians focused mainly on Angkor's stone temples. The houses of ordinary people, built of wood, had disappeared, and much of the area was covered by forest. In 2012 and 2015, however, researchers used a technology called lidar, which fires laser pulses from aircraft to map the ground beneath the trees. The results were astonishing. They revealed the outlines of roads, canals, ponds and neighbourhoods, showing that Angkor had been an enormous, low-density city, perhaps the largest pre-industrial urban area in the world, home to hundreds of thousands of people.",
+   "The city depended on a sophisticated water management system. Huge reservoirs, the largest about eight kilometres long, together with channels and embankments, stored the water of the monsoon rains and helped to distribute it across rice fields during the dry season.",
+   "Why did Angkor decline? In the fifteenth century the Khmer capital moved south, towards the area of modern Phnom Penh. Historians once explained this mainly by military defeat, especially an attack by the neighbouring kingdom of Ayutthaya in 1431. More recent research has added an environmental explanation. Evidence from tree rings shows that the region experienced decades of severe drought followed by extremely heavy monsoons. These extremes may have damaged the complex water network, which was already difficult to maintain, making the city harder to support.",
+   "European visitors in the nineteenth century, especially the French explorer Henri Mouhot, wrote dramatic accounts of a 'lost city' discovered in the jungle. The description is misleading. Angkor Wat itself had never been abandoned; Buddhist monks continued to live and worship there throughout the centuries.",
+   "Today Angkor is a UNESCO World Heritage Site and one of the most visited places in Asia. Its story also offers a warning for modern cities: even a powerful civilisation can struggle when its infrastructure is pushed beyond its limits by a changing climate."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to visit Cambodia cheaply",
+     "The history of Angkor, including new discoveries about the city and its decline",
+     "The life of Henri Mouhot",
+     "Buddhist religious practices"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Yet the temple is only one part of a much larger story",
+    "explain_kk": "Ангкор тарихы."
+   },
+   {
+    "prompt": "Angkor Wat appears on Cambodia's national flag.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it appears on Cambodia's flag"
+   },
+   {
+    "prompt": "To which god was Angkor Wat originally dedicated?",
+    "options": [
+     "Vishnu",
+     "Buddha",
+     "Shiva",
+     "Zeus"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "originally dedicated to the Hindu god Vishnu",
+    "explain_kk": "Вишну."
+   },
+   {
+    "prompt": "Why do some scholars think Angkor Wat may have been partly a tomb?",
+    "options": [
+     "It contains a royal grave",
+     "It is underground",
+     "It was built after the king died",
+     "It faces west, a direction linked with death"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the temple faces west, a direction associated in Hindu tradition with death",
+    "explain_kk": "Батысқа қараған."
+   },
+   {
+    "prompt": "Why had historians focused mainly on the temples?",
+    "options": [
+     "They were more beautiful",
+     "The city never existed",
+     "Ordinary wooden houses had disappeared",
+     "The forest had been cut down"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The houses of ordinary people, built of wood, had disappeared",
+    "explain_kk": "Ағаш үйлер сақталмаған."
+   },
+   {
+    "prompt": "What did lidar reveal?",
+    "options": [
+     "Hidden treasure",
+     "The outlines of an enormous city beneath the forest",
+     "New temples made of gold",
+     "The king's tomb"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "revealed the outlines of roads, canals, ponds and neighbourhoods",
+    "explain_kk": "Орман астындағы қала."
+   },
+   {
+    "prompt": "The word 'sophisticated' in paragraph 4 is closest in meaning to",
+    "options": [
+     "complex and advanced",
+     "simple",
+     "ancient",
+     "broken"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "a sophisticated water management system",
+    "explain_kk": "sophisticated – күрделі, жетілдірілген."
+   },
+   {
+    "prompt": "Angkor's reservoirs were used to store monsoon water for the dry season.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "stored the water of the monsoon rains"
+   },
+   {
+    "prompt": "What does tree-ring evidence suggest about Angkor's decline?",
+    "options": [
+     "The city was destroyed by fire",
+     "There was too little rain for centuries",
+     "Trees grew over the temples",
+     "Extreme droughts and floods may have damaged the water system"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "These extremes may have damaged the complex water network",
+    "explain_kk": "Құрғақшылық пен жауын."
+   },
+   {
+    "prompt": "Angkor Wat was completely abandoned before Europeans arrived.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тасталмаған.",
+    "evidence": "Angkor Wat itself had never been abandoned"
+   },
+   {
+    "prompt": "Henri Mouhot was the first European ever to see Angkor.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Researchers used a technology called ___ to map the ground. (1 word)",
+    "accept": [
+     "lidar"
+    ],
+    "focus": "vocab",
+    "evidence": "a technology called lidar",
+    "explain_kk": "lidar – лидар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Angkor's story offers a warning when ___ is pushed beyond its limits. (1 word)",
+    "accept": [
+     "infrastructure"
+    ],
+    "focus": "vocab",
+    "evidence": "when its infrastructure is pushed beyond its limits",
+    "explain_kk": "infrastructure – инфрақұрылым."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "monument",
+    "ipa": "/ˈmɒnjumənt/",
+    "pos": "noun",
+    "kk": "ескерткіш",
+    "example": "A historic monument."
+   },
+   {
+    "word": "dedicated",
+    "ipa": "/ˈdedɪkeɪtɪd/",
+    "pos": "adjective",
+    "kk": "арналған",
+    "example": "A temple dedicated to Vishnu."
+   },
+   {
+    "word": "carvings",
+    "ipa": "/ˈkɑːvɪŋz/",
+    "pos": "noun",
+    "kk": "ою-өрнектер, қашалған суреттер",
+    "example": "Stone carvings."
+   },
+   {
+    "word": "epics",
+    "ipa": "/ˈepɪks/",
+    "pos": "noun",
+    "kk": "эпостар",
+    "example": "Ancient epics."
+   },
+   {
+    "word": "pulses",
+    "ipa": "/ˈpʌlsɪz/",
+    "pos": "noun",
+    "kk": "импульстер",
+    "example": "Laser pulses."
+   },
+   {
+    "word": "low-density",
+    "ipa": "/ˌləʊ ˈdensəti/",
+    "pos": "adjective",
+    "kk": "тығыздығы төмен",
+    "example": "A low-density area."
+   },
+   {
+    "word": "sophisticated",
+    "ipa": "/səˈfɪstɪkeɪtɪd/",
+    "pos": "adjective",
+    "kk": "күрделі, жетілген",
+    "example": "Sophisticated technology."
+   },
+   {
+    "word": "reservoirs",
+    "ipa": "/ˈrezəvwɑːz/",
+    "pos": "noun",
+    "kk": "су қоймалары",
+    "example": "Large reservoirs."
+   },
+   {
+    "word": "embankments",
+    "ipa": "/ɪmˈbæŋkmənts/",
+    "pos": "noun",
+    "kk": "бөгеттер, жағалау үйінділері",
+    "example": "River embankments."
+   },
+   {
+    "word": "monsoons",
+    "ipa": "/mɒnˈsuːnz/",
+    "pos": "noun",
+    "kk": "муссондар",
+    "example": "Heavy monsoons."
+   },
+   {
+    "word": "misleading",
+    "ipa": "/ˌmɪsˈliːdɪŋ/",
+    "pos": "adjective",
+    "kk": "адастыратын",
+    "example": "Misleading information."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on archaeological research at Angkor, including lidar surveys (2012, 2015)"
+  }
+ },
+ {
+  "id": "b2-r-247",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Melting glaciers and the rivers that depend on them",
+  "minutes": 11,
+  "text": [
+   "In August 2019, a small group of people climbed a mountain in western Iceland to hold an unusual ceremony: a funeral for a glacier. Okjökull, which had once covered several square kilometres, had shrunk so much that it was no longer officially considered a glacier. The mourners placed a plaque addressed to future generations. It stated that all of Iceland's main glaciers were expected to follow the same path within the next two hundred years, and ended with the words: 'Only you know if we did it.'",
+   "Glaciers are slow-moving masses of ice formed from snow that accumulates over many years and is compressed. Together with the great ice sheets of Antarctica and Greenland, they store most of the fresh water on Earth. Mountain glaciers are found on every continent except Australia, and they are among the clearest indicators of a changing climate, because their size responds to temperature over years and decades.",
+   "Almost everywhere, they are shrinking. In the Alps, Switzerland's glaciers lost around ten per cent of their volume in just two years, 2022 and 2023. In Central Asia, scientists have monitored the Tuyuksu glacier in the Ile Alatau mountains near Almaty since the 1950s. It is one of the reference glaciers whose long records are used to track changes worldwide, and it has retreated significantly during that period.",
+   "The consequences go far beyond the loss of beautiful landscapes. In many regions, glaciers act as natural water towers. They store water as ice in winter and release it gradually during hot, dry summers, when rivers would otherwise be low. Hundreds of millions of people in Asia and South America rely on rivers fed partly by glacial meltwater for drinking water, farming and electricity.",
+   "Paradoxically, melting glaciers can at first increase the amount of water in rivers. Scientists call the moment of maximum flow 'peak water'. After that point, as the glaciers become smaller, summer flows begin to decline. In some basins, peak water has probably already passed, which means that farmers and cities may face growing shortages in the decades ahead.",
+   "Melting ice also brings sudden dangers. As glaciers retreat, they often leave behind lakes held back by unstable walls of rock and ice. If these natural dams fail, huge floods and mudflows can rush down valleys. Almaty knows this risk well. In 1973, a massive mudflow descended towards the city, and it was stopped by a dam that had been built only a few years earlier in the Medeu valley.",
+   "Not all glaciers can be saved. Even if global warming were halted today, many small glaciers would continue to melt for years. However, scientists stress that every fraction of a degree matters: limiting warming would preserve a much larger share of the world's ice and give communities more time to adapt, for example by building reservoirs and using water more efficiently."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Glaciers are only important for tourism",
+     "Iceland has too many glaciers",
+     "Shrinking glaciers threaten water supplies and create new dangers",
+     "Glaciers are growing in Central Asia"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "The consequences go far beyond the loss of beautiful landscapes",
+    "explain_kk": "Мұздықтардың еруі және салдары."
+   },
+   {
+    "prompt": "Okjökull was officially recognised as a glacier in 2019.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мұздық деп саналмаған.",
+    "evidence": "it was no longer officially considered a glacier"
+   },
+   {
+    "prompt": "How are glaciers formed?",
+    "options": [
+     "From frozen seawater",
+     "From snow that builds up and is compressed over many years",
+     "From rain in summer",
+     "From underground water"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "formed from snow that accumulates over many years and is compressed",
+    "explain_kk": "Жиналған қар."
+   },
+   {
+    "prompt": "There are mountain glaciers in Australia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Австралияда жоқ.",
+    "evidence": "on every continent except Australia"
+   },
+   {
+    "prompt": "Why is the Tuyuksu glacier important to scientists?",
+    "options": [
+     "Its long record helps to track changes worldwide",
+     "It is the largest glacier in the world",
+     "It is growing",
+     "It provides all of Almaty's water"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "one of the reference glaciers whose long records are used to track changes worldwide",
+    "explain_kk": "Ұзақ мерзімді бақылау."
+   },
+   {
+    "prompt": "Why are glaciers described as 'natural water towers'?",
+    "options": [
+     "They are very tall",
+     "They produce rain",
+     "They contain salt water",
+     "They store water in winter and release it in dry summers"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "They store water as ice in winter and release it gradually during hot, dry summers",
+    "explain_kk": "Суды жинап, жазда береді."
+   },
+   {
+    "prompt": "What is 'peak water'?",
+    "options": [
+     "The highest mountain",
+     "The deepest lake",
+     "The point of maximum river flow from melting glaciers",
+     "A type of dam"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the moment of maximum flow 'peak water'",
+    "explain_kk": "Ең жоғары ағын."
+   },
+   {
+    "prompt": "The word 'paradoxically' in paragraph 5 is closest in meaning to",
+    "options": [
+     "fortunately",
+     "in a way that seems contradictory",
+     "slowly",
+     "certainly"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Paradoxically, melting glaciers can at first increase",
+    "explain_kk": "paradoxically – қайшылықты түрде."
+   },
+   {
+    "prompt": "What danger do lakes left by retreating glaciers create?",
+    "options": [
+     "Their natural dams may fail and cause floods",
+     "They freeze the valleys",
+     "They attract dangerous animals",
+     "They make rivers salty"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "If these natural dams fail, huge floods and mudflows can rush down valleys",
+    "explain_kk": "Бөгет бұзылса – сел."
+   },
+   {
+    "prompt": "The Medeu dam stopped a mudflow in 1973.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "it was stopped by a dam that had been built only a few years earlier in the Medeu valley"
+   },
+   {
+    "prompt": "Scientists say all glaciers could be saved if warming stopped today.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Барлығын емес.",
+    "evidence": "Not all glaciers can be saved"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The plaque ended with the words: 'Only you know if we did ___.' (1 word)",
+    "accept": [
+     "it"
+    ],
+    "focus": "vocab",
+    "evidence": "'Only you know if we did it.'",
+    "explain_kk": "it – соны."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Scientists stress that every ___ of a degree matters. (1 word)",
+    "accept": [
+     "fraction"
+    ],
+    "focus": "vocab",
+    "evidence": "every fraction of a degree matters",
+    "explain_kk": "fraction – бөлшек."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ceremony",
+    "ipa": "/ˈserəməni/",
+    "pos": "noun",
+    "kk": "рәсім",
+    "example": "A wedding ceremony."
+   },
+   {
+    "word": "shrunk",
+    "ipa": "/ʃrʌŋk/",
+    "pos": "verb",
+    "kk": "кішірейген",
+    "example": "The sweater has shrunk."
+   },
+   {
+    "word": "mourners",
+    "ipa": "/ˈmɔːnəz/",
+    "pos": "noun",
+    "kk": "аза тұтушылар",
+    "example": "Mourners at the funeral."
+   },
+   {
+    "word": "plaque",
+    "ipa": "/plæk/",
+    "pos": "noun",
+    "kk": "ескерткіш тақта",
+    "example": "A bronze plaque."
+   },
+   {
+    "word": "accumulates",
+    "ipa": "/əˈkjuːmjəleɪts/",
+    "pos": "verb",
+    "kk": "жиналады",
+    "example": "Dust accumulates."
+   },
+   {
+    "word": "compressed",
+    "ipa": "/kəmˈprest/",
+    "pos": "verb",
+    "kk": "сығылған",
+    "example": "Compressed air."
+   },
+   {
+    "word": "indicators",
+    "ipa": "/ˈɪndɪkeɪtəz/",
+    "pos": "noun",
+    "kk": "көрсеткіштер",
+    "example": "Economic indicators."
+   },
+   {
+    "word": "retreated",
+    "ipa": "/rɪˈtriːtɪd/",
+    "pos": "verb",
+    "kk": "шегінді",
+    "example": "The army retreated."
+   },
+   {
+    "word": "meltwater",
+    "ipa": "/ˈmeltwɔːtə/",
+    "pos": "noun",
+    "kk": "еріген су",
+    "example": "Glacial meltwater."
+   },
+   {
+    "word": "basins",
+    "ipa": "/ˈbeɪsnz/",
+    "pos": "noun",
+    "kk": "бассейндер (өзен)",
+    "example": "River basins."
+   },
+   {
+    "word": "mudflow",
+    "ipa": "/ˈmʌdfləʊ/",
+    "pos": "noun",
+    "kk": "сел",
+    "example": "A dangerous mudflow."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on reports of the World Glacier Monitoring Service and Swiss glacier monitoring (GLAMOS)"
+  }
+ },
+ {
+  "id": "b2-r-248",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Meat without animals: the promise and problems of cultivated meat",
+  "minutes": 11,
+  "text": [
+   "In August 2013, in front of journalists in London, two food critics tasted a hamburger that had cost around 250,000 euros to produce. Its creator, the Dutch scientist Mark Post, had not raised a single cow for it. Instead, the burger had been made from muscle cells taken from a cow and grown in a laboratory. The critics' verdict was polite rather than enthusiastic: the texture was close to meat, but it lacked fat and flavour. Nevertheless, the event launched a new industry.",
+   "Cultivated meat, also called cultured or lab-grown meat, is produced by taking a small sample of cells from a living animal and feeding them with nutrients in large steel tanks called bioreactors, where they multiply. The cells can then be formed into products such as minced meat or chicken pieces. Supporters argue that this approach could deliver real meat without many of the problems of conventional farming.",
+   "Those problems are significant. According to the UN Food and Agriculture Organization, livestock farming is responsible for around fourteen per cent of human-caused greenhouse gas emissions. It uses enormous amounts of land and water, contributes to deforestation, and involves the slaughter of tens of billions of animals every year. Cultivated meat, in theory, could reduce land use dramatically and avoid killing animals.",
+   "Progress has been real. In 2020, Singapore became the first country to approve the sale of cultivated meat, allowing a company to sell chicken products in a restaurant. In 2023, regulators in the United States approved cultivated chicken from two companies. Production costs have fallen sharply since 2013.",
+   "However, major challenges remain. Producing meat on a large scale requires huge, sterile bioreactors, because cells grow far more slowly than bacteria and are easily contaminated. Early production relied on a growth liquid taken from the blood of unborn calves, which contradicted the industry's animal-free message; companies have since developed alternatives, but they are expensive. Some researchers have also questioned the environmental benefits. One study suggested that if the growth medium has to be highly purified, using pharmaceutical methods, the carbon footprint of cultivated meat could even be higher than that of conventional beef, although other analyses are more optimistic.",
+   "Public opinion is another obstacle. Surveys show that many consumers are curious but uneasy about eating meat produced in a factory-like setting, and words such as 'lab-grown' may discourage them. Some governments have gone further: in 2023, Italy banned the production and sale of cultivated meat, arguing that it was protecting traditional food culture, and some US states have introduced similar bans.",
+   "Whether cultivated meat becomes an everyday food or remains a niche product will depend on cost, taste, regulation and trust. For now, it remains an experiment, but one that raises important questions about the future of food."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to cook a hamburger",
+     "Why Italy bans fast food",
+     "The life of Mark Post",
+     "The development, benefits and challenges of cultivated meat"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "raises important questions about the future of food",
+    "explain_kk": "Өсірілген ет."
+   },
+   {
+    "prompt": "The food critics in 2013 were extremely impressed by the burger's flavour.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәмі жетіспеген.",
+    "evidence": "it lacked fat and flavour"
+   },
+   {
+    "prompt": "How is cultivated meat produced?",
+    "options": [
+     "By cloning whole animals",
+     "By mixing plant proteins",
+     "By growing animal cells in bioreactors",
+     "By feeding cows special food"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "feeding them with nutrients in large steel tanks called bioreactors",
+    "explain_kk": "Биореакторда жасуша өсіру."
+   },
+   {
+    "prompt": "According to the FAO, what share of human-caused greenhouse emissions comes from livestock?",
+    "options": [
+     "About four per cent",
+     "About fourteen per cent",
+     "About forty per cent",
+     "Over half"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "around fourteen per cent",
+    "explain_kk": "14 пайыз."
+   },
+   {
+    "prompt": "Singapore was the first country to allow cultivated meat to be sold.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Singapore became the first country to approve the sale of cultivated meat"
+   },
+   {
+    "prompt": "Why are sterile bioreactors needed?",
+    "options": [
+     "Cells grow slowly and are easily contaminated",
+     "The meat must be frozen",
+     "Bacteria improve flavour",
+     "Laws require steel"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "cells grow far more slowly than bacteria and are easily contaminated",
+    "explain_kk": "Ластанудан сақтау."
+   },
+   {
+    "prompt": "Why was the early growth liquid a problem for the industry?",
+    "options": [
+     "It was too cheap",
+     "It tasted bad",
+     "It was illegal everywhere",
+     "It came from unborn calves, contradicting the animal-free message"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "which contradicted the industry's animal-free message",
+    "explain_kk": "Жануарсыз деген идеяға қайшы."
+   },
+   {
+    "prompt": "The word 'contradicted' in paragraph 5 is closest in meaning to",
+    "options": [
+     "supported",
+     "explained",
+     "went against",
+     "copied"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "which contradicted the industry's animal-free message",
+    "explain_kk": "contradict – қайшы келу."
+   },
+   {
+    "prompt": "All researchers agree that cultivated meat has a smaller carbon footprint than beef.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Келіспейді.",
+    "evidence": "Some researchers have also questioned the environmental benefits"
+   },
+   {
+    "prompt": "Why did Italy ban cultivated meat?",
+    "options": [
+     "For safety reasons proven by tests",
+     "To protect traditional food culture",
+     "Because it was too expensive",
+     "Because the EU required it"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "arguing that it was protecting traditional food culture",
+    "explain_kk": "Дәстүрлі тағам мәдениеті."
+   },
+   {
+    "prompt": "Cultivated meat is now cheaper than ordinary meat in most countries.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Cultivated meat is produced in large steel tanks called ___. (1 word)",
+    "accept": [
+     "bioreactors"
+    ],
+    "focus": "vocab",
+    "evidence": "large steel tanks called bioreactors",
+    "explain_kk": "bioreactor – биореактор."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "It may remain a ___ product rather than an everyday food. (1 word)",
+    "accept": [
+     "niche"
+    ],
+    "focus": "vocab",
+    "evidence": "remains a niche product",
+    "explain_kk": "niche – тар нарыққа арналған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "verdict",
+    "ipa": "/ˈvɜːdɪkt/",
+    "pos": "noun",
+    "kk": "үкім, баға",
+    "example": "The judges' verdict."
+   },
+   {
+    "word": "texture",
+    "ipa": "/ˈtekstʃə/",
+    "pos": "noun",
+    "kk": "құрылым, текстура",
+    "example": "A soft texture."
+   },
+   {
+    "word": "nutrients",
+    "ipa": "/ˈnjuːtriənts/",
+    "pos": "noun",
+    "kk": "қоректік заттар",
+    "example": "Plant nutrients."
+   },
+   {
+    "word": "multiply",
+    "ipa": "/ˈmʌltɪplaɪ/",
+    "pos": "verb",
+    "kk": "көбейеді",
+    "example": "Cells multiply."
+   },
+   {
+    "word": "conventional",
+    "ipa": "/kənˈvenʃənl/",
+    "pos": "adjective",
+    "kk": "дәстүрлі",
+    "example": "Conventional methods."
+   },
+   {
+    "word": "livestock",
+    "ipa": "/ˈlaɪvstɒk/",
+    "pos": "noun",
+    "kk": "мал",
+    "example": "Farm livestock."
+   },
+   {
+    "word": "slaughter",
+    "ipa": "/ˈslɔːtə/",
+    "pos": "noun",
+    "kk": "сою",
+    "example": "Animal slaughter."
+   },
+   {
+    "word": "sterile",
+    "ipa": "/ˈsteraɪl/",
+    "pos": "adjective",
+    "kk": "стерильді",
+    "example": "Sterile equipment."
+   },
+   {
+    "word": "contradicted",
+    "ipa": "/ˌkɒntrəˈdɪktɪd/",
+    "pos": "verb",
+    "kk": "қайшы келді",
+    "example": "The facts contradicted him."
+   },
+   {
+    "word": "uneasy",
+    "ipa": "/ʌnˈiːzi/",
+    "pos": "adjective",
+    "kk": "алаңдаулы",
+    "example": "I feel uneasy."
+   },
+   {
+    "word": "niche",
+    "ipa": "/niːʃ/",
+    "pos": "adjective",
+    "kk": "тар (нарық)",
+    "example": "A niche market."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on reports on cultivated meat, FAO data and published research"
+  }
+ },
+ {
+  "id": "b2-r-249",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Marconi and the birth of radio",
+  "minutes": 11,
+  "text": [
+   "In April 1912, the Titanic struck an iceberg in the North Atlantic and sank within hours. Its wireless operators sent distress signals that were picked up by another ship, the Carpathia, which arrived in time to rescue more than seven hundred survivors. Without radio, it is likely that nobody would have been saved. The disaster convinced governments that every large ship needed wireless equipment and operators on duty day and night.",
+   "The technology had developed with remarkable speed. In the 1880s, the German physicist Heinrich Hertz had proved that invisible electromagnetic waves, predicted by the Scottish scientist James Clerk Maxwell, really existed. Hertz, however, saw no practical use for them. A young Italian, Guglielmo Marconi, thought differently. In 1895, aged just twenty-one, he began experimenting at his family's estate near Bologna and soon managed to send signals over more than a kilometre.",
+   "Finding little interest in Italy, Marconi moved to Britain in 1896, where he obtained a patent and founded a company. His great ambition was to send a signal across the Atlantic Ocean. Many scientists believed this was impossible, because they assumed radio waves travelled in straight lines and would be lost because of the curvature of the Earth. On 12 December 1901, Marconi announced that, at a station in Newfoundland, he had heard the letter 'S' in Morse code, three short clicks, sent from Cornwall in England. Some historians still doubt whether he really heard the signal amid the noise, but later experiments soon confirmed that long-distance transmission was possible. It was later understood that certain radio waves are reflected by a layer of the upper atmosphere, allowing them to travel around the curve of the planet.",
+   "Marconi was not the only pioneer. In Russia, Alexander Popov demonstrated a radio receiver in 1895, and the day is still celebrated there as Radio Day. In the United States, Nikola Tesla also developed key ideas, and in 1943 the US Supreme Court cancelled one of Marconi's most important patents, partly because of earlier work by others. Marconi nevertheless shared the 1909 Nobel Prize in Physics with the German scientist Karl Ferdinand Braun.",
+   "At first, radio transmitted only Morse code. In the early twentieth century, inventors learned how to transmit the human voice and music, and in the 1920s public broadcasting began. Within a decade, radio had become the first truly mass medium, bringing news, music, sport and political speeches directly into people's homes. Leaders quickly recognised its power, for good and for ill: it could inform and unite listeners, but it could also spread propaganda.",
+   "Today radio waves carry far more than broadcasts. Mobile phones, Wi-Fi, satellite navigation and remote controls all depend on the same physics that Hertz demonstrated and Marconi turned into a business."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The development of radio and its impact",
+     "The sinking of the Titanic",
+     "The life of James Clerk Maxwell",
+     "How mobile phones work"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "The technology had developed with remarkable speed",
+    "explain_kk": "Радионың дамуы."
+   },
+   {
+    "prompt": "How did radio help in the Titanic disaster?",
+    "options": [
+     "It prevented the collision",
+     "It warned about the iceberg in time",
+     "It guided lifeboats",
+     "Distress signals brought a ship to rescue survivors"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Its wireless operators sent distress signals that were picked up by another ship",
+    "explain_kk": "Апат белгісі."
+   },
+   {
+    "prompt": "Hertz believed electromagnetic waves had many practical uses.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Пайдасын көрмеген.",
+    "evidence": "Hertz, however, saw no practical use for them"
+   },
+   {
+    "prompt": "Why did Marconi move to Britain?",
+    "options": [
+     "He was forced to leave Italy",
+     "He wanted to study with Hertz",
+     "There was little interest in his work in Italy",
+     "He was offered a university post"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Finding little interest in Italy",
+    "explain_kk": "Италияда қызығушылық аз."
+   },
+   {
+    "prompt": "Why did many scientists think transatlantic radio was impossible?",
+    "options": [
+     "The ocean absorbed all signals",
+     "They thought waves travelled straight and would be lost due to the Earth's curve",
+     "Morse code was too slow",
+     "Cornwall was too far north"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "would be lost because of the curvature of the Earth",
+    "explain_kk": "Жердің иілуі."
+   },
+   {
+    "prompt": "Historians agree that Marconi definitely heard the signal in 1901.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күмән бар.",
+    "evidence": "Some historians still doubt whether he really heard the signal"
+   },
+   {
+    "prompt": "What allows some radio waves to travel around the planet?",
+    "options": [
+     "Reflection by a layer of the upper atmosphere",
+     "Ocean currents",
+     "Underground cables",
+     "Satellites"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "certain radio waves are reflected by a layer of the upper atmosphere",
+    "explain_kk": "Атмосфера қабатынан шағылу."
+   },
+   {
+    "prompt": "The word 'pioneer' in paragraph 4 is closest in meaning to",
+    "options": [
+     "a soldier",
+     "a businessman",
+     "a critic",
+     "one of the first people to develop something"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Marconi was not the only pioneer",
+    "explain_kk": "pioneer – ізашар."
+   },
+   {
+    "prompt": "In 1943 the US Supreme Court cancelled one of Marconi's important patents.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "in 1943 the US Supreme Court cancelled one of Marconi's most important patents"
+   },
+   {
+    "prompt": "What does the writer say about radio's power in the 1920s and 1930s?",
+    "options": [
+     "It was used only for entertainment",
+     "It was banned by leaders",
+     "It could inform and unite people but also spread propaganda",
+     "It had little influence"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "it could inform and unite listeners, but it could also spread propaganda",
+    "explain_kk": "Екі жақты күш."
+   },
+   {
+    "prompt": "Marconi earned more money from radio than any other inventor of his time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Marconi heard the letter 'S' sent in ___ code. (1 word)",
+    "accept": [
+     "Morse"
+    ],
+    "focus": "vocab",
+    "evidence": "the letter 'S' in Morse code",
+    "explain_kk": "Морзе әліпбиі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Radio became the first truly mass ___. (1 word)",
+    "accept": [
+     "medium"
+    ],
+    "focus": "vocab",
+    "evidence": "the first truly mass medium",
+    "explain_kk": "medium – құрал, БАҚ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "distress",
+    "ipa": "/dɪˈstres/",
+    "pos": "noun",
+    "kk": "апат, қауіп",
+    "example": "A distress call."
+   },
+   {
+    "word": "survivors",
+    "ipa": "/səˈvaɪvəz/",
+    "pos": "noun",
+    "kk": "аман қалғандар",
+    "example": "Rescue the survivors."
+   },
+   {
+    "word": "electromagnetic",
+    "ipa": "/ɪˌlektrəʊmæɡˈnetɪk/",
+    "pos": "adjective",
+    "kk": "электромагниттік",
+    "example": "Electromagnetic waves."
+   },
+   {
+    "word": "estate",
+    "ipa": "/ɪˈsteɪt/",
+    "pos": "noun",
+    "kk": "иелік, мүлік",
+    "example": "A country estate."
+   },
+   {
+    "word": "curvature",
+    "ipa": "/ˈkɜːvətʃə/",
+    "pos": "noun",
+    "kk": "қисықтық",
+    "example": "The curvature of the Earth."
+   },
+   {
+    "word": "amid",
+    "ipa": "/əˈmɪd/",
+    "pos": "preposition",
+    "kk": "арасында",
+    "example": "Amid the noise."
+   },
+   {
+    "word": "transmission",
+    "ipa": "/trænzˈmɪʃn/",
+    "pos": "noun",
+    "kk": "тасымалдау, жіберу",
+    "example": "Radio transmission."
+   },
+   {
+    "word": "pioneer",
+    "ipa": "/ˌpaɪəˈnɪə/",
+    "pos": "noun",
+    "kk": "ізашар",
+    "example": "A pioneer of radio."
+   },
+   {
+    "word": "demonstrated",
+    "ipa": "/ˈdemənstreɪtɪd/",
+    "pos": "verb",
+    "kk": "көрсетті",
+    "example": "He demonstrated the device."
+   },
+   {
+    "word": "broadcasting",
+    "ipa": "/ˈbrɔːdkɑːstɪŋ/",
+    "pos": "noun",
+    "kk": "хабар тарату",
+    "example": "Public broadcasting."
+   },
+   {
+    "word": "propaganda",
+    "ipa": "/ˌprɒpəˈɡændə/",
+    "pos": "noun",
+    "kk": "үгіт-насихат",
+    "example": "War propaganda."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on histories of radio and wireless telegraphy"
+  }
+ },
+ {
+  "id": "b2-r-250",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Why brands change what we taste and feel",
+  "minutes": 11,
+  "text": [
+   "In the 1970s, the soft drink company Pepsi launched a famous advertising campaign. In shopping centres across the United States, people were given two unlabelled cups, one containing Pepsi and the other Coca-Cola, and asked which they preferred. In these blind tests, many chose Pepsi. Yet Coca-Cola continued to sell more. If people preferred the taste of Pepsi, why did they keep buying Coke?",
+   "In 2004, a team of neuroscientists led by Read Montague investigated this puzzle using brain scanners. When participants tasted the drinks without knowing which was which, their preferences were fairly evenly divided. But when they were told which brand they were drinking, many more said they preferred Coca-Cola, and the scans showed increased activity in brain areas associated with memory and emotion. The brand, it seemed, was changing not only what people said but how they experienced the drink.",
+   "Similar effects appear with price. In a 2008 study, participants tasted wines that they were told cost different amounts, from five to ninety dollars a bottle. In reality, some of the wines were identical. People reported enjoying the 'expensive' wine more, and brain scans showed greater activity in a region linked to the experience of pleasure. Expectations, in other words, can shape perception itself.",
+   "Advertisers have long understood the power of familiarity. Psychologists have shown that people tend to develop a preference for things simply because they have seen them before, a phenomenon known as the mere exposure effect. This helps to explain why companies spend enormous sums repeating logos and slogans, even when the advertisements contain little information.",
+   "Not every claim about advertising is true, however. In 1957, a market researcher named James Vicary announced that he had increased sales of popcorn and Coca-Cola in a cinema by flashing the messages 'Eat popcorn' and 'Drink Coca-Cola' on the screen too quickly for viewers to notice. The story caused public alarm about 'subliminal' manipulation, and some countries restricted such techniques. Several years later, Vicary admitted that he had invented the results. Research since then suggests that hidden messages have, at most, small and short-lived effects.",
+   "Understanding these influences does not make us immune to them, but it can help. Comparing products without looking at the labels, checking ingredients rather than packaging, and asking whether a higher price reflects genuine quality are simple ways of making more independent choices. Brands are not only symbols on a package; they are stories that companies want us to tell ourselves. Sometimes those stories add real value, such as trust or reliability. Sometimes, as the Pepsi Challenge suggests, they simply change what we think we taste."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Pepsi tastes better than Coca-Cola",
+     "Brands, prices and familiarity can influence our experiences and choices",
+     "Advertising has no effect",
+     "Wine is overpriced"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Expectations, in other words, can shape perception itself",
+    "explain_kk": "Бренд пен баға қабылдауға әсер етеді."
+   },
+   {
+    "prompt": "In the blind tests, many people preferred Pepsi.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "In these blind tests, many chose Pepsi"
+   },
+   {
+    "prompt": "What puzzle does the first paragraph describe?",
+    "options": [
+     "Why Coca-Cola outsold Pepsi despite blind test results",
+     "Why Pepsi was cheaper",
+     "Why people disliked both drinks",
+     "Why cups were unlabelled"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Yet Coca-Cola continued to sell more",
+    "explain_kk": "Неге Кока-кола көп сатылды."
+   },
+   {
+    "prompt": "What happened when participants knew which brand they were drinking?",
+    "options": [
+     "They could not tell the difference",
+     "They all chose Pepsi",
+     "They refused to drink",
+     "Many more preferred Coca-Cola"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "many more said they preferred Coca-Cola",
+    "explain_kk": "Кока-коланы таңдады."
+   },
+   {
+    "prompt": "What did the wine study show?",
+    "options": [
+     "Expensive wine is always better",
+     "Cheap wine tastes sweeter",
+     "People enjoyed identical wine more when told it was expensive",
+     "Brain scans cannot detect pleasure"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "People reported enjoying the 'expensive' wine more",
+    "explain_kk": "Бағасы жоғары деп ойлаған шарапты ұнатты."
+   },
+   {
+    "prompt": "Some of the wines in the 2008 study were actually the same.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "some of the wines were identical"
+   },
+   {
+    "prompt": "What is the mere exposure effect?",
+    "options": [
+     "Avoiding advertisements",
+     "Liking something more because we have seen it before",
+     "Preferring new products",
+     "Forgetting brand names"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "people tend to develop a preference for things simply because they have seen them before",
+    "explain_kk": "Таныс нәрсені ұнату."
+   },
+   {
+    "prompt": "The word 'immune' in the last paragraph is closest in meaning to",
+    "options": [
+     "not affected",
+     "very sensitive",
+     "attracted",
+     "responsible"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "does not make us immune to them",
+    "explain_kk": "immune – әсер етпейтін."
+   },
+   {
+    "prompt": "Vicary's cinema experiment was genuine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ойдан шығарған.",
+    "evidence": "Vicary admitted that he had invented the results"
+   },
+   {
+    "prompt": "What does research suggest about hidden messages?",
+    "options": [
+     "They strongly control behaviour",
+     "They are completely illegal",
+     "They increase sales by half",
+     "They have at most small and short-lived effects"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "hidden messages have, at most, small and short-lived effects",
+    "explain_kk": "Әсері аз."
+   },
+   {
+    "prompt": "What does the writer recommend?",
+    "options": [
+     "Never buying branded products",
+     "Trusting advertisements",
+     "Using simple strategies to make more independent choices",
+     "Buying only expensive goods"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "simple ways of making more independent choices",
+    "explain_kk": "Тәуелсіз таңдау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Vicary claimed he had flashed hidden messages in a ___. (1 word)",
+    "accept": [
+     "cinema"
+    ],
+    "focus": "vocab",
+    "evidence": "Coca-Cola in a cinema",
+    "explain_kk": "cinema – кинотеатр."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Brands can sometimes add real value, such as trust or ___. (1 word)",
+    "accept": [
+     "reliability"
+    ],
+    "focus": "vocab",
+    "evidence": "such as trust or reliability",
+    "explain_kk": "reliability – сенімділік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "unlabelled",
+    "ipa": "/ʌnˈleɪbld/",
+    "pos": "adjective",
+    "kk": "белгісіз, жапсырмасыз",
+    "example": "Unlabelled bottles."
+   },
+   {
+    "word": "puzzle",
+    "ipa": "/ˈpʌzl/",
+    "pos": "noun",
+    "kk": "жұмбақ",
+    "example": "A difficult puzzle."
+   },
+   {
+    "word": "evenly",
+    "ipa": "/ˈiːvnli/",
+    "pos": "adverb",
+    "kk": "бірдей, тең",
+    "example": "Evenly divided."
+   },
+   {
+    "word": "perception",
+    "ipa": "/pəˈsepʃn/",
+    "pos": "noun",
+    "kk": "қабылдау",
+    "example": "Visual perception."
+   },
+   {
+    "word": "familiarity",
+    "ipa": "/fəˌmɪliˈærəti/",
+    "pos": "noun",
+    "kk": "таныстық",
+    "example": "Familiarity breeds trust."
+   },
+   {
+    "word": "slogans",
+    "ipa": "/ˈsləʊɡənz/",
+    "pos": "noun",
+    "kk": "ұрандар",
+    "example": "Advertising slogans."
+   },
+   {
+    "word": "alarm",
+    "ipa": "/əˈlɑːm/",
+    "pos": "noun",
+    "kk": "үрей",
+    "example": "Public alarm."
+   },
+   {
+    "word": "subliminal",
+    "ipa": "/ˌsʌbˈlɪmɪnl/",
+    "pos": "adjective",
+    "kk": "сана астындағы",
+    "example": "Subliminal messages."
+   },
+   {
+    "word": "manipulation",
+    "ipa": "/məˌnɪpjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "манипуляция",
+    "example": "Media manipulation."
+   },
+   {
+    "word": "immune",
+    "ipa": "/ɪˈmjuːn/",
+    "pos": "adjective",
+    "kk": "иммунды, әсер етпейтін",
+    "example": "Immune to criticism."
+   },
+   {
+    "word": "packaging",
+    "ipa": "/ˈpækɪdʒɪŋ/",
+    "pos": "noun",
+    "kk": "қаптама",
+    "example": "Plastic packaging."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on McClure et al. (2004), Plassmann et al. (2008) and accounts of the Vicary case"
+  }
+ }
+]

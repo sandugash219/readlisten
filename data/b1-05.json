@@ -1,0 +1,1072 @@
+[
+ {
+  "id": "b1-r-126",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "How noise-cancelling headphones work",
+  "minutes": 8,
+  "text": [
+   "Put on a pair of noise-cancelling headphones on a plane, and the deep roar of the engines almost disappears. It feels like magic, but the technology is based on a simple idea from physics: sound can be used to destroy sound.",
+   "Sound travels through the air as a wave of pressure. The air is pushed together, then pulled apart, again and again. If two waves meet and their high points line up, they add together and the sound becomes louder. But if the high points of one wave meet the low points of another, the two waves cancel each other out. Physicists call this destructive interference.",
+   "Noise-cancelling headphones use this effect. Tiny microphones on the outside of each ear cup constantly listen to the noise around you. A small computer chip analyses the sound and, within a fraction of a millisecond, creates an 'anti-noise' wave that is the exact mirror image of it. A speaker plays this wave together with your music. When the noise and the anti-noise reach your ear, they largely cancel each other, and you hear mostly the music.",
+   "The system works best with steady, low sounds, such as engines, air conditioners or the hum of a train. These sounds change slowly, so the chip can predict them easily. Sudden or high sounds, such as a baby crying or people talking nearby, are much harder to cancel. For these, headphones rely mainly on the padding of the ear cups, which simply blocks some of the sound physically.",
+   "Doctors point out one advantage that has nothing to do with comfort. Because the background noise is reduced, people tend to listen to music at a lower volume, which can protect their hearing over time. However, safety experts warn that wearing these headphones while cycling or walking in traffic can be dangerous, because you may not hear a car approaching."
+  ],
+  "questions": [
+   {
+    "prompt": "Noise-cancelling technology is based on an idea from physics.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Физикадағы қарапайым идеяға негізделген.",
+    "evidence": "the technology is based on a simple idea from physics"
+   },
+   {
+    "prompt": "What happens when the high points of two waves line up?",
+    "options": [
+     "The sound disappears",
+     "The sound becomes louder",
+     "The wave stops moving",
+     "The sound becomes higher"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they add together and the sound becomes louder",
+    "explain_kk": "Толқындар қосылып, дыбыс күшейеді."
+   },
+   {
+    "prompt": "The microphones are placed inside the ear, close to the eardrum.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Микрофондар құлаққаптың сыртында.",
+    "evidence": "Tiny microphones on the outside of each ear cup"
+   },
+   {
+    "prompt": "What does the computer chip produce?",
+    "options": [
+     "A wave that is the opposite of the noise",
+     "A copy of your music",
+     "A louder version of the noise",
+     "A signal for your phone"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "creates an 'anti-noise' wave that is the exact mirror image of it",
+    "explain_kk": "Шуға қарама-қарсы толқын."
+   },
+   {
+    "prompt": "Why are engine sounds easy to cancel?",
+    "options": [
+     "They are very quiet",
+     "They are high-pitched",
+     "They come from far away",
+     "They change slowly and are predictable"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "These sounds change slowly, so the chip can predict them easily",
+    "explain_kk": "Баяу өзгереді, болжауға оңай."
+   },
+   {
+    "prompt": "Noise-cancelling headphones remove the sound of people talking completely.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сөйлеген дауысты басу әлдеқайда қиын.",
+    "evidence": "people talking nearby, are much harder to cancel"
+   },
+   {
+    "prompt": "How do headphones deal with sudden, high sounds?",
+    "options": [
+     "They play them louder",
+     "They switch off",
+     "They use the padding to block them",
+     "They record them"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "rely mainly on the padding of the ear cups",
+    "explain_kk": "Негізінен жастықшалар бөгейді."
+   },
+   {
+    "prompt": "Noise-cancelling headphones are more expensive than normal headphones.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Баға туралы мәтінде ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When the noise and anti-noise meet, they ___ each other. (1 word)",
+    "accept": [
+     "cancel"
+    ],
+    "focus": "vocab",
+    "evidence": "they largely cancel each other",
+    "explain_kk": "cancel – жою, бір-бірін жоққа шығару."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "People with these headphones often choose a lower ___, which protects their hearing. (1 word)",
+    "accept": [
+     "volume"
+    ],
+    "focus": "vocab",
+    "evidence": "listen to music at a lower volume",
+    "explain_kk": "volume – дыбыс деңгейі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "roar",
+    "ipa": "/rɔː/",
+    "pos": "noun",
+    "kk": "гүріл",
+    "example": "We heard the roar of the engines."
+   },
+   {
+    "word": "pressure",
+    "ipa": "/ˈpreʃə/",
+    "pos": "noun",
+    "kk": "қысым",
+    "example": "Air pressure changes with height."
+   },
+   {
+    "word": "cancel",
+    "ipa": "/ˈkænsl/",
+    "pos": "verb",
+    "kk": "жою, бейтараптау",
+    "example": "The two forces cancel each other."
+   },
+   {
+    "word": "interference",
+    "ipa": "/ˌɪntəˈfɪərəns/",
+    "pos": "noun",
+    "kk": "интерференция; кедергі",
+    "example": "Interference is a property of waves."
+   },
+   {
+    "word": "constantly",
+    "ipa": "/ˈkɒnstəntli/",
+    "pos": "adverb",
+    "kk": "үнемі",
+    "example": "The baby cries constantly."
+   },
+   {
+    "word": "analyses",
+    "ipa": "/ˈænəlaɪzɪz/",
+    "pos": "verb",
+    "kk": "талдайды",
+    "example": "The program analyses the data."
+   },
+   {
+    "word": "steady",
+    "ipa": "/ˈstedi/",
+    "pos": "adjective",
+    "kk": "тұрақты",
+    "example": "The car kept a steady speed."
+   },
+   {
+    "word": "predict",
+    "ipa": "/prɪˈdɪkt/",
+    "pos": "verb",
+    "kk": "болжау",
+    "example": "It is hard to predict the weather."
+   },
+   {
+    "word": "padding",
+    "ipa": "/ˈpædɪŋ/",
+    "pos": "noun",
+    "kk": "жұмсақ қаптама",
+    "example": "The chair has thick padding."
+   },
+   {
+    "word": "approaching",
+    "ipa": "/əˈprəʊtʃɪŋ/",
+    "pos": "verb",
+    "kk": "жақындап келе жатқан",
+    "example": "A storm is approaching."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-127",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "Why athletes train in the mountains",
+  "minutes": 8,
+  "text": [
+   "Every year, hundreds of the world's best long-distance runners travel to small towns high in the mountains of Kenya, Ethiopia and other countries. Cyclists, swimmers and skiers do the same. They are not there for the views. They come because the thin mountain air can make them faster.",
+   "At high altitude, the air pressure is lower, so each breath contains less oxygen. At first, this makes exercise much harder. Visitors often feel tired, sleep badly and get out of breath on easy runs. But after a few days, the body begins to adapt. The kidneys release more of a hormone called EPO, which tells the body to produce extra red blood cells. Since red blood cells carry oxygen to the muscles, an athlete with more of them can work harder for longer.",
+   "The benefit does not last for ever. When athletes return to lower ground, their extra red blood cells slowly disappear over several weeks. For this reason, coaches plan altitude camps carefully, often finishing them two or three weeks before an important race.",
+   "There is also a problem. Because there is less oxygen, athletes cannot train as hard in the mountains as they can at sea level. To solve this, many follow a method called 'live high, train low'. They sleep and rest at altitude, but travel down to lower ground for their hardest training sessions. Some even sleep in special tents that copy mountain air at home.",
+   "Not everyone responds in the same way. Studies show that some athletes gain a lot from altitude training, while others gain very little, probably because of their genes. Scientists also stress that altitude is only one part of success. Many of the best Kenyan runners grew up at altitude, but they also ran long distances to school every day and have trained for years with great discipline."
+  ],
+  "questions": [
+   {
+    "prompt": "Athletes go to the mountains mainly to enjoy the scenery.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көрініс үшін емес.",
+    "evidence": "They are not there for the views."
+   },
+   {
+    "prompt": "Why is exercise harder at high altitude?",
+    "options": [
+     "The air is colder",
+     "Each breath has less oxygen",
+     "The ground is uneven",
+     "There is more wind"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "each breath contains less oxygen",
+    "explain_kk": "Әр демде оттегі аз."
+   },
+   {
+    "prompt": "What does the hormone EPO do?",
+    "options": [
+     "It increases the number of red blood cells",
+     "It helps athletes sleep",
+     "It reduces pain",
+     "It makes muscles bigger"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "tells the body to produce extra red blood cells",
+    "explain_kk": "Қызыл қан түйіршіктерін көбейтеді."
+   },
+   {
+    "prompt": "Extra red blood cells stay in the body permanently.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше аптада жойылады.",
+    "evidence": "their extra red blood cells slowly disappear over several weeks"
+   },
+   {
+    "prompt": "Why do coaches end altitude camps a few weeks before a race?",
+    "options": [
+     "Athletes get bored",
+     "Mountain hotels close",
+     "Races are held in the mountains",
+     "The benefit fades over time"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "The benefit does not last for ever",
+    "explain_kk": "Пайдасы уақыт өте азаяды."
+   },
+   {
+    "prompt": "What does 'live high, train low' mean?",
+    "options": [
+     "Train only in the mountains",
+     "Live by the sea and visit mountains",
+     "Sleep in the mountains, do hard training lower down",
+     "Train at night only"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "They sleep and rest at altitude, but travel down to lower ground for their hardest training sessions",
+    "explain_kk": "Тауда тұрып, төменде жаттығу."
+   },
+   {
+    "prompt": "Some athletes use tents that copy mountain air.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Арнайы шатырлар бар.",
+    "evidence": "Some even sleep in special tents that copy mountain air at home"
+   },
+   {
+    "prompt": "Altitude training works equally well for every athlete.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әркімге әртүрлі әсер етеді.",
+    "evidence": "Not everyone responds in the same way."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "At high altitude, the body slowly begins to ___ to the thin air. (1 word)",
+    "accept": [
+     "adapt"
+    ],
+    "focus": "vocab",
+    "evidence": "the body begins to adapt",
+    "explain_kk": "adapt – бейімделу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kenyan runners have trained for years with great ___. (1 word)",
+    "accept": [
+     "discipline"
+    ],
+    "focus": "vocab",
+    "evidence": "trained for years with great discipline",
+    "explain_kk": "discipline – тәртіп."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "altitude",
+    "ipa": "/ˈæltɪtjuːd/",
+    "pos": "noun",
+    "kk": "биіктік (теңіз деңгейінен)",
+    "example": "The city is at an altitude of 2,000 metres."
+   },
+   {
+    "word": "oxygen",
+    "ipa": "/ˈɒksɪdʒən/",
+    "pos": "noun",
+    "kk": "оттегі",
+    "example": "Plants produce oxygen."
+   },
+   {
+    "word": "adapt",
+    "ipa": "/əˈdæpt/",
+    "pos": "verb",
+    "kk": "бейімделу",
+    "example": "Animals adapt to the cold."
+   },
+   {
+    "word": "kidneys",
+    "ipa": "/ˈkɪdniz/",
+    "pos": "noun",
+    "kk": "бүйрек",
+    "example": "The kidneys clean the blood."
+   },
+   {
+    "word": "hormone",
+    "ipa": "/ˈhɔːməʊn/",
+    "pos": "noun",
+    "kk": "гормон",
+    "example": "Insulin is a hormone."
+   },
+   {
+    "word": "release",
+    "ipa": "/rɪˈliːs/",
+    "pos": "verb",
+    "kk": "бөліп шығару",
+    "example": "The body releases heat when we run."
+   },
+   {
+    "word": "benefit",
+    "ipa": "/ˈbenɪfɪt/",
+    "pos": "noun",
+    "kk": "пайда",
+    "example": "Exercise has many benefits."
+   },
+   {
+    "word": "sessions",
+    "ipa": "/ˈseʃnz/",
+    "pos": "noun",
+    "kk": "сабақтар, кезеңдер",
+    "example": "We have two training sessions a day."
+   },
+   {
+    "word": "genes",
+    "ipa": "/dʒiːnz/",
+    "pos": "noun",
+    "kk": "гендер",
+    "example": "Eye colour depends on your genes."
+   },
+   {
+    "word": "discipline",
+    "ipa": "/ˈdɪsəplɪn/",
+    "pos": "noun",
+    "kk": "тәртіп",
+    "example": "Learning a language needs discipline."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-128",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "The trolley problem",
+  "minutes": 8,
+  "text": [
+   "Imagine a runaway tram, or trolley, speeding down a track. Ahead, five workers are standing on the rails and cannot escape. You are standing next to a lever. If you pull it, the trolley will switch to a side track, where it will kill one worker instead of five. Do you pull the lever?",
+   "This thought experiment was first described by the British philosopher Philippa Foot in 1967. When people are asked, most say they would pull the lever. Their reasoning is simple: saving five lives is better than saving one. Philosophers call this a consequentialist view, because it judges an action by its results.",
+   "Later, the American philosopher Judith Jarvis Thomson added a famous variation. This time you are standing on a bridge above the track, next to a very large man. The only way to stop the trolley is to push him onto the rails. The numbers are the same: one dies, five are saved. Yet most people say they would never push him.",
+   "Why do our answers change? One explanation is that many people believe some actions are wrong in themselves, whatever the results. Pulling a lever seems to redirect a danger that already exists, while pushing a person uses him as a tool. Brain-scan studies have also suggested that the bridge version triggers stronger emotional reactions.",
+   "For decades the trolley problem was mostly a classroom puzzle. Today it has a practical side. Engineers who design self-driving cars must decide how a car should act if an accident cannot be avoided. In 2018, researchers at MIT published the results of an online game called the Moral Machine, in which millions of people from around the world made choices about such crashes. Their answers differed noticeably from one culture to another.",
+   "Critics argue that real life is rarely so clear: we seldom know exactly what will happen. Still, the puzzle remains useful, because it forces us to explain what we really believe about right and wrong."
+  ],
+  "questions": [
+   {
+    "prompt": "Philippa Foot first described the trolley problem.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Филиппа Фут 1967 жылы сипаттаған.",
+    "evidence": "first described by the British philosopher Philippa Foot in 1967"
+   },
+   {
+    "prompt": "What does a consequentialist view judge?",
+    "options": [
+     "The intentions of a person",
+     "The results of an action",
+     "The laws of a country",
+     "The feelings of the victims"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "it judges an action by its results",
+    "explain_kk": "Нәтиже бойынша бағалайды."
+   },
+   {
+    "prompt": "In the bridge version, more people die than in the original version.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сандар бірдей.",
+    "evidence": "The numbers are the same"
+   },
+   {
+    "prompt": "How do most people answer the bridge version?",
+    "options": [
+     "They would refuse to push him",
+     "They would push the man",
+     "They cannot decide",
+     "They would jump themselves"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "most people say they would never push him",
+    "explain_kk": "Итермейміз дейді."
+   },
+   {
+    "prompt": "According to the text, why might pushing feel different from pulling a lever?",
+    "options": [
+     "Pushing is physically harder",
+     "Levers are safer",
+     "The man is a worker",
+     "Pushing uses a person as a tool"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "pushing a person uses him as a tool",
+    "explain_kk": "Адамды құрал ретінде пайдалану."
+   },
+   {
+    "prompt": "Brain scans suggest the bridge version produces stronger emotions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Күшті эмоция тудырады.",
+    "evidence": "the bridge version triggers stronger emotional reactions"
+   },
+   {
+    "prompt": "Why is the trolley problem important for self-driving cars?",
+    "options": [
+     "Cars must be cheaper",
+     "Trams are being replaced by cars",
+     "Engineers must decide how a car acts in unavoidable accidents",
+     "Cars cannot use rails"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "how a car should act if an accident cannot be avoided",
+    "explain_kk": "Апат кезіндегі шешімді жобалау."
+   },
+   {
+    "prompt": "The Moral Machine game was only played by people in the United States.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бүкіл әлемнен ойнаған.",
+    "evidence": "millions of people from around the world"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A ___ experiment is a situation we imagine in order to test our ideas. (1 word)",
+    "accept": [
+     "thought"
+    ],
+    "focus": "vocab",
+    "evidence": "This thought experiment",
+    "explain_kk": "thought experiment – ойша эксперимент."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Critics say that in real life we ___ know exactly what will happen. (1 word)",
+    "accept": [
+     "seldom"
+    ],
+    "focus": "vocab",
+    "evidence": "we seldom know exactly what will happen",
+    "explain_kk": "seldom – сирек."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "runaway",
+    "ipa": "/ˈrʌnəweɪ/",
+    "pos": "adjective",
+    "kk": "басқарудан шыққан",
+    "example": "A runaway horse ran through the town."
+   },
+   {
+    "word": "lever",
+    "ipa": "/ˈliːvə/",
+    "pos": "noun",
+    "kk": "тұтқа, рычаг",
+    "example": "Pull the lever to open the door."
+   },
+   {
+    "word": "philosopher",
+    "ipa": "/fəˈlɒsəfə/",
+    "pos": "noun",
+    "kk": "философ",
+    "example": "Al-Farabi was a great philosopher."
+   },
+   {
+    "word": "reasoning",
+    "ipa": "/ˈriːzənɪŋ/",
+    "pos": "noun",
+    "kk": "пайымдау",
+    "example": "Her reasoning was clear."
+   },
+   {
+    "word": "variation",
+    "ipa": "/ˌveəriˈeɪʃn/",
+    "pos": "noun",
+    "kk": "нұсқа, түрленім",
+    "example": "This recipe is a variation of a classic dish."
+   },
+   {
+    "word": "redirect",
+    "ipa": "/ˌriːdəˈrekt/",
+    "pos": "verb",
+    "kk": "басқа жаққа бұру",
+    "example": "Police redirected the traffic."
+   },
+   {
+    "word": "triggers",
+    "ipa": "/ˈtrɪɡəz/",
+    "pos": "verb",
+    "kk": "туғызады",
+    "example": "Dust triggers his allergy."
+   },
+   {
+    "word": "avoided",
+    "ipa": "/əˈvɔɪdɪd/",
+    "pos": "verb",
+    "kk": "болдырмады, айналып өтті",
+    "example": "The driver avoided the dog."
+   },
+   {
+    "word": "noticeably",
+    "ipa": "/ˈnəʊtɪsəbli/",
+    "pos": "adverb",
+    "kk": "байқаларлықтай",
+    "example": "It became noticeably colder."
+   },
+   {
+    "word": "seldom",
+    "ipa": "/ˈseldəm/",
+    "pos": "adverb",
+    "kk": "сирек",
+    "example": "We seldom eat out."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-129",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Could four days of work be enough?",
+  "minutes": 8,
+  "text": [
+   "For most of the last century, the standard working week in many countries has been five days, Monday to Friday. Now a growing number of companies are asking a bold question: could people do the same amount of work in four days, for the same pay?",
+   "In 2022, the largest trial so far took place in the United Kingdom. Sixty-one companies, with about 2,900 employees in total, reduced working hours for six months without cutting salaries. The firms were very different: banks, restaurants, software companies, charities and small factories took part.",
+   "The results surprised many observers. Most of the companies reported that their income stayed roughly the same. Employees said they felt less stressed and less exhausted, slept better and had more time for family and exercise. Fewer people left their jobs during the trial. At the end, 56 of the 61 companies decided to continue with a shorter week, at least for a while.",
+   "How is this possible? Supporters believe that many hours in a normal office week are wasted. When time is limited, teams hold fewer and shorter meetings, reduce distractions and focus on what really matters. Rested workers may also make fewer mistakes.",
+   "Not everyone is convinced. Critics point out that the companies chose to take part, so they were probably the ones most likely to succeed. Some jobs, such as nursing, teaching or working in a shop, cannot easily be squeezed into fewer days, because someone must be present. In some firms, workers also complained that a four-day week simply meant doing five days of work in four, which increased pressure.",
+   "The experiment does not prove that a four-day week will work everywhere. However, it has changed the debate. The question is no longer whether a shorter week is possible, but in which kinds of work it makes sense."
+  ],
+  "questions": [
+   {
+    "prompt": "The UK trial lasted one year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Алты ай.",
+    "evidence": "reduced working hours for six months"
+   },
+   {
+    "prompt": "Workers in the trial earned less money.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жалақы азаймаған.",
+    "evidence": "without cutting salaries"
+   },
+   {
+    "prompt": "Which kinds of organisations took part?",
+    "options": [
+     "Only technology companies",
+     "A wide range of businesses and charities",
+     "Only government offices",
+     "Only large factories"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "banks, restaurants, software companies, charities and small factories took part",
+    "explain_kk": "Әртүрлі ұйымдар."
+   },
+   {
+    "prompt": "What happened to most companies' income?",
+    "options": [
+     "It stayed roughly the same",
+     "It fell sharply",
+     "It doubled",
+     "It was not measured"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "their income stayed roughly the same",
+    "explain_kk": "Шамамен өзгермеген."
+   },
+   {
+    "prompt": "Fewer employees quit their jobs during the trial.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жұмыстан кеткендер азайған.",
+    "evidence": "Fewer people left their jobs during the trial."
+   },
+   {
+    "prompt": "According to supporters, why can work be done in fewer days?",
+    "options": [
+     "Workers are paid more",
+     "Computers do most of the work",
+     "Holidays are shorter",
+     "Many normal working hours are wasted"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "many hours in a normal office week are wasted",
+    "explain_kk": "Көп уақыт босқа кетеді."
+   },
+   {
+    "prompt": "What is one criticism of the trial?",
+    "options": [
+     "It was too long",
+     "Workers were not asked",
+     "The companies chose to take part, so results may be too positive",
+     "It took place only in banks"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the companies chose to take part, so they were probably the ones most likely to succeed",
+    "explain_kk": "Өз еркімен қатысқан – табысқа бейім."
+   },
+   {
+    "prompt": "The government paid companies to join the trial.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мемлекет төлеуі туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some jobs cannot be ___ into fewer days because someone must be present. (1 word)",
+    "accept": [
+     "squeezed"
+    ],
+    "focus": "vocab",
+    "evidence": "cannot easily be squeezed into fewer days",
+    "explain_kk": "squeeze – сыйғызу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Employees felt less stressed and less ___. (1 word)",
+    "accept": [
+     "exhausted"
+    ],
+    "focus": "vocab",
+    "evidence": "less stressed and less exhausted",
+    "explain_kk": "exhausted – қатты шаршаған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bold",
+    "ipa": "/bəʊld/",
+    "pos": "adjective",
+    "kk": "батыл",
+    "example": "It was a bold decision."
+   },
+   {
+    "word": "trial",
+    "ipa": "/ˈtraɪəl/",
+    "pos": "noun",
+    "kk": "сынақ",
+    "example": "The new medicine is in a trial."
+   },
+   {
+    "word": "salaries",
+    "ipa": "/ˈsæləriz/",
+    "pos": "noun",
+    "kk": "жалақылар",
+    "example": "Teachers' salaries went up."
+   },
+   {
+    "word": "observers",
+    "ipa": "/əbˈzɜːvəz/",
+    "pos": "noun",
+    "kk": "бақылаушылар",
+    "example": "Observers watched the election."
+   },
+   {
+    "word": "exhausted",
+    "ipa": "/ɪɡˈzɔːstɪd/",
+    "pos": "adjective",
+    "kk": "әбден шаршаған",
+    "example": "I was exhausted after the race."
+   },
+   {
+    "word": "distractions",
+    "ipa": "/dɪˈstrækʃnz/",
+    "pos": "noun",
+    "kk": "алаңдататын нәрселер",
+    "example": "Phones are big distractions."
+   },
+   {
+    "word": "convinced",
+    "ipa": "/kənˈvɪnst/",
+    "pos": "adjective",
+    "kk": "сенімді, иланған",
+    "example": "I am not convinced it will work."
+   },
+   {
+    "word": "squeezed",
+    "ipa": "/skwiːzd/",
+    "pos": "verb",
+    "kk": "сыйғызылды",
+    "example": "She squeezed all her clothes into one bag."
+   },
+   {
+    "word": "pressure",
+    "ipa": "/ˈpreʃə/",
+    "pos": "noun",
+    "kk": "қысым",
+    "example": "Students feel pressure before exams."
+   },
+   {
+    "word": "debate",
+    "ipa": "/dɪˈbeɪt/",
+    "pos": "noun",
+    "kk": "пікірталас",
+    "example": "There is a debate about school uniforms."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-130",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The long journeys of birds",
+  "minutes": 8,
+  "text": [
+   "Every spring, the skies over Kazakhstan fill with birds returning from the south: cranes, geese, ducks and tiny songbirds. Every autumn they leave again. This regular journey between breeding areas and winter homes is called migration, and it is one of the greatest wonders of the natural world.",
+   "Why do birds travel so far? The main reason is food. In summer, northern regions have long days and huge numbers of insects and plants, which are perfect for raising chicks. In winter, this food disappears under snow and ice, so the birds move to warmer places where they can survive.",
+   "Some journeys are almost unbelievable. The Arctic tern flies from the Arctic to the Antarctic and back every year, covering around 70,000 kilometres. In 2022, a young bar-tailed godwit flew non-stop from Alaska to Tasmania, more than 13,000 kilometres, in eleven days. During the whole flight it did not eat, drink or land.",
+   "How do birds find their way? Scientists believe they use several tools at once. Many birds navigate by the position of the sun during the day and by the stars at night. They can also sense the Earth's magnetic field, which works like a natural compass. Near the end of their journey, they recognise rivers, mountains and coastlines, and some may even use smells.",
+   "Migration is extremely dangerous. Birds die from storms, hunger and exhaustion, and many crash into tall glass buildings, especially when cities are brightly lit at night. The loss of wetlands, where birds stop to rest and feed, is another serious threat. Kazakhstan's lakes and wetlands lie on an important flyway, or route, between Siberia and South Asia, so protecting them helps birds far beyond the country's borders.",
+   "Some cities now switch off unnecessary lights during migration seasons. It is a small change, but it saves thousands of lives every year."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main reason birds migrate?",
+    "options": [
+     "To escape predators",
+     "To find food",
+     "To find new partners",
+     "To avoid people"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "The main reason is food.",
+    "explain_kk": "Басты себеп – қорек."
+   },
+   {
+    "prompt": "Northern regions are good for raising chicks in summer.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Балапан өсіруге өте қолайлы.",
+    "evidence": "which are perfect for raising chicks"
+   },
+   {
+    "prompt": "The Arctic tern flies about 7,000 kilometres a year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "70 000 км.",
+    "evidence": "covering around 70,000 kilometres"
+   },
+   {
+    "prompt": "What was special about the bar-tailed godwit's flight in 2022?",
+    "options": [
+     "It flew without stopping for eleven days",
+     "It flew with other birds",
+     "It flew only at night",
+     "It was tracked by plane"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "flew non-stop from Alaska to Tasmania",
+    "explain_kk": "Тоқтамай он бір күн ұшқан."
+   },
+   {
+    "prompt": "What does the writer compare the Earth's magnetic field to?",
+    "options": [
+     "A map",
+     "A clock",
+     "A lamp",
+     "A compass"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "which works like a natural compass",
+    "explain_kk": "Табиғи компас."
+   },
+   {
+    "prompt": "All birds use smell to navigate during the whole journey.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбіреуі ғана, сапардың соңында.",
+    "evidence": "some may even use smells"
+   },
+   {
+    "prompt": "Why are brightly lit cities dangerous for birds?",
+    "options": [
+     "Birds become too hot",
+     "Lights scare away insects",
+     "Birds crash into glass buildings",
+     "Birds cannot sleep"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "many crash into tall glass buildings, especially when cities are brightly lit at night",
+    "explain_kk": "Шыны ғимараттарға соғылады."
+   },
+   {
+    "prompt": "Kazakhstan has built new wetlands for birds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Жаңа сулы-батпақты жер салу туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A ___ is a regular route that migrating birds use. (1 word)",
+    "accept": [
+     "flyway"
+    ],
+    "focus": "vocab",
+    "evidence": "lie on an important flyway, or route",
+    "explain_kk": "flyway – құстардың ұшу жолы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Many birds die from storms, hunger and ___. (1 word)",
+    "accept": [
+     "exhaustion"
+    ],
+    "focus": "vocab",
+    "evidence": "storms, hunger and exhaustion",
+    "explain_kk": "exhaustion – қалжырау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "breeding",
+    "ipa": "/ˈbriːdɪŋ/",
+    "pos": "noun",
+    "kk": "көбею, балапан басу",
+    "example": "Spring is the breeding season."
+   },
+   {
+    "word": "migration",
+    "ipa": "/maɪˈɡreɪʃn/",
+    "pos": "noun",
+    "kk": "миграция, қоныс аудару",
+    "example": "The migration of geese is amazing."
+   },
+   {
+    "word": "survive",
+    "ipa": "/səˈvaɪv/",
+    "pos": "verb",
+    "kk": "аман қалу",
+    "example": "Camels can survive without water for days."
+   },
+   {
+    "word": "navigate",
+    "ipa": "/ˈnævɪɡeɪt/",
+    "pos": "verb",
+    "kk": "бағыт табу",
+    "example": "Sailors navigate by the stars."
+   },
+   {
+    "word": "sense",
+    "ipa": "/sens/",
+    "pos": "verb",
+    "kk": "сезу",
+    "example": "Dogs can sense danger."
+   },
+   {
+    "word": "magnetic",
+    "ipa": "/mæɡˈnetɪk/",
+    "pos": "adjective",
+    "kk": "магниттік",
+    "example": "The Earth has a magnetic field."
+   },
+   {
+    "word": "recognise",
+    "ipa": "/ˈrekəɡnaɪz/",
+    "pos": "verb",
+    "kk": "тану",
+    "example": "I didn't recognise you."
+   },
+   {
+    "word": "exhaustion",
+    "ipa": "/ɪɡˈzɔːstʃən/",
+    "pos": "noun",
+    "kk": "қалжырау",
+    "example": "He fell asleep from exhaustion."
+   },
+   {
+    "word": "wetlands",
+    "ipa": "/ˈwetləndz/",
+    "pos": "noun",
+    "kk": "сулы-батпақты жерлер",
+    "example": "Wetlands are home to many birds."
+   },
+   {
+    "word": "threat",
+    "ipa": "/θret/",
+    "pos": "noun",
+    "kk": "қауіп",
+    "example": "Pollution is a threat to rivers."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

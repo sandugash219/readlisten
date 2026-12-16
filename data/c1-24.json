@@ -1,0 +1,1343 @@
+[
+ {
+  "id": "c1-r-216",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Ibn Khaldun and the rise and fall of dynasties",
+  "minutes": 13,
+  "text": [
+   "In 1377, a North African scholar and former statesman withdrew to a remote fortress in what is now Algeria and, in about five months, wrote the introduction to a planned history of the world. That introduction, known as the Muqaddimah, has outlived the history it was meant to introduce. Its author, Ibn Khaldun, born in Tunis in 1332, is now regarded by many as a forerunner of sociology, economics and the critical study of history.",
+   "Ibn Khaldun began by criticising his fellow historians. Too many of them, he complained, copied reports uncritically, accepting impossible numbers of soldiers or fantastic stories simply because respected authorities had recorded them. A historian, he argued, must test every report against an understanding of how societies actually work: what is possible given the size of a population, the resources of a region or the habits of a people. History, in other words, required a science of human society, which he set out to create.",
+   "At the heart of that science is the concept of asabiyya, usually translated as group solidarity or social cohesion. Ibn Khaldun observed that peoples living in harsh conditions, such as desert tribes, tended to develop intense loyalty to one another, because survival depended on mutual support. This solidarity gave them a military and political strength that settled, comfortable city dwellers lacked. When such a group conquered a city, it founded a new dynasty.",
+   "Success, however, contained the seeds of decline. Once in power, the ruling group gradually adopted the luxuries of urban life. Rulers began to rely on paid soldiers and officials rather than on the loyalty of their kin, and later generations, raised in comfort, lost the toughness and solidarity of their ancestors. Ibn Khaldun suggested that a dynasty typically lasted about three or four generations, roughly a hundred and twenty years, before it became vulnerable to a new group with stronger asabiyya. History thus moved in cycles rather than in a straight line of progress.",
+   "His observations on economics were equally striking. He noted that at the beginning of a dynasty, taxes were low but total revenue was high, because low rates encouraged people to work and trade. As rulers grew extravagant, they raised rates, which discouraged economic activity and eventually reduced revenue. Centuries later, this argument was cited by some modern politicians who advocated tax cuts, though economists debate how far the comparison holds.",
+   "Ibn Khaldun's own life illustrated the instability he described. He served, and quarrelled with, several rulers, was imprisoned, and in 1401 met the conqueror Timur outside besieged Damascus, leaving a vivid account of their conversations. The historian Arnold Toynbee later called the Muqaddimah the greatest work of its kind ever created. Whether or not one accepts that judgement, his insistence that history should be explained by social causes rather than by chance or divine will remains remarkably modern."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To describe the history of Tunis",
+     "To present Ibn Khaldun's ideas about society, history and economics",
+     "To criticise modern tax policies",
+     "To tell the story of Timur's conquests"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "his insistence that history should be explained by social causes",
+    "explain_kk": "Ибн Халдунның идеялары."
+   },
+   {
+    "prompt": "The Muqaddimah is better known than the history it introduced.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Кіріспе танымалырақ.",
+    "evidence": "has outlived the history it was meant to introduce"
+   },
+   {
+    "prompt": "What was Ibn Khaldun's main criticism of other historians?",
+    "options": [
+     "They accepted reports without checking whether they were plausible",
+     "They wrote too slowly",
+     "They ignored religion",
+     "They wrote only about cities"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "copied reports uncritically, accepting impossible numbers",
+    "explain_kk": "Сынсыз көшірген."
+   },
+   {
+    "prompt": "According to Ibn Khaldun, why did desert tribes develop strong asabiyya?",
+    "options": [
+     "They were richer than city dwellers",
+     "They were ruled by strong kings",
+     "They had paid armies",
+     "Their survival depended on supporting one another"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "because survival depended on mutual support",
+    "explain_kk": "Өмір сүру өзара көмекке байланысты."
+   },
+   {
+    "prompt": "The phrase 'contained the seeds of decline' suggests that",
+    "options": [
+     "dynasties failed because of poor farming",
+     "decline was impossible",
+     "success itself produced the causes of later weakness",
+     "rulers planted gardens"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "Success, however, contained the seeds of decline",
+    "explain_kk": "Табыстың өзінде құлдыраудың себебі бар."
+   },
+   {
+    "prompt": "Which change weakened ruling dynasties over time?",
+    "options": [
+     "Moving back to the desert",
+     "Increasing reliance on paid soldiers and officials",
+     "Reducing luxury",
+     "Forming alliances with tribes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Rulers began to rely on paid soldiers and officials rather than on the loyalty of their kin",
+    "explain_kk": "Жалдамалы әскерге сүйену."
+   },
+   {
+    "prompt": "Ibn Khaldun saw history as steady progress in one direction.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Циклдік деп санаған.",
+    "evidence": "History thus moved in cycles rather than in a straight line of progress"
+   },
+   {
+    "prompt": "According to the text, a typical dynasty lasted around 120 years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шамамен 120 жыл.",
+    "evidence": "roughly a hundred and twenty years"
+   },
+   {
+    "prompt": "What did Ibn Khaldun observe about taxation?",
+    "options": [
+     "Low rates at the start of a dynasty produced high total revenue",
+     "High rates always increase revenue",
+     "Taxes have no effect on trade",
+     "Only cities should pay tax"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "taxes were low but total revenue was high",
+    "explain_kk": "Төмен мөлшерлеме – жоғары түсім."
+   },
+   {
+    "prompt": "What is the writer's attitude towards modern politicians' use of his tax argument?",
+    "options": [
+     "Fully supportive",
+     "Strongly hostile",
+     "Uninterested",
+     "Cautious, noting that the comparison is debated"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "though economists debate how far the comparison holds",
+    "explain_kk": "Сақтықпен."
+   },
+   {
+    "prompt": "Ibn Khaldun refused to meet Timur.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кездескен.",
+    "evidence": "in 1401 met the conqueror Timur outside besieged Damascus"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Asabiyya is usually translated as group solidarity or social ___. (1 word)",
+    "accept": [
+     "cohesion"
+    ],
+    "focus": "vocab",
+    "evidence": "group solidarity or social cohesion",
+    "explain_kk": "cohesion – бірлік, топтасу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Arnold Toynbee called the Muqaddimah the greatest work of its ___. (1 word)",
+    "accept": [
+     "kind"
+    ],
+    "focus": "vocab",
+    "evidence": "the greatest work of its kind",
+    "explain_kk": "kind – түр."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "statesman",
+    "ipa": "/ˈsteɪtsmən/",
+    "pos": "noun",
+    "kk": "мемлекет қайраткері",
+    "example": "A respected statesman."
+   },
+   {
+    "word": "forerunner",
+    "ipa": "/ˈfɔːrʌnə/",
+    "pos": "noun",
+    "kk": "бастаушы, ізашар",
+    "example": "The forerunner of the modern car."
+   },
+   {
+    "word": "uncritically",
+    "ipa": "/ʌnˈkrɪtɪkli/",
+    "pos": "adverb",
+    "kk": "сынсыз",
+    "example": "Accept claims uncritically."
+   },
+   {
+    "word": "solidarity",
+    "ipa": "/ˌsɒlɪˈdærəti/",
+    "pos": "noun",
+    "kk": "ынтымақтастық",
+    "example": "Workers' solidarity."
+   },
+   {
+    "word": "cohesion",
+    "ipa": "/kəʊˈhiːʒn/",
+    "pos": "noun",
+    "kk": "бірлік, тұтастық",
+    "example": "Social cohesion."
+   },
+   {
+    "word": "mutual",
+    "ipa": "/ˈmjuːtʃuəl/",
+    "pos": "adjective",
+    "kk": "өзара",
+    "example": "Mutual respect."
+   },
+   {
+    "word": "dynasty",
+    "ipa": "/ˈdɪnəsti/",
+    "pos": "noun",
+    "kk": "әулет",
+    "example": "A royal dynasty."
+   },
+   {
+    "word": "kin",
+    "ipa": "/kɪn/",
+    "pos": "noun",
+    "kk": "туыстар",
+    "example": "Next of kin."
+   },
+   {
+    "word": "vulnerable",
+    "ipa": "/ˈvʌlnərəbl/",
+    "pos": "adjective",
+    "kk": "осал",
+    "example": "Vulnerable to attack."
+   },
+   {
+    "word": "extravagant",
+    "ipa": "/ɪkˈstrævəɡənt/",
+    "pos": "adjective",
+    "kk": "ысырапшыл",
+    "example": "An extravagant lifestyle."
+   },
+   {
+    "word": "besieged",
+    "ipa": "/bɪˈsiːdʒd/",
+    "pos": "adjective",
+    "kk": "қоршаудағы",
+    "example": "A besieged city."
+   },
+   {
+    "word": "insistence",
+    "ipa": "/ɪnˈsɪstəns/",
+    "pos": "noun",
+    "kk": "талап ету, табандылық",
+    "example": "His insistence on detail."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-217",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "language",
+  "title": "Does your language shape how you think?",
+  "minutes": 13,
+  "text": [
+   "Few ideas in the study of language have been as popular, or as controversial, as the claim that the language we speak shapes the way we think. Known as linguistic relativity, or the Sapir-Whorf hypothesis after the American linguist Edward Sapir and his student Benjamin Lee Whorf, it suggests that speakers of different languages experience the world in systematically different ways.",
+   "Whorf was an unusual scholar. Trained as a chemical engineer, he worked for a fire insurance company, and some of his earliest examples came from accident reports. He noticed, for instance, that workers behaved carelessly around petrol drums labelled 'empty', even though such drums were full of explosive vapour. The word, he argued, led them to think of the drums as harmless. In the 1930s, he went further, claiming that the Hopi language of Arizona contained no words or grammatical forms referring to time as we understand it, and that Hopi speakers therefore had a fundamentally different conception of time.",
+   "These claims did not survive close examination. In 1983, the linguist Ekkehart Malotki published a detailed study showing that Hopi does in fact have a rich vocabulary for time, including words for days, seasons and units of time. A similar fate befell the famous assertion that the Inuit have dozens or even hundreds of words for snow, which grew with each retelling and was later exposed as a myth built on a misunderstanding of how such languages form words. By the 1990s, influential scholars such as Steven Pinker were dismissing strong versions of linguistic relativity as discredited.",
+   "Researchers now distinguish between two versions of the idea. The strong version, linguistic determinism, holds that language imprisons thought, so that we cannot think what our language cannot express. Almost no one accepts this today; people constantly think about things for which they lack words, and translation, however imperfect, is possible. The weak version, by contrast, proposes only that language influences certain habits of attention and memory.",
+   "Here the evidence is more intriguing. Russian has separate basic words for light blue (goluboy) and dark blue (siniy), and experiments have found that Russian speakers are slightly faster than English speakers at distinguishing shades that fall across this boundary. Speakers of Guugu Yimithirr, an Aboriginal language of Australia, describe locations using compass directions rather than words like 'left' and 'right', saying, for example, that a cup is north of a plate. They maintain a remarkable sense of orientation at all times, even indoors and in unfamiliar places.",
+   "The effects identified so far tend to be modest and specific rather than dramatic. Language, it seems, does not lock us into separate mental worlds, but it may act like a habit of attention, nudging speakers to notice some distinctions more readily than others. For anyone who speaks two or more languages, such as Kazakh and Russian, that is perhaps a familiar experience."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to learn Russian colours",
+     "Whorf's career in fire insurance",
+     "The history and current status of the idea that language shapes thought",
+     "Why the Hopi language is disappearing"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "the claim that the language we speak shapes the way we think",
+    "explain_kk": "Тіл мен ойлау байланысы туралы гипотеза."
+   },
+   {
+    "prompt": "Whorf was trained as a professional linguist from the start of his career.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Химия инженері болған.",
+    "evidence": "Trained as a chemical engineer"
+   },
+   {
+    "prompt": "What point did Whorf make with the 'empty' petrol drums?",
+    "options": [
+     "Workers could not read the labels",
+     "A word could lead people to misjudge a real danger",
+     "Petrol drums should be kept full",
+     "Insurance reports were inaccurate"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The word, he argued, led them to think of the drums as harmless",
+    "explain_kk": "Сөз қауіпті жасырған."
+   },
+   {
+    "prompt": "What did Malotki's study show?",
+    "options": [
+     "Hopi has an extensive vocabulary for time",
+     "Hopi has no words for time",
+     "Whorf had never visited Arizona",
+     "Hopi is related to Russian"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Hopi does in fact have a rich vocabulary for time",
+    "explain_kk": "Уақытқа қатысты сөздер көп."
+   },
+   {
+    "prompt": "The word 'befell' in paragraph 3 is closest in meaning to",
+    "options": [
+     "helped",
+     "described",
+     "replaced",
+     "happened to"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "A similar fate befell the famous assertion",
+    "explain_kk": "befall – басына түсу."
+   },
+   {
+    "prompt": "The claim about Inuit words for snow became more exaggerated over time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Әр айтылған сайын өскен.",
+    "evidence": "which grew with each retelling"
+   },
+   {
+    "prompt": "Which statement best describes linguistic determinism?",
+    "options": [
+     "Language influences memory slightly",
+     "All languages are the same",
+     "Language prevents us from thinking what it cannot express",
+     "Thought shapes language"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "language imprisons thought, so that we cannot think what our language cannot express",
+    "explain_kk": "Тіл ойды шектейді."
+   },
+   {
+    "prompt": "Why does almost nobody accept the strong version today?",
+    "options": [
+     "Experiments have not been done",
+     "People often think about things they have no words for",
+     "Pinker supports it",
+     "Translation is impossible"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "people constantly think about things for which they lack words",
+    "explain_kk": "Сөзсіз де ойлай аламыз."
+   },
+   {
+    "prompt": "Russian speakers were found to be much slower at distinguishing shades of blue.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сәл жылдамырақ.",
+    "evidence": "Russian speakers are slightly faster than English speakers"
+   },
+   {
+    "prompt": "What is special about speakers of Guugu Yimithirr?",
+    "options": [
+     "They use compass directions and keep a strong sense of orientation",
+     "They have no words for location",
+     "They cannot go indoors",
+     "They use only 'left' and 'right'"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "describe locations using compass directions",
+    "explain_kk": "Компас бағыттары."
+   },
+   {
+    "prompt": "What is the writer's overall conclusion?",
+    "options": [
+     "Language has no effect on thought",
+     "Language traps us in separate mental worlds",
+     "The question cannot be studied",
+     "Language has modest, specific effects on attention"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "The effects identified so far tend to be modest and specific rather than dramatic",
+    "explain_kk": "Шектеулі, нақты әсер."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The strong version of the idea is called linguistic ___. (1 word)",
+    "accept": [
+     "determinism"
+    ],
+    "focus": "vocab",
+    "evidence": "The strong version, linguistic determinism",
+    "explain_kk": "determinism – детерминизм."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Language may act like a habit of ___, nudging speakers to notice some distinctions. (1 word)",
+    "accept": [
+     "attention"
+    ],
+    "focus": "vocab",
+    "evidence": "it may act like a habit of attention",
+    "explain_kk": "attention – назар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "controversial",
+    "ipa": "/ˌkɒntrəˈvɜːʃl/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "A controversial decision."
+   },
+   {
+    "word": "systematically",
+    "ipa": "/ˌsɪstəˈmætɪkli/",
+    "pos": "adverb",
+    "kk": "жүйелі түрде",
+    "example": "Systematically different."
+   },
+   {
+    "word": "vapour",
+    "ipa": "/ˈveɪpə/",
+    "pos": "noun",
+    "kk": "бу",
+    "example": "Water vapour."
+   },
+   {
+    "word": "conception",
+    "ipa": "/kənˈsepʃn/",
+    "pos": "noun",
+    "kk": "түсінік, ұғым",
+    "example": "A conception of time."
+   },
+   {
+    "word": "befell",
+    "ipa": "/bɪˈfel/",
+    "pos": "verb",
+    "kk": "басына түсті",
+    "example": "Disaster befell the town."
+   },
+   {
+    "word": "assertion",
+    "ipa": "/əˈsɜːʃn/",
+    "pos": "noun",
+    "kk": "тұжырым, мәлімдеме",
+    "example": "A bold assertion."
+   },
+   {
+    "word": "discredited",
+    "ipa": "/dɪsˈkredɪtɪd/",
+    "pos": "adjective",
+    "kk": "беделі түскен, теріске шығарылған",
+    "example": "A discredited theory."
+   },
+   {
+    "word": "imprisons",
+    "ipa": "/ɪmˈprɪznz/",
+    "pos": "verb",
+    "kk": "қамайды, шектейді",
+    "example": "Fear imprisons us."
+   },
+   {
+    "word": "intriguing",
+    "ipa": "/ɪnˈtriːɡɪŋ/",
+    "pos": "adjective",
+    "kk": "қызықтыратын",
+    "example": "An intriguing idea."
+   },
+   {
+    "word": "orientation",
+    "ipa": "/ˌɔːriənˈteɪʃn/",
+    "pos": "noun",
+    "kk": "бағдар",
+    "example": "A sense of orientation."
+   },
+   {
+    "word": "modest",
+    "ipa": "/ˈmɒdɪst/",
+    "pos": "adjective",
+    "kk": "шамалы, қарапайым",
+    "example": "A modest effect."
+   },
+   {
+    "word": "nudging",
+    "ipa": "/ˈnʌdʒɪŋ/",
+    "pos": "verb",
+    "kk": "ақырын итермелеу",
+    "example": "Nudging people to save."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-218",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The Higgs boson: finding the field that gives mass",
+  "minutes": 13,
+  "text": [
+   "On 4 July 2012, physicists packed into an auditorium at CERN, the European laboratory for particle physics near Geneva, while many more watched online. When the spokespeople of two huge experiments, ATLAS and CMS, presented their results, the audience burst into applause. Among those present was the 83-year-old British physicist Peter Higgs, who was seen wiping tears from his eyes. Almost half a century after he and several other theorists had predicted it, a new particle consistent with the Higgs boson had been found.",
+   "The particle was the final missing piece of the Standard Model, the theory that describes the fundamental particles of matter and three of the four forces that act between them. The model had been extraordinarily successful, but it faced a puzzle. Its equations worked elegantly only if particles had no mass, yet many of them, such as electrons and the particles that carry the weak nuclear force, clearly do.",
+   "In 1964, several physicists working independently, including Higgs and the Belgian pair François Englert and Robert Brout, proposed a solution. They suggested that the universe is filled with an invisible field, now called the Higgs field. Particles that interact strongly with this field behave as if they are heavy; those that interact weakly are light; and some, such as photons, the particles of light, do not interact with it at all and remain massless. A popular analogy compares the field to a crowded room at a party: a celebrity moving through it is constantly slowed by admirers, while an unknown guest passes through easily.",
+   "There is an important qualification. The Higgs field gives mass to elementary particles, but it accounts for only a small fraction of the mass of everyday objects. Most of the mass of protons and neutrons, and therefore of us, comes from the energy of the strong force binding quarks together, in accordance with Einstein's equation linking mass and energy.",
+   "If the field exists, disturbing it should produce a particle, the Higgs boson. Finding it required the Large Hadron Collider, a ring 27 kilometres long buried beneath the French-Swiss border, in which protons are smashed together at nearly the speed of light. The boson decays almost instantly, so physicists had to search for the patterns of particles it leaves behind among billions of collisions. Only when the statistical evidence reached the strict standard of 'five sigma', meaning that the chance of the signal being a random fluctuation was less than one in a few million, did they announce a discovery.",
+   "In 2013, Higgs and Englert received the Nobel Prize in Physics; Brout had died in 2011. The particle is often called the 'God particle', a nickname taken from a popular book that most physicists dislike. Higgs, a modest man, reportedly found it embarrassing. For physicists, the discovery was both a triumph and a frustration: it confirmed the Standard Model, but it has not yet revealed the new physics that might explain mysteries such as dark matter."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "The history of CERN's buildings",
+     "Einstein's theory of relativity",
+     "The prediction and discovery of the Higgs boson and its meaning",
+     "How to become a physicist"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "a new particle consistent with the Higgs boson had been found",
+    "explain_kk": "Хиггс бозоны."
+   },
+   {
+    "prompt": "Peter Higgs was present at the 2012 announcement.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қатысқан.",
+    "evidence": "Among those present was the 83-year-old British physicist Peter Higgs"
+   },
+   {
+    "prompt": "What puzzle did the Standard Model face?",
+    "options": [
+     "It could not explain light",
+     "Its equations worked best if particles had no mass, though many do",
+     "It had too many forces",
+     "It contradicted experiments on electrons"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Its equations worked elegantly only if particles had no mass",
+    "explain_kk": "Массасыз бөлшектер ғана."
+   },
+   {
+    "prompt": "Higgs was the only scientist to propose the field in 1964.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше ғалым ұсынған.",
+    "evidence": "several physicists working independently, including Higgs and the Belgian pair"
+   },
+   {
+    "prompt": "According to the theory, why are photons massless?",
+    "options": [
+     "They do not interact with the Higgs field",
+     "They move too slowly",
+     "They interact strongly with it",
+     "They are destroyed by it"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "do not interact with it at all and remain massless",
+    "explain_kk": "Өріспен әрекеттеспейді."
+   },
+   {
+    "prompt": "What does the party analogy illustrate?",
+    "options": [
+     "How particles are created",
+     "Why parties are crowded",
+     "How the LHC works",
+     "How stronger interaction with the field means more mass"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a celebrity moving through it is constantly slowed by admirers",
+    "explain_kk": "Көбірек әрекеттесу – ауырырақ."
+   },
+   {
+    "prompt": "What 'important qualification' does the writer make?",
+    "options": [
+     "The Higgs field explains all mass in the universe",
+     "The field does not exist",
+     "Most of the mass of ordinary matter comes from the strong force",
+     "Electrons have no mass"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Most of the mass of protons and neutrons, and therefore of us, comes from the energy of the strong force",
+    "explain_kk": "Массаның көбі – күшті әсерлесуден."
+   },
+   {
+    "prompt": "Why was finding the boson difficult?",
+    "options": [
+     "It lasts for a very long time",
+     "It decays almost immediately and must be identified from its products",
+     "It is too heavy to move",
+     "It only appears in space"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "The boson decays almost instantly",
+    "explain_kk": "Бірден ыдырайды."
+   },
+   {
+    "prompt": "The word 'fluctuation' in paragraph 5 is closest in meaning to",
+    "options": [
+     "a small irregular change",
+     "a permanent increase",
+     "a new particle",
+     "an error in the machine"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "a random fluctuation",
+    "explain_kk": "fluctuation – ауытқу, тербеліс."
+   },
+   {
+    "prompt": "Brout shared the 2013 Nobel Prize.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ол 2011 жылы қайтыс болған.",
+    "evidence": "Brout had died in 2011"
+   },
+   {
+    "prompt": "What is the writer's view of the discovery's significance?",
+    "options": [
+     "It solved every remaining question in physics",
+     "It disproved the Standard Model",
+     "It was unimportant",
+     "It was a triumph but has not yet revealed new physics"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "both a triumph and a frustration",
+    "explain_kk": "Жеңіс әрі көңіл толмау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Large Hadron Collider is a ring 27 kilometres long, ___ beneath the French-Swiss border. (1 word)",
+    "accept": [
+     "buried"
+    ],
+    "focus": "vocab",
+    "evidence": "buried beneath the French-Swiss border",
+    "explain_kk": "buried – жер астында."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Physicists required the standard of five ___ before announcing a discovery. (1 word)",
+    "accept": [
+     "sigma"
+    ],
+    "focus": "vocab",
+    "evidence": "the strict standard of 'five sigma'",
+    "explain_kk": "sigma – сигма."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "auditorium",
+    "ipa": "/ˌɔːdɪˈtɔːriəm/",
+    "pos": "noun",
+    "kk": "аудитория, зал",
+    "example": "A packed auditorium."
+   },
+   {
+    "word": "consistent",
+    "ipa": "/kənˈsɪstənt/",
+    "pos": "adjective",
+    "kk": "сәйкес",
+    "example": "Consistent with the data."
+   },
+   {
+    "word": "fundamental",
+    "ipa": "/ˌfʌndəˈmentl/",
+    "pos": "adjective",
+    "kk": "іргелі",
+    "example": "Fundamental particles."
+   },
+   {
+    "word": "elegantly",
+    "ipa": "/ˈelɪɡəntli/",
+    "pos": "adverb",
+    "kk": "талғампаз, әсем",
+    "example": "Elegantly simple."
+   },
+   {
+    "word": "independently",
+    "ipa": "/ˌɪndɪˈpendəntli/",
+    "pos": "adverb",
+    "kk": "бір-бірінен тәуелсіз",
+    "example": "Working independently."
+   },
+   {
+    "word": "analogy",
+    "ipa": "/əˈnælədʒi/",
+    "pos": "noun",
+    "kk": "ұқсастық, аналогия",
+    "example": "A useful analogy."
+   },
+   {
+    "word": "qualification",
+    "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+    "pos": "noun",
+    "kk": "ескертпе, шектеу",
+    "example": "An important qualification."
+   },
+   {
+    "word": "elementary",
+    "ipa": "/ˌelɪˈmentri/",
+    "pos": "adjective",
+    "kk": "қарапайым, элементар",
+    "example": "Elementary particles."
+   },
+   {
+    "word": "binding",
+    "ipa": "/ˈbaɪndɪŋ/",
+    "pos": "verb",
+    "kk": "байланыстыру",
+    "example": "Binding quarks together."
+   },
+   {
+    "word": "decays",
+    "ipa": "/dɪˈkeɪz/",
+    "pos": "verb",
+    "kk": "ыдырайды",
+    "example": "The atom decays."
+   },
+   {
+    "word": "fluctuation",
+    "ipa": "/ˌflʌktʃuˈeɪʃn/",
+    "pos": "noun",
+    "kk": "ауытқу",
+    "example": "Price fluctuation."
+   },
+   {
+    "word": "triumph",
+    "ipa": "/ˈtraɪʌmf/",
+    "pos": "noun",
+    "kk": "жеңіс, салтанат",
+    "example": "A scientific triumph."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-219",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Veblen and the economics of showing off",
+  "minutes": 13,
+  "text": [
+   "Why would anyone pay several thousand dollars for a handbag that holds no more than a cheap one, or a watch that tells time no better than a phone? Standard economic theory, which assumes that consumers buy goods for their practical usefulness, struggles to explain such choices. More than a century ago, the American economist Thorstein Veblen offered an answer that remains provocative: much of what we buy, he argued, is bought not to be used but to be seen.",
+   "Veblen, the son of Norwegian immigrant farmers in the American Midwest, was an outsider in academic life, known for his eccentric manners and his sharp, ironic style. In 1899, he published 'The Theory of the Leisure Class', a study of the wealthy elite of America's so-called Gilded Age, an era of enormous industrial fortunes and lavish displays of wealth.",
+   "Veblen introduced two famous terms. The first, conspicuous leisure, referred to the visible avoidance of productive work. In earlier societies, he argued, the highest status belonged to those who could demonstrate that they did not need to labour: nobles, priests and warriors. Long fingernails, elaborate clothing that made physical work impossible and the cultivation of useless skills all served as evidence of such freedom. The second term, conspicuous consumption, described spending designed to display wealth and thus to claim social standing. In a large, anonymous industrial society, where neighbours might not know one's family or history, visible spending became the most effective way to signal status.",
+   "Crucially, Veblen saw this behaviour as competitive and endless. Each social class tended to imitate the consumption of the class above it, a process he called pecuniary emulation. As a result, no level of spending could ever be enough, because the standard kept rising.",
+   "His analysis also identified a category of goods that seemed to defy the basic law of demand. Normally, when the price of a product rises, people buy less of it. For certain luxury goods, however, a higher price can increase demand, precisely because the high price is what makes them desirable as symbols. Economists now call these Veblen goods. Some luxury brands are said to have raised prices deliberately, or even destroyed unsold stock, to protect their exclusive image.",
+   "Critics have pointed out that Veblen's account can be too cynical, treating almost every purchase as a form of showing off and neglecting genuine pleasure, craftsmanship or taste. Yet his ideas have found new life in the age of social media, where holidays, meals and possessions are photographed and shared with large audiences. Some researchers argue that today's elites increasingly prefer inconspicuous consumption: spending on education, health, organic food and experiences that signal status more subtly. If so, the form of showing off may have changed, but Veblen's central insight, that consumption is also a language of social position, appears as relevant as ever."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Luxury handbags are poor value",
+     "Veblen was a successful businessman",
+     "Veblen argued that much consumption serves to display social status",
+     "Social media has ended conspicuous consumption"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "much of what we buy, he argued, is bought not to be used but to be seen",
+    "explain_kk": "Тұтыну мәртебе көрсету үшін."
+   },
+   {
+    "prompt": "What does the writer suggest about standard economic theory?",
+    "options": [
+     "It fully explains luxury purchases",
+     "It has difficulty explaining purchases made for display",
+     "It was invented by Veblen",
+     "It ignores prices"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "struggles to explain such choices",
+    "explain_kk": "Түсіндіре алмайды."
+   },
+   {
+    "prompt": "Veblen was a typical member of the academic establishment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сырт адам болған.",
+    "evidence": "was an outsider in academic life"
+   },
+   {
+    "prompt": "What was the purpose of conspicuous leisure?",
+    "options": [
+     "To show that one did not need to do productive work",
+     "To relax after hard work",
+     "To develop practical skills",
+     "To save money"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the visible avoidance of productive work",
+    "explain_kk": "Еңбек етпейтінін көрсету."
+   },
+   {
+    "prompt": "Why did visible spending become important in industrial societies, according to Veblen?",
+    "options": [
+     "People were poorer",
+     "Leisure was illegal",
+     "Prices were lower",
+     "Neighbours often did not know each other's background"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "where neighbours might not know one's family or history",
+    "explain_kk": "Бір-бірін танымайды."
+   },
+   {
+    "prompt": "What is 'pecuniary emulation'?",
+    "options": [
+     "Saving money for the future",
+     "Paying taxes",
+     "Imitating the spending of a higher social class",
+     "Working for money"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Each social class tended to imitate the consumption of the class above it",
+    "explain_kk": "Жоғары таптың тұтынуына еліктеу."
+   },
+   {
+    "prompt": "Veblen believed there was a natural limit to competitive spending.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шегі жоқ.",
+    "evidence": "no level of spending could ever be enough"
+   },
+   {
+    "prompt": "What makes Veblen goods unusual?",
+    "options": [
+     "They are always cheap",
+     "Demand can rise when their price rises",
+     "They cannot be sold",
+     "They are only bought by companies"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a higher price can increase demand",
+    "explain_kk": "Баға өссе – сұраныс өседі."
+   },
+   {
+    "prompt": "The word 'defy' in paragraph 5 is closest in meaning to",
+    "options": [
+     "contradict",
+     "support",
+     "explain",
+     "measure"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "seemed to defy the basic law of demand",
+    "explain_kk": "defy – қарсы шығу."
+   },
+   {
+    "prompt": "Veblen wrote a second book about social media.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "prompt": "How does the writer evaluate Veblen's ideas in the final paragraph?",
+    "options": [
+     "They are entirely outdated",
+     "They are completely correct",
+     "They only apply to the 19th century",
+     "They have weaknesses but remain relevant"
+    ],
+    "answer": 3,
+    "focus": "attitude",
+    "evidence": "appears as relevant as ever",
+    "explain_kk": "Кемшілігі бар, бірақ өзекті."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Veblen studied the elite of America's so-called ___ Age. (1 word)",
+    "accept": [
+     "Gilded"
+    ],
+    "focus": "vocab",
+    "evidence": "America's so-called Gilded Age",
+    "explain_kk": "Gilded Age – «жалатылған ғасыр»."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Today's elites may prefer ___ consumption, which signals status more subtly. (1 word)",
+    "accept": [
+     "inconspicuous"
+    ],
+    "focus": "vocab",
+    "evidence": "increasingly prefer inconspicuous consumption",
+    "explain_kk": "inconspicuous – көзге түспейтін."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "provocative",
+    "ipa": "/prəˈvɒkətɪv/",
+    "pos": "adjective",
+    "kk": "арандатушы, ой салатын",
+    "example": "A provocative idea."
+   },
+   {
+    "word": "eccentric",
+    "ipa": "/ɪkˈsentrɪk/",
+    "pos": "adjective",
+    "kk": "оғаш, ерекше",
+    "example": "An eccentric professor."
+   },
+   {
+    "word": "lavish",
+    "ipa": "/ˈlævɪʃ/",
+    "pos": "adjective",
+    "kk": "сән-салтанатты",
+    "example": "A lavish party."
+   },
+   {
+    "word": "conspicuous",
+    "ipa": "/kənˈspɪkjuəs/",
+    "pos": "adjective",
+    "kk": "көзге түсетін",
+    "example": "Conspicuous wealth."
+   },
+   {
+    "word": "elaborate",
+    "ipa": "/ɪˈlæbərət/",
+    "pos": "adjective",
+    "kk": "күрделі, мұқият жасалған",
+    "example": "An elaborate design."
+   },
+   {
+    "word": "anonymous",
+    "ipa": "/əˈnɒnɪməs/",
+    "pos": "adjective",
+    "kk": "белгісіз, аты-жөнсіз",
+    "example": "An anonymous city."
+   },
+   {
+    "word": "pecuniary",
+    "ipa": "/pɪˈkjuːniəri/",
+    "pos": "adjective",
+    "kk": "ақшалай",
+    "example": "Pecuniary interests."
+   },
+   {
+    "word": "emulation",
+    "ipa": "/ˌemjuˈleɪʃn/",
+    "pos": "noun",
+    "kk": "еліктеу",
+    "example": "Emulation of the rich."
+   },
+   {
+    "word": "defy",
+    "ipa": "/dɪˈfaɪ/",
+    "pos": "verb",
+    "kk": "қарсы шығу",
+    "example": "Defy expectations."
+   },
+   {
+    "word": "exclusive",
+    "ipa": "/ɪkˈskluːsɪv/",
+    "pos": "adjective",
+    "kk": "айрықша, тек таңдаулыларға арналған",
+    "example": "An exclusive club."
+   },
+   {
+    "word": "cynical",
+    "ipa": "/ˈsɪnɪkl/",
+    "pos": "adjective",
+    "kk": "циник, сенімсіз",
+    "example": "A cynical view."
+   },
+   {
+    "word": "craftsmanship",
+    "ipa": "/ˈkrɑːftsmənʃɪp/",
+    "pos": "noun",
+    "kk": "шеберлік",
+    "example": "Fine craftsmanship."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-220",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Nietzsche: 'God is dead' and what comes after",
+  "minutes": 13,
+  "text": [
+   "Few phrases in the history of philosophy are quoted as often, or misunderstood as widely, as Friedrich Nietzsche's declaration that 'God is dead'. It appears in his book 'The Gay Science', published in 1882, in a short parable. A madman runs into a marketplace in the bright morning with a lit lantern, crying that he is looking for God. The people gathered there, many of whom do not believe in God, laugh at him. The madman then announces that God is dead, and that 'we have killed him'.",
+   "Nietzsche was not simply announcing his own atheism, which was hardly original in the late nineteenth century. Nor was he celebrating. The madman's point is that the people in the marketplace have not grasped the consequences of what has happened. For centuries, belief in God had provided Europe with the foundation of its morality, its sense of meaning and its idea of truth. With the decline of that belief, driven by science, historical criticism and modern life, the foundation had collapsed, yet people continued to live as though nothing had changed. The madman eventually concludes that he has come too early: the event is still on its way to them.",
+   "Nietzsche feared that the result would be nihilism, the belief that nothing has value and life has no meaning. If the old values could no longer be justified, people might drift into despair or apathy, or seek new absolute authorities to replace the old one. Some readers have seen in this a prophecy of the mass political movements of the twentieth century.",
+   "His response was not to restore the old faith but to call for a 'revaluation of all values'. Human beings, he suggested, must take responsibility for creating values themselves. In 'Thus Spoke Zarathustra' he introduced the figure of the Übermensch, often translated as 'overman' or 'superman', a human being who affirms life and creates meaning without relying on external guarantees.",
+   "Perhaps his most striking test of such affirmation is the thought experiment of eternal recurrence. Suppose, he wrote, that a demon told you that you would have to live your life again, exactly as it is, an infinite number of times, with every pain and every joy repeated in the same order. Would you curse the demon, or welcome the news? The ideal, for Nietzsche, was amor fati, a love of one's fate so complete that one would wish nothing to be different.",
+   "Nietzsche's later reputation was distorted. After his mental collapse in 1889, his sister, Elisabeth Förster-Nietzsche, took control of his writings, editing and arranging them to fit her own nationalist and antisemitic views. The Nazis later claimed him as a forerunner, although Nietzsche had openly despised antisemitism and German nationalism. Scholars have since worked to separate his thought from this misuse. Read carefully, he emerges less as a prophet of power than as a demanding diagnostician of modern culture, asking how we might live well once the old certainties are gone."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To prove that God does not exist",
+     "To tell the life story of Nietzsche's sister",
+     "To explain what Nietzsche meant by 'God is dead' and his response to it",
+     "To describe nineteenth-century markets"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "Nietzsche was not simply announcing his own atheism",
+    "explain_kk": "«Құдай өлді» сөзінің мағынасы."
+   },
+   {
+    "prompt": "The people in the marketplace laugh at the madman.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Күледі.",
+    "evidence": "laugh at him"
+   },
+   {
+    "prompt": "Why does the writer say Nietzsche was not 'simply announcing his own atheism'?",
+    "options": [
+     "Atheism was illegal",
+     "His real concern was the consequences of the loss of belief",
+     "He was deeply religious",
+     "He was quoting someone else"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "have not grasped the consequences of what has happened",
+    "explain_kk": "Салдары маңызды."
+   },
+   {
+    "prompt": "What does the madman mean when he says he has come too early?",
+    "options": [
+     "People have not yet understood the significance of the event",
+     "He arrived before the market opened",
+     "God will return",
+     "He was not invited"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the event is still on its way to them",
+    "explain_kk": "Адамдар әлі түсінбеді."
+   },
+   {
+    "prompt": "What is nihilism, as described in the text?",
+    "options": [
+     "Belief in many gods",
+     "A political party",
+     "A scientific method",
+     "The belief that nothing has value and life is meaningless"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the belief that nothing has value and life has no meaning",
+    "explain_kk": "Құндылықтың жоқтығы."
+   },
+   {
+    "prompt": "Nietzsche called for a return to traditional religious faith.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қайтаруды емес.",
+    "evidence": "His response was not to restore the old faith"
+   },
+   {
+    "prompt": "What is characteristic of the Übermensch?",
+    "options": [
+     "Obeying external authorities",
+     "Physical strength above all",
+     "Creating meaning and affirming life without external guarantees",
+     "Avoiding responsibility"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "affirms life and creates meaning without relying on external guarantees",
+    "explain_kk": "Мәнді өзі жасайды."
+   },
+   {
+    "prompt": "What is the purpose of the eternal recurrence thought experiment?",
+    "options": [
+     "To predict the future",
+     "To test whether one fully affirms one's life",
+     "To prove reincarnation",
+     "To explain physics"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Perhaps his most striking test of such affirmation",
+    "explain_kk": "Өмірді толық қабылдау сынағы."
+   },
+   {
+    "prompt": "The word 'distorted' in the last paragraph is closest in meaning to",
+    "options": [
+     "twisted and misrepresented",
+     "improved",
+     "forgotten",
+     "translated"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "Nietzsche's later reputation was distorted",
+    "explain_kk": "distort – бұрмалау."
+   },
+   {
+    "prompt": "Nietzsche supported German nationalism.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жек көрген.",
+    "evidence": "Nietzsche had openly despised antisemitism and German nationalism"
+   },
+   {
+    "prompt": "Nietzsche's sister wrote a biography that became a bestseller.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Nietzsche called for a 'revaluation of all ___'. (1 word)",
+    "accept": [
+     "values"
+    ],
+    "focus": "vocab",
+    "evidence": "a 'revaluation of all values'",
+    "explain_kk": "values – құндылықтар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Nietzsche's ideal of loving one's fate is called amor ___. (1 word)",
+    "accept": [
+     "fati"
+    ],
+    "focus": "vocab",
+    "evidence": "The ideal, for Nietzsche, was amor fati",
+    "explain_kk": "amor fati – тағдырды сүю."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "declaration",
+    "ipa": "/ˌdekləˈreɪʃn/",
+    "pos": "noun",
+    "kk": "мәлімдеме",
+    "example": "A declaration of war."
+   },
+   {
+    "word": "parable",
+    "ipa": "/ˈpærəbl/",
+    "pos": "noun",
+    "kk": "астарлы әңгіме",
+    "example": "A religious parable."
+   },
+   {
+    "word": "lantern",
+    "ipa": "/ˈlæntən/",
+    "pos": "noun",
+    "kk": "фонарь, шам",
+    "example": "A paper lantern."
+   },
+   {
+    "word": "atheism",
+    "ipa": "/ˈeɪθiɪzəm/",
+    "pos": "noun",
+    "kk": "атеизм",
+    "example": "His atheism."
+   },
+   {
+    "word": "grasped",
+    "ipa": "/ɡrɑːspt/",
+    "pos": "verb",
+    "kk": "түсінді",
+    "example": "She grasped the idea."
+   },
+   {
+    "word": "nihilism",
+    "ipa": "/ˈnaɪɪlɪzəm/",
+    "pos": "noun",
+    "kk": "нигилизм",
+    "example": "Moral nihilism."
+   },
+   {
+    "word": "apathy",
+    "ipa": "/ˈæpəθi/",
+    "pos": "noun",
+    "kk": "немқұрайлылық",
+    "example": "Voter apathy."
+   },
+   {
+    "word": "affirms",
+    "ipa": "/əˈfɜːmz/",
+    "pos": "verb",
+    "kk": "бекітеді, қуаттайды",
+    "example": "She affirms her choice."
+   },
+   {
+    "word": "recurrence",
+    "ipa": "/rɪˈkʌrəns/",
+    "pos": "noun",
+    "kk": "қайталану",
+    "example": "Eternal recurrence."
+   },
+   {
+    "word": "distorted",
+    "ipa": "/dɪˈstɔːtɪd/",
+    "pos": "adjective",
+    "kk": "бұрмаланған",
+    "example": "A distorted picture."
+   },
+   {
+    "word": "despised",
+    "ipa": "/dɪˈspaɪzd/",
+    "pos": "verb",
+    "kk": "жек көрді",
+    "example": "He despised lies."
+   },
+   {
+    "word": "diagnostician",
+    "ipa": "/ˌdaɪəɡnɒˈstɪʃn/",
+    "pos": "noun",
+    "kk": "диагност",
+    "example": "A skilled diagnostician."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,1309 @@
+[
+ {
+  "id": "b2-r-236",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "news",
+  "title": "The Suez Canal: a narrow channel with a global impact",
+  "minutes": 11,
+  "text": [
+   "In March 2021, a giant container ship called the Ever Given, around four hundred metres long, was blown sideways by strong winds and became stuck across the Suez Canal in Egypt. For six days, nothing could pass. Hundreds of ships queued at both ends, and economists estimated that goods worth billions of dollars were held up every day. Images of a tiny digger working beside the enormous ship spread across social media. The incident reminded the world how much depends on a single artificial waterway.",
+   "The canal connects the Mediterranean Sea with the Red Sea, and therefore Europe with Asia. Before it existed, ships travelling between Europe and India had to sail all the way around Africa. When it opened in November 1869, it shortened that journey by thousands of kilometres and transformed world trade. Today, roughly twelve per cent of global trade passes through it.",
+   "The project was led by a French diplomat, Ferdinand de Lesseps, who obtained permission from the ruler of Egypt. Construction took ten years. Much of the early digging was done by Egyptian labourers who were forced to work, often in terrible conditions; many thousands died, although the exact number is unknown. Unlike the later Panama Canal, the Suez Canal needs no locks, because the sea levels at each end are almost the same.",
+   "Control of the canal soon became a political question. In 1875, facing debts, Egypt sold its shares in the canal company to Britain, which saw the route as vital for reaching India. In 1956, the Egyptian president, Gamal Abdel Nasser, nationalised the canal, partly to pay for a huge dam on the Nile. Britain, France and Israel responded with a military invasion, but strong pressure from the United States and the Soviet Union forced them to withdraw. The Suez Crisis is often seen as a turning point that showed Britain was no longer a leading world power.",
+   "Conflict closed the canal again after the war of 1967. It stayed shut for eight years, and fifteen ships were trapped inside it for the whole period. Their crews formed a small community, even organising their own sporting competitions.",
+   "Today the canal is a major source of income for Egypt, and in 2015 a new parallel section was opened to allow ships to travel in both directions at once. Yet the Ever Given showed its weakness. Modern supply chains are designed to be efficient, with little spare capacity, so a single blockage can cause delays and shortages far away. Some experts argue that companies should accept slightly higher costs in exchange for more resilience, for example by keeping larger stocks or using several routes."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "The design of container ships",
+     "The importance and history of the Suez Canal",
+     "Egyptian agriculture",
+     "The career of Ferdinand de Lesseps"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "how much depends on a single artificial waterway",
+    "explain_kk": "Суэц каналының маңызы мен тарихы."
+   },
+   {
+    "prompt": "The Ever Given blocked the canal for about a week.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Алты күн.",
+    "evidence": "For six days, nothing could pass"
+   },
+   {
+    "prompt": "What was the main advantage of the canal when it opened?",
+    "options": [
+     "It greatly shortened the journey between Europe and Asia",
+     "It made the Nile longer",
+     "It allowed ships to reach America",
+     "It replaced railways"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it shortened that journey by thousands of kilometres",
+    "explain_kk": "Жолды қысқартты."
+   },
+   {
+    "prompt": "The number of workers who died building the canal is known exactly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгісіз.",
+    "evidence": "although the exact number is unknown"
+   },
+   {
+    "prompt": "Why does the Suez Canal not need locks?",
+    "options": [
+     "It is very short",
+     "Ships are lifted by cranes",
+     "It was built in a desert",
+     "The sea levels at both ends are nearly equal"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the sea levels at each end are almost the same",
+    "explain_kk": "Теңіз деңгейі бірдей."
+   },
+   {
+    "prompt": "Why did Egypt sell its shares in 1875?",
+    "options": [
+     "It wanted to buy ships",
+     "Britain invaded",
+     "It was in debt",
+     "The canal was closed"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "facing debts",
+    "explain_kk": "Қарыз."
+   },
+   {
+    "prompt": "Why did Nasser nationalise the canal?",
+    "options": [
+     "To close it to all ships",
+     "Partly to finance a dam on the Nile",
+     "To sell it to the Soviet Union",
+     "Because Britain asked him to"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "partly to pay for a huge dam on the Nile",
+    "explain_kk": "Бөгет салу үшін."
+   },
+   {
+    "prompt": "The word 'withdraw' in paragraph 4 is closest in meaning to",
+    "options": [
+     "pull out",
+     "attack",
+     "win",
+     "stay"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "forced them to withdraw",
+    "explain_kk": "withdraw – шегіну."
+   },
+   {
+    "prompt": "The United States supported the British and French invasion.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қарсы болған.",
+    "evidence": "strong pressure from the United States and the Soviet Union forced them to withdraw"
+   },
+   {
+    "prompt": "The trapped crews organised sports events.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "even organising their own sporting competitions"
+   },
+   {
+    "prompt": "What lesson do some experts draw from the Ever Given incident?",
+    "options": [
+     "Canals should be closed",
+     "Ships should be smaller",
+     "Trade should stop",
+     "Companies should pay a little more for greater resilience"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "accept slightly higher costs in exchange for more resilience",
+    "explain_kk": "Сәл қымбат, бірақ тұрақты."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Roughly twelve per cent of global ___ passes through the canal. (1 word)",
+    "accept": [
+     "trade"
+    ],
+    "focus": "vocab",
+    "evidence": "roughly twelve per cent of global trade passes through it",
+    "explain_kk": "trade – сауда."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Modern supply chains have little spare ___. (1 word)",
+    "accept": [
+     "capacity"
+    ],
+    "focus": "vocab",
+    "evidence": "with little spare capacity",
+    "explain_kk": "capacity – қуат, мүмкіндік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "queued",
+    "ipa": "/kjuːd/",
+    "pos": "verb",
+    "kk": "кезекке тұрды",
+    "example": "We queued for hours."
+   },
+   {
+    "word": "artificial",
+    "ipa": "/ˌɑːtɪˈfɪʃl/",
+    "pos": "adjective",
+    "kk": "жасанды",
+    "example": "An artificial lake."
+   },
+   {
+    "word": "diplomat",
+    "ipa": "/ˈdɪpləmæt/",
+    "pos": "noun",
+    "kk": "дипломат",
+    "example": "A French diplomat."
+   },
+   {
+    "word": "labourers",
+    "ipa": "/ˈleɪbərəz/",
+    "pos": "noun",
+    "kk": "жұмысшылар",
+    "example": "Farm labourers."
+   },
+   {
+    "word": "locks",
+    "ipa": "/lɒks/",
+    "pos": "noun",
+    "kk": "шлюздер",
+    "example": "Canal locks."
+   },
+   {
+    "word": "vital",
+    "ipa": "/ˈvaɪtl/",
+    "pos": "adjective",
+    "kk": "аса маңызды",
+    "example": "Vital information."
+   },
+   {
+    "word": "nationalised",
+    "ipa": "/ˈnæʃnəlaɪzd/",
+    "pos": "verb",
+    "kk": "мемлекет меншігіне алды",
+    "example": "The railways were nationalised."
+   },
+   {
+    "word": "withdraw",
+    "ipa": "/wɪðˈdrɔː/",
+    "pos": "verb",
+    "kk": "шегіну",
+    "example": "Withdraw troops."
+   },
+   {
+    "word": "parallel",
+    "ipa": "/ˈpærəlel/",
+    "pos": "adjective",
+    "kk": "параллель",
+    "example": "Parallel lines."
+   },
+   {
+    "word": "blockage",
+    "ipa": "/ˈblɒkɪdʒ/",
+    "pos": "noun",
+    "kk": "бітелу, кептеліс",
+    "example": "A blockage in the pipe."
+   },
+   {
+    "word": "resilience",
+    "ipa": "/rɪˈzɪliəns/",
+    "pos": "noun",
+    "kk": "төзімділік, тұрақтылық",
+    "example": "Economic resilience."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of the Suez Canal and reports on the 2021 Ever Given incident"
+  }
+ },
+ {
+  "id": "b2-r-237",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "The accidental discovery of X-rays",
+  "minutes": 11,
+  "text": [
+   "On the evening of 8 November 1895, the German physicist Wilhelm Röntgen was working alone in his laboratory in Würzburg. He was experimenting with a cathode-ray tube, a glass tube through which an electric current was passed. To block the light it produced, he had covered the tube completely with black cardboard. Yet, in the darkened room, he noticed that a screen coated with a fluorescent chemical, lying some distance away on a bench, had begun to glow.",
+   "Something invisible was escaping from the tube, passing through the cardboard and reaching the screen. Röntgen was so fascinated that, according to some accounts, he spent the following weeks eating and sleeping in his laboratory. He discovered that the mysterious rays could pass through paper, wood and even thin metal, but were blocked by denser materials such as lead and bone. Because their nature was unknown, he called them X-rays, using the letter mathematicians use for an unknown quantity.",
+   "Shortly before Christmas, he asked his wife, Anna Bertha, to place her hand on a photographic plate and exposed it to the rays. The resulting image showed the bones of her hand and her wedding ring, but not the flesh. On seeing it, she is said to have exclaimed that she had seen her own death.",
+   "The news spread with astonishing speed. Within weeks, newspapers around the world had published the image, and within months doctors were using X-rays to locate bullets and examine broken bones. Röntgen received the first Nobel Prize in Physics in 1901. Notably, he refused to patent his discovery, believing that it should benefit all of humanity, and he donated his prize money to his university.",
+   "At first, few people understood the dangers. Early researchers and doctors often suffered serious burns, hair loss and, later, cancer. One assistant of the inventor Thomas Edison, who had worked extensively with X-rays, died in 1904 after years of exposure. Despite the risks, X-ray machines were used in surprising ways; from the 1920s to the 1950s, many shoe shops had machines that allowed customers to see the bones of their feet inside new shoes.",
+   "During the First World War, Marie Curie organised mobile X-ray units that travelled to the front lines, helping surgeons treat more than a million wounded soldiers. Later developments built on Röntgen's work, including the CT scanner, invented in the 1970s, which combines many X-ray images into detailed cross-sections of the body. Today, safety rules strictly limit exposure, and X-rays are used not only in hospitals but also in airport security and in studying the structure of molecules, including DNA. A chance observation in a dark room had opened a new window onto the invisible."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "The life of Thomas Edison",
+     "The history of photography",
+     "How X-rays were discovered and came to be used",
+     "Why cardboard blocks light"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "A chance observation in a dark room had opened a new window onto the invisible",
+    "explain_kk": "Рентген сәулелерінің ашылуы."
+   },
+   {
+    "prompt": "What first made Röntgen notice something unusual?",
+    "options": [
+     "The tube exploded",
+     "A fluorescent screen began to glow",
+     "His cardboard caught fire",
+     "He heard a noise"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a screen coated with a fluorescent chemical, lying some distance away on a bench, had begun to glow",
+    "explain_kk": "Экран жарқырады."
+   },
+   {
+    "prompt": "The light from the tube was visible during the experiment.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қара картонмен жабылған.",
+    "evidence": "he had covered the tube completely with black cardboard"
+   },
+   {
+    "prompt": "Why did Röntgen choose the name 'X-rays'?",
+    "options": [
+     "X stands for something unknown",
+     "X was his initials",
+     "The rays formed an X shape",
+     "It was the tenth discovery"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "using the letter mathematicians use for an unknown quantity",
+    "explain_kk": "Белгісіз шама."
+   },
+   {
+    "prompt": "Which material blocked the rays?",
+    "options": [
+     "Paper",
+     "Wood",
+     "Thin metal",
+     "Lead"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "were blocked by denser materials such as lead and bone",
+    "explain_kk": "Қорғасын."
+   },
+   {
+    "prompt": "The image of Anna Bertha's hand showed her flesh clearly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Етін көрсетпеген.",
+    "evidence": "but not the flesh"
+   },
+   {
+    "prompt": "The word 'exclaimed' in paragraph 3 is closest in meaning to",
+    "options": [
+     "whispered",
+     "wrote",
+     "said suddenly and with strong feeling",
+     "refused"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "she is said to have exclaimed",
+    "explain_kk": "exclaim – дауыстап айту."
+   },
+   {
+    "prompt": "What does the writer emphasise about Röntgen's attitude?",
+    "options": [
+     "He wanted to become rich",
+     "He wanted the discovery to benefit everyone",
+     "He kept it secret",
+     "He sold it to Edison"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "he refused to patent his discovery, believing that it should benefit all of humanity",
+    "explain_kk": "Бүкіл адамзатқа пайда."
+   },
+   {
+    "prompt": "Early users of X-rays were well aware of the health risks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аз адам түсінген.",
+    "evidence": "At first, few people understood the dangers"
+   },
+   {
+    "prompt": "Why does the writer mention shoe shops?",
+    "options": [
+     "To show how carelessly X-rays were once used",
+     "To explain the CT scanner",
+     "To describe Röntgen's hobby",
+     "To show how shoes were made"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "X-ray machines were used in surprising ways",
+    "explain_kk": "Сақтықсыз қолдану."
+   },
+   {
+    "prompt": "Marie Curie won a Nobel Prize for her mobile X-ray units.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Röntgen donated his prize money to his ___. (1 word)",
+    "accept": [
+     "university"
+    ],
+    "focus": "vocab",
+    "evidence": "donated his prize money to his university",
+    "explain_kk": "university – университет."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The CT scanner combines X-ray images into detailed ___ of the body. (1 word)",
+    "accept": [
+     "cross-sections"
+    ],
+    "focus": "vocab",
+    "evidence": "detailed cross-sections of the body",
+    "explain_kk": "cross-section – көлденең кесінді."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fluorescent",
+    "ipa": "/flɔːˈresnt/",
+    "pos": "adjective",
+    "kk": "флуоресцентті",
+    "example": "Fluorescent light."
+   },
+   {
+    "word": "glow",
+    "ipa": "/ɡləʊ/",
+    "pos": "verb",
+    "kk": "жарқырау",
+    "example": "The screen began to glow."
+   },
+   {
+    "word": "fascinated",
+    "ipa": "/ˈfæsɪneɪtɪd/",
+    "pos": "adjective",
+    "kk": "қызығушылығы оянған",
+    "example": "Fascinated by science."
+   },
+   {
+    "word": "denser",
+    "ipa": "/ˈdensə/",
+    "pos": "adjective",
+    "kk": "тығызырақ",
+    "example": "Denser materials."
+   },
+   {
+    "word": "flesh",
+    "ipa": "/fleʃ/",
+    "pos": "noun",
+    "kk": "ет (дене)",
+    "example": "Skin and flesh."
+   },
+   {
+    "word": "exclaimed",
+    "ipa": "/ɪkˈskleɪmd/",
+    "pos": "verb",
+    "kk": "дауыстап айтты",
+    "example": "'Look!' she exclaimed."
+   },
+   {
+    "word": "patent",
+    "ipa": "/ˈpætnt/",
+    "pos": "verb",
+    "kk": "патенттеу",
+    "example": "Patent an invention."
+   },
+   {
+    "word": "donated",
+    "ipa": "/dəʊˈneɪtɪd/",
+    "pos": "verb",
+    "kk": "сыйға тартты",
+    "example": "He donated money."
+   },
+   {
+    "word": "exposure",
+    "ipa": "/ɪkˈspəʊʒə/",
+    "pos": "noun",
+    "kk": "сәуле әсеріне ұшырау",
+    "example": "Exposure to radiation."
+   },
+   {
+    "word": "wounded",
+    "ipa": "/ˈwuːndɪd/",
+    "pos": "adjective",
+    "kk": "жараланған",
+    "example": "Wounded soldiers."
+   },
+   {
+    "word": "molecules",
+    "ipa": "/ˈmɒlɪkjuːlz/",
+    "pos": "noun",
+    "kk": "молекулалар",
+    "example": "Water molecules."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of Wilhelm Röntgen's discovery (1895)"
+  }
+ },
+ {
+  "id": "b2-r-238",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Air conditioning: the invention that reshaped the world",
+  "minutes": 11,
+  "text": [
+   "It is easy to take air conditioning for granted, but few inventions have changed where and how people live so dramatically. Surprisingly, it was not originally designed to make people comfortable. In 1902, a young American engineer named Willis Carrier was asked to solve a problem at a printing company in Brooklyn, New York. In hot, humid weather, paper absorbed moisture and expanded slightly, so the coloured inks did not line up properly. Carrier designed a system that passed air over cold coils to control both temperature and humidity.",
+   "Other factories soon realised the benefits. Textile mills, tobacco factories and pharmaceutical companies all needed stable conditions. Only later did businesses discover that cool air attracted customers. In the 1920s, cinemas in the United States began advertising their cool interiors, and people flocked to them in the hot months. This is often said to be the origin of the 'summer blockbuster', the big film released during the warmest part of the year.",
+   "After the Second World War, cheaper window units brought air conditioning into ordinary homes. The effects were profound. In the United States, millions of people moved to hot southern states such as Florida, Texas and Arizona, which had previously been seen as uncomfortable places to live and work. Architecture changed too: buildings with thick walls, high ceilings and shady verandas gave way to sealed glass towers that would be unbearable without mechanical cooling.",
+   "The former prime minister of Singapore, Lee Kuan Yew, once described air conditioning as one of the most important inventions in history, arguing that it made it possible for people in the tropics to work productively and helped his country develop. Research suggests that very high temperatures reduce concentration and productivity, and that air conditioning can save lives during heatwaves, especially among elderly people.",
+   "However, the technology has serious costs. Air conditioners consume huge amounts of electricity; cooling already accounts for around a tenth of global electricity use, and the number of units is expected to rise sharply as incomes grow in hot countries such as India and Indonesia. Early refrigerant chemicals damaged the ozone layer and were banned under an international agreement in 1987; some of their replacements are powerful greenhouse gases. There is also a cruel irony: by pumping heat out of buildings and into the streets, air conditioners make cities slightly hotter, which increases demand for even more cooling.",
+   "Engineers are now searching for solutions, from more efficient machines and climate-friendly refrigerants to traditional techniques such as natural ventilation, shading and reflective white roofs. As the planet warms, finding ways to keep people cool without heating the world further may become one of the defining challenges of the century."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Air conditioning was invented for cinemas",
+     "Singapore invented air conditioning",
+     "Air conditioning is no longer needed",
+     "Air conditioning has transformed life but brings serious environmental costs"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "few inventions have changed where and how people live so dramatically",
+    "explain_kk": "Үлкен өзгеріс пен шығын."
+   },
+   {
+    "prompt": "What problem was Carrier's first system designed to solve?",
+    "options": [
+     "Uncomfortable office workers",
+     "Hot cinemas",
+     "Paper expanding in humid air and causing printing problems",
+     "Fires in factories"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "paper absorbed moisture and expanded slightly",
+    "explain_kk": "Қағаз ылғалдан ұлғайған."
+   },
+   {
+    "prompt": "Air conditioning was originally invented for human comfort.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жайлылық үшін емес.",
+    "evidence": "it was not originally designed to make people comfortable"
+   },
+   {
+    "prompt": "Why did cinemas advertise their cool interiors?",
+    "options": [
+     "Because the law required it",
+     "To attract audiences in hot weather",
+     "To save energy",
+     "To show new films"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "people flocked to them in the hot months",
+    "explain_kk": "Көрермен тарту."
+   },
+   {
+    "prompt": "The phrase 'flocked to' in paragraph 2 is closest in meaning to",
+    "options": [
+     "went in large numbers",
+     "avoided",
+     "complained about",
+     "sold"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "people flocked to them",
+    "explain_kk": "flock to – ағылу."
+   },
+   {
+    "prompt": "What happened in the United States after cheap units became available?",
+    "options": [
+     "People left the southern states",
+     "Glass buildings were banned",
+     "Verandas became popular",
+     "Many people moved to hot southern states"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "millions of people moved to hot southern states",
+    "explain_kk": "Оңтүстікке көшу."
+   },
+   {
+    "prompt": "Older buildings in hot regions were often designed to stay cool naturally.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә, қалың қабырға, биік төбе.",
+    "evidence": "buildings with thick walls, high ceilings and shady verandas"
+   },
+   {
+    "prompt": "Why did Lee Kuan Yew value air conditioning?",
+    "options": [
+     "It made Singapore colder in winter",
+     "It reduced electricity use",
+     "It allowed productive work in the tropics",
+     "It was invented in Singapore"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "made it possible for people in the tropics to work productively",
+    "explain_kk": "Тропикте жұмыс істеу."
+   },
+   {
+    "prompt": "Cooling uses about half of the world's electricity.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Оннан бірі.",
+    "evidence": "cooling already accounts for around a tenth of global electricity use"
+   },
+   {
+    "prompt": "What is the 'cruel irony' mentioned in paragraph 5?",
+    "options": [
+     "Air conditioners are expensive",
+     "Air conditioners make cities hotter, increasing the need for cooling",
+     "Refrigerants are cold",
+     "People prefer heat"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "air conditioners make cities slightly hotter",
+    "explain_kk": "Қаланы ысытады."
+   },
+   {
+    "prompt": "Willis Carrier became one of the richest men in America.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Early refrigerant chemicals damaged the ___ layer. (1 word)",
+    "accept": [
+     "ozone"
+    ],
+    "focus": "vocab",
+    "evidence": "damaged the ozone layer",
+    "explain_kk": "ozone – озон."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "One traditional cooling technique is natural ___. (1 word)",
+    "accept": [
+     "ventilation"
+    ],
+    "focus": "vocab",
+    "evidence": "natural ventilation",
+    "explain_kk": "ventilation – желдету."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "humid",
+    "ipa": "/ˈhjuːmɪd/",
+    "pos": "adjective",
+    "kk": "ылғалды",
+    "example": "Humid weather."
+   },
+   {
+    "word": "absorbed",
+    "ipa": "/əbˈzɔːbd/",
+    "pos": "verb",
+    "kk": "сіңірді",
+    "example": "The sponge absorbed water."
+   },
+   {
+    "word": "coils",
+    "ipa": "/kɔɪlz/",
+    "pos": "noun",
+    "kk": "орам құбырлар",
+    "example": "Cooling coils."
+   },
+   {
+    "word": "pharmaceutical",
+    "ipa": "/ˌfɑːməˈsuːtɪkl/",
+    "pos": "adjective",
+    "kk": "фармацевтикалық",
+    "example": "A pharmaceutical company."
+   },
+   {
+    "word": "flocked",
+    "ipa": "/flɒkt/",
+    "pos": "verb",
+    "kk": "ағылды",
+    "example": "Fans flocked to the stadium."
+   },
+   {
+    "word": "profound",
+    "ipa": "/prəˈfaʊnd/",
+    "pos": "adjective",
+    "kk": "терең",
+    "example": "A profound change."
+   },
+   {
+    "word": "sealed",
+    "ipa": "/siːld/",
+    "pos": "adjective",
+    "kk": "тығыз жабылған",
+    "example": "A sealed window."
+   },
+   {
+    "word": "productivity",
+    "ipa": "/ˌprɒdʌkˈtɪvəti/",
+    "pos": "noun",
+    "kk": "өнімділік",
+    "example": "Worker productivity."
+   },
+   {
+    "word": "refrigerant",
+    "ipa": "/rɪˈfrɪdʒərənt/",
+    "pos": "noun",
+    "kk": "салқындатқыш зат",
+    "example": "A new refrigerant."
+   },
+   {
+    "word": "irony",
+    "ipa": "/ˈaɪrəni/",
+    "pos": "noun",
+    "kk": "кекесін, тағдыр мазағы",
+    "example": "A cruel irony."
+   },
+   {
+    "word": "reflective",
+    "ipa": "/rɪˈflektɪv/",
+    "pos": "adjective",
+    "kk": "шағылыстыратын",
+    "example": "Reflective surfaces."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on histories of air conditioning and International Energy Agency reports on cooling"
+  }
+ },
+ {
+  "id": "b2-r-239",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The secret of Roman concrete",
+  "minutes": 11,
+  "text": [
+   "In the centre of Rome stands the Pantheon, a temple completed around the year 125. Its great dome, more than forty-three metres across, is still the largest dome made of unreinforced concrete in the world. It has survived earthquakes, floods and almost two thousand years of weather. Many modern concrete structures, by contrast, begin to crack and crumble within fifty or a hundred years. How did the Romans do it?",
+   "Roman builders mixed lime with volcanic ash, especially a type found near the town of Pozzuoli on the Bay of Naples, known as pozzolana. When combined with water, this mixture formed a strong, durable material. The Roman engineer Vitruvius described the method in the first century BC, and the Romans used it in harbours, bridges, aqueducts and public buildings across their empire.",
+   "Roman concrete was not stronger than modern concrete; in fact, it was weaker when pressure was applied, and it took longer to set. Its advantage lay in its durability. Some of the most impressive examples are underwater. Roman harbour walls built in the sea have lasted for two thousand years, while modern concrete in seawater often deteriorates within decades. In 2017, a team of researchers led by the geologist Marie Jackson found an explanation: seawater slowly reacts with the volcanic ash, causing rare minerals to grow in the concrete. Instead of weakening the material, the sea gradually made it stronger.",
+   "A further discovery came in 2023, when scientists at the Massachusetts Institute of Technology studied small white lumps of lime found in ancient Roman concrete. These lumps had long been regarded as evidence of careless mixing. The researchers argued instead that they were the result of a technique called hot mixing, in which quicklime, a highly reactive form of lime, was added directly. The lumps acted as a reserve of calcium. When cracks formed and water seeped in, the calcium dissolved and then hardened again, filling the cracks. In effect, the concrete could heal itself.",
+   "Modern concrete is based on Portland cement, patented in England in 1824, and is usually reinforced with steel bars. The steel gives it great strength, but when water reaches it, it rusts and expands, cracking the concrete from inside. Producing cement also releases large amounts of carbon dioxide and is responsible for roughly eight per cent of global emissions.",
+   "For these reasons, engineers are now studying Roman recipes with great interest. Nobody suggests that skyscrapers should be built exactly as the Romans built temples. However, borrowing some of their techniques could produce concrete that lasts longer and needs fewer repairs, reducing both costs and environmental damage. Sometimes, it seems, the most innovative solutions are very old ones."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To explain why Roman concrete lasted so long and why engineers study it",
+     "To describe the Pantheon's religious use",
+     "To criticise modern architects",
+     "To give a recipe for cement"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "How did the Romans do it?",
+    "explain_kk": "Рим бетонының беріктігі."
+   },
+   {
+    "prompt": "The Pantheon's dome is the largest of its kind made of unreinforced concrete.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "is still the largest dome made of unreinforced concrete in the world"
+   },
+   {
+    "prompt": "What was a key ingredient of Roman concrete?",
+    "options": [
+     "Steel bars",
+     "Sand from Egypt",
+     "Plastic",
+     "Volcanic ash"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Roman builders mixed lime with volcanic ash",
+    "explain_kk": "Вулкан күлі."
+   },
+   {
+    "prompt": "Roman concrete was stronger than modern concrete under pressure.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлсізірек.",
+    "evidence": "it was weaker when pressure was applied"
+   },
+   {
+    "prompt": "The word 'deteriorates' in paragraph 3 is closest in meaning to",
+    "options": [
+     "becomes stronger",
+     "changes colour",
+     "becomes worse",
+     "grows"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "modern concrete in seawater often deteriorates within decades",
+    "explain_kk": "deteriorate – нашарлау."
+   },
+   {
+    "prompt": "What did Marie Jackson's team discover?",
+    "options": [
+     "Seawater destroyed Roman concrete",
+     "Reactions with seawater made Roman concrete stronger",
+     "Romans did not build harbours",
+     "Volcanic ash is dangerous"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the sea gradually made it stronger",
+    "explain_kk": "Теңіз суы нығайтқан."
+   },
+   {
+    "prompt": "How had the white lumps of lime previously been interpreted?",
+    "options": [
+     "As signs of careless mixing",
+     "As decoration",
+     "As self-healing material",
+     "As modern additions"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "had long been regarded as evidence of careless mixing",
+    "explain_kk": "Ұқыпсыз араластыру."
+   },
+   {
+    "prompt": "How did the lime lumps help the concrete heal?",
+    "options": [
+     "They kept water out completely",
+     "They contained steel",
+     "They made the concrete flexible",
+     "Dissolved calcium filled cracks and hardened again"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the calcium dissolved and then hardened again, filling the cracks",
+    "explain_kk": "Кальций жарықтарды толтырған."
+   },
+   {
+    "prompt": "Steel reinforcement can cause modern concrete to crack.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тот басып кеңейеді.",
+    "evidence": "it rusts and expands, cracking the concrete from inside"
+   },
+   {
+    "prompt": "Vitruvius invented pozzolana.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ол сипаттаған, ойлап тапқаны айтылмаған."
+   },
+   {
+    "prompt": "What does the writer suggest in the final paragraph?",
+    "options": [
+     "Modern buildings should copy Roman temples exactly",
+     "Concrete should be banned",
+     "Some Roman techniques could improve modern concrete",
+     "Roman methods are too expensive"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "borrowing some of their techniques could produce concrete that lasts longer",
+    "explain_kk": "Кейбір әдістерді алу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The technique of adding quicklime directly is called hot ___. (1 word)",
+    "accept": [
+     "mixing"
+    ],
+    "focus": "vocab",
+    "evidence": "a technique called hot mixing",
+    "explain_kk": "mixing – араластыру."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Cement production is responsible for roughly eight per cent of global ___. (1 word)",
+    "accept": [
+     "emissions"
+    ],
+    "focus": "vocab",
+    "evidence": "roughly eight per cent of global emissions",
+    "explain_kk": "emissions – шығарындылар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "unreinforced",
+    "ipa": "/ˌʌnriːɪnˈfɔːst/",
+    "pos": "adjective",
+    "kk": "арматурасыз",
+    "example": "Unreinforced walls."
+   },
+   {
+    "word": "crumble",
+    "ipa": "/ˈkrʌmbl/",
+    "pos": "verb",
+    "kk": "үгітілу",
+    "example": "The old wall began to crumble."
+   },
+   {
+    "word": "durable",
+    "ipa": "/ˈdjʊərəbl/",
+    "pos": "adjective",
+    "kk": "берік",
+    "example": "Durable materials."
+   },
+   {
+    "word": "aqueducts",
+    "ipa": "/ˈækwɪdʌkts/",
+    "pos": "noun",
+    "kk": "акведуктар",
+    "example": "Roman aqueducts."
+   },
+   {
+    "word": "durability",
+    "ipa": "/ˌdjʊərəˈbɪləti/",
+    "pos": "noun",
+    "kk": "төзімділік, беріктік",
+    "example": "Durability and strength."
+   },
+   {
+    "word": "deteriorates",
+    "ipa": "/dɪˈtɪəriəreɪts/",
+    "pos": "verb",
+    "kk": "нашарлайды",
+    "example": "Health deteriorates."
+   },
+   {
+    "word": "lumps",
+    "ipa": "/lʌmps/",
+    "pos": "noun",
+    "kk": "кесектер",
+    "example": "Lumps of sugar."
+   },
+   {
+    "word": "reactive",
+    "ipa": "/riˈæktɪv/",
+    "pos": "adjective",
+    "kk": "белсенді әрекеттесетін",
+    "example": "A reactive chemical."
+   },
+   {
+    "word": "seeped",
+    "ipa": "/siːpt/",
+    "pos": "verb",
+    "kk": "сіңіп кірді",
+    "example": "Water seeped in."
+   },
+   {
+    "word": "rusts",
+    "ipa": "/rʌsts/",
+    "pos": "verb",
+    "kk": "тот басады",
+    "example": "Iron rusts."
+   },
+   {
+    "word": "innovative",
+    "ipa": "/ˈɪnəveɪtɪv/",
+    "pos": "adjective",
+    "kk": "инновациялық, жаңашыл",
+    "example": "An innovative idea."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research by Jackson et al. (2017) and Seymour et al., MIT (2023)"
+  }
+ },
+ {
+  "id": "b2-r-240",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Inside a hurricane",
+  "minutes": 11,
+  "text": [
+   "Hurricanes are among the most powerful forces on Earth. A mature hurricane releases heat energy hundreds of times faster than all the power stations on Earth produce electricity. Depending on where they form, these storms have different names: hurricanes in the Atlantic and the north-eastern Pacific, typhoons in the north-western Pacific, and cyclones in the Indian Ocean and the South Pacific. Scientifically, however, they are the same phenomenon: tropical cyclones.",
+   "Their fuel is warm water. Tropical cyclones generally form over oceans where the surface temperature is at least about 26 degrees Celsius. Warm, moist air rises from the sea surface, and as it cools, the water vapour condenses into clouds, releasing heat. This heat warms the surrounding air, which rises further, drawing in more moist air from below. If conditions are right, the process becomes self-sustaining. The Earth's rotation causes the rising system to spin, which is why hurricanes almost never form very close to the equator, where this effect is too weak.",
+   "A fully developed hurricane has a distinctive structure. At its centre is the eye, a surprisingly calm area, often with clear skies, typically several dozen kilometres wide. Around it lies the eyewall, a ring of towering thunderstorms where the strongest winds and heaviest rain are found. People who experience the eye passing overhead sometimes leave shelter, believing the storm is over, only to be caught when the other side of the eyewall arrives.",
+   "Hurricanes in the Atlantic are classified using the Saffir-Simpson scale, from Category 1 to Category 5, according to their wind speed. A Category 5 storm has sustained winds of at least 252 kilometres per hour. Yet wind is often not the biggest killer. Storm surge, a rise in sea level pushed ashore by the winds, can flood coastal areas within minutes. In 1970, a cyclone and its storm surge struck what is now Bangladesh, killing an estimated three hundred thousand people. Heavy rain causing inland flooding is another major danger.",
+   "Since the 1950s, storms have been given names to make warnings clearer. The World Meteorological Organization maintains lists of names, which are reused every few years. When a storm is particularly deadly or destructive, such as Hurricane Katrina in 2005, its name is retired out of respect for the victims.",
+   "How is climate change affecting these storms? Scientists are cautious. Research does not clearly show that the total number of tropical cyclones is increasing. However, warmer oceans and a warmer atmosphere are expected to make the strongest storms more intense and wetter, and rising sea levels make storm surges more dangerous. There is also evidence that storms are more often undergoing rapid intensification, growing from weak to severe within a day or two, which leaves coastal communities less time to prepare."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Weather forecasting jobs",
+     "How hurricanes form, work and affect people",
+     "The history of Bangladesh",
+     "How to build storm shelters"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Hurricanes are among the most powerful forces on Earth",
+    "explain_kk": "Дауылдың табиғаты."
+   },
+   {
+    "prompt": "Hurricanes, typhoons and cyclones are different types of weather.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бір құбылыс.",
+    "evidence": "they are the same phenomenon"
+   },
+   {
+    "prompt": "What is the main source of a hurricane's energy?",
+    "options": [
+     "Warm ocean water",
+     "Wind from mountains",
+     "Lightning",
+     "The Sun's light at night"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Their fuel is warm water",
+    "explain_kk": "Жылы су."
+   },
+   {
+    "prompt": "What happens when water vapour condenses into clouds?",
+    "options": [
+     "The air becomes colder",
+     "The storm stops",
+     "Rain freezes",
+     "Heat is released"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the water vapour condenses into clouds, releasing heat",
+    "explain_kk": "Жылу бөлінеді."
+   },
+   {
+    "prompt": "Why do hurricanes rarely form near the equator?",
+    "options": [
+     "The water is too cold",
+     "There is no wind",
+     "The effect of the Earth's rotation is too weak there",
+     "There are no oceans"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "where this effect is too weak",
+    "explain_kk": "Айналу әсері әлсіз."
+   },
+   {
+    "prompt": "The eye of a hurricane is the area with the strongest winds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең күшті жел – көз қабырғасында.",
+    "evidence": "the eyewall, a ring of towering thunderstorms where the strongest winds and heaviest rain are found"
+   },
+   {
+    "prompt": "Why can the eye be dangerous for people?",
+    "options": [
+     "It contains tornadoes",
+     "People may leave shelter too early",
+     "It is extremely hot",
+     "It lasts for weeks"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "sometimes leave shelter, believing the storm is over",
+    "explain_kk": "Ерте шығып кетеді."
+   },
+   {
+    "prompt": "The word 'sustained' in paragraph 4 is closest in meaning to",
+    "options": [
+     "continuing for a period",
+     "sudden",
+     "weak",
+     "measured once"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "sustained winds of at least 252 kilometres per hour",
+    "explain_kk": "sustained – тұрақты, ұзақ."
+   },
+   {
+    "prompt": "According to the text, wind is always the most deadly part of a hurricane.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әрдайым емес.",
+    "evidence": "Yet wind is often not the biggest killer"
+   },
+   {
+    "prompt": "Why are some storm names retired?",
+    "options": [
+     "They are too long",
+     "They are used up",
+     "People cannot pronounce them",
+     "Out of respect for victims of very destructive storms"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "its name is retired out of respect for the victims",
+    "explain_kk": "Құрбандарды құрметтеу."
+   },
+   {
+    "prompt": "Scientists have clearly shown that the total number of hurricanes is rising.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Анық емес.",
+    "evidence": "Research does not clearly show that the total number of tropical cyclones is increasing"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A rise in sea level pushed ashore by the winds is called storm ___. (1 word)",
+    "accept": [
+     "surge"
+    ],
+    "focus": "vocab",
+    "evidence": "Storm surge, a rise in sea level pushed ashore",
+    "explain_kk": "surge – толқын көтерілуі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Storms growing from weak to severe within a day or two undergo rapid ___. (1 word)",
+    "accept": [
+     "intensification"
+    ],
+    "focus": "vocab",
+    "evidence": "undergoing rapid intensification",
+    "explain_kk": "intensification – күшею."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "mature",
+    "ipa": "/məˈtʃʊə/",
+    "pos": "adjective",
+    "kk": "толық дамыған",
+    "example": "A mature tree."
+   },
+   {
+    "word": "phenomenon",
+    "ipa": "/fəˈnɒmɪnən/",
+    "pos": "noun",
+    "kk": "құбылыс",
+    "example": "A rare phenomenon."
+   },
+   {
+    "word": "moist",
+    "ipa": "/mɔɪst/",
+    "pos": "adjective",
+    "kk": "дымқыл",
+    "example": "Moist air."
+   },
+   {
+    "word": "condenses",
+    "ipa": "/kənˈdensɪz/",
+    "pos": "verb",
+    "kk": "конденсацияланады",
+    "example": "Steam condenses on glass."
+   },
+   {
+    "word": "self-sustaining",
+    "ipa": "/ˌself səˈsteɪnɪŋ/",
+    "pos": "adjective",
+    "kk": "өзін-өзі қолдайтын",
+    "example": "A self-sustaining process."
+   },
+   {
+    "word": "distinctive",
+    "ipa": "/dɪˈstɪŋktɪv/",
+    "pos": "adjective",
+    "kk": "ерекше, өзіндік",
+    "example": "A distinctive smell."
+   },
+   {
+    "word": "towering",
+    "ipa": "/ˈtaʊərɪŋ/",
+    "pos": "adjective",
+    "kk": "биік, зәулім",
+    "example": "Towering clouds."
+   },
+   {
+    "word": "sustained",
+    "ipa": "/səˈsteɪnd/",
+    "pos": "adjective",
+    "kk": "тұрақты, ұзаққа созылған",
+    "example": "Sustained effort."
+   },
+   {
+    "word": "ashore",
+    "ipa": "/əˈʃɔː/",
+    "pos": "adverb",
+    "kk": "жағаға",
+    "example": "Washed ashore."
+   },
+   {
+    "word": "retired",
+    "ipa": "/rɪˈtaɪəd/",
+    "pos": "verb",
+    "kk": "қолданыстан шығарылды",
+    "example": "The number was retired."
+   },
+   {
+    "word": "intense",
+    "ipa": "/ɪnˈtens/",
+    "pos": "adjective",
+    "kk": "қарқынды",
+    "example": "Intense heat."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on information from the World Meteorological Organization and NOAA"
+  }
+ }
+]

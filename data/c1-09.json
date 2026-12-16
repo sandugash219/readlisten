@@ -1,0 +1,1339 @@
+[
+ {
+  "id": "c1-r-141",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Mirror neurons: anatomy of a scientific hype",
+  "minutes": 13,
+  "text": [
+   "In the early 1990s, a team of neuroscientists led by Giacomo Rizzolatti at the University of Parma made an accidental discovery. While recording the activity of individual neurons in the brains of macaque monkeys, they found cells in the premotor cortex that fired not only when a monkey grasped an object, but also when it merely watched a researcher perform the same action. The brain, it seemed, was simulating the behaviour of others as if it were performing it itself. The cells were named 'mirror neurons'.",
+   "The finding was genuinely intriguing, but what followed was remarkable for its scale. Within a few years, mirror neurons were being proposed as the neural basis of imitation, language, empathy, culture and even the capacity to understand other people's intentions. In 2000, the neuroscientist V. S. Ramachandran predicted that mirror neurons would do for psychology what DNA had done for biology. Popular books and articles described them as 'the cells that make us human'. A theory emerged that autism might result from a 'broken mirror' system.",
+   "Gradually, critics began to point out how thin the evidence for many of these claims was. Direct recordings of single neurons in humans are rare, because they require electrodes placed inside the brain, usually during surgery for epilepsy. Most human studies relied instead on brain imaging, which measures activity in regions containing millions of cells and cannot identify mirror neurons as such. Inferences from monkeys, which neither speak nor show the rich social understanding of humans, were stretched to explain distinctly human abilities.",
+   "The cognitive scientist Gregory Hickok, in his 2014 book 'The Myth of Mirror Neurons', argued that the central assumption, that we understand actions by simulating them, was flawed. People with damage to motor areas of the brain can often still recognise actions they can no longer perform. Understanding, in his view, may come first and motor simulation later, if at all. Studies testing the 'broken mirror' theory of autism have, on balance, failed to find a consistent deficit in mirror systems.",
+   "None of this means that mirror neurons do not exist or are unimportant. They are a real and interesting feature of the primate brain, and they may well contribute to action planning and learning. The problem lay in the leap from a specific finding to sweeping explanations of what makes us human.",
+   "The episode illustrates a recurring pattern in neuroscience, where a striking discovery, an attractive name and public enthusiasm can combine to outrun the data. Neither the original researchers nor their critics behaved dishonestly; rather, the incentives of publishing and popular science rewarded bold interpretations. Its lesson for students is to ask, of any exciting claim about the brain, exactly what was measured, in which species, and how many steps separate the observation from the conclusion."
+  ],
+  "questions": [
+   {
+    "prompt": "What was surprising about the neurons discovered in Parma?",
+    "options": [
+     "They fired only during sleep",
+     "They fired both when acting and when watching the same action",
+     "They controlled vision",
+     "They were found only in humans"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "fired not only when a monkey grasped an object, but also when it merely watched",
+    "explain_kk": "Әрекет жасағанда да, бақылағанда да белсенді."
+   },
+   {
+    "prompt": "The discovery of mirror neurons was planned in advance.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кездейсоқ ашылған.",
+    "evidence": "made an accidental discovery"
+   },
+   {
+    "prompt": "What does the writer find 'remarkable' about the period after the discovery?",
+    "options": [
+     "The huge scale of claims made for mirror neurons",
+     "The lack of interest",
+     "The number of monkeys used",
+     "The cost of research"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "what followed was remarkable for its scale",
+    "explain_kk": "Талаптардың ауқымы."
+   },
+   {
+    "prompt": "Ramachandran compared the importance of mirror neurons to DNA.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "ДНҚ-мен салыстырған.",
+    "evidence": "would do for psychology what DNA had done for biology"
+   },
+   {
+    "prompt": "Why are direct recordings of human mirror neurons rare?",
+    "options": [
+     "They are illegal everywhere",
+     "Humans have no neurons",
+     "Machines are too expensive",
+     "They require electrodes inside the brain, usually during surgery"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "they require electrodes placed inside the brain, usually during surgery for epilepsy",
+    "explain_kk": "Ми ішіне электрод қажет."
+   },
+   {
+    "prompt": "What is the limitation of brain imaging mentioned?",
+    "options": [
+     "It is too slow",
+     "It harms patients",
+     "It cannot identify individual mirror neurons",
+     "It works only on monkeys"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "cannot identify mirror neurons as such",
+    "explain_kk": "Жеке нейронды анықтай алмайды."
+   },
+   {
+    "prompt": "What evidence did Hickok use against the simulation idea?",
+    "options": [
+     "Monkeys cannot see",
+     "People with motor damage can still recognise actions",
+     "Children imitate less",
+     "Imaging is accurate"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "People with damage to motor areas of the brain can often still recognise actions",
+    "explain_kk": "Қозғалыс аймағы зақымдалса да таниды."
+   },
+   {
+    "prompt": "Studies have consistently confirmed the 'broken mirror' theory of autism.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Расталмады.",
+    "evidence": "failed to find a consistent deficit in mirror systems"
+   },
+   {
+    "prompt": "What is the writer's view of mirror neurons themselves?",
+    "options": [
+     "They are real but were over-interpreted",
+     "They do not exist",
+     "They explain all human abilities",
+     "They were invented"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "The problem lay in the leap from a specific finding to sweeping explanations",
+    "explain_kk": "Бар, бірақ асыра түсіндірілген."
+   },
+   {
+    "prompt": "The writer accuses the Parma team of falsifying data.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ешкім алдамаған.",
+    "evidence": "Neither the original researchers nor their critics behaved dishonestly"
+   },
+   {
+    "prompt": "What advice does the writer give to students?",
+    "options": [
+     "Avoid neuroscience",
+     "Trust popular books",
+     "Study only monkeys",
+     "Ask what was measured, in which species and how far the conclusion goes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "ask, of any exciting claim about the brain, exactly what was measured, in which species",
+    "explain_kk": "Не өлшенді, қандай түрде."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The incentives of publishing rewarded ___ interpretations. (1 word)",
+    "accept": [
+     "bold"
+    ],
+    "focus": "vocab",
+    "evidence": "rewarded bold interpretations",
+    "explain_kk": "bold – батыл."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Inferences from monkeys were ___ to explain distinctly human abilities. (1 word)",
+    "accept": [
+     "stretched"
+    ],
+    "focus": "vocab",
+    "evidence": "were stretched to explain distinctly human abilities",
+    "explain_kk": "stretch – созу, асыра қолдану."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "neurons",
+    "ipa": "/ˈnjʊərɒnz/",
+    "pos": "noun",
+    "kk": "нейрондар",
+    "example": "The brain has billions of neurons."
+   },
+   {
+    "word": "grasped",
+    "ipa": "/ɡrɑːspt/",
+    "pos": "verb",
+    "kk": "ұстады",
+    "example": "He grasped the rope."
+   },
+   {
+    "word": "simulating",
+    "ipa": "/ˈsɪmjuleɪtɪŋ/",
+    "pos": "verb",
+    "kk": "модельдеу, имитациялау",
+    "example": "The program is simulating a flight."
+   },
+   {
+    "word": "intriguing",
+    "ipa": "/ɪnˈtriːɡɪŋ/",
+    "pos": "adjective",
+    "kk": "қызықтыратын",
+    "example": "An intriguing idea."
+   },
+   {
+    "word": "empathy",
+    "ipa": "/ˈempəθi/",
+    "pos": "noun",
+    "kk": "эмпатия",
+    "example": "She showed great empathy."
+   },
+   {
+    "word": "electrodes",
+    "ipa": "/ɪˈlektrəʊdz/",
+    "pos": "noun",
+    "kk": "электродтар",
+    "example": "Electrodes record brain activity."
+   },
+   {
+    "word": "inferences",
+    "ipa": "/ˈɪnfərənsɪz/",
+    "pos": "noun",
+    "kk": "тұжырымдар",
+    "example": "We draw inferences from data."
+   },
+   {
+    "word": "flawed",
+    "ipa": "/flɔːd/",
+    "pos": "adjective",
+    "kk": "кемшілігі бар",
+    "example": "A flawed argument."
+   },
+   {
+    "word": "deficit",
+    "ipa": "/ˈdefɪsɪt/",
+    "pos": "noun",
+    "kk": "тапшылық",
+    "example": "A deficit of attention."
+   },
+   {
+    "word": "sweeping",
+    "ipa": "/ˈswiːpɪŋ/",
+    "pos": "adjective",
+    "kk": "жалпылама",
+    "example": "Sweeping generalisations."
+   },
+   {
+    "word": "outrun",
+    "ipa": "/ˌaʊtˈrʌn/",
+    "pos": "verb",
+    "kk": "озып кету",
+    "example": "Hopes outran reality."
+   },
+   {
+    "word": "incentives",
+    "ipa": "/ɪnˈsentɪvz/",
+    "pos": "noun",
+    "kk": "ынталандыру",
+    "example": "Tax incentives."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-142",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Can money buy happiness?",
+  "minutes": 13,
+  "text": [
+   "In 1974, the American economist Richard Easterlin published a finding that has provoked debate ever since. Within any given country at a given time, he observed, richer people reported being happier than poorer ones. Yet over the long term, as entire countries grew richer, average reported happiness did not appear to rise. The United States had become far wealthier since the Second World War, but Americans seemed no more satisfied with their lives. This apparent contradiction became known as the Easterlin paradox.",
+   "One popular explanation is that happiness depends on relative rather than absolute income. If what matters is how we compare with our neighbours, colleagues or former classmates, then a general rise in living standards changes little, because everyone moves up together. Another explanation is adaptation: people quickly become accustomed to a higher standard of living, so that a bigger house or a better car delivers only a temporary boost before expectations adjust.",
+   "The paradox has not gone unchallenged. In 2008, the economists Betsey Stevenson and Justin Wolfers analysed larger international datasets and argued that richer countries do report higher life satisfaction, and that economic growth is associated with rising satisfaction over time. Part of the disagreement concerns measurement: questions about overall 'life evaluation' tend to track income more closely than questions about day-to-day emotions.",
+   "A related controversy concerned whether happiness reaches a plateau. A widely cited 2010 study by Daniel Kahneman and Angus Deaton suggested that day-to-day emotional well-being stopped rising beyond an annual income of about 75,000 dollars in the United States. In 2021, Matthew Killingsworth, using data collected through a smartphone app, found no such plateau. Rather than continue arguing in print, the researchers undertook an 'adversarial collaboration', jointly reanalysing the data. Their 2023 conclusion was nuanced: for most people, happiness continues to rise with income, but for the least happy fifth of the population, it levels off, presumably because their unhappiness stems from problems that money cannot solve, such as grief or illness.",
+   "Researchers also emphasise that how money is spent matters. Studies suggest that spending on experiences, on other people or on buying time, for example by paying someone to do disliked chores, tends to produce more lasting satisfaction than spending on material goods.",
+   "The policy implications remain contested. Some argue that governments should measure success by well-being rather than GDP alone; others warn that subjective happiness is too vague and manipulable to guide policy. What the research does suggest is that the relationship between money and happiness is real but far from simple."
+  ],
+  "questions": [
+   {
+    "prompt": "What did Easterlin observe within a single country?",
+    "options": [
+     "Poorer people were happier",
+     "Income had no link to happiness",
+     "Richer people reported more happiness",
+     "Only young people were happy"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "richer people reported being happier than poorer ones",
+    "explain_kk": "Байлар бақыттырақ."
+   },
+   {
+    "prompt": "What is the 'Easterlin paradox'?",
+    "options": [
+     "Happiness falls as income rises",
+     "Richer individuals are happier, but growing national wealth did not raise average happiness",
+     "Money always buys happiness",
+     "Poor countries are happier"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "as entire countries grew richer, average reported happiness did not appear to rise",
+    "explain_kk": "Парадокс мәні."
+   },
+   {
+    "prompt": "According to the 'relative income' explanation, why doesn't general growth increase happiness?",
+    "options": [
+     "People compare themselves with others who also become richer",
+     "Prices rise too",
+     "Taxes increase",
+     "People work more"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "everyone moves up together",
+    "explain_kk": "Бәрі бірге көтеріледі."
+   },
+   {
+    "prompt": "Adaptation means people get used to a higher standard of living.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Үйреніп кетеді.",
+    "evidence": "people quickly become accustomed to a higher standard of living"
+   },
+   {
+    "prompt": "Stevenson and Wolfers supported Easterlin's original conclusion.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қарсы шыққан.",
+    "evidence": "argued that richer countries do report higher life satisfaction"
+   },
+   {
+    "prompt": "What does the text say about types of happiness questions?",
+    "options": [
+     "They all give the same results",
+     "Emotion questions are more reliable",
+     "Nobody answers them honestly",
+     "Life evaluation questions track income more closely than daily emotion questions"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "questions about overall 'life evaluation' tend to track income more closely",
+    "explain_kk": "Өмірді бағалау табыспен көбірек байланысты."
+   },
+   {
+    "prompt": "Kahneman and Deaton's study suggested a plateau at around 75,000 dollars.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "75 000 доллар.",
+    "evidence": "stopped rising beyond an annual income of about 75,000 dollars"
+   },
+   {
+    "prompt": "What is an 'adversarial collaboration'?",
+    "options": [
+     "A legal case",
+     "A competition for funding",
+     "Opponents jointly reanalysing the data",
+     "A secret study"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "jointly reanalysing the data",
+    "explain_kk": "Қарсыластардың бірлескен талдауы."
+   },
+   {
+    "prompt": "What was the 2023 conclusion?",
+    "options": [
+     "Happiness never rises with income",
+     "Happiness rises with income for most, but levels off for the least happy fifth",
+     "The plateau is at 200,000 dollars",
+     "Money only matters for the rich"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "for most people, happiness continues to rise with income, but for the least happy fifth of the population, it levels off",
+    "explain_kk": "Көпшілікте өседі, бақытсыз 20%-да тоқтайды."
+   },
+   {
+    "prompt": "Killingsworth collected his data through a smartphone app.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Смартфон қосымшасы.",
+    "evidence": "using data collected through a smartphone app"
+   },
+   {
+    "prompt": "Which spending is said to produce more lasting satisfaction?",
+    "options": [
+     "Experiences, other people and buying time",
+     "Luxury cars",
+     "Jewellery",
+     "Bigger houses"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "spending on experiences, on other people or on buying time",
+    "explain_kk": "Тәжірибе, басқалар, уақыт."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some critics say subjective happiness is too vague and ___ to guide policy. (1 word)",
+    "accept": [
+     "manipulable"
+    ],
+    "focus": "vocab",
+    "evidence": "too vague and manipulable to guide policy",
+    "explain_kk": "manipulable – оңай бұрмаланатын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "For the least happy, happiness ___ off at higher incomes. (1 word)",
+    "accept": [
+     "levels"
+    ],
+    "focus": "vocab",
+    "evidence": "it levels off",
+    "explain_kk": "level off – тұрақтап қалу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "provoked",
+    "ipa": "/prəˈvəʊkt/",
+    "pos": "verb",
+    "kk": "туғызды",
+    "example": "The decision provoked anger."
+   },
+   {
+    "word": "apparent",
+    "ipa": "/əˈpærənt/",
+    "pos": "adjective",
+    "kk": "сыртқы, көрінетін",
+    "example": "An apparent mistake."
+   },
+   {
+    "word": "relative",
+    "ipa": "/ˈrelətɪv/",
+    "pos": "adjective",
+    "kk": "салыстырмалы",
+    "example": "Relative poverty."
+   },
+   {
+    "word": "accustomed",
+    "ipa": "/əˈkʌstəmd/",
+    "pos": "adjective",
+    "kk": "үйренген",
+    "example": "I am accustomed to the cold."
+   },
+   {
+    "word": "unchallenged",
+    "ipa": "/ʌnˈtʃælɪndʒd/",
+    "pos": "adjective",
+    "kk": "дау тудырмаған",
+    "example": "The claim went unchallenged."
+   },
+   {
+    "word": "datasets",
+    "ipa": "/ˈdeɪtəsets/",
+    "pos": "noun",
+    "kk": "деректер жиыны",
+    "example": "Large datasets."
+   },
+   {
+    "word": "plateau",
+    "ipa": "/ˈplætəʊ/",
+    "pos": "noun",
+    "kk": "тоқырау кезеңі, үстірт",
+    "example": "Prices reached a plateau."
+   },
+   {
+    "word": "adversarial",
+    "ipa": "/ˌædvəˈseəriəl/",
+    "pos": "adjective",
+    "kk": "қарсылас",
+    "example": "An adversarial system."
+   },
+   {
+    "word": "nuanced",
+    "ipa": "/ˈnjuːɑːnst/",
+    "pos": "adjective",
+    "kk": "нәзік айырмашылықты",
+    "example": "A nuanced view."
+   },
+   {
+    "word": "grief",
+    "ipa": "/ɡriːf/",
+    "pos": "noun",
+    "kk": "қайғы",
+    "example": "She was overcome by grief."
+   },
+   {
+    "word": "chores",
+    "ipa": "/tʃɔːz/",
+    "pos": "noun",
+    "kk": "үй шаруалары",
+    "example": "I hate household chores."
+   },
+   {
+    "word": "contested",
+    "ipa": "/kənˈtestɪd/",
+    "pos": "adjective",
+    "kk": "даулы",
+    "example": "A contested election."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-143",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "The Voynich manuscript: the book no one can read",
+  "minutes": 13,
+  "text": [
+   "In 1912, the Polish-born antiquarian bookseller Wilfrid Voynich acquired a small, unremarkable-looking volume from a collection of books held at a Jesuit college near Rome. Its pages, made of calfskin vellum, were filled with an elegant, flowing script that resembled no known writing system, accompanied by strange illustrations: plants that no botanist has convincingly identified, astronomical diagrams, and groups of naked women bathing in pools connected by tubes. More than a century later, the manuscript that now bears his name remains one of the most famous unsolved puzzles in the history of books.",
+   "Some facts are reasonably secure. Radiocarbon dating carried out in 2009 placed the vellum in the early fifteenth century, between roughly 1404 and 1438. A letter found with the manuscript indicates that it once belonged to the Holy Roman Emperor Rudolf II, a famous collector of curiosities, who is said to have paid a large sum for it. The manuscript, around 240 pages long, is now held at Yale University's Beinecke Library, which has made high-resolution images freely available online.",
+   "What the text says, however, is entirely unknown. Over the decades, it has attracted professional cryptographers, including some of those who broke enemy codes in the Second World War, as well as linguists, historians and countless amateurs. All have failed. Statistical analyses show that the text has some features of natural language: certain 'words' recur with frequencies similar to those of real languages, and some appear only in particular sections, as one would expect if they were related to specific topics. Yet other features are unusual, such as words that repeat two or three times in a row.",
+   "Theories about its nature fall broadly into three groups. Some researchers believe it encodes a known language using a cipher. Others think it records a natural language, perhaps an extinct or little-documented one, in an invented alphabet. A third group argues that it is an elaborate hoax, meaningless text produced to impress a wealthy buyer, perhaps generated using a method such as tables and grilles that could produce language-like patterns.",
+   "Announcements that the manuscript has finally been decoded appear with some regularity, often accompanied by media excitement. In 2017 and 2019, for example, proposed solutions identifying the text as abbreviated Latin or a form of proto-Romance language were widely reported, only to be rejected by specialists who found that the translations were inconsistent or produced nonsense.",
+   "Perhaps the manuscript's lasting appeal lies precisely in its resistance. In an age when information seems instantly accessible, it is a reminder that some human creations can remain closed to us, and that the desire to understand can be as powerful as understanding itself."
+  ],
+  "questions": [
+   {
+    "prompt": "Where did Voynich acquire the manuscript?",
+    "options": [
+     "At an auction in London",
+     "From Yale University",
+     "From Emperor Rudolf II",
+     "From a Jesuit college near Rome"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "from a collection of books held at a Jesuit college near Rome",
+    "explain_kk": "Рим маңындағы иезуит колледжі."
+   },
+   {
+    "prompt": "Botanists have identified all the plants in the illustrations.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Анықталмаған.",
+    "evidence": "plants that no botanist has convincingly identified"
+   },
+   {
+    "prompt": "What did radiocarbon dating reveal?",
+    "options": [
+     "The book was made in the twentieth century",
+     "The ink is modern",
+     "The vellum dates from the early fifteenth century",
+     "The book is from ancient Rome"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "placed the vellum in the early fifteenth century",
+    "explain_kk": "XV ғасыр басы."
+   },
+   {
+    "prompt": "The manuscript once belonged to Rudolf II, according to a letter.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Рудольф II.",
+    "evidence": "it once belonged to the Holy Roman Emperor Rudolf II"
+   },
+   {
+    "prompt": "How has the Beinecke Library made the manuscript accessible?",
+    "options": [
+     "By printing translations",
+     "By publishing high-resolution images online",
+     "By touring exhibitions",
+     "By selling copies"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "made high-resolution images freely available online",
+    "explain_kk": "Онлайн суреттер."
+   },
+   {
+    "prompt": "Which feature suggests the text may be natural language?",
+    "options": [
+     "Some words recur with frequencies like real languages",
+     "Words repeat two or three times in a row",
+     "It has no repeated words",
+     "It uses Latin letters"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "certain 'words' recur with frequencies similar to those of real languages",
+    "explain_kk": "Жиілік үлгілері."
+   },
+   {
+    "prompt": "What does the 'hoax' theory claim?",
+    "options": [
+     "The text is a Latin prayer",
+     "It is a medical book",
+     "It was written by Voynich",
+     "The text is meaningless and made to impress a buyer"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "meaningless text produced to impress a wealthy buyer",
+    "explain_kk": "Мағынасыз жалған мәтін."
+   },
+   {
+    "prompt": "Wartime codebreakers succeeded in reading part of the text.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бәрі сәтсіз.",
+    "evidence": "All have failed"
+   },
+   {
+    "prompt": "What happened to the 2017 and 2019 proposed solutions?",
+    "options": [
+     "They were accepted",
+     "They were never published",
+     "Specialists rejected them as inconsistent",
+     "They proved it was a hoax"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "only to be rejected by specialists",
+    "explain_kk": "Мамандар қабылдамады."
+   },
+   {
+    "prompt": "Voynich sold the manuscript to Yale himself.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "What does the writer suggest about the manuscript's appeal?",
+    "options": [
+     "It is valuable because of its gold",
+     "Its resistance to understanding is part of its attraction",
+     "It will soon be solved",
+     "It is boring"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "the manuscript's lasting appeal lies precisely in its resistance",
+    "explain_kk": "Шешілмегені тартымды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The pages are made of calfskin ___. (1 word)",
+    "accept": [
+     "vellum"
+    ],
+    "focus": "vocab",
+    "evidence": "calfskin vellum",
+    "explain_kk": "vellum – пергамент."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some believe the text encodes a known language using a ___. (1 word)",
+    "accept": [
+     "cipher"
+    ],
+    "focus": "vocab",
+    "evidence": "using a cipher",
+    "explain_kk": "cipher – шифр."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "antiquarian",
+    "ipa": "/ˌæntɪˈkweəriən/",
+    "pos": "adjective",
+    "kk": "көне кітап сататын",
+    "example": "An antiquarian bookshop."
+   },
+   {
+    "word": "acquired",
+    "ipa": "/əˈkwaɪəd/",
+    "pos": "verb",
+    "kk": "сатып алды, иеленді",
+    "example": "The museum acquired a painting."
+   },
+   {
+    "word": "vellum",
+    "ipa": "/ˈveləm/",
+    "pos": "noun",
+    "kk": "пергамент",
+    "example": "Old books written on vellum."
+   },
+   {
+    "word": "botanist",
+    "ipa": "/ˈbɒtənɪst/",
+    "pos": "noun",
+    "kk": "ботаник",
+    "example": "The botanist studied the flower."
+   },
+   {
+    "word": "curiosities",
+    "ipa": "/ˌkjʊəriˈɒsətiz/",
+    "pos": "noun",
+    "kk": "қызық заттар",
+    "example": "A cabinet of curiosities."
+   },
+   {
+    "word": "cryptographers",
+    "ipa": "/krɪpˈtɒɡrəfəz/",
+    "pos": "noun",
+    "kk": "криптографтар",
+    "example": "Cryptographers broke the code."
+   },
+   {
+    "word": "recur",
+    "ipa": "/rɪˈkɜː/",
+    "pos": "verb",
+    "kk": "қайталану",
+    "example": "The problem may recur."
+   },
+   {
+    "word": "encodes",
+    "ipa": "/ɪnˈkəʊdz/",
+    "pos": "verb",
+    "kk": "кодтайды",
+    "example": "DNA encodes information."
+   },
+   {
+    "word": "extinct",
+    "ipa": "/ɪkˈstɪŋkt/",
+    "pos": "adjective",
+    "kk": "жойылған",
+    "example": "An extinct language."
+   },
+   {
+    "word": "hoax",
+    "ipa": "/həʊks/",
+    "pos": "noun",
+    "kk": "алдау, жалған",
+    "example": "The photo was a hoax."
+   },
+   {
+    "word": "abbreviated",
+    "ipa": "/əˈbriːvieɪtɪd/",
+    "pos": "adjective",
+    "kk": "қысқартылған",
+    "example": "An abbreviated form."
+   },
+   {
+    "word": "resistance",
+    "ipa": "/rɪˈzɪstəns/",
+    "pos": "noun",
+    "kk": "қарсылық",
+    "example": "Resistance to change."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-144",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "space",
+  "title": "Dark energy: the force pushing the universe apart",
+  "minutes": 13,
+  "text": [
+   "For most of the twentieth century, cosmologists assumed that the expansion of the universe, which began with the Big Bang, must be gradually slowing down. Gravity, after all, pulls matter together, and the combined attraction of all the galaxies should act as a brake. The central question seemed to be how strong that brake was: whether the expansion would eventually stop and reverse, or merely slow forever.",
+   "In 1998, two independent teams of astronomers set out to measure the deceleration using a particular kind of exploding star, the type Ia supernova. These explosions reach a fairly consistent peak brightness, which allows astronomers to estimate their distance by comparing how bright they appear with how bright they really are. By combining distance with the degree to which the light has been stretched by cosmic expansion, the teams could reconstruct the history of the expansion rate.",
+   "The results astonished both groups. Distant supernovae were fainter than expected, implying that they were further away than a slowing universe would allow. The expansion was not decelerating at all; it was accelerating. The discovery earned Saul Perlmutter, Brian Schmidt and Adam Riess the 2011 Nobel Prize in Physics.",
+   "Something, it seemed, was counteracting gravity on the largest scales. Physicists gave this unknown factor the name 'dark energy'. According to current estimates, it accounts for roughly 68 per cent of the total energy content of the universe, compared with about 27 per cent for dark matter and only around 5 per cent for the ordinary matter that makes up stars, planets and people. In other words, almost everything in the cosmos consists of components whose nature is unknown.",
+   "The simplest explanation is the 'cosmological constant', an idea originally introduced by Albert Einstein in 1917 and later abandoned by him. It describes an energy belonging to empty space itself, constant in density as the universe expands. Unfortunately, when physicists use quantum theory to estimate how much energy empty space should contain, they obtain a value larger than the observed one by an enormous factor, sometimes quoted as 10 to the power of 120, arguably the worst prediction in the history of physics.",
+   "Recent observations have added a further twist. Results from the Dark Energy Spectroscopic Instrument, which maps millions of galaxies, have hinted that dark energy may be weakening over time rather than remaining constant. The evidence is not yet conclusive, but if confirmed, it would overturn the standard model of cosmology and reshape predictions about the ultimate fate of the universe."
+  ],
+  "questions": [
+   {
+    "prompt": "What did cosmologists long assume about the expansion of the universe?",
+    "options": [
+     "It was gradually slowing down",
+     "It was accelerating",
+     "It had stopped",
+     "It had never begun"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "must be gradually slowing down",
+    "explain_kk": "Баяулайды деп ойлаған."
+   },
+   {
+    "prompt": "Why are type Ia supernovae useful for measuring distance?",
+    "options": [
+     "They are very close",
+     "They are blue",
+     "They last for years",
+     "They reach a fairly consistent peak brightness"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "These explosions reach a fairly consistent peak brightness",
+    "explain_kk": "Жарықтығы тұрақты."
+   },
+   {
+    "prompt": "The two 1998 teams worked together on a single project.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тәуелсіз екі топ.",
+    "evidence": "two independent teams of astronomers"
+   },
+   {
+    "prompt": "What did the fainter-than-expected supernovae imply?",
+    "options": [
+     "The universe is shrinking",
+     "Gravity is stronger than thought",
+     "The expansion is accelerating",
+     "The stars were younger"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The expansion was not decelerating at all; it was accelerating",
+    "explain_kk": "Кеңею үдеп жатыр."
+   },
+   {
+    "prompt": "The discovery led to a Nobel Prize in 2011.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2011 Нобель сыйлығы.",
+    "evidence": "the 2011 Nobel Prize in Physics"
+   },
+   {
+    "prompt": "What does 'counteracting gravity' mean here?",
+    "options": [
+     "Supporting gravity",
+     "Working against gravity",
+     "Creating gravity",
+     "Measuring gravity"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Something, it seemed, was counteracting gravity",
+    "explain_kk": "Гравитацияға қарсы әрекет."
+   },
+   {
+    "prompt": "What share of the universe's energy is ordinary matter?",
+    "options": [
+     "About 5%",
+     "About 68%",
+     "About 27%",
+     "About 50%"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "only around 5 per cent for the ordinary matter",
+    "explain_kk": "Шамамен 5%."
+   },
+   {
+    "prompt": "Dark matter makes up a larger share than dark energy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қараңғы энергия көбірек.",
+    "evidence": "roughly 68 per cent of the total energy content of the universe, compared with about 27 per cent for dark matter"
+   },
+   {
+    "prompt": "Who first introduced the cosmological constant?",
+    "options": [
+     "Saul Perlmutter",
+     "Adam Riess",
+     "Edwin Hubble",
+     "Albert Einstein"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "originally introduced by Albert Einstein in 1917",
+    "explain_kk": "Эйнштейн."
+   },
+   {
+    "prompt": "Why is the quantum estimate of empty-space energy embarrassing?",
+    "options": [
+     "It is too small",
+     "It cannot be calculated",
+     "It is vastly larger than the observed value",
+     "It equals zero"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "they obtain a value larger than the observed one by an enormous factor",
+    "explain_kk": "Өте үлкен айырмашылық."
+   },
+   {
+    "prompt": "DESI results have definitively proven that dark energy is weakening.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі түпкілікті емес.",
+    "evidence": "The evidence is not yet conclusive"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Light from distant galaxies is ___ by cosmic expansion. (1 word)",
+    "accept": [
+     "stretched"
+    ],
+    "focus": "vocab",
+    "evidence": "the light has been stretched by cosmic expansion",
+    "explain_kk": "stretch – созылу."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "If confirmed, the result would ___ the standard model of cosmology. (1 word)",
+    "accept": [
+     "overturn"
+    ],
+    "focus": "vocab",
+    "evidence": "it would overturn the standard model",
+    "explain_kk": "overturn – күйрету, жоққа шығару."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "expansion",
+    "ipa": "/ɪkˈspænʃn/",
+    "pos": "noun",
+    "kk": "кеңею",
+    "example": "The expansion of the universe."
+   },
+   {
+    "word": "deceleration",
+    "ipa": "/diːˌseləˈreɪʃn/",
+    "pos": "noun",
+    "kk": "баяулау",
+    "example": "The deceleration of the car."
+   },
+   {
+    "word": "supernova",
+    "ipa": "/ˌsuːpəˈnəʊvə/",
+    "pos": "noun",
+    "kk": "аса жаңа жұлдыз",
+    "example": "A supernova is a huge explosion."
+   },
+   {
+    "word": "reconstruct",
+    "ipa": "/ˌriːkənˈstrʌkt/",
+    "pos": "verb",
+    "kk": "қалпына келтіру",
+    "example": "We tried to reconstruct events."
+   },
+   {
+    "word": "astonished",
+    "ipa": "/əˈstɒnɪʃt/",
+    "pos": "verb",
+    "kk": "таңғалдырды",
+    "example": "The news astonished us."
+   },
+   {
+    "word": "accelerating",
+    "ipa": "/əkˈseləreɪtɪŋ/",
+    "pos": "verb",
+    "kk": "үдеу",
+    "example": "The car is accelerating."
+   },
+   {
+    "word": "counteracting",
+    "ipa": "/ˌkaʊntərˈæktɪŋ/",
+    "pos": "verb",
+    "kk": "қарсы әрекет ету",
+    "example": "Drugs counteracting the poison."
+   },
+   {
+    "word": "cosmos",
+    "ipa": "/ˈkɒzmɒs/",
+    "pos": "noun",
+    "kk": "ғарыш",
+    "example": "The vast cosmos."
+   },
+   {
+    "word": "constant",
+    "ipa": "/ˈkɒnstənt/",
+    "pos": "noun",
+    "kk": "тұрақты",
+    "example": "Pi is a constant."
+   },
+   {
+    "word": "density",
+    "ipa": "/ˈdensəti/",
+    "pos": "noun",
+    "kk": "тығыздық",
+    "example": "The density of water."
+   },
+   {
+    "word": "conclusive",
+    "ipa": "/kənˈkluːsɪv/",
+    "pos": "adjective",
+    "kk": "түпкілікті",
+    "example": "Conclusive evidence."
+   },
+   {
+    "word": "overturn",
+    "ipa": "/ˌəʊvəˈtɜːn/",
+    "pos": "verb",
+    "kk": "жоққа шығару",
+    "example": "Overturn a decision."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-145",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Aitys: the art of improvised poetic duels",
+  "minutes": 13,
+  "text": [
+   "Two poets sit facing each other on a stage, each holding a dombra. One begins to sing, improvising verses that praise, tease or challenge the other. The rival listens, then responds instantly, in rhyme and in rhythm, answering each point and adding a sharper one of his or her own. The audience laughs, gasps and applauds, and at the end a jury decides who has won. This is aitys, the improvised poetic contest that has been central to Kazakh and Kyrgyz culture for centuries. In 2015, UNESCO inscribed it on its list of the Intangible Cultural Heritage of Humanity.",
+   "The roots of aitys lie in a nomadic society in which oral expression carried exceptional prestige. Without a widespread written culture, knowledge, history and law were transmitted through memory and speech. A gifted akyn, an improvising poet, could gain fame across the steppe, and contests were held at weddings, memorial feasts and other gatherings. Forms ranged from playful exchanges between young men and women to serious debates between master poets representing different clans.",
+   "Success demanded a rare combination of abilities. An akyn needed an enormous store of traditional imagery and proverbs, a quick ear for rhyme, musical skill and, above all, the capacity to think strategically under pressure. Victory often went not to the most beautiful verse but to the most devastating argument, delivered with wit. Some historic duels are still remembered, such as the celebrated nineteenth-century contest between Birzhan sal and the poetess Sara Tastanbekkyzy, whose exchange touched on questions of social injustice and the position of women.",
+   "Aitys also served as a channel for criticism that would have been dangerous to express in other forms. Because improvisation was understood as a performance, akyns could voice complaints about greedy rulers, corrupt officials or social problems, protected to some degree by the conventions of the genre. This tradition of licensed critique has survived into the present day.",
+   "During the Soviet period, aitys was partially adapted to official ideology, and some performances praised collective farms and state achievements. Yet the form itself endured. Since independence, aitys has experienced a revival: competitions are broadcast on national television, young akyns train in schools and clubs, and performances frequently address contemporary issues such as corruption, the state of the Kazakh language and environmental problems.",
+   "Some critics worry that televised contests, with sponsors and prize money, risk turning a living art into a spectacle. Others argue that adaptation has always been the secret of aitys's survival. What is undeniable is that in an age of written posts and edited videos, a form that depends entirely on spontaneous thought and spoken word continues to attract large audiences."
+  ],
+  "questions": [
+   {
+    "prompt": "What is aitys?",
+    "options": [
+     "A written poetry competition",
+     "An improvised poetic contest between two poets",
+     "A type of dance",
+     "A wedding song"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the improvised poetic contest",
+    "explain_kk": "Суырыпсалма ақындар сайысы."
+   },
+   {
+    "prompt": "UNESCO recognised aitys as intangible heritage in 2015.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2015 жылы.",
+    "evidence": "In 2015, UNESCO inscribed it"
+   },
+   {
+    "prompt": "Why did oral expression carry high prestige in nomadic society?",
+    "options": [
+     "Knowledge and law were passed on through memory and speech",
+     "Paper was forbidden",
+     "Poets were rulers",
+     "Singing was required by religion"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "knowledge, history and law were transmitted through memory and speech",
+    "explain_kk": "Білім ауызша берілген."
+   },
+   {
+    "prompt": "Aitys contests were held only at weddings.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқа жиындарда да.",
+    "evidence": "contests were held at weddings, memorial feasts and other gatherings"
+   },
+   {
+    "prompt": "Which ability is described as most important for an akyn?",
+    "options": [
+     "A beautiful voice",
+     "Owning many horses",
+     "Knowing foreign languages",
+     "Thinking strategically under pressure"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "above all, the capacity to think strategically under pressure",
+    "explain_kk": "Қысымда стратегиялық ойлау."
+   },
+   {
+    "prompt": "How was victory often decided?",
+    "options": [
+     "By the most beautiful verse",
+     "By the loudest voice",
+     "By the most devastating argument delivered with wit",
+     "By the oldest poet"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the most devastating argument, delivered with wit",
+    "explain_kk": "Ең өткір дәлел."
+   },
+   {
+    "prompt": "The contest between Birzhan sal and Sara touched on the position of women.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Әйел жағдайы.",
+    "evidence": "touched on questions of social injustice and the position of women"
+   },
+   {
+    "prompt": "Why could akyns criticise rulers in aitys?",
+    "options": [
+     "Rulers did not understand poetry",
+     "Improvisation was seen as performance with its own conventions",
+     "Criticism was legal everywhere",
+     "They were rulers themselves"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "protected to some degree by the conventions of the genre",
+    "explain_kk": "Жанр дәстүрі қорғаған."
+   },
+   {
+    "prompt": "Aitys completely disappeared during the Soviet period.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сақталып қалды.",
+    "evidence": "Yet the form itself endured"
+   },
+   {
+    "prompt": "Which topic is mentioned in modern aitys?",
+    "options": [
+     "Corruption and the state of the Kazakh language",
+     "Space exploration",
+     "Football",
+     "Fashion"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "such as corruption, the state of the Kazakh language and environmental problems",
+    "explain_kk": "Сыбайлас жемқорлық, тіл."
+   },
+   {
+    "prompt": "Sara Tastanbekkyzy won the contest against Birzhan sal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде кім жеңгені айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "An improvising poet is called an ___. (1 word)",
+    "accept": [
+     "akyn"
+    ],
+    "focus": "vocab",
+    "evidence": "A gifted akyn, an improvising poet",
+    "explain_kk": "akyn – ақын."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some critics fear televised contests may turn the art into a ___. (1 word)",
+    "accept": [
+     "spectacle"
+    ],
+    "focus": "vocab",
+    "evidence": "turning a living art into a spectacle",
+    "explain_kk": "spectacle – көрініс, шоу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "improvising",
+    "ipa": "/ˈɪmprəvaɪzɪŋ/",
+    "pos": "verb",
+    "kk": "суырып салу",
+    "example": "The musician is improvising."
+   },
+   {
+    "word": "tease",
+    "ipa": "/tiːz/",
+    "pos": "verb",
+    "kk": "әзілдеу, мазақтау",
+    "example": "Don't tease your sister."
+   },
+   {
+    "word": "intangible",
+    "ipa": "/ɪnˈtændʒəbl/",
+    "pos": "adjective",
+    "kk": "материалдық емес",
+    "example": "Intangible heritage."
+   },
+   {
+    "word": "prestige",
+    "ipa": "/preˈstiːʒ/",
+    "pos": "noun",
+    "kk": "бедел",
+    "example": "The job has prestige."
+   },
+   {
+    "word": "transmitted",
+    "ipa": "/trænzˈmɪtɪd/",
+    "pos": "verb",
+    "kk": "берілді",
+    "example": "Knowledge was transmitted orally."
+   },
+   {
+    "word": "proverbs",
+    "ipa": "/ˈprɒvɜːbz/",
+    "pos": "noun",
+    "kk": "мақалдар",
+    "example": "Kazakh proverbs are wise."
+   },
+   {
+    "word": "devastating",
+    "ipa": "/ˈdevəsteɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "күйрететін, өткір",
+    "example": "A devastating reply."
+   },
+   {
+    "word": "wit",
+    "ipa": "/wɪt/",
+    "pos": "noun",
+    "kk": "тапқырлық, әзіл",
+    "example": "She is known for her wit."
+   },
+   {
+    "word": "conventions",
+    "ipa": "/kənˈvenʃnz/",
+    "pos": "noun",
+    "kk": "дәстүрлер, ережелер",
+    "example": "Social conventions."
+   },
+   {
+    "word": "endured",
+    "ipa": "/ɪnˈdjʊəd/",
+    "pos": "verb",
+    "kk": "сақталды",
+    "example": "The tradition endured."
+   },
+   {
+    "word": "revival",
+    "ipa": "/rɪˈvaɪvl/",
+    "pos": "noun",
+    "kk": "жаңғыру",
+    "example": "A revival of interest."
+   },
+   {
+    "word": "spontaneous",
+    "ipa": "/spɒnˈteɪniəs/",
+    "pos": "adjective",
+    "kk": "кенеттен, суырыпсалма",
+    "example": "A spontaneous decision."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

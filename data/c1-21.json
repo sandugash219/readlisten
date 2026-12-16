@@ -1,0 +1,1347 @@
+[
+ {
+  "id": "c1-r-201",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Tocqueville and the tyranny of the majority",
+  "minutes": 13,
+  "text": [
+   "In 1831, a twenty-five-year-old French aristocrat, Alexis de Tocqueville, sailed to the United States with his friend Gustave de Beaumont. Officially, they had been sent by the French government to study American prisons. Unofficially, Tocqueville wanted to understand a phenomenon he believed would soon transform Europe: democracy. The result, 'Democracy in America', published in two volumes in 1835 and 1840, remains one of the most perceptive books ever written about a political system.",
+   "Tocqueville was struck above all by what he called the 'equality of conditions'. Unlike France, with its long history of hereditary privilege, America seemed to him a society in which birth did not fix a person's place. He admired many consequences of this: the energy of American commerce, the participation of ordinary citizens in local government and juries, and above all the extraordinary number of voluntary associations, from churches and temperance societies to groups organised to build a road or a school. These associations, he argued, taught citizens the habits of cooperation and protected them from depending entirely on the state.",
+   "Yet Tocqueville was no uncritical admirer. His most famous warning concerned what he called the 'tyranny of the majority'. In a democracy, he observed, the majority claims moral authority simply because it is the majority. When public opinion becomes the ultimate standard, dissenters may face not prison but something subtler: social isolation. 'I know of no country', he wrote, 'in which there is so little independence of mind and real freedom of discussion as in America.' A writer who challenged majority opinion would not be burned at the stake, but he would find himself shunned.",
+   "He also feared a new kind of despotism, quite unlike the tyrannies of the past. Citizens absorbed in private comforts might gradually surrender their political responsibilities to an immense, protective government which, without violence, would relieve them of the trouble of thinking and deciding. Such a power, he wrote, 'does not break wills, but it softens them, bends them and guides them'.",
+   "Tocqueville's analysis had notable blind spots. Although he wrote powerfully about the injustice of slavery and the treatment of Native Americans, he saw these as separate from the democratic equality he was describing, rather than as fundamental contradictions within it. His sample of American life, gathered in nine months, was also limited.",
+   "Still, his warnings have proved remarkably durable. Debates about conformity on social media, the decline of community organisations and citizens' trust in centralised government frequently return to his questions. Democracy, Tocqueville suggested, is not only a set of institutions but a set of habits, and those habits must be continually cultivated if freedom is to survive equality."
+  ],
+  "questions": [
+   {
+    "prompt": "What was the official purpose of Tocqueville's journey?",
+    "options": [
+     "To study American democracy",
+     "To study American prisons",
+     "To meet the President",
+     "To write a novel"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "sent by the French government to study American prisons",
+    "explain_kk": "Ресми түрде түрмелерді зерттеу."
+   },
+   {
+    "prompt": "What impressed Tocqueville most about America?",
+    "options": [
+     "The equality of conditions",
+     "Its wealth",
+     "Its army",
+     "Its religion"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Tocqueville was struck above all by what he called the 'equality of conditions'",
+    "explain_kk": "Жағдайлар теңдігі."
+   },
+   {
+    "prompt": "Why did Tocqueville value voluntary associations?",
+    "options": [
+     "They made money",
+     "They replaced churches",
+     "They supported the army",
+     "They taught cooperation and reduced dependence on the state"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "taught citizens the habits of cooperation and protected them from depending entirely on the state",
+    "explain_kk": "Ынтымақтастыққа үйретті."
+   },
+   {
+    "prompt": "Tocqueville admired everything he saw in America.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сыни көзқараспен қараған.",
+    "evidence": "Tocqueville was no uncritical admirer"
+   },
+   {
+    "prompt": "According to Tocqueville, how does the majority treat dissenters in a democracy?",
+    "options": [
+     "It imprisons them",
+     "It ignores them completely",
+     "It isolates them socially",
+     "It rewards them"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "something subtler: social isolation",
+    "explain_kk": "Әлеуметтік оқшаулау."
+   },
+   {
+    "prompt": "The word 'shunned' in paragraph 3 is closest in meaning to",
+    "options": [
+     "praised",
+     "deliberately avoided",
+     "arrested",
+     "promoted"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "he would find himself shunned",
+    "explain_kk": "shun – аулақ жүру, шеттету."
+   },
+   {
+    "prompt": "What kind of despotism did Tocqueville fear?",
+    "options": [
+     "A gentle government that weakens citizens' will",
+     "A violent military dictatorship",
+     "A return of monarchy",
+     "A foreign invasion"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "does not break wills, but it softens them",
+    "explain_kk": "Ерікті жұмсартатын билік."
+   },
+   {
+    "prompt": "Tocqueville ignored the issue of slavery.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Құлдық туралы жазған.",
+    "evidence": "he wrote powerfully about the injustice of slavery"
+   },
+   {
+    "prompt": "What criticism does the writer make of Tocqueville?",
+    "options": [
+     "He did not visit America",
+     "He supported slavery",
+     "He wrote too briefly",
+     "He saw slavery as separate from democracy rather than a contradiction within it"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "he saw these as separate from the democratic equality he was describing",
+    "explain_kk": "Құлдықты демократиядан бөлек қарады."
+   },
+   {
+    "prompt": "Tocqueville spent several years travelling in America.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тоғыз ай.",
+    "evidence": "gathered in nine months"
+   },
+   {
+    "prompt": "What is the writer's overall view of Tocqueville's warnings?",
+    "options": [
+     "They are outdated",
+     "They were always wrong",
+     "They remain relevant today",
+     "They only apply to France"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "his warnings have proved remarkably durable",
+    "explain_kk": "Әлі өзекті."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Tocqueville's most famous warning was about the tyranny of the ___. (1 word)",
+    "accept": [
+     "majority"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'tyranny of the majority'",
+    "explain_kk": "majority – көпшілік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "For Tocqueville, democracy is a set of institutions and a set of ___. (1 word)",
+    "accept": [
+     "habits"
+    ],
+    "focus": "vocab",
+    "evidence": "a set of habits",
+    "explain_kk": "habits – әдеттер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "aristocrat",
+    "ipa": "/ˈærɪstəkræt/",
+    "pos": "noun",
+    "kk": "ақсүйек",
+    "example": "A French aristocrat."
+   },
+   {
+    "word": "perceptive",
+    "ipa": "/pəˈseptɪv/",
+    "pos": "adjective",
+    "kk": "көреген, зерек",
+    "example": "A perceptive comment."
+   },
+   {
+    "word": "hereditary",
+    "ipa": "/həˈredɪtri/",
+    "pos": "adjective",
+    "kk": "мұрагерлік",
+    "example": "Hereditary privilege."
+   },
+   {
+    "word": "juries",
+    "ipa": "/ˈdʒʊəriz/",
+    "pos": "noun",
+    "kk": "алқа билер",
+    "example": "Serve on juries."
+   },
+   {
+    "word": "temperance",
+    "ipa": "/ˈtempərəns/",
+    "pos": "noun",
+    "kk": "ұстамдылық (ішімдіктен)",
+    "example": "Temperance societies."
+   },
+   {
+    "word": "dissenters",
+    "ipa": "/dɪˈsentəz/",
+    "pos": "noun",
+    "kk": "келіспеушілер",
+    "example": "Political dissenters."
+   },
+   {
+    "word": "shunned",
+    "ipa": "/ʃʌnd/",
+    "pos": "verb",
+    "kk": "шеттетілді",
+    "example": "He was shunned by friends."
+   },
+   {
+    "word": "despotism",
+    "ipa": "/ˈdespətɪzəm/",
+    "pos": "noun",
+    "kk": "деспотизм, озбырлық",
+    "example": "A form of despotism."
+   },
+   {
+    "word": "immense",
+    "ipa": "/ɪˈmens/",
+    "pos": "adjective",
+    "kk": "орасан",
+    "example": "An immense power."
+   },
+   {
+    "word": "durable",
+    "ipa": "/ˈdjʊərəbl/",
+    "pos": "adjective",
+    "kk": "берік, ұзақ сақталатын",
+    "example": "Durable materials."
+   },
+   {
+    "word": "conformity",
+    "ipa": "/kənˈfɔːməti/",
+    "pos": "noun",
+    "kk": "көпшілікке бейімделу",
+    "example": "Pressure towards conformity."
+   },
+   {
+    "word": "cultivated",
+    "ipa": "/ˈkʌltɪveɪtɪd/",
+    "pos": "verb",
+    "kk": "дамытылды",
+    "example": "Habits must be cultivated."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-202",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The hard problem of consciousness",
+  "minutes": 13,
+  "text": [
+   "Neuroscience has made extraordinary progress in recent decades. Researchers can identify brain regions involved in vision, memory and language, record the activity of individual neurons and even decode simple images from patterns of brain activity. Yet one question seems to resist this progress entirely: why is there something it is like to be us at all?",
+   "In 1995, the Australian philosopher David Chalmers gave this question a name that stuck: the 'hard problem of consciousness'. He distinguished it from what he called the 'easy problems', a label that was meant ironically, since these problems are enormously difficult in practice. The easy problems concern functions: how the brain discriminates stimuli, integrates information, controls behaviour and reports on its own states. In principle, we know what explaining them would look like: we would describe the mechanisms that perform these functions. The hard problem is different. Even if we explained all these functions, a further question would remain: why is all this processing accompanied by subjective experience, by the redness of red, the taste of coffee or the pain of a headache?",
+   "Philosophers call these subjective qualities 'qualia'. Thought experiments are used to sharpen the puzzle. In one, proposed by Frank Jackson, a brilliant scientist named Mary knows every physical fact about colour vision but has lived her whole life in a black-and-white room. When she finally sees a red tomato, does she learn something new? If she does, it seems that physical facts do not capture everything about experience.",
+   "Responses to the hard problem vary widely. Some philosophers, such as Daniel Dennett, argue that the problem is an illusion: once the easy problems are solved, there will be nothing left to explain, and our intuition that something is missing is itself a product of how the brain represents itself. Others accept that the problem is real but believe it will eventually be solved by neuroscience, just as life was once thought to require a mysterious 'vital force' until biology explained it. A third group argues that consciousness may be a fundamental feature of the universe, perhaps present in some form in all matter, a view known as panpsychism.",
+   "Scientists, meanwhile, pursue rival theories of how consciousness arises in the brain. Integrated information theory proposes that consciousness corresponds to how much information a system integrates as a whole; global workspace theory links it to information being broadcast widely across the brain. In 2023, the results of a large 'adversarial collaboration', in which supporters of the two theories agreed in advance on experiments that might refute their views, challenged key predictions of both.",
+   "The stakes are not merely academic. Questions about whether patients in a vegetative state are aware, whether animals feel pain, and whether advanced AI systems could ever be conscious all depend, ultimately, on how we understand experience itself."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main question raised in the first paragraph?",
+    "options": [
+     "How neurons work",
+     "Why we have subjective experience at all",
+     "How to decode images",
+     "Where memory is stored"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "why is there something it is like to be us at all",
+    "explain_kk": "Неге субъективті тәжірибе бар?"
+   },
+   {
+    "prompt": "Why did Chalmers call some problems 'easy'?",
+    "options": [
+     "The word was ironic, as they are hard in practice",
+     "They are simple to solve",
+     "They involve no science",
+     "They were already solved"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "a label that was meant ironically",
+    "explain_kk": "Кекесінмен айтылған."
+   },
+   {
+    "prompt": "What do the 'easy problems' concern?",
+    "options": [
+     "Subjective experience",
+     "The soul",
+     "Colour itself",
+     "Brain functions such as integrating information and controlling behaviour"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The easy problems concern functions",
+    "explain_kk": "Функциялар."
+   },
+   {
+    "prompt": "According to Chalmers, explaining all brain functions would also solve the hard problem.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сұрақ қала береді.",
+    "evidence": "Even if we explained all these functions, a further question would remain"
+   },
+   {
+    "prompt": "What is the purpose of the Mary thought experiment?",
+    "options": [
+     "To study colour blindness",
+     "To show that scientists are lonely",
+     "To suggest physical facts may not capture everything about experience",
+     "To prove that red does not exist"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "it seems that physical facts do not capture everything about experience",
+    "explain_kk": "Физикалық фактілер жеткіліксіз болуы мүмкін."
+   },
+   {
+    "prompt": "What is Dennett's view?",
+    "options": [
+     "The hard problem is real and unsolvable",
+     "The hard problem is an illusion",
+     "Consciousness is in all matter",
+     "Only animals are conscious"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "argue that the problem is an illusion",
+    "explain_kk": "Елес."
+   },
+   {
+    "prompt": "Why do some compare consciousness with the idea of a 'vital force'?",
+    "options": [
+     "To suggest science may eventually explain it",
+     "To prove it is mysterious forever",
+     "To criticise biology",
+     "To support panpsychism"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "just as life was once thought to require a mysterious 'vital force' until biology explained it",
+    "explain_kk": "Ғылым түсіндіруі мүмкін."
+   },
+   {
+    "prompt": "Panpsychism holds that consciousness may exist in some form in all matter.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "perhaps present in some form in all matter, a view known as panpsychism"
+   },
+   {
+    "prompt": "What was distinctive about the 'adversarial collaboration'?",
+    "options": [
+     "Only one theory was tested",
+     "It used animals",
+     "It proved both theories",
+     "Rival theorists agreed on tests in advance"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "supporters of the two theories agreed in advance on experiments",
+    "explain_kk": "Қарсыластар алдын ала келісті."
+   },
+   {
+    "prompt": "The 2023 results confirmed both theories completely.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екеуіне де күмән келтірді.",
+    "evidence": "challenged key predictions of both"
+   },
+   {
+    "prompt": "The word 'refute' in paragraph 5 is closest in meaning to",
+    "options": [
+     "support",
+     "repeat",
+     "prove wrong",
+     "publish"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "experiments that might refute their views",
+    "explain_kk": "refute – теріске шығару."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Philosophers call subjective qualities of experience '___'. (1 word)",
+    "accept": [
+     "qualia"
+    ],
+    "focus": "vocab",
+    "evidence": "Philosophers call these subjective qualities 'qualia'",
+    "explain_kk": "qualia – квалиа."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Global workspace theory links consciousness to information being ___ across the brain. (1 word)",
+    "accept": [
+     "broadcast"
+    ],
+    "focus": "vocab",
+    "evidence": "broadcast widely across the brain",
+    "explain_kk": "broadcast – кең тарату."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "decode",
+    "ipa": "/diːˈkəʊd/",
+    "pos": "verb",
+    "kk": "шифрын ашу",
+    "example": "Decode a message."
+   },
+   {
+    "word": "ironically",
+    "ipa": "/aɪˈrɒnɪkli/",
+    "pos": "adverb",
+    "kk": "кекесінмен",
+    "example": "Ironically named."
+   },
+   {
+    "word": "discriminates",
+    "ipa": "/dɪˈskrɪmɪneɪts/",
+    "pos": "verb",
+    "kk": "ажыратады",
+    "example": "The eye discriminates colours."
+   },
+   {
+    "word": "stimuli",
+    "ipa": "/ˈstɪmjəlaɪ/",
+    "pos": "noun",
+    "kk": "тітіркендіргіштер",
+    "example": "Visual stimuli."
+   },
+   {
+    "word": "subjective",
+    "ipa": "/səbˈdʒektɪv/",
+    "pos": "adjective",
+    "kk": "субъективті",
+    "example": "A subjective opinion."
+   },
+   {
+    "word": "sharpen",
+    "ipa": "/ˈʃɑːpən/",
+    "pos": "verb",
+    "kk": "айқындау",
+    "example": "Sharpen the question."
+   },
+   {
+    "word": "intuition",
+    "ipa": "/ˌɪntjuˈɪʃn/",
+    "pos": "noun",
+    "kk": "түйсік",
+    "example": "Trust your intuition."
+   },
+   {
+    "word": "fundamental",
+    "ipa": "/ˌfʌndəˈmentl/",
+    "pos": "adjective",
+    "kk": "іргелі",
+    "example": "A fundamental question."
+   },
+   {
+    "word": "rival",
+    "ipa": "/ˈraɪvl/",
+    "pos": "adjective",
+    "kk": "бәсекелес",
+    "example": "Rival theories."
+   },
+   {
+    "word": "adversarial",
+    "ipa": "/ˌædvəˈseəriəl/",
+    "pos": "adjective",
+    "kk": "қарсылас",
+    "example": "An adversarial system."
+   },
+   {
+    "word": "refute",
+    "ipa": "/rɪˈfjuːt/",
+    "pos": "verb",
+    "kk": "теріске шығару",
+    "example": "Refute a claim."
+   },
+   {
+    "word": "vegetative",
+    "ipa": "/ˈvedʒɪtətɪv/",
+    "pos": "adjective",
+    "kk": "вегетативтік (есінен айырылған)",
+    "example": "A vegetative state."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-203",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Confucius: ethics as the art of relationships",
+  "minutes": 13,
+  "text": [
+   "Few thinkers have shaped as many lives as Kong Qiu, known in the West as Confucius. Born in 551 BC in the small state of Lu, in what is now Shandong province in eastern China, he lived during a period of political fragmentation and frequent warfare. He spent much of his life seeking a ruler who would put his ideas into practice, without lasting success. He died in 479 BC believing that he had failed. Within a few centuries, however, his teachings had become the official philosophy of the Chinese state, and they influenced Korea, Japan and Vietnam for two thousand years.",
+   "Confucius wrote no systematic treatise. His ideas survive mainly in the 'Analects', a collection of short sayings and conversations compiled by his followers after his death. Their central concern is not metaphysics or the afterlife, about which Confucius said little, but how to live well with other people and how to govern justly.",
+   "At the heart of his ethics is 'ren', often translated as benevolence or humaneness: a disposition of care for others, cultivated through practice. When a disciple asked for a single principle to guide one's whole life, Confucius is said to have answered with a version of what is often called the Golden Rule: 'Do not impose on others what you yourself do not desire.' Equally important is 'li', ritual propriety, which covers everything from religious ceremonies to everyday courtesy. For Confucius, rituals were not empty formalities; performed sincerely, they trained people's emotions and expressed respect.",
+   "Confucian ethics is rooted in relationships, especially the family. Filial piety, the respect and care owed by children to parents, was considered the foundation of all virtue: a person who learns to honour their parents learns the habits needed to serve the community. Society was seen as a network of reciprocal relationships, between ruler and subject, parent and child, older and younger siblings, husband and wife, and friends, each with its own obligations.",
+   "In politics, Confucius argued that rulers should govern through moral example rather than punishment. 'If you lead people with laws and keep order with punishments,' he said, 'they will avoid wrongdoing but have no sense of shame. If you lead them with virtue and keep order with ritual, they will have a sense of shame and will correct themselves.' The ideal official was a 'junzi', an exemplary person whose position was earned by character and learning rather than by birth, an idea later reflected in China's system of civil service examinations.",
+   "Critics, from ancient rivals to twentieth-century reformers, have accused Confucianism of encouraging rigid hierarchy, conservatism and the subordination of women. Its defenders reply that these features reflect later state ideology more than the Analects themselves, and they point to its emphasis on education, self-cultivation and the responsibilities, not only the privileges, of those in power."
+  ],
+  "questions": [
+   {
+    "prompt": "How did Confucius view his own life at its end?",
+    "options": [
+     "As a great success",
+     "As a failure",
+     "As unimportant",
+     "As incomplete but promising"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "He died in 479 BC believing that he had failed",
+    "explain_kk": "Сәтсіздік деп санады."
+   },
+   {
+    "prompt": "Confucius's teachings became official state philosophy during his lifetime.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірнеше ғасырдан кейін.",
+    "evidence": "Within a few centuries, however, his teachings had become the official philosophy"
+   },
+   {
+    "prompt": "What is the 'Analects'?",
+    "options": [
+     "A collection of sayings compiled by his followers",
+     "A systematic treatise by Confucius",
+     "A history of Lu",
+     "A book of laws"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a collection of short sayings and conversations compiled by his followers",
+    "explain_kk": "Шәкірттері жинаған сөздер."
+   },
+   {
+    "prompt": "What was Confucius's main concern?",
+    "options": [
+     "The afterlife",
+     "Metaphysics",
+     "Astronomy",
+     "Living well with others and governing justly"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "how to live well with other people and how to govern justly",
+    "explain_kk": "Адамдармен жақсы өмір сүру және әділ басқару."
+   },
+   {
+    "prompt": "How is 'ren' best described?",
+    "options": [
+     "Ritual ceremony",
+     "Obedience to the law",
+     "A caring disposition towards others",
+     "Love of learning"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a disposition of care for others",
+    "explain_kk": "Басқаларға қамқорлық."
+   },
+   {
+    "prompt": "What did Confucius believe about rituals?",
+    "options": [
+     "They were empty formalities",
+     "Performed sincerely, they trained emotions and expressed respect",
+     "They should be abolished",
+     "They were only for rulers"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "performed sincerely, they trained people's emotions and expressed respect",
+    "explain_kk": "Шын ниетпен орындалса, сезімді тәрбиелейді."
+   },
+   {
+    "prompt": "Filial piety was seen as the foundation of all virtue.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "was considered the foundation of all virtue"
+   },
+   {
+    "prompt": "The word 'reciprocal' in paragraph 4 is closest in meaning to",
+    "options": [
+     "mutual",
+     "unequal",
+     "temporary",
+     "written"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "a network of reciprocal relationships",
+    "explain_kk": "reciprocal – өзара."
+   },
+   {
+    "prompt": "Why did Confucius prefer government by virtue to government by punishment?",
+    "options": [
+     "Punishment is expensive",
+     "Laws were unknown",
+     "Punishment was illegal",
+     "Virtue gives people a sense of shame so they correct themselves"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "they will have a sense of shame and will correct themselves",
+    "explain_kk": "Ұят сезімін тудырады."
+   },
+   {
+    "prompt": "A 'junzi' gained his position through birth.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мінез бен біліммен.",
+    "evidence": "whose position was earned by character and learning rather than by birth"
+   },
+   {
+    "prompt": "How do defenders respond to criticism of Confucianism?",
+    "options": [
+     "They agree completely",
+     "They deny Confucius existed",
+     "They argue the problems reflect later state ideology more than the Analects",
+     "They reject education"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "these features reflect later state ideology more than the Analects themselves",
+    "explain_kk": "Кейінгі мемлекеттік идеология."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The concept 'li' refers to ritual ___. (1 word)",
+    "accept": [
+     "propriety"
+    ],
+    "focus": "vocab",
+    "evidence": "'li', ritual propriety",
+    "explain_kk": "propriety – әдептілік, лайықтылық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The idea of the junzi was later reflected in China's civil service ___. (1 word)",
+    "accept": [
+     "examinations"
+    ],
+    "focus": "vocab",
+    "evidence": "civil service examinations",
+    "explain_kk": "examinations – емтихандар."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fragmentation",
+    "ipa": "/ˌfræɡmenˈteɪʃn/",
+    "pos": "noun",
+    "kk": "бытыраңқылық",
+    "example": "Political fragmentation."
+   },
+   {
+    "word": "treatise",
+    "ipa": "/ˈtriːtɪs/",
+    "pos": "noun",
+    "kk": "трактат",
+    "example": "A philosophical treatise."
+   },
+   {
+    "word": "metaphysics",
+    "ipa": "/ˌmetəˈfɪzɪks/",
+    "pos": "noun",
+    "kk": "метафизика",
+    "example": "Questions of metaphysics."
+   },
+   {
+    "word": "benevolence",
+    "ipa": "/bəˈnevələns/",
+    "pos": "noun",
+    "kk": "мейірімділік",
+    "example": "An act of benevolence."
+   },
+   {
+    "word": "disposition",
+    "ipa": "/ˌdɪspəˈzɪʃn/",
+    "pos": "noun",
+    "kk": "бейімділік, мінез",
+    "example": "A cheerful disposition."
+   },
+   {
+    "word": "disciple",
+    "ipa": "/dɪˈsaɪpl/",
+    "pos": "noun",
+    "kk": "шәкірт",
+    "example": "A loyal disciple."
+   },
+   {
+    "word": "propriety",
+    "ipa": "/prəˈpraɪəti/",
+    "pos": "noun",
+    "kk": "әдептілік",
+    "example": "A sense of propriety."
+   },
+   {
+    "word": "filial",
+    "ipa": "/ˈfɪliəl/",
+    "pos": "adjective",
+    "kk": "перзенттік",
+    "example": "Filial duty."
+   },
+   {
+    "word": "reciprocal",
+    "ipa": "/rɪˈsɪprəkl/",
+    "pos": "adjective",
+    "kk": "өзара",
+    "example": "Reciprocal trust."
+   },
+   {
+    "word": "exemplary",
+    "ipa": "/ɪɡˈzempləri/",
+    "pos": "adjective",
+    "kk": "үлгілі",
+    "example": "Exemplary behaviour."
+   },
+   {
+    "word": "hierarchy",
+    "ipa": "/ˈhaɪərɑːki/",
+    "pos": "noun",
+    "kk": "иерархия",
+    "example": "A rigid hierarchy."
+   },
+   {
+    "word": "subordination",
+    "ipa": "/səˌbɔːdɪˈneɪʃn/",
+    "pos": "noun",
+    "kk": "бағыныштылық",
+    "example": "The subordination of women."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-204",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Mendel's peas: the forgotten birth of genetics",
+  "minutes": 13,
+  "text": [
+   "In 1865, a monk named Gregor Mendel presented the results of eight years of experiments to the Natural Science Society of Brünn, in what is now Brno in the Czech Republic. His audience listened politely, asked few questions and soon forgot about it. The paper, published the following year, was cited only a handful of times over the next three decades. Yet it contained the foundations of modern genetics.",
+   "Mendel, born in 1822 into a poor farming family in Silesia, joined the Augustinian monastery of St Thomas in Brünn partly because it offered an education he could not otherwise afford. The monastery was an active centre of learning, and Mendel studied physics and mathematics at the University of Vienna before returning to teach and conduct research.",
+   "His choice of the garden pea was shrewd. Peas grow quickly, have many easily distinguishable traits, such as smooth or wrinkled seeds and purple or white flowers, and can be either self-fertilised or carefully cross-fertilised by hand. Over eight years, Mendel grew and analysed around twenty-eight thousand plants. Crucially, he counted. Where earlier breeders had described results in general terms, Mendel recorded precise numbers and looked for mathematical patterns.",
+   "When he crossed plants with purple flowers with plants with white flowers, all the offspring had purple flowers. The white trait seemed to have vanished. But when he let these offspring fertilise themselves, white flowers reappeared in the next generation, in roughly one plant in four. Mendel explained this ratio by proposing that each plant carries two 'factors' for each trait, one from each parent, and that one factor can be dominant over the other, which he called recessive. A recessive trait appears only when an individual inherits two copies of its factor. Inheritance, he concluded, works through discrete units that are passed on intact, rather than through a blending of the parents' characteristics, as most scientists then believed.",
+   "Why was his work ignored? Mendel's mathematical approach was unfamiliar to most biologists, his paper was published in an obscure journal, and his later experiments on another plant, hawkweed, seemed to contradict his results; we now know hawkweed often reproduces without fertilisation. After he became abbot of the monastery in 1868, administrative duties left him little time for science. He died in 1884, his discovery unrecognised.",
+   "In 1900, three botanists working independently, Hugo de Vries, Carl Correns and Erich von Tschermak, arrived at similar results and then found Mendel's paper. His 'factors' later became known as genes. Some statisticians, notably Ronald Fisher in 1936, have suggested that Mendel's data fit his predictions almost too well, raising questions about whether results were selectively recorded. The debate continues, but his fundamental insight is beyond dispute."
+  ],
+  "questions": [
+   {
+    "prompt": "How was Mendel's 1865 presentation received?",
+    "options": [
+     "With great excitement",
+     "Politely but soon forgotten",
+     "With hostility",
+     "It was banned"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "His audience listened politely, asked few questions and soon forgot about it",
+    "explain_kk": "Сыпайы тыңдап, ұмытты."
+   },
+   {
+    "prompt": "Mendel joined the monastery partly to get an education.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "partly because it offered an education he could not otherwise afford"
+   },
+   {
+    "prompt": "Why was the garden pea a good choice?",
+    "options": [
+     "It grows quickly and has clear traits that can be controlled",
+     "It was cheap to buy",
+     "It was Mendel's favourite food",
+     "It only has one trait"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Peas grow quickly, have many easily distinguishable traits",
+    "explain_kk": "Тез өседі, белгілері айқын."
+   },
+   {
+    "prompt": "What made Mendel's method different from earlier breeders?",
+    "options": [
+     "He used microscopes",
+     "He used animals",
+     "He worked in a laboratory",
+     "He recorded precise numbers and looked for patterns"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "Mendel recorded precise numbers and looked for mathematical patterns",
+    "explain_kk": "Нақты сандарды санады."
+   },
+   {
+    "prompt": "When purple and white plants were crossed, half the offspring had white flowers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Барлығы күлгін.",
+    "evidence": "all the offspring had purple flowers"
+   },
+   {
+    "prompt": "In the next generation, how often did white flowers reappear?",
+    "options": [
+     "Never",
+     "In half the plants",
+     "In about one plant in four",
+     "In every plant"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "in roughly one plant in four",
+    "explain_kk": "Төрттен бірінде."
+   },
+   {
+    "prompt": "What did most scientists at the time believe about inheritance?",
+    "options": [
+     "It worked through discrete units",
+     "It involved a blending of parents' characteristics",
+     "It did not exist",
+     "It came only from the mother"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "rather than through a blending of the parents' characteristics, as most scientists then believed",
+    "explain_kk": "Араласу арқылы."
+   },
+   {
+    "prompt": "Why did hawkweed seem to contradict Mendel's results?",
+    "options": [
+     "It often reproduces without fertilisation",
+     "It was a different colour",
+     "It grew too slowly",
+     "Mendel made mistakes counting"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "hawkweed often reproduces without fertilisation",
+    "explain_kk": "Ұрықтанусыз көбейеді."
+   },
+   {
+    "prompt": "The word 'obscure' in paragraph 5 is closest in meaning to",
+    "options": [
+     "illegal",
+     "expensive",
+     "popular",
+     "little known"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "an obscure journal",
+    "explain_kk": "obscure – белгісіз, аз танымал."
+   },
+   {
+    "prompt": "Mendel received wide recognition before he died.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Танылмаған.",
+    "evidence": "his discovery unrecognised"
+   },
+   {
+    "prompt": "What did Ronald Fisher suggest?",
+    "options": [
+     "Mendel never did experiments",
+     "Peas were the wrong plant",
+     "Mendel's data fit his predictions suspiciously well",
+     "Mendel discovered DNA"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Mendel's data fit his predictions almost too well",
+    "explain_kk": "Тым жақсы сәйкес келді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A trait that appears only with two copies of its factor is called ___. (1 word)",
+    "accept": [
+     "recessive"
+    ],
+    "focus": "vocab",
+    "evidence": "which he called recessive",
+    "explain_kk": "recessive – рецессивті."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mendel's 'factors' later became known as ___. (1 word)",
+    "accept": [
+     "genes"
+    ],
+    "focus": "vocab",
+    "evidence": "later became known as genes",
+    "explain_kk": "genes – гендер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "monk",
+    "ipa": "/mʌŋk/",
+    "pos": "noun",
+    "kk": "монах",
+    "example": "A Buddhist monk."
+   },
+   {
+    "word": "handful",
+    "ipa": "/ˈhændfʊl/",
+    "pos": "noun",
+    "kk": "санаулы",
+    "example": "A handful of people."
+   },
+   {
+    "word": "monastery",
+    "ipa": "/ˈmɒnəstri/",
+    "pos": "noun",
+    "kk": "монастырь",
+    "example": "An old monastery."
+   },
+   {
+    "word": "shrewd",
+    "ipa": "/ʃruːd/",
+    "pos": "adjective",
+    "kk": "зерек, ақылды",
+    "example": "A shrewd decision."
+   },
+   {
+    "word": "distinguishable",
+    "ipa": "/dɪˈstɪŋɡwɪʃəbl/",
+    "pos": "adjective",
+    "kk": "ажыратуға болатын",
+    "example": "Easily distinguishable."
+   },
+   {
+    "word": "wrinkled",
+    "ipa": "/ˈrɪŋkld/",
+    "pos": "adjective",
+    "kk": "бүріскен",
+    "example": "Wrinkled skin."
+   },
+   {
+    "word": "offspring",
+    "ipa": "/ˈɒfsprɪŋ/",
+    "pos": "noun",
+    "kk": "ұрпақ",
+    "example": "Healthy offspring."
+   },
+   {
+    "word": "dominant",
+    "ipa": "/ˈdɒmɪnənt/",
+    "pos": "adjective",
+    "kk": "доминантты, басым",
+    "example": "A dominant gene."
+   },
+   {
+    "word": "discrete",
+    "ipa": "/dɪˈskriːt/",
+    "pos": "adjective",
+    "kk": "жеке, дискретті",
+    "example": "Discrete units."
+   },
+   {
+    "word": "intact",
+    "ipa": "/ɪnˈtækt/",
+    "pos": "adjective",
+    "kk": "бүтін",
+    "example": "The box arrived intact."
+   },
+   {
+    "word": "obscure",
+    "ipa": "/əbˈskjʊə/",
+    "pos": "adjective",
+    "kk": "белгісіз",
+    "example": "An obscure writer."
+   },
+   {
+    "word": "abbot",
+    "ipa": "/ˈæbət/",
+    "pos": "noun",
+    "kk": "аббат",
+    "example": "The abbot of the monastery."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-205",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "language",
+  "title": "When languages die",
+  "minutes": 13,
+  "text": [
+   "Of the roughly seven thousand languages spoken in the world today, linguists estimate that around forty per cent are endangered. Many have fewer than a thousand speakers, most of them elderly. According to some estimates, a language disappears on average every few months, and by the end of this century perhaps half of today's languages may no longer be spoken.",
+   "Languages have always come and gone. Latin evolved into Italian, Spanish and French; Sumerian and Etruscan vanished long ago. What is different today is the speed and scale of loss. The main driver is not usually violence, although conquest and forced assimilation have played a role, but economic and social pressure. When parents believe that a dominant language, such as English, Spanish, Russian or Mandarin, offers their children better opportunities, they often stop passing on their own. Within a generation or two, the chain of transmission is broken, and the language survives only among the old.",
+   "Why should this matter? One argument concerns knowledge. Languages encode detailed understanding of local environments: names for plants, animals and weather patterns that may not exist in any other language. Researchers have found that indigenous plant knowledge, including knowledge of medicinal uses, is often unique to a single language and disappears with it. Another argument is scientific. Linguists study the full range of human languages to understand what is possible in human grammar and cognition; each lost language removes evidence that can never be recovered.",
+   "For speakers themselves, language is bound up with identity, history and dignity. Losing one's ancestral language can feel like losing a connection to one's grandparents and to the land. In some communities, research has linked language revival to improved well-being among young people.",
+   "Language loss is not always irreversible. Hebrew, which had not been used as an everyday spoken language for many centuries, was revived in the late nineteenth and twentieth centuries and now has millions of native speakers. Welsh, Māori and Hawaiian have all benefited from immersion schools, broadcasting and official status. Technology now offers new tools: online dictionaries, recordings of elderly speakers and apps.",
+   "The experience of Kazakh offers its own lessons. During the Soviet period, Russian dominated urban life, education and government, and by the late 1980s many urban Kazakhs spoke Russian better than Kazakh. Since independence, state policy, education and a new generation of Kazakh-language media have strengthened its position considerably. Linguists note, however, that survival depends less on laws than on whether families choose to speak a language at home and whether young people find it useful, modern and their own."
+  ],
+  "questions": [
+   {
+    "prompt": "What proportion of the world's languages are endangered?",
+    "options": [
+     "About ten per cent",
+     "About forty per cent",
+     "About half",
+     "Almost all"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "around forty per cent are endangered",
+    "explain_kk": "Шамамен 40%."
+   },
+   {
+    "prompt": "What makes language loss today different from the past?",
+    "options": [
+     "Its speed and scale",
+     "Languages never died before",
+     "It only affects Europe",
+     "It is caused by technology alone"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "What is different today is the speed and scale of loss",
+    "explain_kk": "Жылдамдығы мен ауқымы."
+   },
+   {
+    "prompt": "According to the text, what is usually the main driver of language loss?",
+    "options": [
+     "War",
+     "Natural disasters",
+     "Laws banning languages",
+     "Economic and social pressure"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "but economic and social pressure",
+    "explain_kk": "Экономикалық және әлеуметтік қысым."
+   },
+   {
+    "prompt": "What happens when parents stop passing on their language?",
+    "options": [
+     "Children learn it at school",
+     "The language becomes stronger",
+     "The chain of transmission breaks within a generation or two",
+     "Grandparents stop speaking it"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Within a generation or two, the chain of transmission is broken",
+    "explain_kk": "Беріліс тізбегі үзіледі."
+   },
+   {
+    "prompt": "Knowledge of medicinal plants may disappear when a language dies.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "is often unique to a single language and disappears with it"
+   },
+   {
+    "prompt": "Why do linguists care about every language?",
+    "options": [
+     "They want to sell dictionaries",
+     "Each language provides evidence about human grammar and cognition",
+     "To make translation easier",
+     "Governments pay them"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "each lost language removes evidence that can never be recovered",
+    "explain_kk": "Адам тілі мен ойлауы туралы дерек."
+   },
+   {
+    "prompt": "Language revival has been linked to better well-being among young people in some communities.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "research has linked language revival to improved well-being among young people"
+   },
+   {
+    "prompt": "Hebrew had been used daily as a spoken language without interruption.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ғасырлар бойы қолданылмаған.",
+    "evidence": "which had not been used as an everyday spoken language for many centuries"
+   },
+   {
+    "prompt": "Which tools have helped Welsh, Māori and Hawaiian?",
+    "options": [
+     "Immersion schools, broadcasting and official status",
+     "Banning English",
+     "Moving speakers to cities",
+     "Writing new grammars only"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "have all benefited from immersion schools, broadcasting and official status",
+    "explain_kk": "Иммерсиялық мектептер т.б."
+   },
+   {
+    "prompt": "The word 'irreversible' in paragraph 5 is closest in meaning to",
+    "options": [
+     "very fast",
+     "temporary",
+     "rare",
+     "impossible to undo"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Language loss is not always irreversible",
+    "explain_kk": "irreversible – қайтымсыз."
+   },
+   {
+    "prompt": "What do linguists say ultimately decides a language's survival?",
+    "options": [
+     "Laws alone",
+     "International organisations",
+     "Whether families use it at home and young people find it useful and their own",
+     "The number of books printed"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "survival depends less on laws than on whether families choose to speak a language at home",
+    "explain_kk": "Отбасы мен жастардың таңдауы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When people are forced to adopt a dominant culture, it is called forced ___. (1 word)",
+    "accept": [
+     "assimilation"
+    ],
+    "focus": "vocab",
+    "evidence": "forced assimilation",
+    "explain_kk": "assimilation – ассимиляция."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Losing one's ___ language can feel like losing a connection to one's grandparents. (1 word)",
+    "accept": [
+     "ancestral"
+    ],
+    "focus": "vocab",
+    "evidence": "Losing one's ancestral language",
+    "explain_kk": "ancestral – ата-бабадан қалған."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "endangered",
+    "ipa": "/ɪnˈdeɪndʒəd/",
+    "pos": "adjective",
+    "kk": "жойылу қаупіндегі",
+    "example": "Endangered species."
+   },
+   {
+    "word": "elderly",
+    "ipa": "/ˈeldəli/",
+    "pos": "adjective",
+    "kk": "егде",
+    "example": "Elderly people."
+   },
+   {
+    "word": "evolved",
+    "ipa": "/ɪˈvɒlvd/",
+    "pos": "verb",
+    "kk": "дамыды",
+    "example": "Languages evolved."
+   },
+   {
+    "word": "assimilation",
+    "ipa": "/əˌsɪməˈleɪʃn/",
+    "pos": "noun",
+    "kk": "ассимиляция",
+    "example": "Cultural assimilation."
+   },
+   {
+    "word": "transmission",
+    "ipa": "/trænzˈmɪʃn/",
+    "pos": "noun",
+    "kk": "беріліс",
+    "example": "Language transmission."
+   },
+   {
+    "word": "encode",
+    "ipa": "/ɪnˈkəʊd/",
+    "pos": "verb",
+    "kk": "кодтау, бейнелеу",
+    "example": "Languages encode knowledge."
+   },
+   {
+    "word": "medicinal",
+    "ipa": "/məˈdɪsɪnl/",
+    "pos": "adjective",
+    "kk": "емдік",
+    "example": "Medicinal plants."
+   },
+   {
+    "word": "cognition",
+    "ipa": "/kɒɡˈnɪʃn/",
+    "pos": "noun",
+    "kk": "таным",
+    "example": "Human cognition."
+   },
+   {
+    "word": "ancestral",
+    "ipa": "/ænˈsestrəl/",
+    "pos": "adjective",
+    "kk": "ата-бабалық",
+    "example": "Ancestral land."
+   },
+   {
+    "word": "irreversible",
+    "ipa": "/ˌɪrɪˈvɜːsəbl/",
+    "pos": "adjective",
+    "kk": "қайтымсыз",
+    "example": "Irreversible damage."
+   },
+   {
+    "word": "immersion",
+    "ipa": "/ɪˈmɜːʃn/",
+    "pos": "noun",
+    "kk": "толық ену (тілдік орта)",
+    "example": "Language immersion."
+   },
+   {
+    "word": "considerably",
+    "ipa": "/kənˈsɪdərəbli/",
+    "pos": "adverb",
+    "kk": "едәуір",
+    "example": "Prices rose considerably."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

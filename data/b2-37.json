@@ -1,0 +1,1316 @@
+[
+ {
+  "id": "b2-r-281",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Vultures: the unloved heroes of nature",
+  "minutes": 11,
+  "text": [
+   "Vultures rarely appear on lists of people's favourite animals. With their bald heads and their habit of feeding on dead bodies, they are often seen as ugly or even sinister. Yet ecologists increasingly describe them as some of the most valuable birds on Earth, because they perform a cleaning service that no other animal can easily replace.",
+   "Vultures are scavengers: rather than hunting, they feed mainly on animals that are already dead. A group of vultures can strip a large carcass in less than an hour. Their stomach acid is extremely strong, strong enough to destroy many dangerous bacteria, including those that cause anthrax and cholera. By eating carcasses quickly, vultures stop these diseases from spreading to other animals and to people. Their bald heads are thought to help them stay clean when they reach deep into a carcass, and also help them control their body temperature.",
+   "Some vultures have extraordinary abilities. The turkey vulture of the Americas can detect the smell of a dead animal from a great distance, even under a forest canopy. Gas companies have reportedly taken advantage of this: because the gas they add to natural gas smells similar to rotting meat, circling vultures have sometimes helped engineers find leaks in pipelines. Rüppell's vulture holds one of the records for the highest-flying bird; in 1973, one collided with an aircraft over West Africa at an altitude of more than eleven thousand metres.",
+   "The importance of vultures became painfully clear in India. In the 1990s and early 2000s, populations of several vulture species there collapsed by more than ninety-five per cent. Scientists eventually discovered the cause: diclofenac, a painkiller given to cattle. Vultures that fed on the bodies of treated cattle suffered kidney failure and died. India banned the veterinary use of the drug in 2006.",
+   "The consequences of losing the vultures were serious. With fewer birds to eat carcasses, numbers of wild dogs rose, and so did cases of rabies, which dogs can spread to humans. A study published in 2024 went further, estimating that the vulture collapse may have been linked to around half a million additional human deaths between 2000 and 2005, as rotting carcasses polluted water and spread disease.",
+   "In the mountains of Central Asia, including Kazakhstan, lives one of the most remarkable members of the family: the bearded vulture. Unusually, bones make up most of its diet. It swallows smaller bones whole and drops larger ones from a height onto rocks to break them into pieces small enough to eat.",
+   "Today, conservation programmes in Asia, Africa and Europe are working to protect vultures. Their story is a powerful reminder that animals we find unpleasant can be essential to our own health."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main argument of the text?",
+    "options": [
+     "Vultures are dangerous to humans",
+     "Vultures provide an essential service and their loss can be harmful",
+     "Vultures should be hunted",
+     "Vultures are beautiful birds"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "they perform a cleaning service that no other animal can easily replace",
+    "explain_kk": "Құмайлар маңызды қызмет атқарады."
+   },
+   {
+    "prompt": "What are scavengers?",
+    "options": [
+     "Animals that feed mainly on dead animals",
+     "Animals that hunt live prey",
+     "Birds that migrate",
+     "Animals that eat only plants"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they feed mainly on animals that are already dead",
+    "explain_kk": "Өлекселермен қоректенетіндер."
+   },
+   {
+    "prompt": "Vulture stomach acid can destroy bacteria that cause anthrax.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "including those that cause anthrax and cholera"
+   },
+   {
+    "prompt": "How have vultures reportedly helped gas companies?",
+    "options": [
+     "By eating pipelines",
+     "By warning workers with calls",
+     "By nesting on pipes",
+     "By circling over gas leaks"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "circling vultures have sometimes helped engineers find leaks",
+    "explain_kk": "Ағып жатқан жердің үстінде айналады."
+   },
+   {
+    "prompt": "The word 'collided' in paragraph 3 is closest in meaning to",
+    "options": [
+     "flew past",
+     "landed on",
+     "crashed into",
+     "escaped from"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "one collided with an aircraft",
+    "explain_kk": "collide – соқтығысу."
+   },
+   {
+    "prompt": "What caused the collapse of vultures in India?",
+    "options": [
+     "Hunting",
+     "A painkiller given to cattle",
+     "Climate change",
+     "Lack of food"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "diclofenac, a painkiller given to cattle",
+    "explain_kk": "Малға берілген дәрі."
+   },
+   {
+    "prompt": "India banned the veterinary use of diclofenac in 2006.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "India banned the veterinary use of the drug in 2006"
+   },
+   {
+    "prompt": "Why did rabies cases increase?",
+    "options": [
+     "Wild dog numbers rose",
+     "Vultures spread rabies",
+     "People stopped vaccinating",
+     "Cattle carried rabies"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "numbers of wild dogs rose, and so did cases of rabies",
+    "explain_kk": "Ит көбейді."
+   },
+   {
+    "prompt": "What did the 2024 study estimate?",
+    "options": [
+     "Vultures saved half a million cattle",
+     "Vulture numbers have fully recovered",
+     "Diclofenac is harmless",
+     "The collapse may be linked to about half a million extra human deaths"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "around half a million additional human deaths",
+    "explain_kk": "Жарты миллион қосымша өлім."
+   },
+   {
+    "prompt": "Bearded vultures live in the mountains of Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "In the mountains of Central Asia, including Kazakhstan"
+   },
+   {
+    "prompt": "Vultures live longer than most other birds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bones make up most of the bearded vulture's ___. (1 word)",
+    "accept": [
+     "diet"
+    ],
+    "focus": "vocab",
+    "evidence": "bones make up most of its diet",
+    "explain_kk": "diet – қорек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Vultures that ate treated cattle suffered ___ failure. (1 word)",
+    "accept": [
+     "kidney"
+    ],
+    "focus": "vocab",
+    "evidence": "suffered kidney failure",
+    "explain_kk": "kidney – бүйрек."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sinister",
+    "ipa": "/ˈsɪnɪstə/",
+    "pos": "adjective",
+    "kk": "қорқынышты, сұрқия",
+    "example": "A sinister smile."
+   },
+   {
+    "word": "scavengers",
+    "ipa": "/ˈskævɪndʒəz/",
+    "pos": "noun",
+    "kk": "өлексе жегіштер",
+    "example": "Hyenas are scavengers."
+   },
+   {
+    "word": "carcass",
+    "ipa": "/ˈkɑːkəs/",
+    "pos": "noun",
+    "kk": "өлексе",
+    "example": "A deer carcass."
+   },
+   {
+    "word": "rotting",
+    "ipa": "/ˈrɒtɪŋ/",
+    "pos": "adjective",
+    "kk": "шіріп жатқан",
+    "example": "Rotting fruit."
+   },
+   {
+    "word": "leaks",
+    "ipa": "/liːks/",
+    "pos": "noun",
+    "kk": "ағып кетулер",
+    "example": "Water leaks."
+   },
+   {
+    "word": "collided",
+    "ipa": "/kəˈlaɪdɪd/",
+    "pos": "verb",
+    "kk": "соқтығысты",
+    "example": "Two cars collided."
+   },
+   {
+    "word": "altitude",
+    "ipa": "/ˈæltɪtjuːd/",
+    "pos": "noun",
+    "kk": "биіктік",
+    "example": "At high altitude."
+   },
+   {
+    "word": "collapsed",
+    "ipa": "/kəˈlæpst/",
+    "pos": "verb",
+    "kk": "күрт құлдырады",
+    "example": "Prices collapsed."
+   },
+   {
+    "word": "veterinary",
+    "ipa": "/ˈvetrənri/",
+    "pos": "adjective",
+    "kk": "ветеринариялық",
+    "example": "Veterinary medicine."
+   },
+   {
+    "word": "consequences",
+    "ipa": "/ˈkɒnsɪkwənsɪz/",
+    "pos": "noun",
+    "kk": "салдарлар",
+    "example": "Serious consequences."
+   },
+   {
+    "word": "essential",
+    "ipa": "/ɪˈsenʃl/",
+    "pos": "adjective",
+    "kk": "аса маңызды",
+    "example": "Water is essential."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on conservation research, including Frank & Sudarshan (2024)"
+  }
+ },
+ {
+  "id": "b2-r-282",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Umami: the fifth taste",
+  "minutes": 11,
+  "text": [
+   "For centuries, Western scientists agreed that the tongue could detect four basic tastes: sweet, sour, salty and bitter. Then, in 1908, a Japanese chemist named Kikunae Ikeda asked a simple question while eating his dinner. Why did the soup made from kombu, a type of seaweed, taste so delicious in a way that none of the four tastes could describe?",
+   "Ikeda analysed the seaweed and discovered that its special flavour came from glutamate, a substance found naturally in many foods. He called the taste 'umami', from the Japanese word for 'delicious', and described it as a rich, savoury, meaty flavour. Umami is found in foods such as tomatoes, mushrooms, aged cheese like parmesan, soy sauce, meat broths and even human breast milk.",
+   "Ikeda also developed a way to produce glutamate as a seasoning in the form of a white powder: monosodium glutamate, or MSG. A company was founded to sell it in 1909, and it became a popular ingredient across Asia and later the world.",
+   "Despite Ikeda's discovery, many Western scientists remained unconvinced for decades. They believed that umami was simply a combination of the other tastes. Only in the early 2000s did researchers identify specific receptors on the tongue that respond to glutamate, providing strong evidence that umami is indeed a basic taste. Today it is widely accepted as the fifth one.",
+   "Japanese scientists made another important discovery. Two other substances, found in dried fish and in mushrooms, greatly strengthen the umami taste when combined with glutamate. This explains why traditional Japanese stock, made from kombu and dried fish, tastes so intense, and why many classic dishes around the world combine ingredients like tomatoes, cheese and meat.",
+   "MSG, however, gained a bad reputation. In 1968, a doctor wrote a letter to a medical journal describing symptoms such as headaches and weakness after eating in Chinese restaurants, and he wondered whether MSG might be to blame. The idea of 'Chinese restaurant syndrome' spread quickly. Yet later controlled studies, in which people did not know whether they were eating MSG or not, found no consistent evidence that normal amounts cause these symptoms. Food safety authorities in many countries consider MSG safe. Many experts also point out that the fear of MSG may have been partly influenced by prejudice against Asian food.",
+   "Interestingly, the glutamate in MSG is chemically the same as the glutamate in a ripe tomato or a piece of parmesan. Our bodies cannot tell the difference. Umami, it turns out, was on our plates all along; it just needed someone to give it a name."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to cook Japanese soup",
+     "The dangers of Chinese food",
+     "The discovery of umami and the history of MSG",
+     "How taste buds grow"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "He called the taste 'umami'",
+    "explain_kk": "Умами мен MSG тарихы."
+   },
+   {
+    "prompt": "What made Ikeda curious?",
+    "options": [
+     "A bitter medicine",
+     "The delicious taste of kombu soup",
+     "A new type of salt",
+     "Western scientific books"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Why did the soup made from kombu, a type of seaweed, taste so delicious",
+    "explain_kk": "Комбу сорпасының дәмі."
+   },
+   {
+    "prompt": "What does 'umami' mean in Japanese?",
+    "options": [
+     "Delicious",
+     "Salty",
+     "Seaweed",
+     "Meat"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "from the Japanese word for 'delicious'",
+    "explain_kk": "Дәмді."
+   },
+   {
+    "prompt": "Human breast milk contains umami substances.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "and even human breast milk"
+   },
+   {
+    "prompt": "Why did Western scientists doubt umami for decades?",
+    "options": [
+     "They had never eaten seaweed",
+     "Ikeda refused to share his results",
+     "It could not be measured",
+     "They thought it was a combination of other tastes"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "umami was simply a combination of the other tastes",
+    "explain_kk": "Басқа дәмдердің қоспасы деп ойлады."
+   },
+   {
+    "prompt": "What provided strong evidence that umami is a basic taste?",
+    "options": [
+     "Surveys of chefs",
+     "Sales of MSG",
+     "Receptors on the tongue that respond to glutamate",
+     "Old Japanese books"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "identify specific receptors on the tongue that respond to glutamate",
+    "explain_kk": "Тілдегі рецепторлар."
+   },
+   {
+    "prompt": "Why does traditional Japanese stock taste so intense?",
+    "options": [
+     "It is very salty",
+     "It combines kombu with dried fish, strengthening umami",
+     "It is cooked for days",
+     "It contains sugar"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "made from kombu and dried fish, tastes so intense",
+    "explain_kk": "Үйлесімді әсер."
+   },
+   {
+    "prompt": "The word 'consistent' in paragraph 6 is closest in meaning to",
+    "options": [
+     "reliable and repeated",
+     "weak",
+     "new",
+     "surprising"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "found no consistent evidence",
+    "explain_kk": "consistent – тұрақты, жүйелі."
+   },
+   {
+    "prompt": "Controlled studies confirmed 'Chinese restaurant syndrome'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлел табылмады.",
+    "evidence": "found no consistent evidence that normal amounts cause these symptoms"
+   },
+   {
+    "prompt": "What do many experts suggest about the fear of MSG?",
+    "options": [
+     "It was fully justified",
+     "It began in Japan",
+     "It was invented by companies",
+     "It may have been partly influenced by prejudice"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "may have been partly influenced by prejudice against Asian food",
+    "explain_kk": "Алалаушылық әсер еткен."
+   },
+   {
+    "prompt": "Glutamate in MSG is chemically different from glutamate in tomatoes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірдей.",
+    "evidence": "is chemically the same as the glutamate in a ripe tomato"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ikeda discovered the flavour came from ___. (1 word)",
+    "accept": [
+     "glutamate"
+    ],
+    "focus": "vocab",
+    "evidence": "its special flavour came from glutamate",
+    "explain_kk": "glutamate – глутамат."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Kombu is a type of ___. (1 word)",
+    "accept": [
+     "seaweed"
+    ],
+    "focus": "vocab",
+    "evidence": "a type of seaweed",
+    "explain_kk": "seaweed – теңіз балдыры."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "seaweed",
+    "ipa": "/ˈsiːwiːd/",
+    "pos": "noun",
+    "kk": "теңіз балдыры",
+    "example": "Dried seaweed."
+   },
+   {
+    "word": "savoury",
+    "ipa": "/ˈseɪvəri/",
+    "pos": "adjective",
+    "kk": "тұзды-дәмді",
+    "example": "A savoury snack."
+   },
+   {
+    "word": "broths",
+    "ipa": "/brɒθs/",
+    "pos": "noun",
+    "kk": "сорпалар",
+    "example": "Chicken broths."
+   },
+   {
+    "word": "seasoning",
+    "ipa": "/ˈsiːzənɪŋ/",
+    "pos": "noun",
+    "kk": "дәмдеуіш",
+    "example": "Add some seasoning."
+   },
+   {
+    "word": "unconvinced",
+    "ipa": "/ˌʌnkənˈvɪnst/",
+    "pos": "adjective",
+    "kk": "сенбеген",
+    "example": "She remained unconvinced."
+   },
+   {
+    "word": "receptors",
+    "ipa": "/rɪˈseptəz/",
+    "pos": "noun",
+    "kk": "рецепторлар",
+    "example": "Taste receptors."
+   },
+   {
+    "word": "intense",
+    "ipa": "/ɪnˈtens/",
+    "pos": "adjective",
+    "kk": "қарқынды, күшті",
+    "example": "An intense flavour."
+   },
+   {
+    "word": "reputation",
+    "ipa": "/ˌrepjuˈteɪʃn/",
+    "pos": "noun",
+    "kk": "бедел, атақ",
+    "example": "A good reputation."
+   },
+   {
+    "word": "syndrome",
+    "ipa": "/ˈsɪndrəʊm/",
+    "pos": "noun",
+    "kk": "синдром",
+    "example": "A rare syndrome."
+   },
+   {
+    "word": "consistent",
+    "ipa": "/kənˈsɪstənt/",
+    "pos": "adjective",
+    "kk": "тұрақты",
+    "example": "Consistent results."
+   },
+   {
+    "word": "prejudice",
+    "ipa": "/ˈpredʒudɪs/",
+    "pos": "noun",
+    "kk": "алалаушылық",
+    "example": "Racial prejudice."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of umami research and MSG safety reviews"
+  }
+ },
+ {
+  "id": "b2-r-283",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Everest is still growing",
+  "minutes": 11,
+  "text": [
+   "Mount Everest, known in Tibetan as Chomolungma and in Nepali as Sagarmatha, is the highest mountain on Earth. In 2020, a joint Chinese and Nepali survey measured it at 8,848.86 metres above sea level. But this number is not fixed. Everest, like the rest of the Himalayas, is slowly changing, and recent research suggests it is still rising.",
+   "The Himalayas were born from a slow-motion collision between two giant pieces of the Earth's outer layer, known as tectonic plates. About fifty million years ago, the plate carrying India, which had been moving north across the ocean, crashed into the Eurasian plate. Because neither plate could sink easily beneath the other, the rock between them crumpled and was pushed upwards, like a rug pushed against a wall. India is still moving north by around four to five centimetres a year, roughly as fast as your fingernails grow, and the pressure continues to lift the mountains.",
+   "One of the most astonishing pieces of evidence for this history can be found at the very top of Everest. The rock near the summit is limestone containing fossils of sea creatures, such as tiny shellfish. These animals lived on the floor of an ancient ocean hundreds of millions of years ago. The highest point on the planet was once under the sea.",
+   "Mountains do not only grow, however. Wind, ice and rivers constantly wear them down. In 2024, a team of scientists suggested that a river has actually helped to push Everest higher. Around 89,000 years ago, they argued, a river called the Arun 'captured' another river system, increasing its power to cut into the land. As the river carried away enormous amounts of rock, the Earth's crust in the area became lighter and slowly floated upwards, like a boat rising when cargo is removed. According to their calculations, this process may have added between fifteen and fifty metres to Everest's height, and it may still be raising the mountain by around two millimetres a year.",
+   "Earthquakes can change the picture too. The powerful earthquake that struck Nepal in 2015 caused some parts of the Himalayas to drop by up to a metre, although Everest itself seems to have been little affected.",
+   "Interestingly, whether Everest is the 'tallest' mountain depends on how you measure it. Measured from its base on the ocean floor, Mauna Kea in Hawaii is taller. And because the Earth bulges at the equator, the summit of Chimborazo in Ecuador is the point on the Earth's surface furthest from the planet's centre. Everest remains, however, the highest above sea level."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Everest is shrinking quickly",
+     "Climbing Everest is dangerous",
+     "Everest's height is changing, and it is probably still rising",
+     "Everest is the furthest point from Earth's centre"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "recent research suggests it is still rising",
+    "explain_kk": "Эверест әлі өсіп жатыр."
+   },
+   {
+    "prompt": "Everest's height was measured at 8,848.86 metres in 2020.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "measured it at 8,848.86 metres above sea level"
+   },
+   {
+    "prompt": "How did the Himalayas form?",
+    "options": [
+     "From volcanic eruptions",
+     "From a collision between the Indian and Eurasian plates",
+     "From falling meteorites",
+     "From glaciers"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the plate carrying India",
+    "explain_kk": "Плиталардың соқтығысуы."
+   },
+   {
+    "prompt": "What is the rock between the plates compared to?",
+    "options": [
+     "A rug pushed against a wall",
+     "A boat",
+     "A melting ice cube",
+     "A balloon"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "like a rug pushed against a wall",
+    "explain_kk": "Қабырғаға итерілген кілем."
+   },
+   {
+    "prompt": "How fast is India moving north?",
+    "options": [
+     "About one metre a year",
+     "About one kilometre a year",
+     "It has stopped",
+     "About four to five centimetres a year"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "around four to five centimetres a year",
+    "explain_kk": "Жылына 4-5 см."
+   },
+   {
+    "prompt": "Fossils of sea creatures have been found near Everest's summit.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "limestone containing fossils of sea creatures"
+   },
+   {
+    "prompt": "The word 'captured' in paragraph 4 is closest in meaning to",
+    "options": [
+     "destroyed",
+     "created",
+     "took control of",
+     "polluted"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "a river called the Arun 'captured' another river system",
+    "explain_kk": "capture – басып алу, қосып алу."
+   },
+   {
+    "prompt": "How did the river help push Everest higher?",
+    "options": [
+     "By depositing rock on the summit",
+     "By removing rock, making the crust lighter so it rose",
+     "By causing earthquakes",
+     "By freezing in winter"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the Earth's crust in the area became lighter and slowly floated upwards",
+    "explain_kk": "Жер қыртысы жеңілдеп көтерілді."
+   },
+   {
+    "prompt": "Why does the writer mention a boat?",
+    "options": [
+     "To compare the crust rising when weight is removed",
+     "To explain how rivers flow",
+     "To describe ancient trade",
+     "To explain fossils"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "like a boat rising when cargo is removed",
+    "explain_kk": "Жүк алынғанда көтерілген қайық."
+   },
+   {
+    "prompt": "The 2015 earthquake greatly lowered Everest.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Эверестке аз әсер етті.",
+    "evidence": "Everest itself seems to have been little affected"
+   },
+   {
+    "prompt": "Mauna Kea is taller than Everest when measured from its base.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Measured from its base on the ocean floor, Mauna Kea in Hawaii is taller"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The rock near Everest's summit is ___. (1 word)",
+    "accept": [
+     "limestone"
+    ],
+    "focus": "vocab",
+    "evidence": "The rock near the summit is limestone",
+    "explain_kk": "limestone – әктас."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The summit of ___ in Ecuador is furthest from the Earth's centre. (1 word)",
+    "accept": [
+     "Chimborazo"
+    ],
+    "focus": "vocab",
+    "evidence": "the summit of Chimborazo in Ecuador",
+    "explain_kk": "Chimborazo – Чимборасо."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "survey",
+    "ipa": "/ˈsɜːveɪ/",
+    "pos": "noun",
+    "kk": "өлшеу, зерттеу",
+    "example": "A land survey."
+   },
+   {
+    "word": "collision",
+    "ipa": "/kəˈlɪʒn/",
+    "pos": "noun",
+    "kk": "соқтығысу",
+    "example": "A car collision."
+   },
+   {
+    "word": "tectonic plates",
+    "ipa": "/tekˌtɒnɪk ˈpleɪts/",
+    "pos": "noun",
+    "kk": "тектоникалық плиталар",
+    "example": "Tectonic plates move slowly."
+   },
+   {
+    "word": "crumpled",
+    "ipa": "/ˈkrʌmpld/",
+    "pos": "verb",
+    "kk": "мыжылды",
+    "example": "The paper crumpled."
+   },
+   {
+    "word": "rug",
+    "ipa": "/rʌɡ/",
+    "pos": "noun",
+    "kk": "кілемше",
+    "example": "A small rug."
+   },
+   {
+    "word": "summit",
+    "ipa": "/ˈsʌmɪt/",
+    "pos": "noun",
+    "kk": "шың",
+    "example": "The summit of the mountain."
+   },
+   {
+    "word": "fossils",
+    "ipa": "/ˈfɒslz/",
+    "pos": "noun",
+    "kk": "қазба қалдықтар",
+    "example": "Dinosaur fossils."
+   },
+   {
+    "word": "crust",
+    "ipa": "/krʌst/",
+    "pos": "noun",
+    "kk": "жер қыртысы",
+    "example": "The Earth's crust."
+   },
+   {
+    "word": "cargo",
+    "ipa": "/ˈkɑːɡəʊ/",
+    "pos": "noun",
+    "kk": "жүк",
+    "example": "A cargo ship."
+   },
+   {
+    "word": "calculations",
+    "ipa": "/ˌkælkjuˈleɪʃnz/",
+    "pos": "noun",
+    "kk": "есептеулер",
+    "example": "Careful calculations."
+   },
+   {
+    "word": "bulges",
+    "ipa": "/ˈbʌldʒɪz/",
+    "pos": "verb",
+    "kk": "томпайып шығады",
+    "example": "His pocket bulges."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on geological sources, including Han et al. (2024) in Nature Geoscience"
+  }
+ },
+ {
+  "id": "b2-r-284",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Glass frogs: the art of being invisible",
+  "minutes": 11,
+  "text": [
+   "In the rainforests of Central and South America lives a group of small green frogs with a remarkable feature. Turn one over, and you can see straight through the skin of its belly to its beating heart, its liver and even its intestines. Not surprisingly, they are called glass frogs. There are around 150 species, most of them only a few centimetres long.",
+   "Seen from above, glass frogs look green, but their skin and muscles are partly transparent, letting light pass through. Why would this be useful? Being completely transparent is one of the best ways to hide, and it is common among animals living in the open ocean. On land, however, it is very rare. Researchers studying glass frogs have found that their partial transparency works in a clever way: when a frog sits on a leaf, its edges and legs let through some of the green light from the leaf, softening its outline. A predator such as a bird or snake therefore finds it harder to recognise the shape of a frog.",
+   "But there was a puzzle. Blood is red and strongly absorbs light, so a body full of circulating blood should be easy to see. In 2022, a team of scientists using special imaging techniques discovered the frogs' secret. When glass frogs sleep during the day, they remove almost ninety per cent of their red blood cells from circulation and pack them into their liver, which is covered by a reflective, mirror-like layer. This makes them two to three times more transparent. When the frogs wake up and become active, the red blood cells flow back into the body.",
+   "This discovery raised a fascinating medical question. In humans and most animals, packing so many blood cells together would cause dangerous blood clots, which can lead to strokes and heart attacks. Glass frogs, however, do this every day without harm. Scientists hope that understanding how they avoid clotting could one day help to develop new medicines to prevent clots in people.",
+   "Glass frogs are also known for their caring fathers. In many species, the female lays her eggs on the underside of a leaf hanging over a stream, and the male stays nearby to guard them, sometimes for weeks, protecting them from wasps and keeping them moist. When the tadpoles hatch, they drop into the water below.",
+   "Unfortunately, many glass frog species are threatened by the destruction of rainforests, pollution of streams and a deadly fungal disease that has affected frogs around the world."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Frogs that live in deserts",
+     "How to keep frogs as pets",
+     "Rainforest birds",
+     "The transparency of glass frogs and how it works"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "you can see straight through the skin of its belly",
+    "explain_kk": "Шыны бақалардың мөлдірлігі."
+   },
+   {
+    "prompt": "Glass frogs are found in Africa.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Орталық және Оңтүстік Америкада.",
+    "evidence": "In the rainforests of Central and South America"
+   },
+   {
+    "prompt": "Where is transparency a common way to hide, according to the text?",
+    "options": [
+     "In deserts",
+     "In caves",
+     "In the open ocean",
+     "On mountains"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Being completely transparent is one of the best ways to hide, and it is common among animals living in the open ocean",
+    "explain_kk": "Мұхитта жиі, құрлықта сирек."
+   },
+   {
+    "prompt": "How does partial transparency help glass frogs hide?",
+    "options": [
+     "It makes them look like water",
+     "It softens their outline against the leaf",
+     "It makes them look bigger",
+     "It makes them glow"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "softening its outline",
+    "explain_kk": "Пішінін бұлыңғыр етеді."
+   },
+   {
+    "prompt": "Why was blood a puzzle for scientists?",
+    "options": [
+     "Red blood strongly absorbs light and should be visible",
+     "Glass frogs have no blood",
+     "Their blood is blue",
+     "Blood makes frogs heavy"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Blood is red and strongly absorbs light",
+    "explain_kk": "Қан жарықты сіңіреді."
+   },
+   {
+    "prompt": "What do glass frogs do with their red blood cells while sleeping?",
+    "options": [
+     "Destroy them",
+     "Move them to their skin",
+     "Release them into water",
+     "Pack them into their liver"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "pack them into their liver",
+    "explain_kk": "Бауырға жинайды."
+   },
+   {
+    "prompt": "Hiding their blood cells makes glass frogs two to three times more transparent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "This makes them two to three times more transparent"
+   },
+   {
+    "prompt": "The word 'clots' in paragraph 4 refers to",
+    "options": [
+     "types of frogs",
+     "kinds of medicine",
+     "thick lumps of blood",
+     "parts of the liver"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "dangerous blood clots",
+    "explain_kk": "clot – қан ұйығы."
+   },
+   {
+    "prompt": "Why are scientists interested medically in glass frogs?",
+    "options": [
+     "Their skin cures burns",
+     "Understanding how they avoid clotting could help develop medicines",
+     "Their poison kills bacteria",
+     "They can regrow organs"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "could one day help to develop new medicines to prevent clots",
+    "explain_kk": "Тромбқа қарсы дәрі."
+   },
+   {
+    "prompt": "What do male glass frogs often do?",
+    "options": [
+     "Guard the eggs for weeks",
+     "Leave the eggs immediately",
+     "Eat the eggs",
+     "Carry eggs in their mouths"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the male stays nearby to guard them",
+    "explain_kk": "Жұмыртқаны күзетеді."
+   },
+   {
+    "prompt": "Glass frogs live for more than ten years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Glass frog eggs are laid on the underside of a leaf hanging over a ___. (1 word)",
+    "accept": [
+     "stream"
+    ],
+    "focus": "vocab",
+    "evidence": "hanging over a stream",
+    "explain_kk": "stream – бұлақ, өзен."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A deadly ___ disease has affected frogs around the world. (1 word)",
+    "accept": [
+     "fungal"
+    ],
+    "focus": "vocab",
+    "evidence": "a deadly fungal disease",
+    "explain_kk": "fungal – саңырауқұлақтық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "intestines",
+    "ipa": "/ɪnˈtestɪnz/",
+    "pos": "noun",
+    "kk": "ішектер",
+    "example": "The small intestines."
+   },
+   {
+    "word": "transparent",
+    "ipa": "/trænsˈpærənt/",
+    "pos": "adjective",
+    "kk": "мөлдір",
+    "example": "Transparent wings."
+   },
+   {
+    "word": "partial",
+    "ipa": "/ˈpɑːʃl/",
+    "pos": "adjective",
+    "kk": "ішінара",
+    "example": "A partial success."
+   },
+   {
+    "word": "outline",
+    "ipa": "/ˈaʊtlaɪn/",
+    "pos": "noun",
+    "kk": "сұлба",
+    "example": "The outline of a house."
+   },
+   {
+    "word": "circulating",
+    "ipa": "/ˈsɜːkjəleɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "айналымдағы",
+    "example": "Circulating blood."
+   },
+   {
+    "word": "reflective",
+    "ipa": "/rɪˈflektɪv/",
+    "pos": "adjective",
+    "kk": "шағылыстыратын",
+    "example": "A reflective jacket."
+   },
+   {
+    "word": "clots",
+    "ipa": "/klɒts/",
+    "pos": "noun",
+    "kk": "ұйықтар",
+    "example": "Blood clots."
+   },
+   {
+    "word": "strokes",
+    "ipa": "/strəʊks/",
+    "pos": "noun",
+    "kk": "инсульттер",
+    "example": "Strokes affect the brain."
+   },
+   {
+    "word": "guard",
+    "ipa": "/ɡɑːd/",
+    "pos": "verb",
+    "kk": "күзету",
+    "example": "Guard the door."
+   },
+   {
+    "word": "tadpoles",
+    "ipa": "/ˈtædpəʊlz/",
+    "pos": "noun",
+    "kk": "итшабақтар",
+    "example": "Tadpoles become frogs."
+   },
+   {
+    "word": "destruction",
+    "ipa": "/dɪˈstrʌkʃn/",
+    "pos": "noun",
+    "kk": "жойылу, қирау",
+    "example": "Forest destruction."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research including Taboada et al. (2022) in Science"
+  }
+ },
+ {
+  "id": "b2-r-285",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "The optimism bias: why we expect the best",
+  "minutes": 11,
+  "text": [
+   "Ask a group of newly married couples what the chances are that their marriage will end in divorce, and most will say that the chances are close to zero, even though they know that a large proportion of marriages do end that way. Ask people about their risk of serious illness or a car accident, and most will place themselves below average. This tendency to expect good things for ourselves more than is statistically likely is known as the optimism bias.",
+   "The neuroscientist Tali Sharot, who has studied the bias for many years, estimates that around eighty per cent of people show it to some degree. It appears in people of different ages, cultures and backgrounds, and is not limited to those who describe themselves as optimists.",
+   "How does the brain maintain such rosy expectations? In one of Sharot's experiments, volunteers estimated their chances of experiencing various negative events, then learned the real average figures. When the news was better than expected, people updated their beliefs readily. When it was worse, they changed their estimates much less. In other words, our brains seem to learn selectively, absorbing good news more easily than bad.",
+   "The optimism bias is not simply a weakness. Expecting a positive future can reduce stress and anxiety, improve physical health and motivate people to work towards their goals. If we always expected the worst, we might never start a business, apply for a difficult job or try to learn a new language. Interestingly, some research suggests that people with mild depression tend to show less optimism bias, seeing the risks of life more realistically, though this idea, known as 'depressive realism', remains debated.",
+   "However, the bias can also lead to costly mistakes. People may save too little for retirement, ignore health warnings or underestimate how long a project will take. The Sydney Opera House is a famous example: planned in the late 1950s to be completed by 1963 for around seven million Australian dollars, it was finally finished in 1973, at a cost of over one hundred million. Psychologists call this kind of error the planning fallacy.",
+   "Can we protect ourselves without losing the benefits of optimism? One technique, proposed by the psychologist Gary Klein, is the 'pre-mortem'. Before starting a project, a team imagines that it has already failed and asks: what went wrong? This encourages people to think about problems they might otherwise overlook. Another approach is to compare plans with the outcomes of similar projects in the past, rather than relying on our own hopeful predictions.",
+   "The goal is not to become a pessimist. As Sharot suggests, the ideal may be to keep our optimism while being aware of it, enjoying hope for the future while still wearing a seatbelt."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to be happy in marriage",
+     "Building the Sydney Opera House",
+     "Treating depression",
+     "Our tendency to expect good outcomes, with its benefits and risks"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "This tendency to expect good things for ourselves more than is statistically likely",
+    "explain_kk": "Оптимизм ауытқуы."
+   },
+   {
+    "prompt": "What do most newly married couples believe about divorce?",
+    "options": [
+     "Their chances are very high",
+     "Divorce is impossible for everyone",
+     "Their chances are close to zero",
+     "They have not thought about it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "most will say that the chances are close to zero",
+    "explain_kk": "Нөлге жуық."
+   },
+   {
+    "prompt": "According to Sharot, about eighty per cent of people show the optimism bias.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "around eighty per cent of people show it to some degree"
+   },
+   {
+    "prompt": "The optimism bias is found only in people who call themselves optimists.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек оптимистерде емес.",
+    "evidence": "is not limited to those who describe themselves as optimists"
+   },
+   {
+    "prompt": "What did Sharot's experiment show?",
+    "options": [
+     "People update beliefs more after bad news",
+     "People update beliefs more readily after good news",
+     "People never change their estimates",
+     "Volunteers refused to estimate"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "When the news was better than expected, people updated their beliefs readily",
+    "explain_kk": "Жақсы жаңалықты оңай қабылдайды."
+   },
+   {
+    "prompt": "The word 'rosy' in paragraph 3 is closest in meaning to",
+    "options": [
+     "hopeful and positive",
+     "red",
+     "realistic",
+     "sad"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "such rosy expectations",
+    "explain_kk": "rosy – жарқын, үмітті."
+   },
+   {
+    "prompt": "Which is a benefit of optimism mentioned in the text?",
+    "options": [
+     "It increases savings",
+     "It prevents all accidents",
+     "It makes projects cheaper",
+     "It can reduce stress and motivate people"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "can reduce stress and anxiety, improve physical health and motivate people",
+    "explain_kk": "Стрессті азайтып, ынталандырады."
+   },
+   {
+    "prompt": "How does the writer present 'depressive realism'?",
+    "options": [
+     "As a proven fact",
+     "As a medical treatment",
+     "As an idea that remains debated",
+     "As a myth that has been disproved"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "remains debated",
+    "explain_kk": "Әлі талас."
+   },
+   {
+    "prompt": "The Sydney Opera House was completed on time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Он жыл кешікті.",
+    "evidence": "it was finally finished in 1973"
+   },
+   {
+    "prompt": "What is a 'pre-mortem'?",
+    "options": [
+     "A medical check-up",
+     "Imagining a project has failed and asking why",
+     "Writing a will",
+     "Cancelling a project early"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a team imagines that it has already failed and asks: what went wrong?",
+    "explain_kk": "Жоба сәтсіз болды деп елестету."
+   },
+   {
+    "prompt": "What does the final sentence suggest?",
+    "options": [
+     "We can stay optimistic while taking sensible precautions",
+     "We should stop being optimistic",
+     "Seatbelts are unnecessary",
+     "Pessimists are happier"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "enjoying hope for the future while still wearing a seatbelt",
+    "explain_kk": "Үміт + сақтық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Underestimating how long a project will take is called the planning ___. (1 word)",
+    "accept": [
+     "fallacy"
+    ],
+    "focus": "vocab",
+    "evidence": "the planning fallacy",
+    "explain_kk": "fallacy – қате түсінік."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Another approach is to compare plans with the ___ of similar past projects. (1 word)",
+    "accept": [
+     "outcomes"
+    ],
+    "focus": "vocab",
+    "evidence": "the outcomes of similar projects in the past",
+    "explain_kk": "outcomes – нәтижелер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "proportion",
+    "ipa": "/prəˈpɔːʃn/",
+    "pos": "noun",
+    "kk": "үлес",
+    "example": "A large proportion."
+   },
+   {
+    "word": "statistically",
+    "ipa": "/stəˈtɪstɪkli/",
+    "pos": "adverb",
+    "kk": "статистикалық тұрғыдан",
+    "example": "Statistically significant."
+   },
+   {
+    "word": "bias",
+    "ipa": "/ˈbaɪəs/",
+    "pos": "noun",
+    "kk": "ауытқу, біржақтылық",
+    "example": "A bias towards men."
+   },
+   {
+    "word": "rosy",
+    "ipa": "/ˈrəʊzi/",
+    "pos": "adjective",
+    "kk": "жарқын",
+    "example": "A rosy future."
+   },
+   {
+    "word": "readily",
+    "ipa": "/ˈredɪli/",
+    "pos": "adverb",
+    "kk": "оңай, ықыласпен",
+    "example": "Readily available."
+   },
+   {
+    "word": "selectively",
+    "ipa": "/sɪˈlektɪvli/",
+    "pos": "adverb",
+    "kk": "таңдамалы түрде",
+    "example": "Listen selectively."
+   },
+   {
+    "word": "motivate",
+    "ipa": "/ˈməʊtɪveɪt/",
+    "pos": "verb",
+    "kk": "ынталандыру",
+    "example": "Motivate students."
+   },
+   {
+    "word": "retirement",
+    "ipa": "/rɪˈtaɪəmənt/",
+    "pos": "noun",
+    "kk": "зейнет",
+    "example": "Save for retirement."
+   },
+   {
+    "word": "fallacy",
+    "ipa": "/ˈfæləsi/",
+    "pos": "noun",
+    "kk": "қате пікір",
+    "example": "A common fallacy."
+   },
+   {
+    "word": "overlook",
+    "ipa": "/ˌəʊvəˈlʊk/",
+    "pos": "verb",
+    "kk": "байқамай қалу",
+    "example": "Don't overlook details."
+   },
+   {
+    "word": "pessimist",
+    "ipa": "/ˈpesɪmɪst/",
+    "pos": "noun",
+    "kk": "пессимист",
+    "example": "A born pessimist."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research by Tali Sharot and Gary Klein"
+  }
+ }
+]

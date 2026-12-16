@@ -1,0 +1,1077 @@
+[
+ {
+  "id": "b1-r-141",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why do we get goosebumps?",
+  "minutes": 8,
+  "text": [
+   "You step out into the cold wind, or you hear a song that moves you, and suddenly the skin on your arms is covered with tiny bumps. The hairs stand up, and for a moment you look a little like a plucked chicken. That is probably where the English name 'goosebumps' comes from. But why does our body do this?",
+   "Each hair on your skin grows from a small pocket called a follicle. Attached to each follicle is a tiny muscle. When this muscle contracts, it pulls the hair upright and pushes up the skin around it, creating a bump. The muscle is controlled by the sympathetic nervous system, the same system that prepares the body for 'fight or flight' in dangerous situations. That is why goosebumps appear both when we are cold and when we feel strong emotions such as fear or excitement.",
+   "For our furry ancestors, and for many animals today, this reaction is clearly useful. When a cat's fur stands up, it traps a layer of air that keeps the animal warm. A frightened cat or porcupine also looks bigger, which may scare away an enemy. Humans, however, have very little body hair, so goosebumps do almost nothing to keep us warm or make us look dangerous. For a long time, scientists thought the reaction was just a leftover from our evolutionary past, like the appendix.",
+   "In 2020, a team at Harvard University discovered that the system may still have a job. Working with mice, they found that the nerve and muscle that produce goosebumps also send signals to stem cells in the hair follicle. In long periods of cold, these signals encourage the stem cells to grow new hair. In other words, the system offers a quick response to cold, goosebumps, and a slower one, a thicker coat.",
+   "Researchers are also interested in emotional goosebumps. Not everyone gets them from music, and people who do may be more open to new experiences."
+  ],
+  "questions": [
+   {
+    "prompt": "Goosebumps may be named after the skin of a plucked bird.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Жүні жұлынған құсқа ұқсас.",
+    "evidence": "you look a little like a plucked chicken. That is probably where the English name 'goosebumps' comes from"
+   },
+   {
+    "prompt": "What creates a goosebump?",
+    "options": [
+     "Cold blood",
+     "A tiny muscle pulling the hair upright",
+     "Sweat under the skin",
+     "A small infection"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "When this muscle contracts, it pulls the hair upright",
+    "explain_kk": "Кішкентай бұлшықет."
+   },
+   {
+    "prompt": "Why do goosebumps appear with strong emotions?",
+    "options": [
+     "The same nervous system controls fear responses",
+     "Emotions make us cold",
+     "Music touches the skin",
+     "We move our arms"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "the same system that prepares the body for 'fight or flight'",
+    "explain_kk": "Қорқыныш жүйесі басқарады."
+   },
+   {
+    "prompt": "Standing fur helps keep animals warm.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ауа қабатын ұстайды.",
+    "evidence": "it traps a layer of air that keeps the animal warm"
+   },
+   {
+    "prompt": "Why do goosebumps do little for humans?",
+    "options": [
+     "Our muscles are weak",
+     "Our skin is thick",
+     "We live indoors",
+     "We have very little body hair"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Humans, however, have very little body hair",
+    "explain_kk": "Дене түгі аз."
+   },
+   {
+    "prompt": "Scientists used to think goosebumps had no use in humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қалдық деп ойлаған.",
+    "evidence": "scientists thought the reaction was just a leftover"
+   },
+   {
+    "prompt": "The 2020 study was carried out on humans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тышқандармен.",
+    "evidence": "Working with mice"
+   },
+   {
+    "prompt": "What did the Harvard team discover?",
+    "options": [
+     "Goosebumps cause illness",
+     "Goosebumps protect from sunlight",
+     "The system can help grow new hair in long cold periods",
+     "Hair stops growing in winter"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "these signals encourage the stem cells to grow new hair",
+    "explain_kk": "Жаңа түк өсуіне көмектеседі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Each hair grows from a small pocket called a ___. (1 word)",
+    "accept": [
+     "follicle"
+    ],
+    "focus": "vocab",
+    "evidence": "a small pocket called a follicle",
+    "explain_kk": "follicle – түк қапшығы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A frightened porcupine looks bigger, which may ___ away an enemy. (1 word)",
+    "accept": [
+     "scare"
+    ],
+    "focus": "vocab",
+    "evidence": "may scare away an enemy",
+    "explain_kk": "scare away – қорқытып қуу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bumps",
+    "ipa": "/bʌmps/",
+    "pos": "noun",
+    "kk": "бөртпелер, томпақтар",
+    "example": "There are bumps on the road."
+   },
+   {
+    "word": "plucked",
+    "ipa": "/plʌkt/",
+    "pos": "adjective",
+    "kk": "жұлынған",
+    "example": "She bought a plucked chicken."
+   },
+   {
+    "word": "follicle",
+    "ipa": "/ˈfɒlɪkl/",
+    "pos": "noun",
+    "kk": "түк қапшығы",
+    "example": "Hair grows from a follicle."
+   },
+   {
+    "word": "contracts",
+    "ipa": "/kənˈtrækts/",
+    "pos": "verb",
+    "kk": "жиырылады",
+    "example": "The muscle contracts when you lift."
+   },
+   {
+    "word": "upright",
+    "ipa": "/ˈʌpraɪt/",
+    "pos": "adverb",
+    "kk": "тік",
+    "example": "Sit upright, please."
+   },
+   {
+    "word": "ancestors",
+    "ipa": "/ˈænsestəz/",
+    "pos": "noun",
+    "kk": "ата-бабалар",
+    "example": "Our ancestors hunted animals."
+   },
+   {
+    "word": "traps",
+    "ipa": "/træps/",
+    "pos": "verb",
+    "kk": "ұстап қалады",
+    "example": "The blanket traps heat."
+   },
+   {
+    "word": "leftover",
+    "ipa": "/ˈleftəʊvə/",
+    "pos": "noun",
+    "kk": "қалдық",
+    "example": "This rule is a leftover from the past."
+   },
+   {
+    "word": "stem cells",
+    "ipa": "/ˈstem selz/",
+    "pos": "noun",
+    "kk": "бағаналы жасушалар",
+    "example": "Stem cells can become many kinds of cells."
+   },
+   {
+    "word": "signals",
+    "ipa": "/ˈsɪɡnəlz/",
+    "pos": "noun",
+    "kk": "сигналдар",
+    "example": "Nerves send signals to the brain."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-142",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "space",
+  "title": "How do you train an astronaut?",
+  "minutes": 8,
+  "text": [
+   "Becoming an astronaut is one of the hardest jobs to get in the world. Thousands of people apply each time a space agency opens a selection, and only a handful are chosen. But being selected is just the beginning. Before they ever leave the ground, astronauts spend around two years in basic training, and often much longer preparing for a specific mission.",
+   "One of the biggest challenges is learning to work without gravity. You cannot easily create weightlessness on Earth, but there are two useful tricks. The first is water. At NASA's Neutral Buoyancy Laboratory in Houston, a huge swimming pool holds full-size models of parts of the International Space Station. Astronauts in spacesuits are weighted so that they neither sink nor float, and they practise spacewalks underwater for up to six hours at a time.",
+   "The second trick is a special aeroplane that flies up and down in great arcs. At the top of each arc, everyone inside floats freely for about twenty to twenty-five seconds. The flights can make people feel sick, which is why the plane has been nicknamed the 'vomit comet'.",
+   "Astronauts also learn to fix almost everything on the station, from computers to toilets, because there is no repair service in orbit. They practise medical skills, such as giving injections and taking blood, in case a crew member becomes ill. Since many missions involve both American and Russian spacecraft, many astronauts study Russian or English intensively.",
+   "There is survival training too. Spacecraft returning to Earth might land far from their target, so crews practise surviving for several days in forests, deserts or cold water. Some of this training has taken place in Kazakhstan, where Soyuz capsules land on the steppe.",
+   "Finally, astronauts must learn to live closely with other people for months. Training includes exercises in teamwork, communication and managing conflict, which many astronauts say is just as important as technical skill."
+  ],
+  "questions": [
+   {
+    "prompt": "Most people who apply to become astronauts are chosen.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек бірнешеуі ғана.",
+    "evidence": "only a handful are chosen"
+   },
+   {
+    "prompt": "Basic astronaut training takes about two years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шамамен екі жыл.",
+    "evidence": "spend around two years in basic training"
+   },
+   {
+    "prompt": "What is the Neutral Buoyancy Laboratory?",
+    "options": [
+     "A rocket factory",
+     "A huge pool used to practise spacewalks",
+     "A medical centre",
+     "A planetarium"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a huge swimming pool holds full-size models",
+    "explain_kk": "Ғарыштық серуенді жаттықтыратын бассейн."
+   },
+   {
+    "prompt": "Why are astronauts weighted in the water?",
+    "options": [
+     "So they neither sink nor float",
+     "To sink quickly",
+     "To make them stronger",
+     "To test the suits for leaks"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "weighted so that they neither sink nor float",
+    "explain_kk": "Батпайды да, қалқымайды да."
+   },
+   {
+    "prompt": "How long does weightlessness last on each arc of the special aeroplane?",
+    "options": [
+     "About two minutes",
+     "About one hour",
+     "About five seconds",
+     "About twenty to twenty-five seconds"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "for about twenty to twenty-five seconds",
+    "explain_kk": "20–25 секунд."
+   },
+   {
+    "prompt": "Why is the aeroplane called the 'vomit comet'?",
+    "options": [
+     "It is very fast",
+     "It looks like a comet",
+     "The flights can make people sick",
+     "It flies at night"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "The flights can make people feel sick",
+    "explain_kk": "Жүрек айнытады."
+   },
+   {
+    "prompt": "Why must astronauts learn to fix things?",
+    "options": [
+     "It is cheaper",
+     "There is no repair service in orbit",
+     "They enjoy it",
+     "Engineers refuse to go"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "there is no repair service in orbit",
+    "explain_kk": "Орбитада жөндеу қызметі жоқ."
+   },
+   {
+    "prompt": "Soyuz capsules land in Kazakhstan.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Қазақстан даласына қонады.",
+    "evidence": "Kazakhstan, where Soyuz capsules land on the steppe"
+   },
+   {
+    "prompt": "Astronauts receive training in cooking for the crew.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Astronauts say teamwork is just as important as ___ skill. (1 word)",
+    "accept": [
+     "technical"
+    ],
+    "focus": "vocab",
+    "evidence": "just as important as technical skill",
+    "explain_kk": "technical – техникалық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "selection",
+    "ipa": "/sɪˈlekʃn/",
+    "pos": "noun",
+    "kk": "іріктеу",
+    "example": "The selection process is long."
+   },
+   {
+    "word": "handful",
+    "ipa": "/ˈhændfʊl/",
+    "pos": "noun",
+    "kk": "бірнеше, санаулы",
+    "example": "Only a handful of people came."
+   },
+   {
+    "word": "weightlessness",
+    "ipa": "/ˈweɪtləsnəs/",
+    "pos": "noun",
+    "kk": "салмақсыздық",
+    "example": "Weightlessness affects the body."
+   },
+   {
+    "word": "sink",
+    "ipa": "/sɪŋk/",
+    "pos": "verb",
+    "kk": "бату",
+    "example": "Stones sink in water."
+   },
+   {
+    "word": "arcs",
+    "ipa": "/ɑːks/",
+    "pos": "noun",
+    "kk": "доғалар",
+    "example": "The ball flew in high arcs."
+   },
+   {
+    "word": "orbit",
+    "ipa": "/ˈɔːbɪt/",
+    "pos": "noun",
+    "kk": "орбита",
+    "example": "The satellite is in orbit."
+   },
+   {
+    "word": "injections",
+    "ipa": "/ɪnˈdʒekʃnz/",
+    "pos": "noun",
+    "kk": "екпелер, укол",
+    "example": "The nurse gave two injections."
+   },
+   {
+    "word": "intensively",
+    "ipa": "/ɪnˈtensɪvli/",
+    "pos": "adverb",
+    "kk": "қарқынды түрде",
+    "example": "She studied intensively."
+   },
+   {
+    "word": "survival",
+    "ipa": "/səˈvaɪvl/",
+    "pos": "noun",
+    "kk": "аман қалу",
+    "example": "They took a survival course."
+   },
+   {
+    "word": "capsules",
+    "ipa": "/ˈkæpsjuːlz/",
+    "pos": "noun",
+    "kk": "капсулалар",
+    "example": "Space capsules land by parachute."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-143",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Turksib: the railway that joined Siberia and Central Asia",
+  "minutes": 8,
+  "text": [
+   "In the 1920s, travelling between Siberia and Central Asia was slow and difficult. Goods such as grain, timber and coal from the north, and cotton from the south, had to travel enormous distances by camel, cart or long, indirect railway routes. The Soviet government decided to build a direct line: the Turkestan–Siberian Railway, known as the Turksib.",
+   "Construction began in 1927. The line was planned to run for around 1,450 kilometres across some of the most challenging land in the region: dry steppe, sandy desert, rocky mountain passes and areas with freezing winters and very hot summers. Workers built from two directions at once, one team starting in the north near Semey and the other in the south.",
+   "The work was hard and dangerous. In the early years there were few machines, so much of the earth was moved by hand, with shovels and wheelbarrows. Water had to be brought long distances to some construction sites. Tens of thousands of people took part, including many Kazakhs who had previously lived as herders and now learned new skills as builders, drivers and engineers. For many of them it was the first contact with industrial work.",
+   "The two teams finally met in April 1930 at a place called Aishabibi, and the railway officially opened later that year, earlier than planned. The event was celebrated with great publicity, and a documentary film about the construction, simply called 'Turksib', became famous around the world.",
+   "The railway changed the region. New towns and stations grew along the line, and goods could move far more quickly. At the same time, historians point out that the period of construction overlapped with collectivisation, a time of great hardship for the Kazakh population. Today, the Turksib remains one of Kazakhstan's most important transport routes, carrying passengers and freight between north and south."
+  ],
+  "questions": [
+   {
+    "prompt": "Why was the Turksib built?",
+    "options": [
+     "To connect Siberia and Central Asia directly",
+     "To carry tourists",
+     "To replace ships",
+     "To reach Moscow faster"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "decided to build a direct line",
+    "explain_kk": "Тікелей байланыс үшін."
+   },
+   {
+    "prompt": "Before the railway, transport between the regions was fast and easy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Баяу әрі қиын.",
+    "evidence": "travelling between Siberia and Central Asia was slow and difficult"
+   },
+   {
+    "prompt": "The railway is about 1,450 kilometres long.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Шамамен 1450 км.",
+    "evidence": "run for around 1,450 kilometres"
+   },
+   {
+    "prompt": "Why did workers build from two directions?",
+    "options": [
+     "Because of a mistake",
+     "To avoid the desert",
+     "To test two methods",
+     "To save time"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Workers built from two directions at once",
+    "explain_kk": "Уақыт үнемдеу үшін (тұжырым)."
+   },
+   {
+    "prompt": "How was much of the earth moved in the early years?",
+    "options": [
+     "By large machines",
+     "By trains",
+     "By hand with shovels and wheelbarrows",
+     "By explosions"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "much of the earth was moved by hand, with shovels and wheelbarrows",
+    "explain_kk": "Қолмен."
+   },
+   {
+    "prompt": "Many Kazakh workers had been herders before.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бұрын малшы болған.",
+    "evidence": "many Kazakhs who had previously lived as herders"
+   },
+   {
+    "prompt": "Where did the two teams meet?",
+    "options": [
+     "Semey",
+     "Aishabibi",
+     "Almaty",
+     "Tashkent"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "met in April 1930 at a place called Aishabibi",
+    "explain_kk": "Айшабибиде."
+   },
+   {
+    "prompt": "The railway opened later than planned.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жоспардан ерте.",
+    "evidence": "earlier than planned"
+   },
+   {
+    "prompt": "The documentary film 'Turksib' won an international prize.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Жүлде туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Today the Turksib carries passengers and ___ between north and south. (1 word)",
+    "accept": [
+     "freight"
+    ],
+    "focus": "vocab",
+    "evidence": "carrying passengers and freight",
+    "explain_kk": "freight – жүк."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "timber",
+    "ipa": "/ˈtɪmbə/",
+    "pos": "noun",
+    "kk": "ағаш материал",
+    "example": "The house is built of timber."
+   },
+   {
+    "word": "indirect",
+    "ipa": "/ˌɪndəˈrekt/",
+    "pos": "adjective",
+    "kk": "жанама, тура емес",
+    "example": "We took an indirect route."
+   },
+   {
+    "word": "construction",
+    "ipa": "/kənˈstrʌkʃn/",
+    "pos": "noun",
+    "kk": "құрылыс",
+    "example": "The bridge is under construction."
+   },
+   {
+    "word": "passes",
+    "ipa": "/ˈpɑːsɪz/",
+    "pos": "noun",
+    "kk": "асулар",
+    "example": "The road crosses two mountain passes."
+   },
+   {
+    "word": "shovels",
+    "ipa": "/ˈʃʌvlz/",
+    "pos": "noun",
+    "kk": "күректер",
+    "example": "They dug with shovels."
+   },
+   {
+    "word": "wheelbarrows",
+    "ipa": "/ˈwiːlbærəʊz/",
+    "pos": "noun",
+    "kk": "қол арбалар",
+    "example": "Workers pushed wheelbarrows of sand."
+   },
+   {
+    "word": "publicity",
+    "ipa": "/pʌbˈlɪsəti/",
+    "pos": "noun",
+    "kk": "жариялылық, насихат",
+    "example": "The film got a lot of publicity."
+   },
+   {
+    "word": "overlapped",
+    "ipa": "/ˌəʊvəˈlæpt/",
+    "pos": "verb",
+    "kk": "сәйкес келді, қабаттасты",
+    "example": "The two meetings overlapped."
+   },
+   {
+    "word": "hardship",
+    "ipa": "/ˈhɑːdʃɪp/",
+    "pos": "noun",
+    "kk": "қиыншылық",
+    "example": "The war brought great hardship."
+   },
+   {
+    "word": "freight",
+    "ipa": "/freɪt/",
+    "pos": "noun",
+    "kk": "жүк",
+    "example": "The train carries freight."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-144",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Is cracking your knuckles bad for you?",
+  "minutes": 8,
+  "text": [
+   "Some people do it dozens of times a day: they bend their fingers until they hear a satisfying pop. Others cannot stand the sound. Many of us were told as children that cracking our knuckles would give us arthritis when we got older. Is there any truth in this?",
+   "First, what makes the noise? Our finger joints are surrounded by a capsule filled with a liquid called synovial fluid, which helps the joint move smoothly. When you pull or bend the joint, the space inside the capsule suddenly gets bigger and the pressure falls. This causes a gas bubble to form in the fluid. For many years, scientists argued about whether the pop happens when the bubble forms or when it collapses. In 2015, researchers filmed knuckle cracking inside an MRI scanner and saw that the sound came at the moment a cavity formed.",
+   "After cracking a knuckle, you usually cannot crack it again for about twenty minutes, because the gas needs time to dissolve back into the fluid.",
+   "As for arthritis, the evidence is quite reassuring. Several studies comparing people who crack their knuckles with people who do not have found no clear link with arthritis. One American doctor, Donald Unger, tested the idea on himself: for about sixty years he cracked the knuckles of his left hand at least twice a day but not those of his right. At the end, neither hand had arthritis. His experiment earned him an Ig Nobel Prize, a humorous award for unusual research.",
+   "That does not mean the habit is completely harmless. A few studies have suggested a possible link with hand swelling or weaker grip, although the results are not consistent. And if cracking a joint is painful, doctors advise getting it checked, because pain can be a sign of injury."
+  ],
+  "questions": [
+   {
+    "prompt": "Many people were told that knuckle cracking causes arthritis.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Артрит болады деп айтылған.",
+    "evidence": "Many of us were told as children that cracking our knuckles would give us arthritis"
+   },
+   {
+    "prompt": "What is synovial fluid?",
+    "options": [
+     "A liquid that helps joints move smoothly",
+     "A type of blood",
+     "A gas",
+     "A medicine"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a liquid called synovial fluid, which helps the joint move smoothly",
+    "explain_kk": "Буынды жылжытатын сұйықтық."
+   },
+   {
+    "prompt": "What happens when you bend the joint?",
+    "options": [
+     "The bone breaks slightly",
+     "The fluid freezes",
+     "Air enters from outside",
+     "The pressure falls and a gas bubble forms"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the pressure falls. This causes a gas bubble to form",
+    "explain_kk": "Қысым түсіп, газ көпіршігі пайда болады."
+   },
+   {
+    "prompt": "The 2015 study showed the sound comes when the bubble collapses.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қуыс пайда болғанда.",
+    "evidence": "the sound came at the moment a cavity formed"
+   },
+   {
+    "prompt": "Why can't you crack the same knuckle again immediately?",
+    "options": [
+     "The bone is tired",
+     "The skin is too tight",
+     "The gas needs time to dissolve",
+     "The fluid disappears"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "the gas needs time to dissolve back into the fluid",
+    "explain_kk": "Газ қайта еруі керек."
+   },
+   {
+    "prompt": "Studies have found a clear link between knuckle cracking and arthritis.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Айқын байланыс табылмаған.",
+    "evidence": "have found no clear link with arthritis"
+   },
+   {
+    "prompt": "How did Donald Unger test the idea?",
+    "options": [
+     "He asked his patients",
+     "He cracked the knuckles of only one hand for sixty years",
+     "He used X-rays on students",
+     "He read old books"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "cracked the knuckles of his left hand at least twice a day but not those of his right",
+    "explain_kk": "Бір қолын ғана сындырған."
+   },
+   {
+    "prompt": "What is an Ig Nobel Prize?",
+    "options": [
+     "A humorous award for unusual research",
+     "The real Nobel Prize",
+     "A medical certificate",
+     "A sports medal"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "a humorous award for unusual research",
+    "explain_kk": "Әзіл сыйлық."
+   },
+   {
+    "prompt": "Doctors recommend checking painful joint cracking.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ауырса, тексеру керек.",
+    "evidence": "if cracking a joint is painful, doctors advise getting it checked"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The evidence about arthritis is quite ___, meaning it makes people less worried. (1 word)",
+    "accept": [
+     "reassuring"
+    ],
+    "focus": "vocab",
+    "evidence": "the evidence is quite reassuring",
+    "explain_kk": "reassuring – көңіл тыныштандыратын."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "knuckles",
+    "ipa": "/ˈnʌklz/",
+    "pos": "noun",
+    "kk": "саусақ буындары",
+    "example": "He hurt his knuckles."
+   },
+   {
+    "word": "satisfying",
+    "ipa": "/ˈsætɪsfaɪɪŋ/",
+    "pos": "adjective",
+    "kk": "ләззат беретін",
+    "example": "It was a satisfying meal."
+   },
+   {
+    "word": "arthritis",
+    "ipa": "/ɑːˈθraɪtɪs/",
+    "pos": "noun",
+    "kk": "артрит, буын қабынуы",
+    "example": "My grandmother has arthritis."
+   },
+   {
+    "word": "joints",
+    "ipa": "/dʒɔɪnts/",
+    "pos": "noun",
+    "kk": "буындар",
+    "example": "Exercise is good for your joints."
+   },
+   {
+    "word": "bubble",
+    "ipa": "/ˈbʌbl/",
+    "pos": "noun",
+    "kk": "көпіршік",
+    "example": "A bubble rose to the surface."
+   },
+   {
+    "word": "collapses",
+    "ipa": "/kəˈlæpsɪz/",
+    "pos": "verb",
+    "kk": "құлайды, жарылады",
+    "example": "The tent collapses in the wind."
+   },
+   {
+    "word": "cavity",
+    "ipa": "/ˈkævəti/",
+    "pos": "noun",
+    "kk": "қуыс",
+    "example": "There is a cavity inside the wall."
+   },
+   {
+    "word": "reassuring",
+    "ipa": "/ˌriːəˈʃʊərɪŋ/",
+    "pos": "adjective",
+    "kk": "көңіл тыныштандыратын",
+    "example": "Her smile was reassuring."
+   },
+   {
+    "word": "humorous",
+    "ipa": "/ˈhjuːmərəs/",
+    "pos": "adjective",
+    "kk": "әзіл-оспақ",
+    "example": "He wrote a humorous story."
+   },
+   {
+    "word": "swelling",
+    "ipa": "/ˈswelɪŋ/",
+    "pos": "noun",
+    "kk": "ісіну",
+    "example": "Ice reduces swelling."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b1-r-145",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "culture",
+  "title": "Why does the year start on 1 January?",
+  "minutes": 8,
+  "text": [
+   "For most people today, the new year begins at midnight on 31 December, with fireworks, family dinners and wishes for the year ahead. But the choice of 1 January is not natural. Nothing special happens in the sky on that date, and for much of history, many societies started the year at very different times.",
+   "The tradition comes mainly from ancient Rome. The earliest Roman calendar is said to have had only ten months and began in March, which is why September, October, November and December still carry names meaning seven, eight, nine and ten. Over time, January and February were added. In 46 BC, Julius Caesar introduced a new calendar, now called the Julian calendar, and 1 January became the official start of the year. January was named after Janus, the Roman god of doors and beginnings, who was shown with two faces, one looking back to the past and one forward to the future.",
+   "After the fall of Rome, many European countries returned to other dates, such as 25 March or Easter. It was only gradually, over several centuries, that 1 January became widely accepted again. In 1582, the Gregorian calendar corrected small errors in the Julian one and is the calendar most of the world uses today.",
+   "Many cultures still celebrate other new years. In Kazakhstan and much of Central Asia, Nauryz is celebrated around 21–22 March, at the spring equinox, when day and night are equal in length. This date follows the natural cycle of the seasons. The Chinese New Year follows the Moon and falls between late January and February. The Islamic calendar is also lunar, so its new year moves through the seasons.",
+   "In other words, a 'new year' is a human idea. The Earth simply continues its journey around the Sun; it is people who decide where the circle begins."
+  ],
+  "questions": [
+   {
+    "prompt": "Something special happens in the sky on 1 January.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аспанда ерекше ештеңе болмайды.",
+    "evidence": "Nothing special happens in the sky on that date"
+   },
+   {
+    "prompt": "Why is September called 'seven' although it is the ninth month?",
+    "options": [
+     "It has seven weeks",
+     "It was named after a king",
+     "Seven is a lucky number",
+     "It was the seventh month in the early Roman calendar"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "began in March, which is why September, October, November and December still carry names meaning seven, eight, nine and ten",
+    "explain_kk": "Ерте Рим күнтізбесінде жетінші ай болған."
+   },
+   {
+    "prompt": "Julius Caesar made 1 January the official start of the year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Юлий Цезарь.",
+    "evidence": "Julius Caesar introduced a new calendar"
+   },
+   {
+    "prompt": "Who was Janus?",
+    "options": [
+     "A Roman emperor",
+     "A calendar maker",
+     "The god of doors and beginnings",
+     "A Greek poet"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Janus, the Roman god of doors and beginnings",
+    "explain_kk": "Есіктер мен бастаулар құдайы."
+   },
+   {
+    "prompt": "Why was Janus shown with two faces?",
+    "options": [
+     "Because he was two people",
+     "To look at the past and the future",
+     "To scare enemies",
+     "Because of an artist's mistake"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "one looking back to the past and one forward to the future",
+    "explain_kk": "Өткен мен болашаққа қарау."
+   },
+   {
+    "prompt": "1 January was immediately accepted across Europe after the fall of Rome.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқа күндерге оралған.",
+    "evidence": "many European countries returned to other dates"
+   },
+   {
+    "prompt": "Why did the Gregorian calendar replace the Julian one?",
+    "options": [
+     "To correct small errors",
+     "To change month names",
+     "To start the year in March",
+     "To add a thirteenth month"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "corrected small errors in the Julian one",
+    "explain_kk": "Қателерді түзету."
+   },
+   {
+    "prompt": "When is Nauryz celebrated?",
+    "options": [
+     "1 January",
+     "In late January",
+     "It changes every year",
+     "Around 21–22 March"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "around 21–22 March",
+    "explain_kk": "Наурыздың 21–22."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "At the spring ___, day and night are equal in length. (1 word)",
+    "accept": [
+     "equinox"
+    ],
+    "focus": "vocab",
+    "evidence": "at the spring equinox",
+    "explain_kk": "equinox – күн мен түннің теңелуі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Islamic calendar is ___, so its new year moves through the seasons. (1 word)",
+    "accept": [
+     "lunar"
+    ],
+    "focus": "vocab",
+    "evidence": "The Islamic calendar is also lunar",
+    "explain_kk": "lunar – айлық (Айға негізделген)."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fireworks",
+    "ipa": "/ˈfaɪəwɜːks/",
+    "pos": "noun",
+    "kk": "отшашу",
+    "example": "We watched the fireworks."
+   },
+   {
+    "word": "midnight",
+    "ipa": "/ˈmɪdnaɪt/",
+    "pos": "noun",
+    "kk": "түн ортасы",
+    "example": "The party ended at midnight."
+   },
+   {
+    "word": "introduced",
+    "ipa": "/ˌɪntrəˈdjuːst/",
+    "pos": "verb",
+    "kk": "енгізді",
+    "example": "The school introduced new rules."
+   },
+   {
+    "word": "calendar",
+    "ipa": "/ˈkælɪndə/",
+    "pos": "noun",
+    "kk": "күнтізбе",
+    "example": "Check the date on the calendar."
+   },
+   {
+    "word": "official",
+    "ipa": "/əˈfɪʃl/",
+    "pos": "adjective",
+    "kk": "ресми",
+    "example": "English is an official language."
+   },
+   {
+    "word": "gradually",
+    "ipa": "/ˈɡrædʒuəli/",
+    "pos": "adverb",
+    "kk": "бірте-бірте",
+    "example": "Her English gradually improved."
+   },
+   {
+    "word": "equinox",
+    "ipa": "/ˈekwɪnɒks/",
+    "pos": "noun",
+    "kk": "күн мен түннің теңелуі",
+    "example": "The equinox is in March."
+   },
+   {
+    "word": "cycle",
+    "ipa": "/ˈsaɪkl/",
+    "pos": "noun",
+    "kk": "цикл, айналым",
+    "example": "The water cycle is important."
+   },
+   {
+    "word": "lunar",
+    "ipa": "/ˈluːnə/",
+    "pos": "adjective",
+    "kk": "айлық, Айға қатысты",
+    "example": "A lunar month is about 29 days."
+   },
+   {
+    "word": "journey",
+    "ipa": "/ˈdʒɜːni/",
+    "pos": "noun",
+    "kk": "сапар",
+    "example": "The Earth's journey around the Sun takes a year."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

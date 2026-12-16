@@ -1,0 +1,1315 @@
+[
+ {
+  "id": "b2-r-276",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The mantis shrimp: a boxer with super-eyes",
+  "minutes": 11,
+  "text": [
+   "It is only about ten centimetres long and often brightly coloured, but the mantis shrimp is one of the most fearsome hunters in the sea. Despite its name, it is not a true shrimp. It belongs to a separate group of crustaceans that has existed for hundreds of millions of years, and there are several hundred species living mainly in warm, shallow waters.",
+   "Mantis shrimps are usually divided into two types according to how they hunt. 'Spearers' have sharp, spiny limbs that they shoot out to stab soft-bodied fish. 'Smashers', on the other hand, have heavy, club-like limbs that they use to break open the hard shells of crabs, snails and clams.",
+   "The smasher's punch is one of the fastest movements in the animal world. The club accelerates so rapidly that it moves through the water at around eighty kilometres per hour, with a force many times the animal's own weight. The strike is so fast that it creates tiny bubbles in the water which collapse with a small flash of light and heat, hitting the prey a second time. Mantis shrimps kept in aquariums have been known to crack the glass of their tanks.",
+   "How can the club survive thousands of such impacts? Scientists studying it have found that it is built from layers of fibres arranged in a spiral pattern, which stops cracks from spreading. Engineers are now copying this structure to design lighter, tougher materials for helmets, sports equipment and even aircraft.",
+   "The mantis shrimp's eyes are just as remarkable. Humans see colour using three types of light-sensitive cells. Mantis shrimps have between twelve and sixteen types, and they can also see ultraviolet light and a property of light called polarisation, which is invisible to us. Each eye sits on a stalk and can move independently.",
+   "For years, people assumed that so many colour receptors must give the mantis shrimp the richest colour vision on the planet. However, a study in 2014 produced a surprise. When researchers trained mantis shrimps to choose between colours, the animals were actually worse than humans at telling similar colours apart. The scientists suggested that instead of comparing colours carefully, as our brains do, the mantis shrimp may recognise colours instantly, like a fast scanner, which would be useful for an animal that needs to react in a split second.",
+   "Small, colourful and extremely dangerous, the mantis shrimp shows that some of nature's most impressive technology comes in very small packages."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to keep shrimps in aquariums",
+     "The mantis shrimp's powerful punch and unusual eyes",
+     "Crabs and snails in the ocean",
+     "How humans see colour"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "one of the most fearsome hunters in the sea",
+    "explain_kk": "Мантис асшаянның соққысы мен көзі."
+   },
+   {
+    "prompt": "The mantis shrimp is a true shrimp.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нағыз асшаян емес.",
+    "evidence": "it is not a true shrimp"
+   },
+   {
+    "prompt": "How do 'smashers' hunt?",
+    "options": [
+     "They break hard shells with club-like limbs",
+     "They stab soft fish",
+     "They poison prey",
+     "They trap prey in nets"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "club-like limbs that they use to break open the hard shells",
+    "explain_kk": "Таяқ тәрізді аяқпен қабықты сындырады."
+   },
+   {
+    "prompt": "What happens when the bubbles created by the strike collapse?",
+    "options": [
+     "The shrimp is injured",
+     "The water becomes cold",
+     "The prey escapes",
+     "They hit the prey a second time"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "hitting the prey a second time",
+    "explain_kk": "Олжаға екінші рет соғады."
+   },
+   {
+    "prompt": "Mantis shrimps have cracked aquarium glass.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "have been known to crack the glass of their tanks"
+   },
+   {
+    "prompt": "Why doesn't the club break after many impacts?",
+    "options": [
+     "It is made of metal",
+     "It grows back every day",
+     "Its spiral fibre structure stops cracks spreading",
+     "It is very soft"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "arranged in a spiral pattern, which stops cracks from spreading",
+    "explain_kk": "Спираль құрылым."
+   },
+   {
+    "prompt": "The word 'tougher' in paragraph 4 is closest in meaning to",
+    "options": [
+     "softer",
+     "stronger and harder to break",
+     "heavier",
+     "cheaper"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "lighter, tougher materials",
+    "explain_kk": "tougher – беріктеу."
+   },
+   {
+    "prompt": "How many types of light-sensitive colour cells do humans have?",
+    "options": [
+     "Three",
+     "One",
+     "Twelve",
+     "Sixteen"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Humans see colour using three types",
+    "explain_kk": "Үш."
+   },
+   {
+    "prompt": "What surprised researchers in the 2014 study?",
+    "options": [
+     "Mantis shrimps were blind to colour",
+     "They could see in total darkness",
+     "They preferred red",
+     "They were worse than humans at telling similar colours apart"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "the animals were actually worse than humans at telling similar colours apart",
+    "explain_kk": "Ұқсас түстерді ажырату нашар."
+   },
+   {
+    "prompt": "Why might fast colour recognition be useful to the mantis shrimp?",
+    "options": [
+     "It lives in the dark",
+     "It is very slow",
+     "It needs to react in a split second",
+     "It only eats plants"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "an animal that needs to react in a split second",
+    "explain_kk": "Лезде әрекет ету керек."
+   },
+   {
+    "prompt": "Mantis shrimps live mainly in cold, deep water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жылы, таяз суда.",
+    "evidence": "living mainly in warm, shallow waters"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Mantis shrimps can see ultraviolet light and ___. (1 word)",
+    "accept": [
+     "polarisation"
+    ],
+    "focus": "vocab",
+    "evidence": "a property of light called polarisation",
+    "explain_kk": "polarisation – поляризация."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Each eye sits on a ___ and can move independently. (1 word)",
+    "accept": [
+     "stalk"
+    ],
+    "focus": "vocab",
+    "evidence": "Each eye sits on a stalk",
+    "explain_kk": "stalk – сабақ, аяқша."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "fearsome",
+    "ipa": "/ˈfɪəsəm/",
+    "pos": "adjective",
+    "kk": "қорқынышты",
+    "example": "A fearsome warrior."
+   },
+   {
+    "word": "crustaceans",
+    "ipa": "/krʌˈsteɪʃnz/",
+    "pos": "noun",
+    "kk": "шаянтәрізділер",
+    "example": "Lobsters are crustaceans."
+   },
+   {
+    "word": "spiny",
+    "ipa": "/ˈspaɪni/",
+    "pos": "adjective",
+    "kk": "тікенді",
+    "example": "A spiny cactus."
+   },
+   {
+    "word": "stab",
+    "ipa": "/stæb/",
+    "pos": "verb",
+    "kk": "шаншу",
+    "example": "Stab with a knife."
+   },
+   {
+    "word": "accelerates",
+    "ipa": "/əkˈseləreɪts/",
+    "pos": "verb",
+    "kk": "үдейді",
+    "example": "The car accelerates."
+   },
+   {
+    "word": "impacts",
+    "ipa": "/ˈɪmpækts/",
+    "pos": "noun",
+    "kk": "соққылар",
+    "example": "The impacts of the waves."
+   },
+   {
+    "word": "fibres",
+    "ipa": "/ˈfaɪbəz/",
+    "pos": "noun",
+    "kk": "талшықтар",
+    "example": "Cotton fibres."
+   },
+   {
+    "word": "tougher",
+    "ipa": "/ˈtʌfə/",
+    "pos": "adjective",
+    "kk": "беріктеу",
+    "example": "Tougher rules."
+   },
+   {
+    "word": "receptors",
+    "ipa": "/rɪˈseptəz/",
+    "pos": "noun",
+    "kk": "рецепторлар",
+    "example": "Taste receptors."
+   },
+   {
+    "word": "instantly",
+    "ipa": "/ˈɪnstəntli/",
+    "pos": "adverb",
+    "kk": "лезде",
+    "example": "He replied instantly."
+   },
+   {
+    "word": "split second",
+    "ipa": "/ˌsplɪt ˈsekənd/",
+    "pos": "noun",
+    "kk": "сәт, қас-қағым",
+    "example": "In a split second."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research by Sheila Patek and Thoen et al. (2014)"
+  }
+ },
+ {
+  "id": "b2-r-277",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Blink and you'll miss it: the science of blinking",
+  "minutes": 11,
+  "text": [
+   "Right now, as you read this sentence, you are probably blinking without noticing. Most adults blink around fifteen to twenty times a minute, and each blink lasts only about a tenth of a second or a little more. Add them all up, and our eyes are closed for roughly ten per cent of the time we are awake. Yet we almost never notice the world going dark.",
+   "The most obvious purpose of blinking is to protect and clean the eyes. Each blink spreads a thin layer of tears across the surface of the eye, keeping it moist and washing away dust. Blinking also happens as a reflex when something comes towards our face, closing the eyelids within a fraction of a second.",
+   "Strangely, we blink far more often than we need to. Scientists estimate that only a few blinks per minute would be enough to keep the eyes moist. Newborn babies, for example, blink only a couple of times a minute and their eyes stay perfectly healthy. So why do adults blink so much?",
+   "One clue is that blinks are not randomly timed. Researchers in Japan found that when people read, they tend to blink at the end of sentences, and when they listen to someone talking, they often blink during pauses. In one study, volunteers watching a video of a comedy without words blinked at almost the same moments as each other, usually when nothing important was happening on screen, such as when a character left the scene. Brain scans suggested that during these blinks, the brain briefly reduces attention to the outside world, as if taking a tiny rest.",
+   "Why don't we notice the darkness? The brain helps us here too. Just before and during a blink, activity in visual areas of the brain is reduced, and the brain 'fills in' the gap, so that our experience of the world feels continuous.",
+   "Modern life has changed how we blink. When people concentrate on screens, their blink rate can drop by half or more. Fewer blinks mean that tears evaporate and the eyes become dry, tired and irritated. Eye specialists often recommend the '20-20-20 rule': every twenty minutes, look at something about twenty feet, or six metres, away for twenty seconds, and remember to blink.",
+   "Blink rate can also tell doctors something about the brain. It has been linked to a chemical messenger called dopamine, and unusual blink rates can be a sign of certain medical conditions. That tiny, unnoticed movement of the eyelids, it seems, is doing much more than we realise."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Eye diseases",
+     "The purposes and surprising features of blinking",
+     "How to choose glasses",
+     "How tears are made"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "you are probably blinking without noticing",
+    "explain_kk": "Көз жыпылықтаудың сыры."
+   },
+   {
+    "prompt": "Our eyes are closed for about ten per cent of our waking time.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "our eyes are closed for roughly ten per cent of the time we are awake"
+   },
+   {
+    "prompt": "What does each blink do?",
+    "options": [
+     "Spreads a layer of tears across the eye",
+     "Makes the eye bigger",
+     "Improves colour vision",
+     "Stops the brain working"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Each blink spreads a thin layer of tears across the surface of the eye",
+    "explain_kk": "Көзге жас жаяды."
+   },
+   {
+    "prompt": "Newborn babies blink more often than adults.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сирек жыпылықтайды.",
+    "evidence": "Newborn babies, for example, blink only a couple of times a minute"
+   },
+   {
+    "prompt": "What does the writer find strange about adult blinking?",
+    "options": [
+     "We blink less than we need to",
+     "We blink only at night",
+     "We blink with one eye",
+     "We blink far more often than we need to"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "we blink far more often than we need to",
+    "explain_kk": "Қажетінен көп жыпылықтаймыз."
+   },
+   {
+    "prompt": "When do people tend to blink while reading?",
+    "options": [
+     "In the middle of words",
+     "Only at the start of a page",
+     "At the end of sentences",
+     "When they see pictures"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "they tend to blink at the end of sentences",
+    "explain_kk": "Сөйлем соңында."
+   },
+   {
+    "prompt": "What did the comedy video study show?",
+    "options": [
+     "People blinked at random moments",
+     "Viewers blinked at almost the same moments",
+     "People stopped blinking",
+     "Only children blinked"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "blinked at almost the same moments as each other",
+    "explain_kk": "Бір мезетте жыпылықтады."
+   },
+   {
+    "prompt": "The word 'continuous' in paragraph 5 is closest in meaning to",
+    "options": [
+     "without breaks",
+     "dark",
+     "changing",
+     "short"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "our experience of the world feels continuous",
+    "explain_kk": "continuous – үздіксіз."
+   },
+   {
+    "prompt": "What happens to blink rate when people use screens?",
+    "options": [
+     "It doubles",
+     "It stays the same",
+     "It stops completely",
+     "It can drop by half or more"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "their blink rate can drop by half or more",
+    "explain_kk": "Екі есе азаюы мүмкін."
+   },
+   {
+    "prompt": "Blink rate has been linked to dopamine.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "It has been linked to a chemical messenger called dopamine"
+   },
+   {
+    "prompt": "Contact lenses increase blink rate.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Before and during a blink, the brain 'fills in' the ___. (1 word)",
+    "accept": [
+     "gap"
+    ],
+    "focus": "vocab",
+    "evidence": "the brain 'fills in' the gap",
+    "explain_kk": "gap – бос орын, саңылау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Every twenty minutes, look about six ___ away for twenty seconds. (1 word)",
+    "accept": [
+     "metres"
+    ],
+    "focus": "vocab",
+    "evidence": "six metres, away",
+    "explain_kk": "metres – метр."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "blink",
+    "ipa": "/blɪŋk/",
+    "pos": "verb",
+    "kk": "жыпылықтау",
+    "example": "Don't blink."
+   },
+   {
+    "word": "moist",
+    "ipa": "/mɔɪst/",
+    "pos": "adjective",
+    "kk": "дымқыл",
+    "example": "Moist soil."
+   },
+   {
+    "word": "reflex",
+    "ipa": "/ˈriːfleks/",
+    "pos": "noun",
+    "kk": "рефлекс",
+    "example": "A quick reflex."
+   },
+   {
+    "word": "eyelids",
+    "ipa": "/ˈaɪlɪdz/",
+    "pos": "noun",
+    "kk": "қабақтар",
+    "example": "Close your eyelids."
+   },
+   {
+    "word": "fraction",
+    "ipa": "/ˈfrækʃn/",
+    "pos": "noun",
+    "kk": "бөлшек, сәт",
+    "example": "A fraction of a second."
+   },
+   {
+    "word": "randomly",
+    "ipa": "/ˈrændəmli/",
+    "pos": "adverb",
+    "kk": "кездейсоқ",
+    "example": "Randomly chosen."
+   },
+   {
+    "word": "pauses",
+    "ipa": "/ˈpɔːzɪz/",
+    "pos": "noun",
+    "kk": "үзілістер",
+    "example": "Long pauses."
+   },
+   {
+    "word": "continuous",
+    "ipa": "/kənˈtɪnjuəs/",
+    "pos": "adjective",
+    "kk": "үздіксіз",
+    "example": "Continuous noise."
+   },
+   {
+    "word": "concentrate",
+    "ipa": "/ˈkɒnsntreɪt/",
+    "pos": "verb",
+    "kk": "зейін қою",
+    "example": "I can't concentrate."
+   },
+   {
+    "word": "irritated",
+    "ipa": "/ˈɪrɪteɪtɪd/",
+    "pos": "adjective",
+    "kk": "тітіркенген",
+    "example": "Irritated skin."
+   },
+   {
+    "word": "specialists",
+    "ipa": "/ˈspeʃəlɪsts/",
+    "pos": "noun",
+    "kk": "мамандар",
+    "example": "Eye specialists."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research including Nakano et al. (2009, 2013)"
+  }
+ },
+ {
+  "id": "b2-r-278",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Fugu: the fish that can kill",
+  "minutes": 11,
+  "text": [
+   "In Japan, one of the most famous and expensive delicacies is fugu, or pufferfish. It is often served as thin, almost transparent slices arranged on a plate like the petals of a flower. It is also potentially deadly. Parts of the fish contain a poison so powerful that a tiny amount can kill an adult.",
+   "The poison is called tetrodotoxin. It is estimated to be more than a thousand times more toxic than cyanide, and there is no antidote. It works by blocking signals in the nerves, so that muscles stop responding. A victim may first feel tingling in the lips and tongue, then lose control of their muscles. In the worst cases, the muscles used for breathing stop working, while the person often remains conscious.",
+   "The highest concentrations of the toxin are usually found in the liver, the ovaries and the skin, although this varies between species. For this reason, preparing fugu safely requires great skill. In Japan, chefs must complete years of training and pass a strict exam, which includes identifying the different species and correctly removing the dangerous parts, before they can receive a licence to serve it. Since 1984, restaurants have been banned from serving fugu liver, once considered the most delicious part.",
+   "Interestingly, pufferfish do not make the poison themselves. Scientists believe that it is produced by certain bacteria and builds up in the fish through the food they eat. Japanese researchers have shown that pufferfish raised on farms with carefully controlled food can be almost free of toxin. Some people have proposed selling non-toxic farmed fugu, but traditional chefs and authorities have been cautious about changing the rules.",
+   "People in Japan have eaten pufferfish for thousands of years; bones have been found in ancient rubbish heaps. Over the centuries, rulers sometimes banned it because of the deaths it caused. Today, thanks to the licensing system, poisonings in restaurants are extremely rare. Most of the cases reported each year involve amateurs who catch and prepare the fish themselves.",
+   "Pufferfish have other defences besides poison. When threatened, they quickly swallow large amounts of water and inflate into a ball several times their normal size, sometimes covered in spines, making them very hard for predators to swallow.",
+   "Surprisingly, the deadly toxin may also have a useful side. Because it blocks nerve signals, scientists have studied whether tiny, controlled doses could help relieve severe pain, for example in some patients with cancer. The fish that can kill, it seems, might one day help to heal."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to catch pufferfish",
+     "Japanese history",
+     "Fugu, its poison and how it is prepared safely",
+     "Cancer treatments"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "It is also potentially deadly",
+    "explain_kk": "Фугу және оның уы."
+   },
+   {
+    "prompt": "How does tetrodotoxin affect the body?",
+    "options": [
+     "It makes the heart beat faster",
+     "It blocks nerve signals so muscles stop responding",
+     "It causes fever",
+     "It damages the skin"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "It works by blocking signals in the nerves",
+    "explain_kk": "Жүйке сигналдарын бұғаттайды."
+   },
+   {
+    "prompt": "There is an effective antidote to tetrodotoxin.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қарсы у жоқ.",
+    "evidence": "there is no antidote"
+   },
+   {
+    "prompt": "The word 'conscious' in paragraph 2 is closest in meaning to",
+    "options": [
+     "awake and aware",
+     "asleep",
+     "in pain",
+     "angry"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "the person often remains conscious",
+    "explain_kk": "conscious – есі бар."
+   },
+   {
+    "prompt": "What must chefs in Japan do before serving fugu?",
+    "options": [
+     "Buy a special knife",
+     "Work in China",
+     "Eat fugu themselves",
+     "Complete years of training and pass a strict exam"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "chefs must complete years of training and pass a strict exam",
+    "explain_kk": "Ұзақ оқу және емтихан."
+   },
+   {
+    "prompt": "Restaurants in Japan can still serve fugu liver.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тыйым салынған.",
+    "evidence": "restaurants have been banned from serving fugu liver"
+   },
+   {
+    "prompt": "Where does the pufferfish's poison come from?",
+    "options": [
+     "The fish produce it themselves",
+     "Sea water",
+     "Certain bacteria, through the food they eat",
+     "Chefs add it"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "produced by certain bacteria and builds up in the fish through the food they eat",
+    "explain_kk": "Бактериялардан, тамақ арқылы."
+   },
+   {
+    "prompt": "Farmed pufferfish with controlled food can be almost free of toxin.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "can be almost free of toxin"
+   },
+   {
+    "prompt": "How have authorities reacted to non-toxic farmed fugu?",
+    "options": [
+     "They have welcomed it immediately",
+     "They have been cautious about changing the rules",
+     "They have banned all fugu",
+     "They have not heard of it"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "have been cautious about changing the rules",
+    "explain_kk": "Сақтықпен қарайды."
+   },
+   {
+    "prompt": "Who is involved in most fugu poisonings today?",
+    "options": [
+     "Amateurs who prepare the fish themselves",
+     "Licensed chefs",
+     "Tourists in restaurants",
+     "Fishermen at sea"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "involve amateurs who catch and prepare the fish themselves",
+    "explain_kk": "Әуесқойлар."
+   },
+   {
+    "prompt": "Fugu is the most expensive dish in the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When threatened, pufferfish swallow water and ___ into a ball. (1 word)",
+    "accept": [
+     "inflate"
+    ],
+    "focus": "vocab",
+    "evidence": "inflate into a ball",
+    "explain_kk": "inflate – ісіну, үрлену."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Scientists have studied whether tiny doses could help relieve severe ___. (1 word)",
+    "accept": [
+     "pain"
+    ],
+    "focus": "vocab",
+    "evidence": "help relieve severe pain",
+    "explain_kk": "pain – ауырсыну."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "delicacies",
+    "ipa": "/ˈdelɪkəsiz/",
+    "pos": "noun",
+    "kk": "сирек дәмді тағамдар",
+    "example": "Local delicacies."
+   },
+   {
+    "word": "transparent",
+    "ipa": "/trænsˈpærənt/",
+    "pos": "adjective",
+    "kk": "мөлдір",
+    "example": "Transparent glass."
+   },
+   {
+    "word": "toxic",
+    "ipa": "/ˈtɒksɪk/",
+    "pos": "adjective",
+    "kk": "улы",
+    "example": "Toxic chemicals."
+   },
+   {
+    "word": "antidote",
+    "ipa": "/ˈæntidəʊt/",
+    "pos": "noun",
+    "kk": "қарсы у",
+    "example": "An antidote to poison."
+   },
+   {
+    "word": "tingling",
+    "ipa": "/ˈtɪŋɡlɪŋ/",
+    "pos": "noun",
+    "kk": "шымырлау",
+    "example": "A tingling in my fingers."
+   },
+   {
+    "word": "conscious",
+    "ipa": "/ˈkɒnʃəs/",
+    "pos": "adjective",
+    "kk": "есі бар",
+    "example": "He was still conscious."
+   },
+   {
+    "word": "licence",
+    "ipa": "/ˈlaɪsns/",
+    "pos": "noun",
+    "kk": "лицензия",
+    "example": "A driving licence."
+   },
+   {
+    "word": "authorities",
+    "ipa": "/ɔːˈθɒrətiz/",
+    "pos": "noun",
+    "kk": "билік органдары",
+    "example": "Local authorities."
+   },
+   {
+    "word": "amateurs",
+    "ipa": "/ˈæmətəz/",
+    "pos": "noun",
+    "kk": "әуесқойлар",
+    "example": "Amateurs and professionals."
+   },
+   {
+    "word": "inflate",
+    "ipa": "/ɪnˈfleɪt/",
+    "pos": "verb",
+    "kk": "үрлеу, ісіну",
+    "example": "Inflate a balloon."
+   },
+   {
+    "word": "relieve",
+    "ipa": "/rɪˈliːv/",
+    "pos": "verb",
+    "kk": "жеңілдету",
+    "example": "Relieve pain."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on toxicology and food-safety sources on pufferfish"
+  }
+ },
+ {
+  "id": "b2-r-279",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Biomimicry: when engineers copy nature",
+  "minutes": 11,
+  "text": [
+   "In the early 1990s, Japan's high-speed bullet trains had a noisy problem. When a train entered a tunnel at high speed, it pushed a wave of air in front of it. When the train left the tunnel, this air escaped with a loud bang, disturbing people living nearby. The engineer who found a solution, Eiji Nakatsu, was also a keen birdwatcher. He remembered the kingfisher, a bird that dives from the air into water to catch fish, hardly making a splash.",
+   "Nakatsu's team redesigned the front of the train to resemble the long, pointed shape of the kingfisher's beak. The result was not only quieter. The new trains used about fifteen per cent less electricity and travelled faster. This is a classic example of biomimicry: solving human problems by learning from designs found in nature.",
+   "The idea is not new. Leonardo da Vinci studied birds when designing flying machines, and in the 1940s, a Swiss engineer invented Velcro after noticing how seeds stuck to his dog's fur. But the term 'biomimicry' became popular in 1997, when the American writer Janine Benyus published a book arguing that nature, after billions of years of evolution, is full of tested solutions.",
+   "Examples can now be found almost everywhere. The leaves of the lotus plant stay clean even in muddy water because their surface is covered with microscopic bumps and wax, which make water form balls that roll off, carrying dirt with them. This 'lotus effect' has inspired self-cleaning paints and glass. Sharkskin, covered in tiny tooth-like scales, has inspired surfaces that make it harder for bacteria to grow, for use in hospitals. And the sticky feet of geckos, which can walk on ceilings, have led to new kinds of glue-free adhesives.",
+   "Buildings have borrowed ideas too. The Eastgate Centre, an office and shopping complex in Harare, Zimbabwe, was designed by architect Mick Pearce using principles inspired by termite mounds, which stay comfortable inside despite extreme outside temperatures. The building uses natural ventilation instead of conventional air conditioning and consumes far less energy than similar buildings. Interestingly, later research suggested that termite mounds work in a more complex way than originally thought, but the building still works well.",
+   "Supporters of biomimicry argue that it can help us create technology that is more efficient and less harmful to the environment. Critics point out that nature's solutions are not always ideal for human purposes, since evolution produces designs that are 'good enough' for survival rather than perfect. Even so, as engineers face problems such as climate change and limited resources, many are turning to the natural world for inspiration."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main topic of the text?",
+    "options": [
+     "The history of Japanese trains",
+     "Birdwatching as a hobby",
+     "Problems with air conditioning",
+     "Copying designs from nature to solve human problems"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "solving human problems by learning from designs found in nature",
+    "explain_kk": "Табиғаттан үйрену."
+   },
+   {
+    "prompt": "What problem did the bullet trains have?",
+    "options": [
+     "They were too slow",
+     "They used too little electricity",
+     "They made a loud bang when leaving tunnels",
+     "They could not climb hills"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "this air escaped with a loud bang",
+    "explain_kk": "Туннельден шыққанда гүрс етті."
+   },
+   {
+    "prompt": "Why did Nakatsu think of the kingfisher?",
+    "options": [
+     "It flies very high",
+     "It dives into water hardly making a splash",
+     "It is a symbol of Japan",
+     "It eats insects"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "hardly making a splash",
+    "explain_kk": "Шашыратпай суға сүңгиді."
+   },
+   {
+    "prompt": "The redesigned trains used more electricity than before.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Аз электр.",
+    "evidence": "used about fifteen per cent less electricity"
+   },
+   {
+    "prompt": "Velcro was invented after an engineer noticed seeds stuck to his dog's fur.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "after noticing how seeds stuck to his dog's fur"
+   },
+   {
+    "prompt": "What did Janine Benyus argue?",
+    "options": [
+     "Nature is full of tested solutions",
+     "Engineers should ignore nature",
+     "Evolution is too slow",
+     "Technology is better than nature"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "nature, after billions of years of evolution, is full of tested solutions",
+    "explain_kk": "Табиғатта сыналған шешімдер көп."
+   },
+   {
+    "prompt": "How do lotus leaves stay clean?",
+    "options": [
+     "They produce soap",
+     "Insects clean them",
+     "They grow only in clean water",
+     "Bumps and wax make water roll off carrying dirt"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "make water form balls that roll off, carrying dirt with them",
+    "explain_kk": "Су домалап, кірді әкетеді."
+   },
+   {
+    "prompt": "What has sharkskin inspired?",
+    "options": [
+     "Faster cars",
+     "Swimming pools",
+     "Surfaces that make it harder for bacteria to grow",
+     "Fishing nets"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "surfaces that make it harder for bacteria to grow",
+    "explain_kk": "Бактерия өсуін қиындататын беттер."
+   },
+   {
+    "prompt": "The word 'conventional' in paragraph 5 is closest in meaning to",
+    "options": [
+     "natural",
+     "usual, traditional",
+     "expensive",
+     "broken"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "conventional air conditioning",
+    "explain_kk": "conventional – әдеттегі."
+   },
+   {
+    "prompt": "What point do critics make?",
+    "options": [
+     "Nature's solutions are 'good enough' for survival, not perfect",
+     "Nature's designs are always perfect",
+     "Biomimicry is too cheap",
+     "Engineers do not understand biology"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "evolution produces designs that are 'good enough' for survival rather than perfect",
+    "explain_kk": "Табиғат шешімі мінсіз емес."
+   },
+   {
+    "prompt": "The Eastgate Centre is in South Africa.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Зимбабведе.",
+    "evidence": "in Harare, Zimbabwe"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The sticky feet of ___ have led to glue-free adhesives. (1 word)",
+    "accept": [
+     "geckos"
+    ],
+    "focus": "vocab",
+    "evidence": "the sticky feet of geckos",
+    "explain_kk": "geckos – гекконлар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Eastgate Centre was inspired by termite ___. (1 word)",
+    "accept": [
+     "mounds"
+    ],
+    "focus": "vocab",
+    "evidence": "inspired by termite mounds",
+    "explain_kk": "mounds – үйінділер (илеу)."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "keen",
+    "ipa": "/kiːn/",
+    "pos": "adjective",
+    "kk": "құмар, ынталы",
+    "example": "A keen reader."
+   },
+   {
+    "word": "splash",
+    "ipa": "/splæʃ/",
+    "pos": "noun",
+    "kk": "шалп, шашырау",
+    "example": "A big splash."
+   },
+   {
+    "word": "resemble",
+    "ipa": "/rɪˈzembl/",
+    "pos": "verb",
+    "kk": "ұқсау",
+    "example": "You resemble your father."
+   },
+   {
+    "word": "pointed",
+    "ipa": "/ˈpɔɪntɪd/",
+    "pos": "adjective",
+    "kk": "үшкір",
+    "example": "A pointed hat."
+   },
+   {
+    "word": "microscopic",
+    "ipa": "/ˌmaɪkrəˈskɒpɪk/",
+    "pos": "adjective",
+    "kk": "микроскопиялық",
+    "example": "Microscopic organisms."
+   },
+   {
+    "word": "scales",
+    "ipa": "/skeɪlz/",
+    "pos": "noun",
+    "kk": "қабыршақтар",
+    "example": "Fish scales."
+   },
+   {
+    "word": "adhesives",
+    "ipa": "/ədˈhiːsɪvz/",
+    "pos": "noun",
+    "kk": "желімдер",
+    "example": "Strong adhesives."
+   },
+   {
+    "word": "principles",
+    "ipa": "/ˈprɪnsəplz/",
+    "pos": "noun",
+    "kk": "қағидалар",
+    "example": "Basic principles."
+   },
+   {
+    "word": "ventilation",
+    "ipa": "/ˌventɪˈleɪʃn/",
+    "pos": "noun",
+    "kk": "желдету",
+    "example": "Good ventilation."
+   },
+   {
+    "word": "conventional",
+    "ipa": "/kənˈvenʃənl/",
+    "pos": "adjective",
+    "kk": "әдеттегі",
+    "example": "Conventional methods."
+   },
+   {
+    "word": "inspiration",
+    "ipa": "/ˌɪnspəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "шабыт",
+    "example": "A source of inspiration."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on sources on biomimicry, including Janine Benyus (1997)"
+  }
+ },
+ {
+  "id": "b2-r-280",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The ant empire that stretches across the world",
+  "minutes": 11,
+  "text": [
+   "Ants are famous for working together, but they are usually very hostile to ants from other colonies. When two colonies meet, they often fight to the death. One small brown species, however, has broken this rule in a way that has astonished biologists.",
+   "The Argentine ant originally comes from the area around the Paraná River in South America. In the nineteenth and twentieth centuries, it hitched a ride on ships carrying goods such as coffee and sugar, and it has since spread to every continent except Antarctica. Today it lives in large numbers in places with a mild climate, from California and Japan to Australia and the Mediterranean coast of Europe.",
+   "In their home range, Argentine ant colonies behave like most ants: they recognise outsiders by smell and attack them. But in many of the places where they have been introduced, something unusual happened. The populations that arrived were small, so the ants were genetically very similar. As a result, they no longer recognised ants from neighbouring nests as enemies. Instead of fighting, they cooperated, forming enormous connected networks of nests known as supercolonies.",
+   "The size of these supercolonies is extraordinary. In 2002, scientists reported that one supercolony stretched for around six thousand kilometres along the coasts of southern Europe, from Italy to the Atlantic coast of Spain and Portugal, containing billions of workers. In 2009, Japanese and European researchers carried out an unusual experiment. They took ants from the main European supercolony, from a large colony in California and from one in Japan and put them together. Instead of fighting, the ants touched antennae and behaved as if they were members of the same family. This led some to describe them as a single global 'megacolony'.",
+   "This does not mean that Argentine ants are peaceful. Where two different supercolonies meet, as they do near San Diego in California, they fight constant wars, and millions of ants may die each year along the borders.",
+   "For local wildlife, the arrival of Argentine ants is often bad news. Because they do not waste energy fighting each other, they can grow to huge numbers and push out native ant species. This affects other animals too. In California, for example, the coast horned lizard feeds mainly on native ants and struggles to survive when Argentine ants replace them. The invaders also protect insects that damage crops in exchange for the sweet liquid these insects produce.",
+   "The story of the Argentine ant shows how a small change, such as losing the ability to recognise strangers, can turn a tiny insect into one of the most successful invaders on the planet."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How ants build nests",
+     "Insects in South America",
+     "How to get rid of ants at home",
+     "How Argentine ants formed giant cooperative supercolonies"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "forming enormous connected networks of nests known as supercolonies",
+    "explain_kk": "Аргентина құмырсқаларының суперколониялары."
+   },
+   {
+    "prompt": "Most ant colonies are friendly towards ants from other colonies.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әдетте дұшпандық танытады.",
+    "evidence": "they are usually very hostile to ants from other colonies"
+   },
+   {
+    "prompt": "How did Argentine ants spread around the world?",
+    "options": [
+     "By flying",
+     "With migrating birds",
+     "On ships carrying goods",
+     "On the wind"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "it hitched a ride on ships carrying goods",
+    "explain_kk": "Кемелермен."
+   },
+   {
+    "prompt": "Why did introduced ants stop fighting their neighbours?",
+    "options": [
+     "They had more food",
+     "They were genetically very similar and did not recognise each other as enemies",
+     "They lost their sense of smell completely",
+     "They were too small"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they no longer recognised ants from neighbouring nests as enemies",
+    "explain_kk": "Генетикалық ұқсас болды."
+   },
+   {
+    "prompt": "The word 'hitched' in paragraph 2, in 'hitched a ride', means",
+    "options": [
+     "got a free journey",
+     "built",
+     "stole",
+     "avoided"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "it hitched a ride on ships",
+    "explain_kk": "hitch a ride – тегін ілесіп бару."
+   },
+   {
+    "prompt": "The European supercolony stretches for around six thousand kilometres.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "stretched for around six thousand kilometres"
+   },
+   {
+    "prompt": "What happened in the 2009 experiment?",
+    "options": [
+     "The ants fought immediately",
+     "The ants died",
+     "Only Japanese ants survived",
+     "Ants from three continents behaved like one family"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "behaved as if they were members of the same family",
+    "explain_kk": "Бір отбасындай."
+   },
+   {
+    "prompt": "Argentine ants never fight other Argentine ants.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқа суперколониямен соғысады.",
+    "evidence": "they fight constant wars"
+   },
+   {
+    "prompt": "Why can Argentine ants grow to huge numbers?",
+    "options": [
+     "They eat plants",
+     "They have no predators anywhere",
+     "They do not waste energy fighting each other",
+     "They live longer than other ants"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "they do not waste energy fighting each other",
+    "explain_kk": "Бір-бірімен соғыспайды."
+   },
+   {
+    "prompt": "Why does the coast horned lizard struggle when Argentine ants arrive?",
+    "options": [
+     "The ants attack it",
+     "It feeds mainly on native ants that are replaced",
+     "The ants eat its eggs",
+     "It cannot stand the smell"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "feeds mainly on native ants",
+    "explain_kk": "Жергілікті құмырсқалар жоғалады."
+   },
+   {
+    "prompt": "Argentine ants are the largest ants in the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "When the ants met, they touched ___ instead of fighting. (1 word)",
+    "accept": [
+     "antennae"
+    ],
+    "focus": "vocab",
+    "evidence": "the ants touched antennae",
+    "explain_kk": "antennae – мұртшалар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Argentine ants live on every continent except ___. (1 word)",
+    "accept": [
+     "Antarctica"
+    ],
+    "focus": "vocab",
+    "evidence": "every continent except Antarctica",
+    "explain_kk": "Antarctica – Антарктида."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "hostile",
+    "ipa": "/ˈhɒstaɪl/",
+    "pos": "adjective",
+    "kk": "дұшпандық",
+    "example": "A hostile crowd."
+   },
+   {
+    "word": "astonished",
+    "ipa": "/əˈstɒnɪʃt/",
+    "pos": "verb",
+    "kk": "таң қалдырды",
+    "example": "The news astonished us."
+   },
+   {
+    "word": "hitched",
+    "ipa": "/hɪtʃt/",
+    "pos": "verb",
+    "kk": "ілесіп кетті",
+    "example": "She hitched a ride."
+   },
+   {
+    "word": "mild",
+    "ipa": "/maɪld/",
+    "pos": "adjective",
+    "kk": "жұмсақ (климат)",
+    "example": "A mild winter."
+   },
+   {
+    "word": "introduced",
+    "ipa": "/ˌɪntrəˈdjuːst/",
+    "pos": "verb",
+    "kk": "әкелінген",
+    "example": "Rabbits were introduced to Australia."
+   },
+   {
+    "word": "genetically",
+    "ipa": "/dʒəˈnetɪkli/",
+    "pos": "adverb",
+    "kk": "генетикалық тұрғыдан",
+    "example": "Genetically similar."
+   },
+   {
+    "word": "cooperated",
+    "ipa": "/kəʊˈɒpəreɪtɪd/",
+    "pos": "verb",
+    "kk": "ынтымақтасты",
+    "example": "They cooperated well."
+   },
+   {
+    "word": "enormous",
+    "ipa": "/ɪˈnɔːməs/",
+    "pos": "adjective",
+    "kk": "орасан",
+    "example": "An enormous building."
+   },
+   {
+    "word": "borders",
+    "ipa": "/ˈbɔːdəz/",
+    "pos": "noun",
+    "kk": "шекаралар",
+    "example": "Country borders."
+   },
+   {
+    "word": "native",
+    "ipa": "/ˈneɪtɪv/",
+    "pos": "adjective",
+    "kk": "жергілікті",
+    "example": "Native plants."
+   },
+   {
+    "word": "invaders",
+    "ipa": "/ɪnˈveɪdəz/",
+    "pos": "noun",
+    "kk": "басқыншылар",
+    "example": "The invaders were defeated."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research including Giraud et al. (2002) and Sunamura et al. (2009)"
+  }
+ }
+]

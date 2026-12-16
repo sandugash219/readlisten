@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "b1-r-201",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Louis Braille: the boy who gave books to blind people",
+  "minutes": 8,
+  "text": [
+   "Louis Braille was born in 1809 in a small village near Paris, where his father made leather goods for horses. When Louis was three years old, he was playing in his father's workshop and hurt his eye with a sharp tool. The wound became infected, and the infection spread to his other eye. By the age of five, he was completely blind.",
+   "At that time, most blind children received little education. Louis was lucky: he was very clever, and at the age of ten he won a place at the Royal Institute for Blind Youth in Paris, one of the first schools of its kind. However, the school had very few books for its students. The books it had used large raised letters that pupils had to feel with their fingers. They were heavy, expensive to make and extremely slow to read.",
+   "In 1821, a former army officer named Charles Barbier visited the school. He had invented a system of raised dots called 'night writing', which soldiers could use to read messages in the dark without lighting a lamp. The army had not found it practical, because it was too complicated. But twelve-year-old Louis immediately saw its possibilities.",
+   "Over the next three years, Louis worked to make the system simpler. Barbier's code used up to twelve dots for each sound, which was too many for a fingertip to feel at once. Louis created a 'cell' of only six dots, arranged in two columns of three. Different patterns of dots stood for different letters, numbers and punctuation marks. A reader could feel a whole cell with one touch. By 1824, when he was just fifteen, his system was ready. He later added signs for mathematics and music, as he was also a talented musician.",
+   "Surprisingly, the school did not officially accept his system for many years. Some teachers believed that blind people should use the same alphabet as sighted people. Louis became a teacher at the institute, but he suffered from poor health and died in 1852, at the age of forty-three. Only two years later, France officially adopted his system.",
+   "Today, braille is used in almost every language in the world, including Kazakh. You can find it on medicine boxes, lift buttons and banknotes. In 1952, Louis Braille's body was moved to the Panthéon in Paris, where many of France's greatest citizens are buried."
+  ],
+  "questions": [
+   {
+    "prompt": "How did Louis Braille lose his sight?",
+    "options": [
+     "He was born blind",
+     "He had an accident in his father's workshop",
+     "He was hurt in the army",
+     "He had a disease at school"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "hurt his eye with a sharp tool",
+    "explain_kk": "Шеберханада жарақаттанды."
+   },
+   {
+    "prompt": "Louis became blind in both eyes immediately after the accident.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Біртіндеп, бес жасында толық соқыр болды.",
+    "evidence": "By the age of five, he was completely blind"
+   },
+   {
+    "prompt": "What was the problem with the school's books?",
+    "options": [
+     "They were heavy and very slow to read",
+     "They were in English",
+     "They had no pictures",
+     "They were too short"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "They were heavy, expensive to make and extremely slow to read",
+    "explain_kk": "Ауыр, қымбат, баяу оқылатын."
+   },
+   {
+    "prompt": "Charles Barbier's system was designed for soldiers.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Сарбаздарға арналған.",
+    "evidence": "which soldiers could use to read messages in the dark"
+   },
+   {
+    "prompt": "Why did the army not use Barbier's system?",
+    "options": [
+     "It was too expensive",
+     "It only worked in daylight",
+     "It was secret",
+     "It was too complicated"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "because it was too complicated",
+    "explain_kk": "Тым күрделі."
+   },
+   {
+    "prompt": "What was the main advantage of Louis's six-dot cell?",
+    "options": [
+     "It looked more beautiful",
+     "It used colours",
+     "A reader could feel a whole cell with one touch",
+     "It was easier to print"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "A reader could feel a whole cell with one touch",
+    "explain_kk": "Бір жанасумен сезіледі."
+   },
+   {
+    "prompt": "Louis finished his system before he was sixteen.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "15 жасында.",
+    "evidence": "By 1824, when he was just fifteen, his system was ready"
+   },
+   {
+    "prompt": "Louis's system included signs for music.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Музыка белгілері бар.",
+    "evidence": "He later added signs for mathematics and music"
+   },
+   {
+    "prompt": "Louis wrote several books about his life.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "France officially ___ Louis's system two years after his death. (1 word)",
+    "accept": [
+     "adopted"
+    ],
+    "focus": "vocab",
+    "evidence": "France officially adopted his system",
+    "explain_kk": "adopt – қабылдау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Each braille ___ has six dots in two columns. (1 word)",
+    "accept": [
+     "cell"
+    ],
+    "focus": "vocab",
+    "evidence": "Louis created a 'cell' of only six dots",
+    "explain_kk": "cell – ұяшық."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "leather",
+    "ipa": "/ˈleðə/",
+    "pos": "noun",
+    "kk": "былғары",
+    "example": "A leather bag."
+   },
+   {
+    "word": "infected",
+    "ipa": "/ɪnˈfektɪd/",
+    "pos": "adjective",
+    "kk": "инфекция жұққан",
+    "example": "An infected wound."
+   },
+   {
+    "word": "raised",
+    "ipa": "/reɪzd/",
+    "pos": "adjective",
+    "kk": "бедерлі, көтеріңкі",
+    "example": "Raised letters."
+   },
+   {
+    "word": "practical",
+    "ipa": "/ˈpræktɪkl/",
+    "pos": "adjective",
+    "kk": "тәжірибеге ыңғайлы",
+    "example": "A practical idea."
+   },
+   {
+    "word": "possibilities",
+    "ipa": "/ˌpɒsəˈbɪlətiz/",
+    "pos": "noun",
+    "kk": "мүмкіндіктер",
+    "example": "Endless possibilities."
+   },
+   {
+    "word": "fingertip",
+    "ipa": "/ˈfɪŋɡətɪp/",
+    "pos": "noun",
+    "kk": "саусақ ұшы",
+    "example": "Touch with a fingertip."
+   },
+   {
+    "word": "columns",
+    "ipa": "/ˈkɒləmz/",
+    "pos": "noun",
+    "kk": "бағандар",
+    "example": "Two columns."
+   },
+   {
+    "word": "punctuation",
+    "ipa": "/ˌpʌŋktʃuˈeɪʃn/",
+    "pos": "noun",
+    "kk": "тыныс белгілері",
+    "example": "Check the punctuation."
+   },
+   {
+    "word": "adopted",
+    "ipa": "/əˈdɒptɪd/",
+    "pos": "verb",
+    "kk": "қабылдады",
+    "example": "The school adopted a new rule."
+   },
+   {
+    "word": "banknotes",
+    "ipa": "/ˈbæŋknəʊts/",
+    "pos": "noun",
+    "kk": "банкноттар",
+    "example": "New banknotes."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on biographies of Louis Braille"
+  }
+ },
+ {
+  "id": "b1-r-202",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "Everest 1953: the climb that changed mountaineering",
+  "minutes": 8,
+  "text": [
+   "At 11.30 in the morning on 29 May 1953, two men stood on the highest point on Earth. Edmund Hillary, a beekeeper from New Zealand, and Tenzing Norgay, a Sherpa climber from Nepal, had reached the top of Mount Everest, 8,849 metres above sea level. They stayed for only about fifteen minutes. Hillary took photographs, and Tenzing left some sweets and a small pencil from his daughter as a gift to the mountain.",
+   "Many people had tried before them. Since the 1920s, at least eight serious expeditions had attempted to reach the summit, and some climbers had died. The most famous were George Mallory and Andrew Irvine, who disappeared near the top in 1924. Nobody knows for sure whether they reached the summit before they died. Mallory's body was finally found in 1999, but the camera they carried has never been discovered.",
+   "The 1953 British expedition was huge. It was led by John Hunt, an army officer, and included more than four hundred people, most of them local porters who carried around ten thousand pounds of food and equipment. The climbers moved slowly up the mountain, setting up a series of camps. They used bottles of oxygen, because the air near the top contains only about a third as much oxygen as at sea level.",
+   "Hillary and Tenzing were not the first choice. Two other climbers, Tom Bourdillon and Charles Evans, tried first, three days earlier. They came within about a hundred metres of the summit, but problems with their oxygen equipment and lack of time forced them to turn back. Then it was Hillary and Tenzing's turn. The hardest part was a steep rock wall about twelve metres high, now known as the Hillary Step.",
+   "The news reached London on the morning of 2 June, the day of Queen Elizabeth II's coronation, and caused great celebrations. For many years, the two men refused to say who had stepped onto the summit first, saying they had done it as a team.",
+   "Today, hundreds of people climb Everest every year, and in busy seasons there are long queues near the top. But the achievement of 1953 is still remembered as one of the great adventures of the twentieth century."
+  ],
+  "questions": [
+   {
+    "prompt": "What did Tenzing leave on the summit?",
+    "options": [
+     "A flag and a photograph",
+     "Sweets and a pencil",
+     "A letter to his daughter",
+     "His oxygen bottle"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Tenzing left some sweets and a small pencil from his daughter",
+    "explain_kk": "Кәмпит пен қарындаш."
+   },
+   {
+    "prompt": "Hillary and Tenzing stayed on the summit for several hours.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек 15 минут.",
+    "evidence": "They stayed for only about fifteen minutes"
+   },
+   {
+    "prompt": "Mallory and Irvine definitely reached the summit in 1924.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгісіз.",
+    "evidence": "Nobody knows for sure whether they reached the summit"
+   },
+   {
+    "prompt": "What has never been found?",
+    "options": [
+     "The camera Mallory and Irvine carried",
+     "Mallory's body",
+     "Irvine's diary",
+     "The 1953 photographs"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the camera they carried has never been discovered",
+    "explain_kk": "Камера табылмаған."
+   },
+   {
+    "prompt": "Who were most of the people on the 1953 expedition?",
+    "options": [
+     "Army officers",
+     "Journalists",
+     "Scientists",
+     "Local porters"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "most of them local porters",
+    "explain_kk": "Жергілікті жүк тасушылар."
+   },
+   {
+    "prompt": "Why did the climbers use oxygen bottles?",
+    "options": [
+     "They were ill",
+     "The camps were cold",
+     "The air near the top has much less oxygen",
+     "It was a rule of the expedition"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the air near the top contains only about a third as much oxygen",
+    "explain_kk": "Ауада оттегі аз."
+   },
+   {
+    "prompt": "Bourdillon and Evans turned back close to the summit.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "100 метрдей қалды.",
+    "evidence": "They came within about a hundred metres of the summit"
+   },
+   {
+    "prompt": "Why does the writer say Hillary and Tenzing 'were not the first choice'?",
+    "options": [
+     "They were too young",
+     "Another pair had tried before them",
+     "They arrived late",
+     "The leader did not like them"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Two other climbers, Tom Bourdillon and Charles Evans, tried first",
+    "explain_kk": "Алдымен басқа екеуі барды."
+   },
+   {
+    "prompt": "The news arrived in London on the day of a royal event.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Таққа отыру күні.",
+    "evidence": "the day of Queen Elizabeth II's coronation"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The steep rock wall near the top is now called the Hillary ___. (1 word)",
+    "accept": [
+     "Step"
+    ],
+    "focus": "vocab",
+    "evidence": "now known as the Hillary Step",
+    "explain_kk": "Step – саты, баспалдақ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In busy seasons, there are long ___ near the top. (1 word)",
+    "accept": [
+     "queues"
+    ],
+    "focus": "vocab",
+    "evidence": "there are long queues near the top",
+    "explain_kk": "queues – кезектер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "beekeeper",
+    "ipa": "/ˈbiːkiːpə/",
+    "pos": "noun",
+    "kk": "омарташы",
+    "example": "A beekeeper sells honey."
+   },
+   {
+    "word": "summit",
+    "ipa": "/ˈsʌmɪt/",
+    "pos": "noun",
+    "kk": "шың",
+    "example": "Reach the summit."
+   },
+   {
+    "word": "expeditions",
+    "ipa": "/ˌekspəˈdɪʃnz/",
+    "pos": "noun",
+    "kk": "экспедициялар",
+    "example": "Polar expeditions."
+   },
+   {
+    "word": "attempted",
+    "ipa": "/əˈtemptɪd/",
+    "pos": "verb",
+    "kk": "әрекет жасады",
+    "example": "He attempted to escape."
+   },
+   {
+    "word": "disappeared",
+    "ipa": "/ˌdɪsəˈpɪəd/",
+    "pos": "verb",
+    "kk": "жоғалып кетті",
+    "example": "The cat disappeared."
+   },
+   {
+    "word": "porters",
+    "ipa": "/ˈpɔːtəz/",
+    "pos": "noun",
+    "kk": "жүк тасушылар",
+    "example": "Porters carried bags."
+   },
+   {
+    "word": "equipment",
+    "ipa": "/ɪˈkwɪpmənt/",
+    "pos": "noun",
+    "kk": "жабдық",
+    "example": "Sports equipment."
+   },
+   {
+    "word": "steep",
+    "ipa": "/stiːp/",
+    "pos": "adjective",
+    "kk": "тік",
+    "example": "A steep hill."
+   },
+   {
+    "word": "coronation",
+    "ipa": "/ˌkɒrəˈneɪʃn/",
+    "pos": "noun",
+    "kk": "таққа отыру рәсімі",
+    "example": "The coronation ceremony."
+   },
+   {
+    "word": "achievement",
+    "ipa": "/əˈtʃiːvmənt/",
+    "pos": "noun",
+    "kk": "жетістік",
+    "example": "A great achievement."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical accounts of the 1953 Everest expedition"
+  }
+ },
+ {
+  "id": "b1-r-203",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Lake Baikal: the oldest and deepest lake",
+  "minutes": 8,
+  "text": [
+   "In southern Siberia, in Russia, lies a lake that breaks almost every record. Lake Baikal is about 25 million years old, which makes it the oldest lake in the world. Most lakes last only a few thousand years before they fill with mud and disappear. Baikal is also the deepest lake on the planet: at its deepest point, the bottom is more than 1,600 metres below the surface.",
+   "Because it is so deep, Baikal holds an enormous amount of water. Although it is not the largest lake by area, it contains around twenty per cent of all the unfrozen fresh water on the Earth's surface. That is more than all five of North America's Great Lakes together. More than three hundred rivers flow into it, but only one, the Angara, flows out.",
+   "Baikal's water is famous for being clear. In some places, you can see objects forty metres below the surface. One reason is a tiny animal, a kind of shrimp only about two millimetres long, which lives in huge numbers in the lake and eats algae and bacteria, keeping the water clean.",
+   "The lake is home to more than two thousand kinds of plants and animals, and most of them are found nowhere else. The most famous is the Baikal seal, or nerpa, one of the few seals in the world that live only in fresh water. Scientists are still not sure how the seals reached the lake, which is more than 1,500 kilometres from the nearest ocean. One idea is that they swam up rivers from the Arctic during an ice age.",
+   "In winter, the surface of Baikal freezes for four or five months. The ice is often more than a metre thick, and roads are marked across it so that cars and trucks can drive from one shore to another. Visitors come to see the blue, glass-like ice and the strange shapes it makes as it cracks.",
+   "Baikal became a UNESCO World Heritage Site in 1996. However, it faces problems, including pollution from towns and factories, the growth of tourism and changes caused by a warming climate. Scientists say that protecting such a unique lake is important not only for Russia but for the whole world."
+  ],
+  "questions": [
+   {
+    "prompt": "Why is it unusual for a lake to be as old as Baikal?",
+    "options": [
+     "Most lakes fill with mud and disappear after a few thousand years",
+     "Most lakes are in Russia",
+     "Lakes usually freeze completely",
+     "Old lakes become oceans"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Most lakes last only a few thousand years before they fill with mud and disappear",
+    "explain_kk": "Көп көл бірнеше мың жылда жойылады."
+   },
+   {
+    "prompt": "Baikal is the largest lake in the world by area.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ауданы бойынша ең үлкен емес.",
+    "evidence": "it is not the largest lake by area"
+   },
+   {
+    "prompt": "Baikal contains more water than the Great Lakes together.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "That is more than all five of North America's Great Lakes together"
+   },
+   {
+    "prompt": "How many rivers flow out of Baikal?",
+    "options": [
+     "None",
+     "Three",
+     "More than three hundred",
+     "One"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "only one, the Angara, flows out",
+    "explain_kk": "Тек біреуі – Ангара."
+   },
+   {
+    "prompt": "What helps to keep Baikal's water clean?",
+    "options": [
+     "Cold winds",
+     "Factories that filter the water",
+     "A tiny shrimp that eats algae and bacteria",
+     "The thick ice"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "eats algae and bacteria, keeping the water clean",
+    "explain_kk": "Кішкентай шаян тәрізді жануар."
+   },
+   {
+    "prompt": "Most of the plants and animals in Baikal live only there.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Басқа жерде жоқ.",
+    "evidence": "most of them are found nowhere else"
+   },
+   {
+    "prompt": "What is special about the nerpa?",
+    "options": [
+     "It is the largest seal",
+     "It lives only in fresh water",
+     "It lives in the Arctic",
+     "It cannot swim"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "live only in fresh water",
+    "explain_kk": "Тұщы суда ғана тіршілік етеді."
+   },
+   {
+    "prompt": "Scientists know exactly how the seals reached Baikal.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нақты білмейді.",
+    "evidence": "Scientists are still not sure how the seals reached the lake"
+   },
+   {
+    "prompt": "Fishing in Baikal is not allowed in winter.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Балық аулау туралы айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In winter, ___ are marked across the ice for cars and trucks. (1 word)",
+    "accept": [
+     "roads"
+    ],
+    "focus": "vocab",
+    "evidence": "roads are marked across it",
+    "explain_kk": "roads – жолдар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "One of Baikal's problems is ___ from towns and factories. (1 word)",
+    "accept": [
+     "pollution"
+    ],
+    "focus": "vocab",
+    "evidence": "pollution from towns and factories",
+    "explain_kk": "pollution – ластану."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "record",
+    "ipa": "/ˈrekɔːd/",
+    "pos": "noun",
+    "kk": "рекорд",
+    "example": "Break a record."
+   },
+   {
+    "word": "surface",
+    "ipa": "/ˈsɜːfɪs/",
+    "pos": "noun",
+    "kk": "бет, беті",
+    "example": "The surface of the water."
+   },
+   {
+    "word": "enormous",
+    "ipa": "/ɪˈnɔːməs/",
+    "pos": "adjective",
+    "kk": "орасан зор",
+    "example": "An enormous house."
+   },
+   {
+    "word": "unfrozen",
+    "ipa": "/ʌnˈfrəʊzn/",
+    "pos": "adjective",
+    "kk": "қатпаған",
+    "example": "Unfrozen water."
+   },
+   {
+    "word": "shrimp",
+    "ipa": "/ʃrɪmp/",
+    "pos": "noun",
+    "kk": "асшаян",
+    "example": "Grilled shrimp."
+   },
+   {
+    "word": "algae",
+    "ipa": "/ˈældʒiː/",
+    "pos": "noun",
+    "kk": "балдырлар",
+    "example": "Green algae."
+   },
+   {
+    "word": "seal",
+    "ipa": "/siːl/",
+    "pos": "noun",
+    "kk": "итбалық",
+    "example": "A seal on the ice."
+   },
+   {
+    "word": "shore",
+    "ipa": "/ʃɔː/",
+    "pos": "noun",
+    "kk": "жаға",
+    "example": "Walk along the shore."
+   },
+   {
+    "word": "cracks",
+    "ipa": "/kræks/",
+    "pos": "verb",
+    "kk": "жарылады",
+    "example": "The ice cracks."
+   },
+   {
+    "word": "unique",
+    "ipa": "/juˈniːk/",
+    "pos": "adjective",
+    "kk": "бірегей",
+    "example": "A unique place."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on UNESCO and scientific sources on Lake Baikal"
+  }
+ },
+ {
+  "id": "b1-r-204",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "space",
+  "title": "The Hubble telescope: a mistake that was fixed in space",
+  "minutes": 8,
+  "text": [
+   "On 24 April 1990, the space shuttle Discovery carried a large telescope into orbit around the Earth. It was named after Edwin Hubble, the American astronomer who showed that the universe is expanding. Scientists had waited years for this moment. Telescopes on the ground have one big problem: the Earth's air moves all the time, which makes stars look blurry and makes them seem to twinkle. From space, the Hubble Space Telescope would see the universe far more clearly.",
+   "But when the first pictures arrived, astronomers were shocked. The images were not sharp at all. After careful study, engineers found the reason. The telescope's main mirror, 2.4 metres wide, had been made in the wrong shape. The error was tiny, about one fiftieth of the thickness of a human hair, but it was enough to spoil the pictures. Newspapers made jokes about the expensive 'blind' telescope, and some politicians said the money had been wasted.",
+   "The mirror could not be brought back to Earth or replaced. Instead, engineers designed a set of small mirrors that would correct the error, in a similar way to how glasses correct a person's eyesight. In December 1993, seven astronauts flew to Hubble on the shuttle Endeavour. During five long spacewalks, they installed the new equipment. When the next pictures came back, they were wonderfully clear.",
+   "Since then, Hubble has become one of the most important scientific instruments ever built. It has helped scientists measure how fast the universe is expanding, and its observations contributed to the discovery that this expansion is speeding up. It has photographed planets forming around young stars and galaxies so far away that their light left them more than thirteen billion years ago. One famous image, the Hubble Deep Field, showed thousands of galaxies in a part of the sky that looked empty.",
+   "Astronauts visited Hubble five times to repair and improve it. The last visit was in 2009. Since the space shuttles stopped flying in 2011, no one can reach it any more, but the telescope is still working more than thirty years after its launch. Its story shows that even a serious mistake does not have to be the end."
+  ],
+  "questions": [
+   {
+    "prompt": "Why are telescopes in space better than those on the ground?",
+    "options": [
+     "They avoid the moving air of the Earth",
+     "They are bigger",
+     "They are cheaper",
+     "They can see in daylight"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the Earth's air moves all the time, which makes stars look blurry",
+    "explain_kk": "Ауаның қозғалысы кедергі жасамайды."
+   },
+   {
+    "prompt": "The telescope was named after the person who built it.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Астроном атымен аталған, жасаушы емес.",
+    "evidence": "named after Edwin Hubble, the American astronomer who showed that the universe is expanding"
+   },
+   {
+    "prompt": "What was wrong with the first pictures?",
+    "options": [
+     "They were in black and white",
+     "They showed only the Earth",
+     "They never arrived",
+     "They were not sharp"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The images were not sharp at all",
+    "explain_kk": "Анық емес."
+   },
+   {
+    "prompt": "The error in the mirror was very large.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Қате өте кішкентай.",
+    "evidence": "The error was tiny"
+   },
+   {
+    "prompt": "How did engineers solve the problem?",
+    "options": [
+     "They brought the mirror back to Earth",
+     "They built a new telescope",
+     "They added small mirrors to correct the error",
+     "They changed the computer programs"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "engineers designed a set of small mirrors that would correct the error",
+    "explain_kk": "Түзеткіш кіші айналар."
+   },
+   {
+    "prompt": "Why does the writer compare the new mirrors to glasses?",
+    "options": [
+     "Both are made of plastic",
+     "Both correct poor vision",
+     "Both are cheap",
+     "Both are worn by astronauts"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "in a similar way to how glasses correct a person's eyesight",
+    "explain_kk": "Көзілдірік сияқты көруді түзейді."
+   },
+   {
+    "prompt": "The repair mission included several spacewalks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Бес рет ғарышқа шықты.",
+    "evidence": "During five long spacewalks"
+   },
+   {
+    "prompt": "The astronauts on the 1993 mission were all American.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Ұлты туралы айтылмайды."
+   },
+   {
+    "prompt": "What did the Hubble Deep Field show?",
+    "options": [
+     "Thousands of galaxies",
+     "An empty part of the sky",
+     "A new planet",
+     "The surface of the Sun"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "showed thousands of galaxies",
+    "explain_kk": "Мыңдаған галактика."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Hubble's observations helped show that the expansion of the universe is speeding ___. (1 word)",
+    "accept": [
+     "up"
+    ],
+    "focus": "vocab",
+    "evidence": "this expansion is speeding up",
+    "explain_kk": "speed up – жылдамдау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Since 2011, no one can reach Hubble because the space ___ stopped flying. (1 word)",
+    "accept": [
+     "shuttles"
+    ],
+    "focus": "vocab",
+    "evidence": "Since the space shuttles stopped flying in 2011",
+    "explain_kk": "shuttle – ғарыш кемесі (шаттл)."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "orbit",
+    "ipa": "/ˈɔːbɪt/",
+    "pos": "noun",
+    "kk": "орбита",
+    "example": "In orbit around the Sun."
+   },
+   {
+    "word": "expanding",
+    "ipa": "/ɪkˈspændɪŋ/",
+    "pos": "verb",
+    "kk": "кеңейіп жатқан",
+    "example": "The city is expanding."
+   },
+   {
+    "word": "blurry",
+    "ipa": "/ˈblɜːri/",
+    "pos": "adjective",
+    "kk": "бұлыңғыр",
+    "example": "A blurry photo."
+   },
+   {
+    "word": "twinkle",
+    "ipa": "/ˈtwɪŋkl/",
+    "pos": "verb",
+    "kk": "жыпылықтау",
+    "example": "Stars twinkle."
+   },
+   {
+    "word": "spoil",
+    "ipa": "/spɔɪl/",
+    "pos": "verb",
+    "kk": "бүлдіру",
+    "example": "Rain spoiled the trip."
+   },
+   {
+    "word": "correct",
+    "ipa": "/kəˈrekt/",
+    "pos": "verb",
+    "kk": "түзету",
+    "example": "Correct the mistakes."
+   },
+   {
+    "word": "spacewalks",
+    "ipa": "/ˈspeɪswɔːks/",
+    "pos": "noun",
+    "kk": "ашық ғарышқа шығу",
+    "example": "Two spacewalks."
+   },
+   {
+    "word": "installed",
+    "ipa": "/ɪnˈstɔːld/",
+    "pos": "verb",
+    "kk": "орнатты",
+    "example": "They installed a camera."
+   },
+   {
+    "word": "observations",
+    "ipa": "/ˌɒbzəˈveɪʃnz/",
+    "pos": "noun",
+    "kk": "бақылаулар",
+    "example": "Careful observations."
+   },
+   {
+    "word": "galaxies",
+    "ipa": "/ˈɡæləksiz/",
+    "pos": "noun",
+    "kk": "галактикалар",
+    "example": "Distant galaxies."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on NASA and ESA information about the Hubble Space Telescope"
+  }
+ },
+ {
+  "id": "b1-r-205",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Why do we smile?",
+  "minutes": 8,
+  "text": [
+   "A smile is one of the first things a baby learns to do. Newborn babies sometimes smile in their sleep, but their first real 'social smile', a smile at another person, usually appears at around six weeks old. Babies who are born blind also smile, even though they have never seen anyone else do it. This suggests that smiling is something we are born with, not just something we copy.",
+   "However, not all smiles are the same. In the nineteenth century, a French doctor named Guillaume Duchenne studied the muscles of the face. He noticed that a real smile of happiness uses two groups of muscles: those that lift the corners of the mouth and those around the eyes, which create small lines sometimes called 'crow's feet'. A polite or false smile usually uses only the mouth. Today, scientists still call a genuine smile a 'Duchenne smile'.",
+   "Smiles also do important social work. They help people show that they are friendly, calm tense situations and say sorry without words. Researchers have found that people often smile more when others are watching than when they are alone. For example, in one study of bowling players, people rarely smiled when they hit the pins, while they were facing the pins, but often smiled when they turned around to face their friends.",
+   "Can smiling make you happier? Some studies have suggested that moving your face into a smile can slightly improve your mood, an idea known as the 'facial feedback hypothesis'. A famous experiment from 1988 asked people to hold a pen in their teeth, which forces a smile, while they read cartoons. They rated the cartoons as funnier. But when other scientists repeated the experiment in 2016 in seventeen laboratories, they could not get the same result. The debate is not finished, and a large study in 2022 found a small effect.",
+   "Smiling also changes how people see us. People who smile are often judged as kinder and more trustworthy. But culture matters too. In some countries, smiling at strangers is normal and polite, while in others it may seem strange or even suspicious. So a smile is a universal human signal, but its meaning still depends on where and when you use it."
+  ],
+  "questions": [
+   {
+    "prompt": "What does the fact that blind babies smile suggest?",
+    "options": [
+     "Blind babies are happier",
+     "Babies copy their parents",
+     "Smiling needs good eyesight",
+     "Smiling is something we are born with"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "smiling is something we are born with",
+    "explain_kk": "Туа біткен қабілет."
+   },
+   {
+    "prompt": "A baby's first social smile usually appears at about six weeks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Алты апта шамасында.",
+    "evidence": "usually appears at around six weeks old"
+   },
+   {
+    "prompt": "What did Duchenne notice about a real smile?",
+    "options": [
+     "It uses only the mouth",
+     "It lasts longer",
+     "It also uses the muscles around the eyes",
+     "It is always silent"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "those around the eyes",
+    "explain_kk": "Көз маңындағы бұлшықеттер де қатысады."
+   },
+   {
+    "prompt": "A polite smile usually involves the muscles around the eyes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек ауыз.",
+    "evidence": "A polite or false smile usually uses only the mouth"
+   },
+   {
+    "prompt": "According to the bowling study, when did players smile most?",
+    "options": [
+     "When they hit the pins",
+     "When they turned to face their friends",
+     "When they lost",
+     "When they were alone"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "often smiled when they turned around to face their friends",
+    "explain_kk": "Достарына бұрылғанда."
+   },
+   {
+    "prompt": "The main point of paragraph 3 is that smiles",
+    "options": [
+     "are often used to communicate with others",
+     "are mostly about feeling happy",
+     "are rare in sport",
+     "are always false"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "Smiles also do important social work",
+    "explain_kk": "Қарым-қатынас құралы."
+   },
+   {
+    "prompt": "The 2016 repeat of the pen experiment produced the same result.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нәтиже қайталанбады.",
+    "evidence": "they could not get the same result"
+   },
+   {
+    "prompt": "The writer believes the debate about facial feedback is closed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Пікірталас әлі аяқталмаған.",
+    "evidence": "The debate is not finished"
+   },
+   {
+    "prompt": "Women smile more often than men.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмайды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The idea that smiling can improve your mood is called the facial ___ hypothesis. (1 word)",
+    "accept": [
+     "feedback"
+    ],
+    "focus": "vocab",
+    "evidence": "the 'facial feedback hypothesis'",
+    "explain_kk": "feedback – кері байланыс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In some countries, smiling at strangers may seem strange or even ___. (1 word)",
+    "accept": [
+     "suspicious"
+    ],
+    "focus": "vocab",
+    "evidence": "may seem strange or even suspicious",
+    "explain_kk": "suspicious – күдікті."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "newborn",
+    "ipa": "/ˈnjuːbɔːn/",
+    "pos": "adjective",
+    "kk": "жаңа туған",
+    "example": "A newborn baby."
+   },
+   {
+    "word": "muscles",
+    "ipa": "/ˈmʌslz/",
+    "pos": "noun",
+    "kk": "бұлшықеттер",
+    "example": "Strong muscles."
+   },
+   {
+    "word": "polite",
+    "ipa": "/pəˈlaɪt/",
+    "pos": "adjective",
+    "kk": "сыпайы",
+    "example": "A polite answer."
+   },
+   {
+    "word": "genuine",
+    "ipa": "/ˈdʒenjuɪn/",
+    "pos": "adjective",
+    "kk": "шынайы",
+    "example": "A genuine smile."
+   },
+   {
+    "word": "tense",
+    "ipa": "/tens/",
+    "pos": "adjective",
+    "kk": "шиеленіскен",
+    "example": "A tense moment."
+   },
+   {
+    "word": "mood",
+    "ipa": "/muːd/",
+    "pos": "noun",
+    "kk": "көңіл-күй",
+    "example": "In a good mood."
+   },
+   {
+    "word": "rated",
+    "ipa": "/ˈreɪtɪd/",
+    "pos": "verb",
+    "kk": "бағалады",
+    "example": "They rated the film highly."
+   },
+   {
+    "word": "laboratories",
+    "ipa": "/ləˈbɒrətriz/",
+    "pos": "noun",
+    "kk": "зертханалар",
+    "example": "Science laboratories."
+   },
+   {
+    "word": "trustworthy",
+    "ipa": "/ˈtrʌstwɜːði/",
+    "pos": "adjective",
+    "kk": "сенімді",
+    "example": "A trustworthy friend."
+   },
+   {
+    "word": "universal",
+    "ipa": "/ˌjuːnɪˈvɜːsl/",
+    "pos": "adjective",
+    "kk": "әмбебап",
+    "example": "A universal language."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on research on smiling (Duchenne; Strack et al. 1988; Wagenmakers et al. 2016; Coles et al. 2022)"
+  }
+ }
+]

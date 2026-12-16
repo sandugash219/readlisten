@@ -1,0 +1,1151 @@
+[
+ {
+  "id": "b1-r-241",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Owls: silent hunters of the night",
+  "minutes": 8,
+  "text": [
+   "For thousands of years, people have connected owls with wisdom. In ancient Greece, the owl was the symbol of Athena, the goddess of wisdom. In reality, owls are probably no cleverer than many other birds. But they are extraordinary hunters, with some of the most impressive senses in the animal world.",
+   "There are around 250 species of owl, and most of them hunt at night. Their large eyes collect as much light as possible, but they are shaped like tubes rather than balls, so owls cannot move them in their sockets. Instead, they turn their whole head. An owl can rotate its head about 270 degrees, almost all the way round. This is possible partly because owls have fourteen bones in their necks, twice as many as humans, and special blood vessels that keep blood flowing to the brain even when the neck is twisted.",
+   "Hearing is even more important than sight for many owls. The flat, round face of a barn owl works like a satellite dish, collecting sounds and guiding them towards the ears. In some species, one ear is higher than the other. Because a sound reaches each ear at a slightly different moment, the owl can tell exactly where a noise is coming from, up or down as well as left or right. A barn owl can catch a mouse in complete darkness, guided only by the tiny sounds it makes in the grass.",
+   "Owls are also famous for their silent flight. The front edges of their wing feathers have tiny comb-like points, and the back edges are soft and fringed. Together, these features break up the air flowing over the wings and reduce noise. As a result, a mouse often has no warning before the owl arrives. Engineers have studied owl feathers to design quieter fans and wind turbines.",
+   "Owls usually swallow small animals whole. Later, they cough up the parts they cannot digest, such as bones and fur, in a small packet called a pellet. Scientists collect these pellets and open them carefully to find out what owls have been eating. Students in many schools do the same as a science activity, often finding complete tiny skulls inside."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "Owls in Greek stories",
+     "The special senses and hunting skills of owls",
+     "How to keep owls as pets",
+     "Birds that fly in the day"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "they are extraordinary hunters",
+    "explain_kk": "Үкінің сезім мүшелері мен аңшылығы."
+   },
+   {
+    "prompt": "Owls are much cleverer than all other birds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Басқа құстардан ақылды емес.",
+    "evidence": "owls are probably no cleverer than many other birds"
+   },
+   {
+    "prompt": "Why do owls turn their whole head?",
+    "options": [
+     "Their eyes cannot move in their sockets",
+     "They have no ears",
+     "They are looking for water",
+     "Their necks are short"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "owls cannot move them in their sockets",
+    "explain_kk": "Көзі қозғалмайды."
+   },
+   {
+    "prompt": "How many bones do owls have in their necks?",
+    "options": [
+     "Seven",
+     "Ten",
+     "Twenty-eight",
+     "Fourteen"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "owls have fourteen bones in their necks",
+    "explain_kk": "Он төрт."
+   },
+   {
+    "prompt": "What does a barn owl's face do?",
+    "options": [
+     "Keeps it warm",
+     "Scares other birds",
+     "Collects sounds and guides them to the ears",
+     "Helps it see colours"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "collecting sounds and guiding them towards the ears",
+    "explain_kk": "Дыбысты жинайды."
+   },
+   {
+    "prompt": "In some owls, one ear is higher than the other.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "one ear is higher than the other"
+   },
+   {
+    "prompt": "The word 'reduce' in paragraph 4 is closest in meaning to",
+    "options": [
+     "make louder",
+     "make less",
+     "create",
+     "measure"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "reduce noise",
+    "explain_kk": "reduce – азайту."
+   },
+   {
+    "prompt": "Why have engineers studied owl feathers?",
+    "options": [
+     "To design quieter fans and wind turbines",
+     "To make warmer clothes",
+     "To build faster planes",
+     "To make pillows"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "to design quieter fans and wind turbines",
+    "explain_kk": "Тынышырақ желдеткіштер."
+   },
+   {
+    "prompt": "Owls only eat insects.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Owls cough up bones and fur in a small packet called a ___. (1 word)",
+    "accept": [
+     "pellet"
+    ],
+    "focus": "vocab",
+    "evidence": "a small packet called a pellet",
+    "explain_kk": "pellet – қақырынды түйір."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Students often find complete tiny ___ inside pellets. (1 word)",
+    "accept": [
+     "skulls"
+    ],
+    "focus": "vocab",
+    "evidence": "complete tiny skulls inside",
+    "explain_kk": "skulls – бас сүйектер."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "wisdom",
+    "ipa": "/ˈwɪzdəm/",
+    "pos": "noun",
+    "kk": "даналық",
+    "example": "Words of wisdom."
+   },
+   {
+    "word": "sockets",
+    "ipa": "/ˈsɒkɪts/",
+    "pos": "noun",
+    "kk": "ұялар",
+    "example": "Eye sockets."
+   },
+   {
+    "word": "rotate",
+    "ipa": "/rəʊˈteɪt/",
+    "pos": "verb",
+    "kk": "айналдыру",
+    "example": "Rotate the wheel."
+   },
+   {
+    "word": "twisted",
+    "ipa": "/ˈtwɪstɪd/",
+    "pos": "adjective",
+    "kk": "бұралған",
+    "example": "A twisted rope."
+   },
+   {
+    "word": "satellite dish",
+    "ipa": "/ˈsætəlaɪt dɪʃ/",
+    "pos": "noun",
+    "kk": "спутниктік антенна",
+    "example": "A satellite dish on the roof."
+   },
+   {
+    "word": "guided",
+    "ipa": "/ˈɡaɪdɪd/",
+    "pos": "adjective",
+    "kk": "бағытталған",
+    "example": "Guided by the stars."
+   },
+   {
+    "word": "fringed",
+    "ipa": "/frɪndʒd/",
+    "pos": "adjective",
+    "kk": "шашақты",
+    "example": "A fringed scarf."
+   },
+   {
+    "word": "warning",
+    "ipa": "/ˈwɔːnɪŋ/",
+    "pos": "noun",
+    "kk": "ескерту",
+    "example": "Without warning."
+   },
+   {
+    "word": "swallow",
+    "ipa": "/ˈswɒləʊ/",
+    "pos": "verb",
+    "kk": "жұту",
+    "example": "Swallow the pill."
+   },
+   {
+    "word": "digest",
+    "ipa": "/daɪˈdʒest/",
+    "pos": "verb",
+    "kk": "қорыту",
+    "example": "Hard to digest."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on ornithological sources on owl anatomy and silent flight"
+  }
+ },
+ {
+  "id": "b1-r-242",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Bamboo: the grass that grows like a tree",
+  "minutes": 8,
+  "text": [
+   "Bamboo looks like a tree, with its tall, hard stems, but it is actually a kind of grass. And it is not just any grass: some species of bamboo are the fastest-growing plants on Earth. Under good conditions, certain types can grow almost a metre in a single day. If you sat next to one for an hour, you might almost see it getting taller.",
+   "How can bamboo grow so fast? A new bamboo shoot comes out of the ground already as wide as it will ever be. It does not need to get thicker, like a tree trunk, so it puts all its energy into growing upwards. Its stem is divided into sections, and all the sections stretch at the same time, a bit like opening a telescope. Most bamboo shoots reach their full height in just a few months.",
+   "Although its stems are hollow, bamboo is remarkably strong for its weight. In many parts of Asia it has been used for thousands of years to build houses, bridges and furniture. Even today, builders in Hong Kong put up tall bamboo scaffolding around skyscrapers. Bamboo is also used to make paper, clothing, musical instruments and even bicycles.",
+   "Bamboo has one very strange habit. Many species flower only once every few decades, and some only about once a century. Even more amazingly, all the plants of the same species often flower at the same time, even in different countries, and then die. In north-eastern India, this mass flowering happens about every fifty years. The huge number of bamboo seeds feeds an explosion of rats, which then attack farmers' crops and can cause serious food shortages.",
+   "Bamboo is also famous as food for giant pandas. A panda can eat more than twelve kilograms of bamboo in a day, spending most of its waking hours eating. Because bamboo has little nutrition, pandas must eat a lot of it and move slowly to save energy.",
+   "Today, many people see bamboo as an environmentally friendly material. It grows quickly without needing much fertiliser, it can be harvested again and again without replanting, and its roots help to protect soil from washing away."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main idea of the text?",
+    "options": [
+     "Bamboo is a dangerous plant",
+     "Pandas are endangered",
+     "How to build houses in Asia",
+     "Bamboo is a fast-growing, strong and useful grass with unusual habits"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "some species of bamboo are the fastest-growing plants on Earth",
+    "explain_kk": "Бамбуктың ерекшеліктері."
+   },
+   {
+    "prompt": "Bamboo is a type of tree.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шөп түрі.",
+    "evidence": "it is actually a kind of grass"
+   },
+   {
+    "prompt": "Why can a bamboo shoot grow upwards so quickly?",
+    "options": [
+     "It needs a lot of water",
+     "It grows only at night",
+     "It does not need to get thicker",
+     "It has deep roots"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "It does not need to get thicker",
+    "explain_kk": "Жуандамайды."
+   },
+   {
+    "prompt": "What is bamboo growth compared to?",
+    "options": [
+     "A balloon",
+     "Opening a telescope",
+     "A river",
+     "A ladder"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "a bit like opening a telescope",
+    "explain_kk": "Телескоп ашқандай."
+   },
+   {
+    "prompt": "The word 'hollow' in paragraph 3 is closest in meaning to",
+    "options": [
+     "empty inside",
+     "very heavy",
+     "green",
+     "soft"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "its stems are hollow",
+    "explain_kk": "hollow – іші қуыс."
+   },
+   {
+    "prompt": "Bamboo scaffolding is still used in Hong Kong.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "builders in Hong Kong put up tall bamboo scaffolding"
+   },
+   {
+    "prompt": "What happens after bamboo of the same species flowers?",
+    "options": [
+     "It grows faster",
+     "It changes colour",
+     "It becomes stronger",
+     "The plants often die"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "and then die",
+    "explain_kk": "Өліп қалады."
+   },
+   {
+    "prompt": "Why can mass flowering cause food shortages in India?",
+    "options": [
+     "Bamboo poisons the soil",
+     "Farmers stop working",
+     "The seeds feed many rats that attack crops",
+     "Pandas eat the crops"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The huge number of bamboo seeds feeds an explosion of rats",
+    "explain_kk": "Егінді егеуқұйрықтар жейді."
+   },
+   {
+    "prompt": "Pandas move slowly to save energy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "move slowly to save energy"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bamboo grows quickly without needing much ___. (1 word)",
+    "accept": [
+     "fertiliser"
+    ],
+    "focus": "vocab",
+    "evidence": "without needing much fertiliser",
+    "explain_kk": "fertiliser – тыңайтқыш."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bamboo roots help to protect ___ from washing away. (1 word)",
+    "accept": [
+     "soil"
+    ],
+    "focus": "vocab",
+    "evidence": "protect soil from washing away",
+    "explain_kk": "soil – топырақ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "stems",
+    "ipa": "/stemz/",
+    "pos": "noun",
+    "kk": "сабақтар",
+    "example": "Flower stems."
+   },
+   {
+    "word": "shoot",
+    "ipa": "/ʃuːt/",
+    "pos": "noun",
+    "kk": "өскін",
+    "example": "A new shoot."
+   },
+   {
+    "word": "stretch",
+    "ipa": "/stretʃ/",
+    "pos": "verb",
+    "kk": "созылу",
+    "example": "Stretch your arms."
+   },
+   {
+    "word": "hollow",
+    "ipa": "/ˈhɒləʊ/",
+    "pos": "adjective",
+    "kk": "қуыс",
+    "example": "A hollow tree."
+   },
+   {
+    "word": "scaffolding",
+    "ipa": "/ˈskæfəldɪŋ/",
+    "pos": "noun",
+    "kk": "құрылыс ағашы (леса)",
+    "example": "Workers on scaffolding."
+   },
+   {
+    "word": "decades",
+    "ipa": "/ˈdekeɪdz/",
+    "pos": "noun",
+    "kk": "онжылдықтар",
+    "example": "For decades."
+   },
+   {
+    "word": "explosion",
+    "ipa": "/ɪkˈspləʊʒn/",
+    "pos": "noun",
+    "kk": "күрт өсу; жарылыс",
+    "example": "A population explosion."
+   },
+   {
+    "word": "shortages",
+    "ipa": "/ˈʃɔːtɪdʒɪz/",
+    "pos": "noun",
+    "kk": "тапшылық",
+    "example": "Water shortages."
+   },
+   {
+    "word": "nutrition",
+    "ipa": "/njuˈtrɪʃn/",
+    "pos": "noun",
+    "kk": "қоректілік",
+    "example": "Good nutrition."
+   },
+   {
+    "word": "harvested",
+    "ipa": "/ˈhɑːvɪstɪd/",
+    "pos": "verb",
+    "kk": "жиналды",
+    "example": "The wheat was harvested."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on botanical sources on bamboo growth and flowering"
+  }
+ },
+ {
+  "id": "b1-r-243",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Why do we shiver?",
+  "minutes": 8,
+  "text": [
+   "You step out of a warm house into a freezing winter morning, and within minutes your body starts to shake. Your shoulders tremble, and your teeth may even start to chatter. Shivering can feel unpleasant, but it is one of the body's clever ways of protecting itself.",
+   "The human body works best at a temperature of about 37 degrees Celsius. A small area at the base of the brain, called the hypothalamus, acts like a thermostat, the device that controls the heating in a house. It constantly receives information from temperature sensors in the skin and inside the body. When it notices that you are getting too cold, it sends out signals to warm you up.",
+   "One of the first things the body does is to reduce the flow of blood to the skin. The blood vessels near the surface become narrower, so less warm blood loses heat to the cold air. This is why your fingers and lips may look pale or even slightly blue in the cold. The body is choosing to protect the important organs inside, such as the heart and brain.",
+   "If this is not enough, shivering begins. Your muscles start to tighten and relax very quickly, many times per second, without you deciding to do it. Every muscle movement produces heat as a by-product. Intense shivering can increase the amount of heat your body produces several times. Chattering teeth are simply shivering of the muscles in the jaw.",
+   "Interestingly, newborn babies hardly shiver at all. Instead, they rely on a special type of fat, called brown fat, which can burn energy to produce heat directly. Adults have much less of it, although scientists have found that some adults still have small amounts.",
+   "Shivering does not always mean the air around you is cold. When you have a fever, the brain's thermostat is set to a higher temperature than normal, so you may shiver even under a warm blanket, because your body is trying to heat itself up. Some people also shiver after an operation, or feel a shiver when they hear exciting music.",
+   "Shivering uses a lot of energy, so it cannot continue for ever. That is why warm clothes, a hot drink and a heated room remain much better solutions on a cold winter day."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to treat a fever",
+     "How and why the body shivers",
+     "Winter sports",
+     "How thermostats work"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Shivering can feel unpleasant, but it is one of the body's clever ways of protecting itself",
+    "explain_kk": "Неге қалтыраймыз."
+   },
+   {
+    "prompt": "What does the hypothalamus do?",
+    "options": [
+     "Controls body temperature like a thermostat",
+     "Pumps blood",
+     "Moves muscles",
+     "Produces brown fat"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "acts like a thermostat",
+    "explain_kk": "Термостат сияқты."
+   },
+   {
+    "prompt": "Why do fingers look pale in the cold?",
+    "options": [
+     "They are frozen",
+     "The skin becomes thinner",
+     "They lose colour permanently",
+     "Less blood flows to the skin"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "reduce the flow of blood to the skin",
+    "explain_kk": "Теріге қан аз барады."
+   },
+   {
+    "prompt": "The body reduces blood flow to the skin to protect important inner organs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "The body is choosing to protect the important organs inside"
+   },
+   {
+    "prompt": "How does shivering produce heat?",
+    "options": [
+     "It makes us breathe faster",
+     "It increases blood sugar",
+     "Muscle movements produce heat as a by-product",
+     "It stops sweating"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Every muscle movement produces heat as a by-product",
+    "explain_kk": "Бұлшықет қозғалысы жылу береді."
+   },
+   {
+    "prompt": "The word 'intense' in paragraph 4 is closest in meaning to",
+    "options": [
+     "short",
+     "very strong",
+     "gentle",
+     "rare"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "Intense shivering",
+    "explain_kk": "intense – қарқынды."
+   },
+   {
+    "prompt": "Newborn babies shiver more than adults.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мүлдем дерлік қалтырамайды.",
+    "evidence": "newborn babies hardly shiver at all"
+   },
+   {
+    "prompt": "Why might you shiver when you have a fever?",
+    "options": [
+     "The brain's thermostat is set higher than normal",
+     "The room is cold",
+     "You are hungry",
+     "You have lost brown fat"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the brain's thermostat is set to a higher temperature than normal",
+    "explain_kk": "Термостат жоғары қойылған."
+   },
+   {
+    "prompt": "Women shiver more than men.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Babies rely on a special type of fat called ___ fat. (1 word)",
+    "accept": [
+     "brown"
+    ],
+    "focus": "vocab",
+    "evidence": "called brown fat",
+    "explain_kk": "brown – қоңыр."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Chattering teeth are shivering of the muscles in the ___. (1 word)",
+    "accept": [
+     "jaw"
+    ],
+    "focus": "vocab",
+    "evidence": "the muscles in the jaw",
+    "explain_kk": "jaw – жақ."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tremble",
+    "ipa": "/ˈtrembl/",
+    "pos": "verb",
+    "kk": "дірілдеу",
+    "example": "His hands tremble."
+   },
+   {
+    "word": "chatter",
+    "ipa": "/ˈtʃætə/",
+    "pos": "verb",
+    "kk": "тісі-тісіне тимеу; сақылдау",
+    "example": "My teeth chatter."
+   },
+   {
+    "word": "thermostat",
+    "ipa": "/ˈθɜːməstæt/",
+    "pos": "noun",
+    "kk": "термостат",
+    "example": "Turn up the thermostat."
+   },
+   {
+    "word": "sensors",
+    "ipa": "/ˈsensəz/",
+    "pos": "noun",
+    "kk": "сенсорлар, датчиктер",
+    "example": "Light sensors."
+   },
+   {
+    "word": "pale",
+    "ipa": "/peɪl/",
+    "pos": "adjective",
+    "kk": "бозарған",
+    "example": "You look pale."
+   },
+   {
+    "word": "organs",
+    "ipa": "/ˈɔːɡənz/",
+    "pos": "noun",
+    "kk": "мүшелер",
+    "example": "Internal organs."
+   },
+   {
+    "word": "by-product",
+    "ipa": "/ˈbaɪ prɒdʌkt/",
+    "pos": "noun",
+    "kk": "жанама өнім",
+    "example": "A by-product of the process."
+   },
+   {
+    "word": "rely",
+    "ipa": "/rɪˈlaɪ/",
+    "pos": "verb",
+    "kk": "сүйену",
+    "example": "Rely on friends."
+   },
+   {
+    "word": "fever",
+    "ipa": "/ˈfiːvə/",
+    "pos": "noun",
+    "kk": "қызба, ыстық",
+    "example": "A high fever."
+   },
+   {
+    "word": "blanket",
+    "ipa": "/ˈblæŋkɪt/",
+    "pos": "noun",
+    "kk": "көрпе",
+    "example": "A warm blanket."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on physiology sources on thermoregulation"
+  }
+ },
+ {
+  "id": "b1-r-244",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "food",
+  "title": "Why are carrots orange?",
+  "minutes": 8,
+  "text": [
+   "Ask anyone what colour a carrot is, and they will say orange. But for most of their history, carrots were not orange at all. The earliest cultivated carrots were purple and yellow, and they probably came from Central Asia, in the region of modern Afghanistan, Iran and nearby countries, where wild carrots still grow today.",
+   "From there, purple and yellow carrots spread west towards the Middle East and Europe and east towards China over several centuries. The wild ancestor of the carrot, with its thin, white, bitter root, is still common in fields across Europe and Asia. Farmers slowly selected plants with bigger, sweeter roots, generation after generation.",
+   "Orange carrots became popular much later, in Europe around the seventeenth century, especially in the Netherlands, where farmers grew many new varieties. You may have heard a famous story that Dutch farmers developed orange carrots to honour their royal family, the House of Orange. It is a nice story, but historians have found no clear evidence for it. Orange carrots were probably simply sweeter and more reliable to grow, and so they became the most common type.",
+   "The orange colour comes from a substance called beta-carotene, whose name is related to the word 'carrot'. When we eat it, our bodies turn it into vitamin A, which is important for healthy skin, the immune system and eyesight, especially in dim light.",
+   "This connection with eyesight led to another famous story. During the Second World War, the British government told people that eating carrots had helped their pilots to see enemy planes at night. In fact, the pilots' success was mainly thanks to a secret new radar system. The carrot story may have been used partly to hide this technology, and partly to encourage people to eat more vegetables, which were easier to find than other foods. Carrots can help people whose diet lacks vitamin A, but they do not give anyone super night vision.",
+   "One more surprising fact: if you eat very large amounts of carrots every day, your skin can turn slightly orange. The condition is harmless and disappears when you eat fewer carrots.",
+   "Today, purple, yellow and even white carrots are becoming fashionable again in shops and restaurants, bringing back some of the vegetable's forgotten history."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How to cook carrots",
+     "Vitamins in fruit",
+     "The Dutch royal family",
+     "The history and science of the carrot's colour"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "for most of their history, carrots were not orange at all",
+    "explain_kk": "Сәбіздің түсінің тарихы."
+   },
+   {
+    "prompt": "What colour were the earliest cultivated carrots?",
+    "options": [
+     "Orange",
+     "White",
+     "Purple and yellow",
+     "Red"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "The earliest cultivated carrots were purple and yellow",
+    "explain_kk": "Күлгін және сары."
+   },
+   {
+    "prompt": "Carrots probably first came from Central Asia.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "they probably came from Central Asia"
+   },
+   {
+    "prompt": "What was the wild carrot's root like?",
+    "options": [
+     "Thick and sweet",
+     "Thin, white and bitter",
+     "Orange and soft",
+     "Purple and large"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "thin, white, bitter root",
+    "explain_kk": "Жіңішке, ақ, ащы."
+   },
+   {
+    "prompt": "Historians have proved that orange carrots were developed to honour the Dutch royal family.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлел жоқ.",
+    "evidence": "historians have found no clear evidence for it"
+   },
+   {
+    "prompt": "The word 'reliable' in paragraph 3 is closest in meaning to",
+    "options": [
+     "dependable",
+     "expensive",
+     "colourful",
+     "rare"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "more reliable to grow",
+    "explain_kk": "reliable – сенімді."
+   },
+   {
+    "prompt": "What does the body turn beta-carotene into?",
+    "options": [
+     "Sugar",
+     "Protein",
+     "Vitamin C",
+     "Vitamin A"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "our bodies turn it into vitamin A",
+    "explain_kk": "А дәрумені."
+   },
+   {
+    "prompt": "What was the real reason for British pilots' success at night?",
+    "options": [
+     "Eating carrots",
+     "Special glasses",
+     "A secret new radar system",
+     "Better planes"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a secret new radar system",
+    "explain_kk": "Құпия радар."
+   },
+   {
+    "prompt": "Carrots give people super night vision.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бермейді.",
+    "evidence": "they do not give anyone super night vision"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Eating huge amounts of carrots can make your skin slightly ___. (1 word)",
+    "accept": [
+     "orange"
+    ],
+    "focus": "vocab",
+    "evidence": "your skin can turn slightly orange",
+    "explain_kk": "orange – қызғылт сары."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Orange carrots became popular especially in the ___. (1 word)",
+    "accept": [
+     "Netherlands"
+    ],
+    "focus": "vocab",
+    "evidence": "especially in the Netherlands",
+    "explain_kk": "Netherlands – Нидерланды."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "cultivated",
+    "ipa": "/ˈkʌltɪveɪtɪd/",
+    "pos": "adjective",
+    "kk": "мәдени, егілген",
+    "example": "Cultivated plants."
+   },
+   {
+    "word": "ancestor",
+    "ipa": "/ˈænsestə/",
+    "pos": "noun",
+    "kk": "арғы тек",
+    "example": "The wolf is the ancestor of the dog."
+   },
+   {
+    "word": "bitter",
+    "ipa": "/ˈbɪtə/",
+    "pos": "adjective",
+    "kk": "ащы",
+    "example": "Bitter coffee."
+   },
+   {
+    "word": "selected",
+    "ipa": "/sɪˈlektɪd/",
+    "pos": "verb",
+    "kk": "іріктеді",
+    "example": "She selected a book."
+   },
+   {
+    "word": "varieties",
+    "ipa": "/vəˈraɪətiz/",
+    "pos": "noun",
+    "kk": "сұрыптар",
+    "example": "New varieties of wheat."
+   },
+   {
+    "word": "honour",
+    "ipa": "/ˈɒnə/",
+    "pos": "verb",
+    "kk": "құрмет көрсету",
+    "example": "Honour the heroes."
+   },
+   {
+    "word": "dim",
+    "ipa": "/dɪm/",
+    "pos": "adjective",
+    "kk": "күңгірт",
+    "example": "Dim light."
+   },
+   {
+    "word": "enemy",
+    "ipa": "/ˈenəmi/",
+    "pos": "noun",
+    "kk": "жау",
+    "example": "The enemy attacked."
+   },
+   {
+    "word": "harmless",
+    "ipa": "/ˈhɑːmləs/",
+    "pos": "adjective",
+    "kk": "зиянсыз",
+    "example": "A harmless spider."
+   },
+   {
+    "word": "fashionable",
+    "ipa": "/ˈfæʃnəbl/",
+    "pos": "adjective",
+    "kk": "сәнді",
+    "example": "Fashionable clothes."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on horticultural history sources"
+  }
+ },
+ {
+  "id": "b1-r-245",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "space",
+  "title": "The Moon illusion: why is the Moon bigger near the horizon?",
+  "minutes": 8,
+  "text": [
+   "Have you ever seen a huge full Moon rising over the horizon, looking enormous behind trees or buildings? A few hours later, high in the sky, it seems much smaller. Many people believe that the Moon really is bigger, or closer, when it is low. In fact, it is not. This is one of the oldest and most famous illusions in science.",
+   "If you take a photo of the Moon near the horizon and another when it is high in the sky, using the same camera settings, you will find that it is the same size in both pictures. In fact, when the Moon is on the horizon, it is very slightly further away from you than when it is overhead, so it is a tiny bit smaller. The difference we notice happens in our brains, not in the sky.",
+   "People have tried to explain this puzzle for more than two thousand years. The ancient Greek thinker Aristotle believed that the air near the horizon made the Moon look bigger, a bit like a magnifying glass. We now know this is not the cause. The atmosphere can change the Moon's colour, making it look orange or red, but it does not make it larger.",
+   "You can test the illusion yourself. When the Moon is low and looks huge, roll a piece of paper into a tube and look at the Moon through it, so that you cannot see the trees or buildings around it. Many people find that the Moon suddenly looks smaller. Some people even bend over and look at the Moon upside down between their legs, which also seems to make the illusion weaker.",
+   "So why does it happen? Scientists still do not fully agree. One popular explanation is that our brains imagine the sky as a flattened dome, with the horizon further away than the point directly above us. If the brain thinks the Moon on the horizon is further away, it 'decides' that the Moon must be larger to look the same size. Another idea is that when we see the Moon next to familiar objects, like houses and trees, it seems large in comparison.",
+   "The same illusion works for the Sun and even for groups of stars. It is a good reminder that seeing is not just about our eyes: our brains are constantly interpreting what we see, and sometimes they get it wrong."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the text mainly about?",
+    "options": [
+     "How the Moon was formed",
+     "Why the Moon looks larger near the horizon",
+     "How to photograph the night sky",
+     "Ancient Greek science"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "This is one of the oldest and most famous illusions in science",
+    "explain_kk": "Ай иллюзиясы."
+   },
+   {
+    "prompt": "The Moon is closer to us when it is near the horizon.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сәл алысырақ.",
+    "evidence": "it is very slightly further away from you"
+   },
+   {
+    "prompt": "What do photos show about the Moon's size?",
+    "options": [
+     "It is the same size in both pictures",
+     "It is much bigger near the horizon",
+     "It is bigger when overhead",
+     "It changes every hour"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "it is the same size in both pictures",
+    "explain_kk": "Бірдей өлшемде."
+   },
+   {
+    "prompt": "Where does the difference in size really happen?",
+    "options": [
+     "In the sky",
+     "In the camera",
+     "In the atmosphere",
+     "In our brains"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "The difference we notice happens in our brains",
+    "explain_kk": "Біздің миымызда."
+   },
+   {
+    "prompt": "What did Aristotle believe?",
+    "options": [
+     "The Moon really grows",
+     "The Moon was made of glass",
+     "The air near the horizon worked like a magnifying glass",
+     "The Sun was smaller than the Moon"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a bit like a magnifying glass",
+    "explain_kk": "Ауа үлкейткіш әйнек сияқты."
+   },
+   {
+    "prompt": "The atmosphere can change the Moon's colour.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "The atmosphere can change the Moon's colour"
+   },
+   {
+    "prompt": "Why does looking through a paper tube make the Moon look smaller?",
+    "options": [
+     "The paper blocks some light",
+     "You cannot see the trees or buildings around it",
+     "The tube works like a telescope",
+     "It changes the Moon's colour"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "so that you cannot see the trees or buildings around it",
+    "explain_kk": "Айналадағы заттар көрінбейді."
+   },
+   {
+    "prompt": "The word 'flattened' in paragraph 5 is closest in meaning to",
+    "options": [
+     "made flatter",
+     "made rounder",
+     "made brighter",
+     "broken"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "a flattened dome",
+    "explain_kk": "flattened – жалпақтанған."
+   },
+   {
+    "prompt": "Scientists completely agree about the cause of the Moon illusion.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Толық келіспейді.",
+    "evidence": "Scientists still do not fully agree"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The same illusion works for the Sun and for groups of ___. (1 word)",
+    "accept": [
+     "stars"
+    ],
+    "focus": "vocab",
+    "evidence": "even for groups of stars",
+    "explain_kk": "stars – жұлдыздар."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Our brains are constantly ___ what we see. (1 word)",
+    "accept": [
+     "interpreting"
+    ],
+    "focus": "vocab",
+    "evidence": "constantly interpreting what we see",
+    "explain_kk": "interpreting – түсіндіру, пайымдау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "horizon",
+    "ipa": "/həˈraɪzn/",
+    "pos": "noun",
+    "kk": "көкжиек",
+    "example": "The sun sank below the horizon."
+   },
+   {
+    "word": "enormous",
+    "ipa": "/ɪˈnɔːməs/",
+    "pos": "adjective",
+    "kk": "алып, орасан",
+    "example": "An enormous house."
+   },
+   {
+    "word": "illusions",
+    "ipa": "/ɪˈluːʒnz/",
+    "pos": "noun",
+    "kk": "иллюзиялар, елестер",
+    "example": "Optical illusions."
+   },
+   {
+    "word": "overhead",
+    "ipa": "/ˌəʊvəˈhed/",
+    "pos": "adverb",
+    "kk": "төбеде, бас үстінде",
+    "example": "Birds flew overhead."
+   },
+   {
+    "word": "magnifying glass",
+    "ipa": "/ˈmæɡnɪfaɪɪŋ ɡlɑːs/",
+    "pos": "noun",
+    "kk": "үлкейткіш әйнек",
+    "example": "Look through a magnifying glass."
+   },
+   {
+    "word": "tube",
+    "ipa": "/tjuːb/",
+    "pos": "noun",
+    "kk": "түтік",
+    "example": "A tube of paper."
+   },
+   {
+    "word": "dome",
+    "ipa": "/dəʊm/",
+    "pos": "noun",
+    "kk": "күмбез",
+    "example": "The dome of a mosque."
+   },
+   {
+    "word": "familiar",
+    "ipa": "/fəˈmɪliə/",
+    "pos": "adjective",
+    "kk": "таныс",
+    "example": "A familiar face."
+   },
+   {
+    "word": "comparison",
+    "ipa": "/kəmˈpærɪsn/",
+    "pos": "noun",
+    "kk": "салыстыру",
+    "example": "In comparison with others."
+   },
+   {
+    "word": "interpreting",
+    "ipa": "/ɪnˈtɜːprɪtɪŋ/",
+    "pos": "verb",
+    "kk": "түсіндіру",
+    "example": "Interpreting the data."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on perception research on the Moon illusion"
+  }
+ }
+]

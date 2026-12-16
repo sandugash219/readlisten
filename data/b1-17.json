@@ -1,0 +1,1157 @@
+[
+ {
+  "id": "b1-r-186",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "From wolf to best friend: how dogs joined us",
+  "minutes": 8,
+  "text": [
+   "Dogs were the first animals that humans domesticated, long before sheep, cows or horses. All dogs, from tiny chihuahuas to huge Great Danes, are descended from wolves. But how did a dangerous wild animal become a member of the family?",
+   "Scientists still argue about the exact time and place. Genetic studies suggest that dogs separated from wolves at least 15,000 years ago, and possibly much earlier. One of the oldest clear examples is a dog buried together with two people near Bonn, in Germany, around 14,000 years ago. The dog had been seriously ill as a puppy and would only have survived with human care, which suggests that people already felt real affection for their animals.",
+   "Most researchers think the relationship began without a plan. Some wolves were less afraid of people and came close to their camps to eat leftover food. These calmer animals had more food and more puppies, and over many generations they became tamer. Humans, in turn, found them useful as guards and hunting partners.",
+   "Living with people changed dogs in surprising ways. Unlike wolves, dogs easily understand human gestures. If you point at a hidden piece of food, most dogs will look where you point, while wolves and even chimpanzees usually do not. A Japanese study in 2015 found that when dogs and their owners looked into each other's eyes, levels of oxytocin, a hormone linked to love and trust, increased in both.",
+   "Their bodies changed too. Dogs can digest starch much better than wolves, probably because they ate human food for thousands of years. Their faces also changed: dogs have a small muscle above the eyes that allows the famous 'puppy eyes' expression, which wolves mostly lack.",
+   "Interestingly, most modern breeds are quite young. They were created mainly in the last 200 years, when people began breeding dogs for particular appearances. Today there are hundreds of breeds and around 900 million dogs in the world. The friendship that began at the edge of a campfire has become one of the most successful partnerships in nature."
+  ],
+  "questions": [
+   {
+    "prompt": "Dogs were domesticated after sheep and cows.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ең алғашқы үй жануары.",
+    "evidence": "long before sheep, cows or horses"
+   },
+   {
+    "prompt": "Which animal are all dogs descended from?",
+    "options": [
+     "Foxes",
+     "Wolves",
+     "Jackals",
+     "Bears"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "are descended from wolves",
+    "explain_kk": "Қасқыр."
+   },
+   {
+    "prompt": "Scientists agree on the exact time and place of dog domestication.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дауласып жүр.",
+    "evidence": "Scientists still argue about the exact time and place"
+   },
+   {
+    "prompt": "What does the sick puppy found near Bonn suggest?",
+    "options": [
+     "People already felt real affection for their animals",
+     "Dogs were eaten",
+     "Dogs lived alone",
+     "Wolves attacked people"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "people already felt real affection for their animals",
+    "explain_kk": "Адамдар жануарын жақсы көрген."
+   },
+   {
+    "prompt": "How did the relationship probably begin?",
+    "options": [
+     "People caught wolves deliberately",
+     "Wolves were sold at markets",
+     "Children trained wolves",
+     "Less fearful wolves came close to camps for leftover food"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Some wolves were less afraid of people and came close to their camps",
+    "explain_kk": "Тамақ қалдығы үшін жақындады."
+   },
+   {
+    "prompt": "What can most dogs do that wolves usually cannot?",
+    "options": [
+     "Run faster",
+     "Swim",
+     "Understand human pointing gestures",
+     "Hunt alone"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "most dogs will look where you point",
+    "explain_kk": "Нұсқауды түсінеді."
+   },
+   {
+    "prompt": "What happened in the 2015 Japanese study?",
+    "options": [
+     "Dogs became angry",
+     "Oxytocin increased in both dogs and owners during eye contact",
+     "Owners felt nothing",
+     "Dogs fell asleep"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "increased in both",
+    "explain_kk": "Окситоцин артты."
+   },
+   {
+    "prompt": "Why can dogs digest starch better than wolves?",
+    "options": [
+     "They ate human food for thousands of years",
+     "They have bigger stomachs",
+     "They eat grass",
+     "They are younger"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "probably because they ate human food for thousands of years",
+    "explain_kk": "Адам тағамын жеген."
+   },
+   {
+    "prompt": "Most modern dog breeds are thousands of years old.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жас тұқымдар.",
+    "evidence": "most modern breeds are quite young"
+   },
+   {
+    "prompt": "There are about 900 million dogs in the world.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "around 900 million dogs in the world"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Dogs have a small ___ above the eyes that makes 'puppy eyes' possible. (1 word)",
+    "accept": [
+     "muscle"
+    ],
+    "focus": "vocab",
+    "evidence": "a small muscle above the eyes",
+    "explain_kk": "muscle – бұлшықет."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "domesticated",
+    "ipa": "/dəˈmestɪkeɪtɪd/",
+    "pos": "verb",
+    "kk": "қолға үйретілді",
+    "example": "Domesticated animals."
+   },
+   {
+    "word": "descended",
+    "ipa": "/dɪˈsendɪd/",
+    "pos": "verb",
+    "kk": "тегі шыққан",
+    "example": "Descended from wolves."
+   },
+   {
+    "word": "genetic",
+    "ipa": "/dʒəˈnetɪk/",
+    "pos": "adjective",
+    "kk": "генетикалық",
+    "example": "Genetic studies."
+   },
+   {
+    "word": "affection",
+    "ipa": "/əˈfekʃn/",
+    "pos": "noun",
+    "kk": "сүйіспеншілік",
+    "example": "Deep affection."
+   },
+   {
+    "word": "leftover",
+    "ipa": "/ˈleftəʊvə/",
+    "pos": "adjective",
+    "kk": "артылған",
+    "example": "Leftover food."
+   },
+   {
+    "word": "tamer",
+    "ipa": "/ˈteɪmə/",
+    "pos": "adjective",
+    "kk": "қолға көбірек үйренген",
+    "example": "Tamer animals."
+   },
+   {
+    "word": "gestures",
+    "ipa": "/ˈdʒestʃəz/",
+    "pos": "noun",
+    "kk": "ым-ишара",
+    "example": "Human gestures."
+   },
+   {
+    "word": "hormone",
+    "ipa": "/ˈhɔːməʊn/",
+    "pos": "noun",
+    "kk": "гормон",
+    "example": "A love hormone."
+   },
+   {
+    "word": "digest",
+    "ipa": "/daɪˈdʒest/",
+    "pos": "verb",
+    "kk": "қорыту",
+    "example": "Digest food."
+   },
+   {
+    "word": "breeds",
+    "ipa": "/briːdz/",
+    "pos": "noun",
+    "kk": "тұқымдар",
+    "example": "Dog breeds."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research on dog domestication"
+  }
+ },
+ {
+  "id": "b1-r-187",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "How were the pyramids built?",
+  "minutes": 8,
+  "text": [
+   "The Great Pyramid of Giza was built about 4,500 years ago for the pharaoh Khufu. For almost 4,000 years, it was the tallest building made by humans. It contains around 2.3 million stone blocks, and some of them weigh several tonnes. How could people without iron tools, wheels for heavy loads or modern machines build something so huge?",
+   "For a long time, many people believed that the pyramids were built by thousands of slaves. Archaeologists now think this is wrong. Near the pyramids, they have found a village where the workers lived, with bakeries, breweries and places to sleep. They have also found the workers' own tombs, close to the pyramid of the king. Slaves would not have been buried with such honour. The builders were probably paid workers and farmers who worked for the state for part of the year.",
+   "An important discovery was made in 2013 at Wadi al-Jarf, an ancient harbour on the Red Sea. Archaeologists found the oldest known papyri in Egypt, including the diary of an official named Merer. He described how his team transported blocks of fine white limestone by boat along the Nile and canals to Giza. These blocks were used for the smooth outer layer of the Great Pyramid.",
+   "Moving the blocks over land was another challenge. A wall painting from an Egyptian tomb shows workers pouring water in front of a sledge carrying a huge statue. In 2014, physicists in Amsterdam tested this idea and found that wet sand reduces friction, so the right amount of water can halve the force needed to pull a sledge.",
+   "How the blocks were lifted to the top is still debated. The most popular idea is that the workers used ramps made of mud brick and stone. Some ramps may have been straight, while others may have spiralled around the pyramid. Remains of a steep ramp with posts on both sides were discovered at an ancient quarry in 2018.",
+   "Many questions remain, but one thing is clear: the pyramids were not built by aliens or magic, but by skilled, organised and hard-working people."
+  ],
+  "questions": [
+   {
+    "prompt": "For whom was the Great Pyramid built?",
+    "options": [
+     "Ramses II",
+     "Cleopatra",
+     "Tutankhamun",
+     "The pharaoh Khufu"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "for the pharaoh Khufu",
+    "explain_kk": "Хуфу."
+   },
+   {
+    "prompt": "The Great Pyramid was the tallest human-made building for almost 4,000 years.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "For almost 4,000 years, it was the tallest building made by humans"
+   },
+   {
+    "prompt": "Archaeologists now believe the pyramids were built mainly by slaves.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Құлдар емес.",
+    "evidence": "Archaeologists now think this is wrong"
+   },
+   {
+    "prompt": "What evidence suggests the workers were not slaves?",
+    "options": [
+     "They left letters",
+     "They wore uniforms",
+     "They were buried with honour near the king's pyramid",
+     "They had horses"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Slaves would not have been buried with such honour",
+    "explain_kk": "Құрметпен жерленген."
+   },
+   {
+    "prompt": "What was found at Wadi al-Jarf?",
+    "options": [
+     "A pyramid",
+     "The oldest known papyri in Egypt",
+     "Gold tools",
+     "A ship"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the oldest known papyri in Egypt",
+    "explain_kk": "Ең көне папирустар."
+   },
+   {
+    "prompt": "What did Merer's diary describe?",
+    "options": [
+     "Transporting limestone by boat to Giza",
+     "Building the inner rooms",
+     "Feeding the workers",
+     "The king's life"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "transported blocks of fine white limestone by boat",
+    "explain_kk": "Әктасты қайықпен тасу."
+   },
+   {
+    "prompt": "What were the white limestone blocks used for?",
+    "options": [
+     "The inner tomb",
+     "The workers' houses",
+     "Statues",
+     "The smooth outer layer"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "used for the smooth outer layer",
+    "explain_kk": "Сыртқы тегіс қабат."
+   },
+   {
+    "prompt": "Why did workers pour water in front of the sledge?",
+    "options": [
+     "To cool the stones",
+     "To clean the road",
+     "Wet sand reduces friction",
+     "For religious reasons"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "wet sand reduces friction",
+    "explain_kk": "Үйкелісті азайтады."
+   },
+   {
+    "prompt": "Scientists know exactly how blocks were lifted to the top.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлі даулы.",
+    "evidence": "How the blocks were lifted to the top is still debated"
+   },
+   {
+    "prompt": "A ramp with posts was discovered at an ancient quarry.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Remains of a steep ramp with posts on both sides were discovered"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Wet sand can ___ the force needed to pull a sledge. (1 word)",
+    "accept": [
+     "halve"
+    ],
+    "focus": "vocab",
+    "evidence": "can halve the force",
+    "explain_kk": "halve – екі есе азайту."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pharaoh",
+    "ipa": "/ˈfeərəʊ/",
+    "pos": "noun",
+    "kk": "перғауын",
+    "example": "An Egyptian pharaoh."
+   },
+   {
+    "word": "blocks",
+    "ipa": "/blɒks/",
+    "pos": "noun",
+    "kk": "тас блоктар",
+    "example": "Stone blocks."
+   },
+   {
+    "word": "slaves",
+    "ipa": "/sleɪvz/",
+    "pos": "noun",
+    "kk": "құлдар",
+    "example": "Ancient slaves."
+   },
+   {
+    "word": "tombs",
+    "ipa": "/tuːmz/",
+    "pos": "noun",
+    "kk": "қабірлер",
+    "example": "Royal tombs."
+   },
+   {
+    "word": "harbour",
+    "ipa": "/ˈhɑːbə/",
+    "pos": "noun",
+    "kk": "айлақ",
+    "example": "An ancient harbour."
+   },
+   {
+    "word": "limestone",
+    "ipa": "/ˈlaɪmstəʊn/",
+    "pos": "noun",
+    "kk": "әктас",
+    "example": "White limestone."
+   },
+   {
+    "word": "sledge",
+    "ipa": "/sledʒ/",
+    "pos": "noun",
+    "kk": "сүйреткі шана",
+    "example": "A wooden sledge."
+   },
+   {
+    "word": "friction",
+    "ipa": "/ˈfrɪkʃn/",
+    "pos": "noun",
+    "kk": "үйкеліс",
+    "example": "Reduce friction."
+   },
+   {
+    "word": "ramps",
+    "ipa": "/ræmps/",
+    "pos": "noun",
+    "kk": "көлбеу жолдар",
+    "example": "Mud-brick ramps."
+   },
+   {
+    "word": "quarry",
+    "ipa": "/ˈkwɒri/",
+    "pos": "noun",
+    "kk": "карьер, тас кені",
+    "example": "An ancient quarry."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on archaeological research on the Giza pyramids"
+  }
+ },
+ {
+  "id": "b1-r-188",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "The wild apple forests of Kazakhstan",
+  "minutes": 8,
+  "text": [
+   "Every apple you have ever eaten, whether it was a Golden Delicious, a Granny Smith or a Fuji, has an ancestor that still grows wild in the mountains of Kazakhstan. In the forests of the Tien Shan and Zhetysu Alatau, there are trees of a species called Malus sieversii, the Sievers apple. Genetic studies have shown that the domestic apple came mainly from this wild tree.",
+   "The wild apples of Kazakhstan are very varied. On one hillside, you can find trees with small, sour fruit next to trees with large, sweet apples. Their colours range from green and yellow to deep red. This variety is important for scientists, because some wild trees are naturally resistant to diseases and can survive cold winters and dry summers.",
+   "How did the apple travel from Central Asia to the rest of the world? Scientists believe that the Silk Road played a big role. Traders and their horses and camels ate apples on the journey and dropped the seeds along the way. Over thousands of years, the wild apple mixed with other wild species in Europe, and people chose the best trees to grow in their gardens.",
+   "The connection between apples and Kazakhstan's biggest city is clear from its name. Almaty comes from the Kazakh word 'alma', meaning apple. In the Soviet period, the city was famous for a very large variety called Aport. A single Aport apple could weigh half a kilogram, and it was a popular gift for visitors.",
+   "Sadly, the wild apple forests are in danger. Over the past century, a large part of them has disappeared because of farming, building and grazing animals. Today the Sievers apple is listed as vulnerable by the International Union for Conservation of Nature. Some areas are now protected, for example in national parks, and scientists collect seeds and young trees to save their genes.",
+   "Next time you eat an apple, remember that its story may have started in a forest not far from Almaty."
+  ],
+  "questions": [
+   {
+    "prompt": "What is Malus sieversii?",
+    "options": [
+     "A type of pear",
+     "The wild apple that is the main ancestor of the domestic apple",
+     "A Kazakh city",
+     "A disease of trees"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Genetic studies have shown that the domestic apple came mainly from this wild tree",
+    "explain_kk": "Жабайы алма – ата тек."
+   },
+   {
+    "prompt": "All wild apple trees in Kazakhstan produce similar fruit.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әртүрлі.",
+    "evidence": "The wild apples of Kazakhstan are very varied"
+   },
+   {
+    "prompt": "Why is the variety of wild apples important for scientists?",
+    "options": [
+     "Some trees resist diseases and survive harsh weather",
+     "They are expensive",
+     "They grow quickly",
+     "They have no seeds"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "some wild trees are naturally resistant to diseases",
+    "explain_kk": "Ауруға төзімді."
+   },
+   {
+    "prompt": "How did the Silk Road help spread apples?",
+    "options": [
+     "Traders planted orchards everywhere",
+     "Apples were sold only in China",
+     "Kings sent apples as gifts",
+     "Traders and animals ate apples and dropped the seeds"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "ate apples on the journey and dropped the seeds",
+    "explain_kk": "Тұқымдар тасталды."
+   },
+   {
+    "prompt": "The name Almaty is connected to the word for apple.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Almaty comes from the Kazakh word 'alma', meaning apple"
+   },
+   {
+    "prompt": "What was special about the Aport apple?",
+    "options": [
+     "It was very small",
+     "It was blue",
+     "It was very large, up to half a kilogram",
+     "It grew only in winter"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "A single Aport apple could weigh half a kilogram",
+    "explain_kk": "Жарты келі."
+   },
+   {
+    "prompt": "Why are the wild apple forests in danger?",
+    "options": [
+     "Too much rain",
+     "Farming, building and grazing animals",
+     "Tourists eat the apples",
+     "Earthquakes"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "because of farming, building and grazing animals",
+    "explain_kk": "Егіншілік, құрылыс, мал."
+   },
+   {
+    "prompt": "The Sievers apple is listed as vulnerable.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Осал.",
+    "evidence": "listed as vulnerable"
+   },
+   {
+    "prompt": "What are scientists doing to save the wild apple?",
+    "options": [
+     "Collecting seeds and young trees",
+     "Cutting old trees",
+     "Moving them to Europe",
+     "Nothing"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "scientists collect seeds and young trees to save their genes",
+    "explain_kk": "Тұқым жинау."
+   },
+   {
+    "prompt": "Aport apples are now exported to every country.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The wild apple grows in the forests of the Tien Shan and Zhetysu ___. (1 word)",
+    "accept": [
+     "Alatau"
+    ],
+    "focus": "vocab",
+    "evidence": "Tien Shan and Zhetysu Alatau",
+    "explain_kk": "Жетісу Алатауы."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ancestor",
+    "ipa": "/ˈænsestə/",
+    "pos": "noun",
+    "kk": "ата-тек",
+    "example": "A common ancestor."
+   },
+   {
+    "word": "species",
+    "ipa": "/ˈspiːʃiːz/",
+    "pos": "noun",
+    "kk": "түр",
+    "example": "A wild species."
+   },
+   {
+    "word": "domestic",
+    "ipa": "/dəˈmestɪk/",
+    "pos": "adjective",
+    "kk": "мәдени, үй",
+    "example": "The domestic apple."
+   },
+   {
+    "word": "hillside",
+    "ipa": "/ˈhɪlsaɪd/",
+    "pos": "noun",
+    "kk": "төбе беткейі",
+    "example": "On the hillside."
+   },
+   {
+    "word": "sour",
+    "ipa": "/ˈsaʊə/",
+    "pos": "adjective",
+    "kk": "қышқыл",
+    "example": "Sour fruit."
+   },
+   {
+    "word": "resistant",
+    "ipa": "/rɪˈzɪstənt/",
+    "pos": "adjective",
+    "kk": "төзімді",
+    "example": "Resistant to disease."
+   },
+   {
+    "word": "seeds",
+    "ipa": "/siːdz/",
+    "pos": "noun",
+    "kk": "тұқымдар",
+    "example": "Apple seeds."
+   },
+   {
+    "word": "variety",
+    "ipa": "/vəˈraɪəti/",
+    "pos": "noun",
+    "kk": "сорт, әртүрлілік",
+    "example": "A famous variety."
+   },
+   {
+    "word": "grazing",
+    "ipa": "/ˈɡreɪzɪŋ/",
+    "pos": "adjective",
+    "kk": "жайылатын",
+    "example": "Grazing animals."
+   },
+   {
+    "word": "vulnerable",
+    "ipa": "/ˈvʌlnərəbl/",
+    "pos": "adjective",
+    "kk": "осал",
+    "example": "A vulnerable species."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on botanical research on Malus sieversii"
+  }
+ },
+ {
+  "id": "b1-r-189",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "sport",
+  "title": "The story of the World Cup",
+  "minutes": 8,
+  "text": [
+   "The FIFA World Cup is the most watched sporting event on the planet. Billions of people follow it on television and online. But its beginning was much more modest.",
+   "The first World Cup took place in 1930 in Uruguay. Only thirteen teams took part, and most of them came from South America. Very few European teams wanted to make the long journey across the Atlantic, which took about two weeks by ship. In the end, four European teams travelled to Montevideo. Uruguay, the host country, won the final against Argentina 4–2 in front of a huge crowd.",
+   "The winners received a gold trophy named after Jules Rimet, the French president of FIFA who had worked hard to create the tournament. This trophy had an adventurous life. During the Second World War, an Italian official hid it in a shoe box under his bed to protect it from the soldiers. In 1966, shortly before the tournament in England, it was stolen from an exhibition in London. A week later, a dog named Pickles found it wrapped in newspaper under a hedge in a garden. Pickles became a national hero.",
+   "Brazil won the Jules Rimet trophy for the third time in 1970 and was allowed to keep it forever. Unfortunately, in 1983 it was stolen again in Rio de Janeiro, and this time it was never found. Many people believe it was melted down. Since 1974, the winners have received a new trophy, which stays with FIFA; the champions keep only a copy.",
+   "The tournament has grown enormously. For many years, 32 teams took part. The 2026 World Cup, held in the United States, Canada and Mexico, was the first with 48 teams and the first to be hosted by three countries.",
+   "The World Cup is about more than football. For a few weeks, it brings together people of different countries, languages and cultures, all sharing the same excitement."
+  ],
+  "questions": [
+   {
+    "prompt": "How many teams took part in the first World Cup?",
+    "options": [
+     "Thirty-two",
+     "Forty-eight",
+     "Eight",
+     "Thirteen"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Only thirteen teams took part",
+    "explain_kk": "Он үш."
+   },
+   {
+    "prompt": "Why did few European teams travel to the first World Cup?",
+    "options": [
+     "They were not invited",
+     "They did not play football",
+     "The journey across the Atlantic was very long",
+     "It was too expensive to watch"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "which took about two weeks by ship",
+    "explain_kk": "Ұзақ сапар."
+   },
+   {
+    "prompt": "Argentina won the first World Cup final.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Уругвай жеңді.",
+    "evidence": "Uruguay, the host country, won the final against Argentina"
+   },
+   {
+    "prompt": "Who was Jules Rimet?",
+    "options": [
+     "A famous player",
+     "The French president of FIFA",
+     "A dog",
+     "A Brazilian coach"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the French president of FIFA",
+    "explain_kk": "FIFA президенті."
+   },
+   {
+    "prompt": "Where was the trophy hidden during the Second World War?",
+    "options": [
+     "In a shoe box under a bed",
+     "In a bank",
+     "In a church",
+     "In a museum"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "hid it in a shoe box under his bed",
+    "explain_kk": "Аяқ киім қорабында."
+   },
+   {
+    "prompt": "Who found the stolen trophy in 1966?",
+    "options": [
+     "A police officer",
+     "A child",
+     "A footballer",
+     "A dog named Pickles"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a dog named Pickles found it",
+    "explain_kk": "Пиклз атты ит."
+   },
+   {
+    "prompt": "Brazil kept the Jules Rimet trophy forever after winning it three times.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "was allowed to keep it forever"
+   },
+   {
+    "prompt": "The trophy stolen in 1983 was later found.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Табылмады.",
+    "evidence": "this time it was never found"
+   },
+   {
+    "prompt": "What do champions receive today?",
+    "options": [
+     "The original trophy forever",
+     "Money only",
+     "Only a copy, while FIFA keeps the trophy",
+     "Nothing"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the champions keep only a copy",
+    "explain_kk": "Көшірмесі."
+   },
+   {
+    "prompt": "The 2026 World Cup was the first with 48 teams.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "was the first with 48 teams"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Pickles found the trophy wrapped in newspaper under a ___. (1 word)",
+    "accept": [
+     "hedge"
+    ],
+    "focus": "vocab",
+    "evidence": "under a hedge in a garden",
+    "explain_kk": "hedge – бұта дуал."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "modest",
+    "ipa": "/ˈmɒdɪst/",
+    "pos": "adjective",
+    "kk": "қарапайым, шағын",
+    "example": "A modest beginning."
+   },
+   {
+    "word": "host",
+    "ipa": "/həʊst/",
+    "pos": "adjective",
+    "kk": "қабылдаушы",
+    "example": "The host country."
+   },
+   {
+    "word": "trophy",
+    "ipa": "/ˈtrəʊfi/",
+    "pos": "noun",
+    "kk": "кубок",
+    "example": "A gold trophy."
+   },
+   {
+    "word": "tournament",
+    "ipa": "/ˈtʊənəmənt/",
+    "pos": "noun",
+    "kk": "турнир",
+    "example": "A football tournament."
+   },
+   {
+    "word": "adventurous",
+    "ipa": "/ədˈventʃərəs/",
+    "pos": "adjective",
+    "kk": "шытырман",
+    "example": "An adventurous life."
+   },
+   {
+    "word": "exhibition",
+    "ipa": "/ˌeksɪˈbɪʃn/",
+    "pos": "noun",
+    "kk": "көрме",
+    "example": "An art exhibition."
+   },
+   {
+    "word": "wrapped",
+    "ipa": "/ræpt/",
+    "pos": "verb",
+    "kk": "оралған",
+    "example": "Wrapped in paper."
+   },
+   {
+    "word": "hero",
+    "ipa": "/ˈhɪərəʊ/",
+    "pos": "noun",
+    "kk": "батыр",
+    "example": "A national hero."
+   },
+   {
+    "word": "melted",
+    "ipa": "/ˈmeltɪd/",
+    "pos": "verb",
+    "kk": "балқытылды",
+    "example": "Melted down."
+   },
+   {
+    "word": "enormously",
+    "ipa": "/ɪˈnɔːməsli/",
+    "pos": "adverb",
+    "kk": "орасан",
+    "example": "Grown enormously."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of the FIFA World Cup"
+  }
+ },
+ {
+  "id": "b1-r-190",
+  "level": "B1",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "How do clocks keep time?",
+  "minutes": 8,
+  "text": [
+   "For most of history, people told the time by looking at the sky. The ancient Egyptians used sundials, which show the hour by the shadow of a stick. But sundials do not work at night or on cloudy days, so people also invented water clocks, in which water dripped slowly from one container into another.",
+   "Mechanical clocks appeared in European churches and towers in the late thirteenth century. They were powered by falling weights and were not very accurate: they could gain or lose fifteen minutes or more in a day. Most of them did not even have a minute hand.",
+   "A big improvement came in 1656, when the Dutch scientist Christiaan Huygens built the first pendulum clock. A pendulum swings back and forth at a very regular rate, so it can control the speed of a clock. Huygens's clocks were accurate to within about a minute a day, and later pendulum clocks were even better.",
+   "Today, most watches and phones use a tiny piece of quartz crystal. When electricity passes through it, the quartz vibrates exactly 32,768 times every second. An electronic circuit counts these vibrations and moves the clock forward by one second each time it reaches that number. A typical quartz watch loses or gains only a few seconds a month.",
+   "The most accurate clocks of all are atomic clocks. They measure the extremely regular vibrations of atoms, usually caesium. In fact, since 1967 the official definition of a second has been based on the caesium atom: one second is exactly 9,192,631,770 vibrations of a particular kind. The best modern atomic clocks would lose less than one second in millions or even billions of years.",
+   "Why do we need such accuracy? Satellite navigation is one reason. GPS satellites carry atomic clocks, and your phone calculates its position from tiny differences in the times when the signals arrive. An error of just one millionth of a second could put your location hundreds of metres in the wrong place. Accurate time also keeps the internet, banks and power networks working together.",
+   "From shadows on the ground to vibrating atoms, the history of clocks is the story of our search for precision."
+  ],
+  "questions": [
+   {
+    "prompt": "Why were water clocks invented?",
+    "options": [
+     "Water was cheap",
+     "Sundials do not work at night or on cloudy days",
+     "They were more beautiful",
+     "Kings demanded them"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "sundials do not work at night or on cloudy days",
+    "explain_kk": "Түнде және бұлтты күні жұмыс істемейді."
+   },
+   {
+    "prompt": "Early mechanical clocks were very accurate.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәл емес.",
+    "evidence": "were not very accurate"
+   },
+   {
+    "prompt": "Most early mechanical clocks had no minute hand.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Most of them did not even have a minute hand"
+   },
+   {
+    "prompt": "Who built the first pendulum clock?",
+    "options": [
+     "Christiaan Huygens",
+     "Isaac Newton",
+     "Galileo",
+     "An Egyptian king"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the Dutch scientist Christiaan Huygens built the first pendulum clock",
+    "explain_kk": "Гюйгенс."
+   },
+   {
+    "prompt": "Why is a pendulum useful in a clock?",
+    "options": [
+     "It is heavy",
+     "It makes a sound",
+     "It uses water",
+     "It swings at a very regular rate"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "swings back and forth at a very regular rate",
+    "explain_kk": "Тұрақты тербеледі."
+   },
+   {
+    "prompt": "How many times per second does quartz in a watch vibrate?",
+    "options": [
+     "60",
+     "1,000",
+     "32,768",
+     "9 billion"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "vibrates exactly 32,768 times every second",
+    "explain_kk": "32 768."
+   },
+   {
+    "prompt": "What is the official second based on?",
+    "options": [
+     "The Earth's rotation",
+     "The caesium atom",
+     "Quartz crystal",
+     "The pendulum"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the official definition of a second has been based on the caesium atom",
+    "explain_kk": "Цезий атомы."
+   },
+   {
+    "prompt": "The best atomic clocks lose about one second per year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Миллиондаған жылда.",
+    "evidence": "would lose less than one second in millions or even billions of years"
+   },
+   {
+    "prompt": "Why do GPS satellites need atomic clocks?",
+    "options": [
+     "Tiny timing errors would cause large position errors",
+     "To show the time on phones",
+     "To save energy",
+     "To talk to astronauts"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "An error of just one millionth of a second could put your location hundreds of metres in the wrong place",
+    "explain_kk": "Кішкене қате – үлкен ауытқу."
+   },
+   {
+    "prompt": "Accurate time is also important for banks and power networks.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "keeps the internet, banks and power networks working together"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In water clocks, water ___ slowly from one container into another. (1 word)",
+    "accept": [
+     "dripped"
+    ],
+    "focus": "vocab",
+    "evidence": "water dripped slowly",
+    "explain_kk": "drip – тамшылау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sundials",
+    "ipa": "/ˈsʌndaɪəlz/",
+    "pos": "noun",
+    "kk": "күн сағаттары",
+    "example": "Ancient sundials."
+   },
+   {
+    "word": "shadow",
+    "ipa": "/ˈʃædəʊ/",
+    "pos": "noun",
+    "kk": "көлеңке",
+    "example": "The shadow of a stick."
+   },
+   {
+    "word": "dripped",
+    "ipa": "/drɪpt/",
+    "pos": "verb",
+    "kk": "тамшылады",
+    "example": "Water dripped."
+   },
+   {
+    "word": "mechanical",
+    "ipa": "/məˈkænɪkl/",
+    "pos": "adjective",
+    "kk": "механикалық",
+    "example": "A mechanical clock."
+   },
+   {
+    "word": "pendulum",
+    "ipa": "/ˈpendjələm/",
+    "pos": "noun",
+    "kk": "маятник",
+    "example": "A swinging pendulum."
+   },
+   {
+    "word": "crystal",
+    "ipa": "/ˈkrɪstl/",
+    "pos": "noun",
+    "kk": "кристалл",
+    "example": "Quartz crystal."
+   },
+   {
+    "word": "vibrates",
+    "ipa": "/vaɪˈbreɪts/",
+    "pos": "verb",
+    "kk": "тербеледі",
+    "example": "It vibrates fast."
+   },
+   {
+    "word": "circuit",
+    "ipa": "/ˈsɜːkɪt/",
+    "pos": "noun",
+    "kk": "тізбек, схема",
+    "example": "An electronic circuit."
+   },
+   {
+    "word": "satellite",
+    "ipa": "/ˈsætəlaɪt/",
+    "pos": "noun",
+    "kk": "жерсерік",
+    "example": "Satellite navigation."
+   },
+   {
+    "word": "precision",
+    "ipa": "/prɪˈsɪʒn/",
+    "pos": "noun",
+    "kk": "дәлдік",
+    "example": "The search for precision."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of timekeeping"
+  }
+ }
+]

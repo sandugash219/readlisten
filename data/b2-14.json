@@ -1,0 +1,1249 @@
+[
+ {
+  "id": "b2-r-166",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "mind",
+  "title": "Impostor syndrome: when success feels like a fraud",
+  "minutes": 11,
+  "text": [
+   "Many highly capable people share a secret fear: that they are not as competent as others believe, and that sooner or later they will be exposed. They attribute their achievements to luck, timing or the kindness of others, rather than to their own ability. Praise makes them uncomfortable, and each new success seems only to raise the stakes of eventual discovery. This pattern of thinking is widely known as impostor syndrome.",
+   "The concept was first described in 1978 by the psychologists Pauline Clance and Suzanne Imes, who called it the 'impostor phenomenon'. They had studied high-achieving women, many with excellent degrees and professional honours, who nonetheless believed they were not truly intelligent and had somehow fooled everyone around them. Later research showed that the experience is common among men as well, and in many professions, from medicine and academia to the arts.",
+   "It is important to note that impostor syndrome is not an official psychiatric diagnosis. It describes a set of thoughts and feelings rather than a disorder. Estimates of how many people experience it vary enormously, partly because studies use different definitions and questionnaires, but some suggest that a majority of people feel like impostors at some point in their lives, particularly during transitions such as starting university or a new job.",
+   "Several factors seem to make the feelings more likely. People who grew up with high expectations or constant comparison with siblings may be especially vulnerable, as may perfectionists, who view anything less than flawless performance as failure. Belonging to a group that is under-represented in a particular field can also intensify the feeling, because individuals may sense that others doubt whether they deserve their place. Some researchers argue that in such cases, the problem lies not only in individual psychology but in environments that genuinely signal exclusion.",
+   "Impostor feelings can lead to unhelpful behaviours. Some people over-prepare excessively, working far longer than necessary to avoid any chance of being caught out. Others procrastinate, so that any failure can be blamed on lack of time rather than lack of ability. Both strategies tend to reinforce the belief that success was not truly earned.",
+   "Psychologists suggest several ways to cope. Talking openly about the feelings often reveals that colleagues and friends experience them too, which reduces their power. Keeping a record of concrete achievements and positive feedback can provide evidence to counter distorted thinking. Perhaps most importantly, it helps to recognise that feeling uncertain in a new role is normal, and a sign of learning rather than proof of inadequacy."
+  ],
+  "questions": [
+   {
+    "prompt": "How do people with impostor syndrome explain their success?",
+    "options": [
+     "By their hard work",
+     "By luck, timing or others' kindness",
+     "By their intelligence",
+     "By their education"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "They attribute their achievements to luck, timing or the kindness of others",
+    "explain_kk": "Сәттілік, кездейсоқтық."
+   },
+   {
+    "prompt": "Praise usually makes such people feel more confident.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Жайсыз сезінеді.",
+    "evidence": "Praise makes them uncomfortable"
+   },
+   {
+    "prompt": "Whom did Clance and Imes originally study?",
+    "options": [
+     "High-achieving women",
+     "Unemployed men",
+     "Children",
+     "Athletes"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "They had studied high-achieving women",
+    "explain_kk": "Жетістікке жеткен әйелдер."
+   },
+   {
+    "prompt": "Later research found impostor feelings only among women.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ерлерде де бар.",
+    "evidence": "the experience is common among men as well"
+   },
+   {
+    "prompt": "Impostor syndrome is an official psychiatric diagnosis.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ресми диагноз емес.",
+    "evidence": "impostor syndrome is not an official psychiatric diagnosis"
+   },
+   {
+    "prompt": "Why do estimates of how common it is vary so much?",
+    "options": [
+     "People lie",
+     "It is very rare",
+     "It changes every year",
+     "Studies use different definitions and questionnaires"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "studies use different definitions and questionnaires",
+    "explain_kk": "Анықтамалар әртүрлі."
+   },
+   {
+    "prompt": "When are impostor feelings particularly likely?",
+    "options": [
+     "During holidays",
+     "In old age",
+     "During transitions such as starting university or a new job",
+     "At weekends"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "particularly during transitions such as starting university or a new job",
+    "explain_kk": "Өтпелі кезеңдерде."
+   },
+   {
+    "prompt": "According to some researchers, why might under-represented groups feel it more?",
+    "options": [
+     "They are less capable",
+     "Their environments may genuinely signal exclusion",
+     "They work less",
+     "They are more perfectionist"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "environments that genuinely signal exclusion",
+    "explain_kk": "Орта шеттету белгісін береді."
+   },
+   {
+    "prompt": "Why might someone procrastinate because of impostor feelings?",
+    "options": [
+     "So that failure can be blamed on lack of time",
+     "To rest more",
+     "Because tasks are easy",
+     "To impress others"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "so that any failure can be blamed on lack of time rather than lack of ability",
+    "explain_kk": "Сәтсіздікті уақытқа жабу."
+   },
+   {
+    "prompt": "Clance and Imes later wrote a bestselling novel.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Perfectionists see anything less than ___ performance as failure. (1 word)",
+    "accept": [
+     "flawless"
+    ],
+    "focus": "vocab",
+    "evidence": "anything less than flawless performance",
+    "explain_kk": "flawless – мінсіз."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Feeling uncertain in a new role is a sign of learning, not proof of ___. (1 word)",
+    "accept": [
+     "inadequacy"
+    ],
+    "focus": "vocab",
+    "evidence": "proof of inadequacy",
+    "explain_kk": "inadequacy – жеткіліксіздік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "competent",
+    "ipa": "/ˈkɒmpɪtənt/",
+    "pos": "adjective",
+    "kk": "білікті",
+    "example": "A competent worker."
+   },
+   {
+    "word": "exposed",
+    "ipa": "/ɪkˈspəʊzd/",
+    "pos": "adjective",
+    "kk": "әшкереленген",
+    "example": "The lie was exposed."
+   },
+   {
+    "word": "attribute",
+    "ipa": "/əˈtrɪbjuːt/",
+    "pos": "verb",
+    "kk": "телу, байланыстыру",
+    "example": "I attribute my success to hard work."
+   },
+   {
+    "word": "stakes",
+    "ipa": "/steɪks/",
+    "pos": "noun",
+    "kk": "тәуекел, бәс",
+    "example": "The stakes are high."
+   },
+   {
+    "word": "phenomenon",
+    "ipa": "/fəˈnɒmɪnən/",
+    "pos": "noun",
+    "kk": "құбылыс",
+    "example": "A natural phenomenon."
+   },
+   {
+    "word": "diagnosis",
+    "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+    "pos": "noun",
+    "kk": "диагноз",
+    "example": "The doctor's diagnosis."
+   },
+   {
+    "word": "transitions",
+    "ipa": "/trænˈzɪʃnz/",
+    "pos": "noun",
+    "kk": "өтпелі кезеңдер",
+    "example": "Life transitions."
+   },
+   {
+    "word": "vulnerable",
+    "ipa": "/ˈvʌlnərəbl/",
+    "pos": "adjective",
+    "kk": "осал",
+    "example": "Vulnerable groups."
+   },
+   {
+    "word": "under-represented",
+    "ipa": "/ˌʌndəˌreprɪˈzentɪd/",
+    "pos": "adjective",
+    "kk": "аз берілген",
+    "example": "Women are under-represented in physics."
+   },
+   {
+    "word": "excessively",
+    "ipa": "/ɪkˈsesɪvli/",
+    "pos": "adverb",
+    "kk": "шамадан тыс",
+    "example": "He worked excessively."
+   },
+   {
+    "word": "inadequacy",
+    "ipa": "/ɪnˈædɪkwəsi/",
+    "pos": "noun",
+    "kk": "жеткіліксіздік",
+    "example": "Feelings of inadequacy."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-167",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Coral bleaching: the reefs are turning white",
+  "minutes": 11,
+  "text": [
+   "Coral reefs cover less than one per cent of the ocean floor, yet they are home to roughly a quarter of all known marine species. They protect coastlines from storms, support fisheries that feed hundreds of millions of people and attract tourists worth billions of dollars. Over the past few decades, however, scientists have watched with growing alarm as reefs across the world have turned a ghostly white.",
+   "To understand why, it helps to know that corals are animals, not plants or rocks. Each coral consists of thousands of tiny creatures called polyps, which build hard skeletons of calcium carbonate. Inside their tissues live microscopic algae. The relationship benefits both sides: the algae receive shelter, and in return they provide the coral with most of its food through photosynthesis, as well as its bright colours.",
+   "When the water becomes too warm, typically just one or two degrees above the normal summer maximum for several weeks, this partnership breaks down. The stressed corals expel the algae, losing both their colour and their main food source. The white skeleton becomes visible through the transparent tissue, a process known as bleaching. Bleached corals are not immediately dead. If temperatures return to normal quickly, the algae can recolonise and the corals may recover. If the heat lasts too long, they starve and die.",
+   "Mass bleaching events, once rare, have become increasingly frequent as ocean temperatures have risen due to climate change. Australia's Great Barrier Reef, the largest reef system on Earth, experienced major bleaching in 2016 and 2017, and again in 2020, 2022 and 2024. In 2024, scientists confirmed that the world was experiencing its fourth global bleaching event, affecting reefs in dozens of countries across every ocean basin.",
+   "Recovery takes time. Fast-growing corals may return within a decade, but repeated heatwaves leave less and less time between events. Researchers fear that if warming continues at current rates, most of the world's reefs could be severely degraded within this century.",
+   "Scientists are exploring ways to help, from breeding heat-tolerant corals to shading reefs and reducing local pressures such as pollution and overfishing, which make corals less resilient. Yet nearly all experts agree that such measures can only buy time. The long-term survival of coral reefs depends on rapidly reducing the greenhouse gas emissions that are warming the oceans."
+  ],
+  "questions": [
+   {
+    "prompt": "Coral reefs cover a large part of the ocean floor.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "1%-дан аз.",
+    "evidence": "cover less than one per cent of the ocean floor"
+   },
+   {
+    "prompt": "What share of marine species do reefs support?",
+    "options": [
+     "About 1%",
+     "Half",
+     "Almost all",
+     "Roughly a quarter"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "roughly a quarter of all known marine species",
+    "explain_kk": "Төрттен бірі."
+   },
+   {
+    "prompt": "What are corals, according to the text?",
+    "options": [
+     "Plants",
+     "Rocks",
+     "Animals",
+     "Fungi"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "corals are animals, not plants or rocks",
+    "explain_kk": "Жануарлар."
+   },
+   {
+    "prompt": "What do the algae provide to the coral?",
+    "options": [
+     "Shelter",
+     "Most of its food and colour",
+     "A hard skeleton",
+     "Oxygen only"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "provide the coral with most of its food through photosynthesis, as well as its bright colours",
+    "explain_kk": "Қорек пен түс."
+   },
+   {
+    "prompt": "What triggers bleaching?",
+    "options": [
+     "Water slightly warmer than normal for several weeks",
+     "Cold water",
+     "Strong waves",
+     "Too much light at night"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "one or two degrees above the normal summer maximum for several weeks",
+    "explain_kk": "Судың жылынуы."
+   },
+   {
+    "prompt": "Bleached corals are always already dead.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірден өлмейді.",
+    "evidence": "Bleached corals are not immediately dead"
+   },
+   {
+    "prompt": "When can bleached corals recover?",
+    "options": [
+     "Never",
+     "Only in winter",
+     "If fish return",
+     "If temperatures return to normal quickly"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "If temperatures return to normal quickly, the algae can recolonise",
+    "explain_kk": "Температура тез қалпына келсе."
+   },
+   {
+    "prompt": "The Great Barrier Reef experienced bleaching in 2024.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "2024 жылы да.",
+    "evidence": "again in 2020, 2022 and 2024"
+   },
+   {
+    "prompt": "Why is recovery becoming harder?",
+    "options": [
+     "Corals grow slower now",
+     "Tourists damage them",
+     "Repeated heatwaves leave less time between events",
+     "Algae have disappeared"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "repeated heatwaves leave less and less time between events",
+    "explain_kk": "Аралық уақыт қысқарады."
+   },
+   {
+    "prompt": "What do experts agree about local measures?",
+    "options": [
+     "They will solve the problem",
+     "They can only buy time",
+     "They are useless",
+     "They are too expensive"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "such measures can only buy time",
+    "explain_kk": "Тек уақыт ұтады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Corals expel the algae when they are ___. (1 word)",
+    "accept": [
+     "stressed"
+    ],
+    "focus": "vocab",
+    "evidence": "The stressed corals expel the algae",
+    "explain_kk": "stressed – күйзелген."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Pollution and overfishing make corals less ___. (1 word)",
+    "accept": [
+     "resilient"
+    ],
+    "focus": "vocab",
+    "evidence": "make corals less resilient",
+    "explain_kk": "resilient – төзімді."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "marine",
+    "ipa": "/məˈriːn/",
+    "pos": "adjective",
+    "kk": "теңіз",
+    "example": "Marine life."
+   },
+   {
+    "word": "fisheries",
+    "ipa": "/ˈfɪʃəriz/",
+    "pos": "noun",
+    "kk": "балық шаруашылығы",
+    "example": "Coastal fisheries."
+   },
+   {
+    "word": "ghostly",
+    "ipa": "/ˈɡəʊstli/",
+    "pos": "adjective",
+    "kk": "елестей",
+    "example": "A ghostly figure."
+   },
+   {
+    "word": "polyps",
+    "ipa": "/ˈpɒlɪps/",
+    "pos": "noun",
+    "kk": "полиптер",
+    "example": "Coral polyps."
+   },
+   {
+    "word": "skeletons",
+    "ipa": "/ˈskelɪtnz/",
+    "pos": "noun",
+    "kk": "қаңқалар",
+    "example": "Coral skeletons."
+   },
+   {
+    "word": "photosynthesis",
+    "ipa": "/ˌfəʊtəʊˈsɪnθəsɪs/",
+    "pos": "noun",
+    "kk": "фотосинтез",
+    "example": "Plants use photosynthesis."
+   },
+   {
+    "word": "expel",
+    "ipa": "/ɪkˈspel/",
+    "pos": "verb",
+    "kk": "шығарып тастау",
+    "example": "Expel a student."
+   },
+   {
+    "word": "recolonise",
+    "ipa": "/riːˈkɒlənaɪz/",
+    "pos": "verb",
+    "kk": "қайта мекендеу",
+    "example": "Plants recolonise the land."
+   },
+   {
+    "word": "degraded",
+    "ipa": "/dɪˈɡreɪdɪd/",
+    "pos": "adjective",
+    "kk": "тозған",
+    "example": "Degraded land."
+   },
+   {
+    "word": "heat-tolerant",
+    "ipa": "/ˈhiːt ˌtɒlərənt/",
+    "pos": "adjective",
+    "kk": "ыстыққа төзімді",
+    "example": "Heat-tolerant plants."
+   },
+   {
+    "word": "resilient",
+    "ipa": "/rɪˈzɪliənt/",
+    "pos": "adjective",
+    "kk": "төзімді",
+    "example": "Resilient communities."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-168",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "tech",
+  "title": "Are electric cars really cleaner?",
+  "minutes": 11,
+  "text": [
+   "Electric cars are often promoted as a key solution to climate change. They produce no exhaust fumes, and in cities they reduce local air pollution and noise. Critics, however, argue that their green image is misleading. Building them requires large amounts of energy and raw materials, and the electricity they use may come from burning coal. So are electric vehicles really better for the planet?",
+   "The answer depends on looking at the whole life cycle of a car, from mining the materials and manufacturing the vehicle to driving it and eventually recycling it. On this measure, electric cars start with a disadvantage. Producing a large battery is energy-intensive, so an electric car typically causes more emissions in the factory than a comparable petrol car. Some studies estimate that the manufacturing emissions of an electric car can be thirty to sixty per cent higher.",
+   "Once on the road, however, the picture changes. An electric motor is far more efficient than a combustion engine, which wastes most of the energy in its fuel as heat. Even when the electricity comes partly from fossil fuels, an electric car usually produces fewer emissions per kilometre. After a certain distance, often estimated at between one and two years of normal driving, the electric car 'pays back' its extra manufacturing emissions and becomes cleaner overall. Over its full life, most analyses find that it produces significantly lower emissions than a petrol or diesel car.",
+   "How much lower depends heavily on the electricity grid. In a country like Norway, where almost all power comes from hydroelectric plants, an electric car is dramatically cleaner. In countries that rely mainly on coal, the advantage is much smaller, though as grids shift towards renewable energy, the same car becomes cleaner every year.",
+   "Other concerns are not about carbon. Batteries require metals such as lithium, cobalt and nickel. Mining them can damage ecosystems and consume large amounts of water, and some cobalt has been linked to dangerous working conditions and child labour in the Democratic Republic of Congo. Manufacturers are developing batteries that use less cobalt, and recycling could eventually recover a large share of these materials.",
+   "Finally, some experts warn that replacing every petrol car with an electric one is not enough. Cars of any kind take up urban space and require roads and parking. The cleanest kilometre, they argue, is often the one travelled by bus, train, bicycle or on foot."
+  ],
+  "questions": [
+   {
+    "prompt": "Electric cars produce no exhaust fumes.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Пайдаланылған газ жоқ.",
+    "evidence": "They produce no exhaust fumes"
+   },
+   {
+    "prompt": "What does a 'life cycle' assessment include?",
+    "options": [
+     "Mining, manufacturing, driving and recycling",
+     "Only driving",
+     "Only the factory",
+     "Only the battery"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "from mining the materials and manufacturing the vehicle to driving it and eventually recycling it",
+    "explain_kk": "Толық өмірлік цикл."
+   },
+   {
+    "prompt": "Why do electric cars start with a disadvantage?",
+    "options": [
+     "They are slower",
+     "They are heavier to drive",
+     "They need more paint",
+     "Producing the battery is energy-intensive"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Producing a large battery is energy-intensive",
+    "explain_kk": "Батарея өндірісі энергияны көп қажет етеді."
+   },
+   {
+    "prompt": "Manufacturing an electric car may cause 30–60% more emissions than a petrol car.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "30–60% жоғары.",
+    "evidence": "can be thirty to sixty per cent higher"
+   },
+   {
+    "prompt": "Why is an electric motor more efficient?",
+    "options": [
+     "It is smaller",
+     "It uses no electricity",
+     "Combustion engines waste most energy as heat",
+     "It is newer"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "a combustion engine, which wastes most of the energy in its fuel as heat",
+    "explain_kk": "Жылуға шығын аз."
+   },
+   {
+    "prompt": "What does 'pays back' mean in this context?",
+    "options": [
+     "Returns money to the buyer",
+     "Compensates for its extra manufacturing emissions",
+     "Repays a loan",
+     "Sells its battery"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "'pays back' its extra manufacturing emissions",
+    "explain_kk": "Артық шығарындыны өтейді."
+   },
+   {
+    "prompt": "Why is an electric car especially clean in Norway?",
+    "options": [
+     "Almost all power comes from hydroelectric plants",
+     "Norwegians drive less",
+     "Cars are smaller",
+     "It is cold"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "almost all power comes from hydroelectric plants",
+    "explain_kk": "Гидроэнергия."
+   },
+   {
+    "prompt": "In coal-dependent countries, electric cars have no advantage at all.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Артықшылық аз, бірақ бар.",
+    "evidence": "the advantage is much smaller"
+   },
+   {
+    "prompt": "What concern about cobalt is mentioned?",
+    "options": [
+     "It is too cheap",
+     "It causes fires",
+     "It is radioactive",
+     "Links to dangerous work and child labour"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "linked to dangerous working conditions and child labour",
+    "explain_kk": "Қауіпті еңбек, бала еңбегі."
+   },
+   {
+    "prompt": "Electric cars are cheaper to buy than petrol cars everywhere.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде айтылмаған."
+   },
+   {
+    "prompt": "What is the main point of the final paragraph?",
+    "options": [
+     "Everyone should buy an electric car",
+     "Buses are dangerous",
+     "Replacing cars is not enough; other transport is often cleaner",
+     "Roads should be wider"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "The cleanest kilometre, they argue, is often the one travelled by bus, train, bicycle or on foot",
+    "explain_kk": "Қоғамдық көлік таза."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Recycling could eventually ___ a large share of battery materials. (1 word)",
+    "accept": [
+     "recover"
+    ],
+    "focus": "vocab",
+    "evidence": "recycling could eventually recover a large share",
+    "explain_kk": "recover – қайта алу."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "exhaust",
+    "ipa": "/ɪɡˈzɔːst/",
+    "pos": "noun",
+    "kk": "пайдаланылған газ",
+    "example": "Exhaust fumes."
+   },
+   {
+    "word": "fumes",
+    "ipa": "/fjuːmz/",
+    "pos": "noun",
+    "kk": "түтін, газ",
+    "example": "Toxic fumes."
+   },
+   {
+    "word": "raw materials",
+    "ipa": "/rɔː məˈtɪəriəlz/",
+    "pos": "noun",
+    "kk": "шикізат",
+    "example": "Raw materials for industry."
+   },
+   {
+    "word": "intensive",
+    "ipa": "/ɪnˈtensɪv/",
+    "pos": "adjective",
+    "kk": "қарқынды, көп қажет ететін",
+    "example": "Energy-intensive production."
+   },
+   {
+    "word": "comparable",
+    "ipa": "/ˈkɒmpərəbl/",
+    "pos": "adjective",
+    "kk": "салыстырмалы",
+    "example": "A comparable price."
+   },
+   {
+    "word": "combustion",
+    "ipa": "/kəmˈbʌstʃən/",
+    "pos": "noun",
+    "kk": "жану",
+    "example": "A combustion engine."
+   },
+   {
+    "word": "fossil fuels",
+    "ipa": "/ˈfɒsl fjuːəlz/",
+    "pos": "noun",
+    "kk": "қазба отын",
+    "example": "Coal and oil are fossil fuels."
+   },
+   {
+    "word": "hydroelectric",
+    "ipa": "/ˌhaɪdrəʊɪˈlektrɪk/",
+    "pos": "adjective",
+    "kk": "гидроэлектр",
+    "example": "A hydroelectric dam."
+   },
+   {
+    "word": "ecosystems",
+    "ipa": "/ˈiːkəʊsɪstəmz/",
+    "pos": "noun",
+    "kk": "экожүйелер",
+    "example": "Fragile ecosystems."
+   },
+   {
+    "word": "labour",
+    "ipa": "/ˈleɪbə/",
+    "pos": "noun",
+    "kk": "еңбек",
+    "example": "Child labour is illegal."
+   },
+   {
+    "word": "urban",
+    "ipa": "/ˈɜːbən/",
+    "pos": "adjective",
+    "kk": "қалалық",
+    "example": "Urban areas."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "b2-r-169",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Kenesary: the last khan of the Kazakhs",
+  "minutes": 11,
+  "text": [
+   "In the first half of the nineteenth century, the Russian Empire was steadily extending its control over the Kazakh steppe. The traditional power of the khans was abolished, new administrative districts were created, and fortresses were built deep in Kazakh lands. It was against this background that Kenesary Kasymov led the largest and longest Kazakh uprising of the century, a struggle that has made him one of the most important and debated figures in Kazakh history.",
+   "Kenesary was born in 1802 into a family of distinguished descent: he was a grandson of Ablai Khan, the eighteenth-century ruler who had united much of the steppe. His father and brothers had already resisted Russian expansion, and several had been killed in the process. When Kenesary took up the struggle in 1837, he sought to restore the independence and unity of the Kazakh Khanate.",
+   "In 1841, representatives of the three Kazakh zhuzes proclaimed him khan, making him the last Kazakh ruler to hold the title. Kenesary did more than wage war. He attempted to build state institutions: he organised a council, collected taxes, appointed officials, encouraged agriculture and maintained diplomatic contacts with neighbouring states, including the Khanates of Khiva and Kokand. His army, which at times numbered around twenty thousand fighters, used mobile tactics suited to the steppe, attacking fortresses and supply lines and retreating before larger forces could respond.",
+   "Despite early successes, Kenesary faced growing difficulties. Russian forces built more fortifications and pressed into the steppe from several directions. Not all Kazakh clans supported him; some leaders preferred to cooperate with the Russian authorities, while others resented his demands for taxes and soldiers. Gradually he was pushed south towards the mountains.",
+   "In 1847, during a campaign against the Kyrgyz, Kenesary was captured and killed. His head was reportedly sent to Russian officials, and its fate remains unknown; searches for it have continued into modern times.",
+   "Assessments of Kenesary have changed with political circumstances. In the Soviet period, he was at times described as a feudal reactionary who opposed progress, and historians who praised him risked persecution. Since independence, he has been rehabilitated as a national hero who fought for freedom. A monument to him stands in Astana. Some historians call for a balanced view that recognises both his courage and the violence of the war, including conflicts with other peoples of the region. Either way, his life raises enduring questions about independence, unity and the cost of resistance."
+  ],
+  "questions": [
+   {
+    "prompt": "The Russian Empire abolished the traditional power of the khans.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Хандық билік жойылды.",
+    "evidence": "The traditional power of the khans was abolished"
+   },
+   {
+    "prompt": "Who was Kenesary's grandfather?",
+    "options": [
+     "Abai",
+     "Ablai Khan",
+     "Kasym Khan",
+     "Kenesary had no famous relatives"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "he was a grandson of Ablai Khan",
+    "explain_kk": "Абылай хан."
+   },
+   {
+    "prompt": "What was Kenesary's aim when he began the struggle?",
+    "options": [
+     "To restore the independence and unity of the Khanate",
+     "To join Russia",
+     "To conquer China",
+     "To become rich"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "he sought to restore the independence and unity of the Kazakh Khanate",
+    "explain_kk": "Тәуелсіздік пен бірлік."
+   },
+   {
+    "prompt": "Kenesary was proclaimed khan in 1841.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1841.",
+    "evidence": "In 1841, representatives of the three Kazakh zhuzes proclaimed him khan"
+   },
+   {
+    "prompt": "Which of these did Kenesary NOT do, according to the text?",
+    "options": [
+     "Collect taxes",
+     "Appoint officials",
+     "Encourage agriculture",
+     "Build railways"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "he organised a council, collected taxes, appointed officials, encouraged agriculture",
+    "explain_kk": "Темір жол аталмаған."
+   },
+   {
+    "prompt": "What tactics did his army use?",
+    "options": [
+     "Long sieges",
+     "Naval battles",
+     "Mobile tactics, attacking and retreating",
+     "Trench warfare"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "used mobile tactics suited to the steppe",
+    "explain_kk": "Жылжымалы тактика."
+   },
+   {
+    "prompt": "All Kazakh clans supported Kenesary.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бәрі қолдамаған.",
+    "evidence": "Not all Kazakh clans supported him"
+   },
+   {
+    "prompt": "Why did some Kazakhs resent Kenesary?",
+    "options": [
+     "He was too young",
+     "His demands for taxes and soldiers",
+     "He was foreign",
+     "He lived in the city"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "others resented his demands for taxes and soldiers",
+    "explain_kk": "Салық пен әскер талабы."
+   },
+   {
+    "prompt": "Kenesary's head has been found and buried in Astana.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгісіз.",
+    "evidence": "its fate remains unknown"
+   },
+   {
+    "prompt": "How was Kenesary sometimes described in the Soviet period?",
+    "options": [
+     "As a feudal reactionary",
+     "As a national hero",
+     "As a poet",
+     "As a scientist"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "described as a feudal reactionary who opposed progress",
+    "explain_kk": "Феодал-реакционер."
+   },
+   {
+    "prompt": "What do some historians call for today?",
+    "options": [
+     "Forgetting Kenesary",
+     "Removing his monument",
+     "Declaring him a saint",
+     "A balanced view of his courage and the war's violence"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "call for a balanced view that recognises both his courage and the violence of the war",
+    "explain_kk": "Теңгерімді көзқарас."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Since independence, Kenesary has been ___ as a national hero. (1 word)",
+    "accept": [
+     "rehabilitated"
+    ],
+    "focus": "vocab",
+    "evidence": "he has been rehabilitated as a national hero",
+    "explain_kk": "rehabilitate – ақтау."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "abolished",
+    "ipa": "/əˈbɒlɪʃt/",
+    "pos": "verb",
+    "kk": "жойылды",
+    "example": "Slavery was abolished."
+   },
+   {
+    "word": "fortresses",
+    "ipa": "/ˈfɔːtrəsɪz/",
+    "pos": "noun",
+    "kk": "бекіністер",
+    "example": "Stone fortresses."
+   },
+   {
+    "word": "uprising",
+    "ipa": "/ˈʌpraɪzɪŋ/",
+    "pos": "noun",
+    "kk": "көтеріліс",
+    "example": "A popular uprising."
+   },
+   {
+    "word": "distinguished",
+    "ipa": "/dɪˈstɪŋɡwɪʃt/",
+    "pos": "adjective",
+    "kk": "атақты, текті",
+    "example": "A distinguished family."
+   },
+   {
+    "word": "proclaimed",
+    "ipa": "/prəˈkleɪmd/",
+    "pos": "verb",
+    "kk": "жариялады",
+    "example": "He was proclaimed king."
+   },
+   {
+    "word": "wage",
+    "ipa": "/weɪdʒ/",
+    "pos": "verb",
+    "kk": "жүргізу (соғыс)",
+    "example": "Wage war."
+   },
+   {
+    "word": "tactics",
+    "ipa": "/ˈtæktɪks/",
+    "pos": "noun",
+    "kk": "тактика",
+    "example": "Military tactics."
+   },
+   {
+    "word": "resented",
+    "ipa": "/rɪˈzentɪd/",
+    "pos": "verb",
+    "kk": "наразы болды",
+    "example": "They resented the new tax."
+   },
+   {
+    "word": "reactionary",
+    "ipa": "/riˈækʃənri/",
+    "pos": "noun",
+    "kk": "кертартпа",
+    "example": "A political reactionary."
+   },
+   {
+    "word": "persecution",
+    "ipa": "/ˌpɜːsɪˈkjuːʃn/",
+    "pos": "noun",
+    "kk": "қуғын-сүргін",
+    "example": "Religious persecution."
+   },
+   {
+    "word": "rehabilitated",
+    "ipa": "/ˌriːəˈbɪlɪteɪtɪd/",
+    "pos": "verb",
+    "kk": "ақталды",
+    "example": "He was rehabilitated after his death."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on historical sources about Kenesary Kasymov"
+  }
+ },
+ {
+  "id": "b2-r-170",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "society",
+  "title": "Should homework be abolished?",
+  "minutes": 11,
+  "text": [
+   "Few school topics provoke as much argument among parents, teachers and students as homework. Some see it as an essential way to practise skills and develop discipline. Others regard it as a source of stress and family conflict that eats into time for sleep, play and rest. Several schools and even some countries have experimented with reducing or abolishing it. What does the evidence actually say?",
+   "The most widely cited research comes from the American psychologist Harris Cooper, who reviewed dozens of studies in the 1980s and again in 2006. His conclusions were nuanced. For secondary school students, there was a positive relationship between homework and achievement, though it weakened when students did very large amounts. For primary school children, however, the link between homework and academic results was weak or close to zero.",
+   "Why might homework help older students more? One reason is that teenagers are better at working independently and managing their time. Homework at this level can provide the repeated practice needed to master complex material, such as mathematics or a foreign language. For young children, by contrast, short attention spans and less developed study skills may limit the benefits, and too much homework may create negative attitudes towards learning.",
+   "Some educators recommend the so-called 'ten-minute rule', which suggests about ten minutes of homework per night for each school year: ten minutes in the first year, twenty in the second, and so on up to around two hours in the final year. The guideline is not based on precise science, but it reflects the idea that the amount should grow gradually.",
+   "The type of homework matters as much as the quantity. Tasks that simply repeat classwork mechanically, or that require parents to do much of the work, are of little value. By contrast, short tasks that ask students to retrieve information from memory, to read for pleasure or to apply ideas in new contexts tend to be more effective. Many researchers also note that homework can increase inequality: students with quiet study spaces and educated parents benefit more than those without.",
+   "International comparisons complicate the picture. Students in Finland, which has long performed well in international tests, receive relatively little homework, while students in some other high-performing systems receive a great deal. This suggests that homework alone does not explain educational success. Instead of asking whether homework should exist, experts increasingly ask what kind, how much and for whom."
+  ],
+  "questions": [
+   {
+    "prompt": "What are the two main views of homework described in the first paragraph?",
+    "options": [
+     "Cheap or expensive",
+     "Easy or difficult",
+     "Essential practice or a source of stress",
+     "Old or modern"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Some see it as an essential way to practise skills",
+    "explain_kk": "Пайдалы не стресс көзі."
+   },
+   {
+    "prompt": "What did Cooper find for secondary school students?",
+    "options": [
+     "No relationship",
+     "A positive relationship with achievement",
+     "A negative relationship",
+     "Only stress"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "For secondary school students, there was a positive relationship between homework and achievement",
+    "explain_kk": "Оң байланыс."
+   },
+   {
+    "prompt": "Cooper found a strong benefit of homework for primary school children.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлсіз не жоқ.",
+    "evidence": "the link between homework and academic results was weak or close to zero"
+   },
+   {
+    "prompt": "Very large amounts of homework further increased the benefits for older students.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Әлсіреді.",
+    "evidence": "though it weakened when students did very large amounts"
+   },
+   {
+    "prompt": "Why might homework help teenagers more?",
+    "options": [
+     "They are better at working independently",
+     "They have more free time",
+     "Their teachers are stricter",
+     "Their homework is easier"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "teenagers are better at working independently and managing their time",
+    "explain_kk": "Өз бетінше жұмыс."
+   },
+   {
+    "prompt": "What risk is mentioned for young children?",
+    "options": [
+     "They may become too clever",
+     "They may stop sleeping",
+     "They may skip school",
+     "They may develop negative attitudes towards learning"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "too much homework may create negative attitudes towards learning",
+    "explain_kk": "Оқуға теріс көзқарас."
+   },
+   {
+    "prompt": "According to the ten-minute rule, how much homework would a fifth-year student have?",
+    "options": [
+     "Ten minutes",
+     "Thirty minutes",
+     "Fifty minutes",
+     "Two hours"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "about ten minutes of homework per night for each school year",
+    "explain_kk": "5 × 10 = 50 минут."
+   },
+   {
+    "prompt": "The ten-minute rule is based on precise scientific research.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Нақты ғылымға негізделмеген.",
+    "evidence": "The guideline is not based on precise science"
+   },
+   {
+    "prompt": "Which type of homework tends to be more effective?",
+    "options": [
+     "Mechanical repetition",
+     "Retrieval, reading for pleasure and applying ideas",
+     "Tasks done by parents",
+     "Long copying tasks"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "ask students to retrieve information from memory, to read for pleasure or to apply ideas in new contexts",
+    "explain_kk": "Еске түсіру, оқу, қолдану."
+   },
+   {
+    "prompt": "Why can homework increase inequality?",
+    "options": [
+     "Students with good conditions at home benefit more",
+     "Rich students skip it",
+     "Teachers prefer some students",
+     "It costs money"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "students with quiet study spaces and educated parents benefit more",
+    "explain_kk": "Үй жағдайы әртүрлі."
+   },
+   {
+    "prompt": "What does the Finland example suggest?",
+    "options": [
+     "More homework is always better",
+     "Finland bans schools",
+     "Tests are unreliable",
+     "Homework alone does not explain educational success"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "homework alone does not explain educational success",
+    "explain_kk": "Үй жұмысы ғана шешпейді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Cooper's conclusions were ___, not simple. (1 word)",
+    "accept": [
+     "nuanced"
+    ],
+    "focus": "vocab",
+    "evidence": "His conclusions were nuanced",
+    "explain_kk": "nuanced – жан-жақты, нәзік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "provoke",
+    "ipa": "/prəˈvəʊk/",
+    "pos": "verb",
+    "kk": "тудыру",
+    "example": "Provoke a debate."
+   },
+   {
+    "word": "discipline",
+    "ipa": "/ˈdɪsəplɪn/",
+    "pos": "noun",
+    "kk": "тәртіп",
+    "example": "Self-discipline is important."
+   },
+   {
+    "word": "abolishing",
+    "ipa": "/əˈbɒlɪʃɪŋ/",
+    "pos": "verb",
+    "kk": "жою",
+    "example": "Abolishing the death penalty."
+   },
+   {
+    "word": "achievement",
+    "ipa": "/əˈtʃiːvmənt/",
+    "pos": "noun",
+    "kk": "жетістік",
+    "example": "Academic achievement."
+   },
+   {
+    "word": "master",
+    "ipa": "/ˈmɑːstə/",
+    "pos": "verb",
+    "kk": "меңгеру",
+    "example": "Master a language."
+   },
+   {
+    "word": "attention spans",
+    "ipa": "/əˈtenʃn spænz/",
+    "pos": "noun",
+    "kk": "зейін ұзақтығы",
+    "example": "Children have short attention spans."
+   },
+   {
+    "word": "guideline",
+    "ipa": "/ˈɡaɪdlaɪn/",
+    "pos": "noun",
+    "kk": "нұсқаулық",
+    "example": "Follow the guideline."
+   },
+   {
+    "word": "mechanically",
+    "ipa": "/məˈkænɪkli/",
+    "pos": "adverb",
+    "kk": "механикалық түрде",
+    "example": "Repeat mechanically."
+   },
+   {
+    "word": "retrieve",
+    "ipa": "/rɪˈtriːv/",
+    "pos": "verb",
+    "kk": "еске түсіру, алу",
+    "example": "Retrieve information."
+   },
+   {
+    "word": "inequality",
+    "ipa": "/ˌɪnɪˈkwɒləti/",
+    "pos": "noun",
+    "kk": "теңсіздік",
+    "example": "Social inequality."
+   },
+   {
+    "word": "complicate",
+    "ipa": "/ˈkɒmplɪkeɪt/",
+    "pos": "verb",
+    "kk": "күрделендіру",
+    "example": "Don't complicate things."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,1350 @@
+[
+ {
+  "id": "c1-r-226",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "history",
+  "title": "The Columbian Exchange: how 1492 reshaped the world's plates and populations",
+  "minutes": 13,
+  "text": [
+   "It is hard to imagine Italian cuisine without tomatoes, Indian curries without chilli peppers or Irish history without the potato. Yet before the end of the fifteenth century, none of these plants grew outside the Americas. Conversely, there were no horses, cattle, pigs, wheat or coffee in the Americas. The transfer of plants, animals, people and diseases between the hemispheres that followed Christopher Columbus's voyage of 1492 was named the 'Columbian Exchange' by the historian Alfred Crosby in 1972. It was arguably the most important ecological event since the end of the last ice age.",
+   "For the indigenous peoples of the Americas, the most devastating element of the exchange was invisible. Europeans brought diseases such as smallpox, measles and influenza, to which the inhabitants of the Americas had no previous exposure and therefore no acquired immunity. Epidemics swept through communities, often ahead of the Europeans themselves. Estimates of the population before contact vary enormously, but many historians believe that in the century after 1492 the indigenous population declined by a very large majority, perhaps as much as ninety per cent in some regions. The collapse was not caused by disease alone; war, enslavement, forced labour and famine compounded it.",
+   "The consequences extended even to the atmosphere. Some researchers have argued that as farmland was abandoned, forests regrew across large areas of the Americas, absorbing enough carbon dioxide to cause a measurable dip in atmospheric levels recorded in Antarctic ice around 1610. The claim remains debated, but it illustrates the scale of the demographic catastrophe.",
+   "In the other direction, American crops transformed diets and economies across Europe, Africa and Asia. Maize and cassava became staple foods in much of Africa. The potato, which produces more calories per hectare than most grains and grows in poor soils, spread through northern Europe. One economic study has estimated that the potato alone accounts for around a quarter of the growth in the Old World's population between 1700 and 1900. Chilli peppers, carried by Portuguese traders, were enthusiastically adopted in India, Thailand and Sichuan, where they are now regarded as traditional.",
+   "The exchange also shaped one of history's greatest crimes. Sugar cane, originally from Asia, flourished in the Caribbean and Brazil, but its cultivation required intensive labour. As indigenous populations collapsed, European planters turned to enslaved Africans. Over roughly three and a half centuries, more than twelve million Africans were forcibly transported across the Atlantic, the majority to work on sugar plantations.",
+   "Animals brought from Europe had equally profound effects. Horses, which escaped or were acquired by indigenous peoples, transformed the cultures of the North American Great Plains, enabling new forms of hunting, trade and warfare within a few generations. Cattle and pigs, meanwhile, multiplied rapidly in landscapes without established predators, altering vegetation and competing with native species.",
+   "The Columbian Exchange reminds us that globalisation is not a recent phenomenon. Its legacy is present in almost every meal we eat, and in the tragic demographic and social history of entire continents."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To describe Columbus's voyage in detail",
+     "To explain the global ecological and human consequences of the Columbian Exchange",
+     "To list traditional recipes",
+     "To compare European and American farming methods"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "It was arguably the most important ecological event since the end of the last ice age",
+    "explain_kk": "Колумб алмасуының салдары."
+   },
+   {
+    "prompt": "Tomatoes grew in Italy before 1492.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Америкадан тыс өспеген.",
+    "evidence": "before the end of the fifteenth century, none of these plants grew outside the Americas"
+   },
+   {
+    "prompt": "Why were European diseases so deadly in the Americas?",
+    "options": [
+     "The diseases were new and people had no acquired immunity",
+     "Europeans used them deliberately as weapons",
+     "The climate made them worse",
+     "There were no doctors"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "no previous exposure and therefore no acquired immunity",
+    "explain_kk": "Иммунитет болмаған."
+   },
+   {
+    "prompt": "According to the text, disease was the only cause of the population collapse.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тек ауру емес.",
+    "evidence": "The collapse was not caused by disease alone"
+   },
+   {
+    "prompt": "The word 'compounded' in paragraph 2 is closest in meaning to",
+    "options": [
+     "prevented",
+     "explained",
+     "replaced",
+     "made worse"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "war, enslavement, forced labour and famine compounded it",
+    "explain_kk": "compound – күшейту, ушықтыру."
+   },
+   {
+    "prompt": "What is claimed about the dip in carbon dioxide around 1610?",
+    "options": [
+     "It was caused by volcanic eruptions",
+     "It was proved beyond doubt",
+     "It resulted from forests regrowing on abandoned farmland",
+     "It happened only in Europe"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "as farmland was abandoned, forests regrew",
+    "explain_kk": "Ормандардың қайта өсуі."
+   },
+   {
+    "prompt": "What is the writer's attitude to the carbon dioxide claim?",
+    "options": [
+     "Fully certain",
+     "Cautious, noting it is debated but illustrative",
+     "Dismissive",
+     "Uninterested"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "The claim remains debated, but it illustrates the scale",
+    "explain_kk": "Сақтықпен."
+   },
+   {
+    "prompt": "Why did the potato spread in northern Europe?",
+    "options": [
+     "It produces many calories per hectare and grows in poor soils",
+     "It was fashionable",
+     "It was required by law",
+     "It tasted like wheat"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "produces more calories per hectare than most grains and grows in poor soils",
+    "explain_kk": "Калориясы мол, жерге талғамайды."
+   },
+   {
+    "prompt": "Chilli peppers reached India through Portuguese traders.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Chilli peppers, carried by Portuguese traders"
+   },
+   {
+    "prompt": "How was sugar cultivation linked to slavery?",
+    "options": [
+     "Sugar was grown only in Africa",
+     "Enslaved people refused sugar",
+     "Sugar replaced slavery",
+     "Intensive labour needs led planters to use enslaved Africans"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "European planters turned to enslaved Africans",
+    "explain_kk": "Қант плантациялары – құл еңбегі."
+   },
+   {
+    "prompt": "What effect did horses have on the Great Plains?",
+    "options": [
+     "They destroyed indigenous cultures immediately",
+     "They were never adopted by indigenous peoples",
+     "They transformed hunting, trade and warfare",
+     "They died out quickly"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "enabling new forms of hunting, trade and warfare",
+    "explain_kk": "Аң аулау, сауда, соғысты өзгертті."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The term 'Columbian Exchange' was introduced by the historian Alfred ___. (1 word)",
+    "accept": [
+     "Crosby"
+    ],
+    "focus": "vocab",
+    "evidence": "the historian Alfred Crosby in 1972",
+    "explain_kk": "Кросби."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Maize and cassava became ___ foods in much of Africa. (1 word)",
+    "accept": [
+     "staple"
+    ],
+    "focus": "vocab",
+    "evidence": "became staple foods",
+    "explain_kk": "staple – негізгі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "cuisine",
+    "ipa": "/kwɪˈziːn/",
+    "pos": "noun",
+    "kk": "ас үй, тағам дәстүрі",
+    "example": "Italian cuisine."
+   },
+   {
+    "word": "hemispheres",
+    "ipa": "/ˈhemɪsfɪəz/",
+    "pos": "noun",
+    "kk": "жарты шарлар",
+    "example": "The northern and southern hemispheres."
+   },
+   {
+    "word": "arguably",
+    "ipa": "/ˈɑːɡjuəbli/",
+    "pos": "adverb",
+    "kk": "бәлкім, дәлелдеуге болатындай",
+    "example": "Arguably the best."
+   },
+   {
+    "word": "devastating",
+    "ipa": "/ˈdevəsteɪtɪŋ/",
+    "pos": "adjective",
+    "kk": "жойқын",
+    "example": "A devastating fire."
+   },
+   {
+    "word": "immunity",
+    "ipa": "/ɪˈmjuːnəti/",
+    "pos": "noun",
+    "kk": "иммунитет",
+    "example": "Natural immunity."
+   },
+   {
+    "word": "epidemics",
+    "ipa": "/ˌepɪˈdemɪks/",
+    "pos": "noun",
+    "kk": "індеттер",
+    "example": "Deadly epidemics."
+   },
+   {
+    "word": "compounded",
+    "ipa": "/kəmˈpaʊndɪd/",
+    "pos": "verb",
+    "kk": "ушықтырды",
+    "example": "The error was compounded."
+   },
+   {
+    "word": "demographic",
+    "ipa": "/ˌdeməˈɡræfɪk/",
+    "pos": "adjective",
+    "kk": "демографиялық",
+    "example": "Demographic change."
+   },
+   {
+    "word": "staple",
+    "ipa": "/ˈsteɪpl/",
+    "pos": "adjective",
+    "kk": "негізгі",
+    "example": "A staple diet."
+   },
+   {
+    "word": "forcibly",
+    "ipa": "/ˈfɔːsəbli/",
+    "pos": "adverb",
+    "kk": "күштеп",
+    "example": "Forcibly removed."
+   },
+   {
+    "word": "predators",
+    "ipa": "/ˈpredətəz/",
+    "pos": "noun",
+    "kk": "жыртқыштар",
+    "example": "Natural predators."
+   },
+   {
+    "word": "legacy",
+    "ipa": "/ˈleɡəsi/",
+    "pos": "noun",
+    "kk": "мұра",
+    "example": "A lasting legacy."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-227",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "'Brave New World': a dystopia of pleasure",
+  "minutes": 13,
+  "text": [
+   "When Aldous Huxley published 'Brave New World' in 1932, most fears about the future focused on violent tyranny. Huxley imagined something more unsettling: a society in which people are controlled not by terror but by comfort, and in which they love their own servitude.",
+   "The novel is set in the year 632 'After Ford', a calendar that counts from the introduction of Henry Ford's mass-produced Model T car, and in which Ford has replaced God as an object of reverence. In this World State, human beings are no longer born but manufactured in hatcheries. Embryos are divided into castes, from intelligent Alphas to deliberately stunted Epsilons, and their development is chemically adjusted to suit their future occupations. A single fertilised egg can be made to produce dozens of identical individuals, ideal for factory work.",
+   "Conditioning continues after 'decanting', the novel's word for birth. Children are trained through electric shocks to dislike books and flowers, and taught moral and social slogans through 'hypnopaedia', the repetition of messages during sleep. Adults consume 'soma', a drug that produces pleasant feelings without unpleasant side effects. Family, marriage and long-term relationships have been abolished as sources of instability; casual sexual relationships are encouraged. The state's motto, 'Community, Identity, Stability', sums up its priorities.",
+   "Into this world comes John, known as 'the Savage', who has grown up on a reservation outside the World State, where traditional life, religion and suffering still exist. Having educated himself through an old volume of Shakespeare, he interprets the new world through that language; the novel's title comes from Miranda's exclamation in 'The Tempest'. At first fascinated, he becomes horrified by a society without art, faith, love or genuine choice. In a key debate, a World Controller, Mustapha Mond, defends the system: stability, he argues, requires the sacrifice of high art, science and truth, but it delivers universal contentment. John replies that he claims the right to be unhappy.",
+   "The novel is frequently compared with George Orwell's 'Nineteen Eighty-Four'. Huxley himself, writing to Orwell in 1949, suggested that his own vision was the more likely future, because controlling people through pleasure was more efficient than controlling them through pain. In 1985, the media critic Neil Postman developed the contrast: Orwell feared those who would ban books, while Huxley feared there would be no reason to ban a book, since nobody would want to read one.",
+   "Modern readers often find the book uncomfortably prophetic, pointing to genetic engineering, mood-altering medicines and a culture of endless entertainment. Such parallels should not be pushed too far; Huxley's world is a satire, not a forecast. Yet its central question remains urgent: if a society could guarantee comfort and happiness at the cost of freedom, depth and truth, what reasons would we have to refuse?"
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main focus of the text?",
+    "options": [
+     "Huxley's biography",
+     "The novel's society, its central ideas and its relevance",
+     "The history of Ford cars",
+     "Shakespeare's 'The Tempest'"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "its central question remains urgent",
+    "explain_kk": "Роман мен оның идеялары."
+   },
+   {
+    "prompt": "How does Huxley's imagined control differ from typical fears of his time?",
+    "options": [
+     "It relies on comfort and pleasure rather than terror",
+     "It relies on violence",
+     "It relies on religion",
+     "It relies on war"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "controlled not by terror but by comfort",
+    "explain_kk": "Ләззат арқылы бақылау."
+   },
+   {
+    "prompt": "The calendar in the novel begins with the birth of Henry Ford.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Модель Т көлігінен.",
+    "evidence": "counts from the introduction of Henry Ford's mass-produced Model T car"
+   },
+   {
+    "prompt": "Why are Epsilons deliberately stunted?",
+    "options": [
+     "As punishment",
+     "Because of a disease",
+     "Because they were born naturally",
+     "To suit them to their future occupations"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "chemically adjusted to suit their future occupations",
+    "explain_kk": "Болашақ жұмысына бейімдеу."
+   },
+   {
+    "prompt": "What is 'hypnopaedia'?",
+    "options": [
+     "A drug",
+     "A type of caste",
+     "Teaching through repeated messages during sleep",
+     "A school subject"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the repetition of messages during sleep",
+    "explain_kk": "Ұйқыда үйрету."
+   },
+   {
+    "prompt": "In the World State, family is considered a source of instability.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Family, marriage and long-term relationships have been abolished as sources of instability"
+   },
+   {
+    "prompt": "How did John educate himself?",
+    "options": [
+     "At an Alpha school",
+     "Through an old volume of Shakespeare",
+     "Through hypnopaedia",
+     "By watching films"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Having educated himself through an old volume of Shakespeare",
+    "explain_kk": "Шекспир арқылы."
+   },
+   {
+    "prompt": "What does Mustapha Mond argue?",
+    "options": [
+     "Stability requires sacrificing art, science and truth but brings contentment",
+     "Art is more important than stability",
+     "John should become Controller",
+     "The World State will soon collapse"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "stability, he argues, requires the sacrifice of high art, science and truth",
+    "explain_kk": "Тұрақтылық үшін құрбандық."
+   },
+   {
+    "prompt": "The word 'servitude' in paragraph 1 is closest in meaning to",
+    "options": [
+     "happiness",
+     "leadership",
+     "education",
+     "the state of being controlled by others"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "they love their own servitude",
+    "explain_kk": "servitude – бағыныштылық, құлдық."
+   },
+   {
+    "prompt": "According to Postman, what did Huxley fear?",
+    "options": [
+     "That books would be banned",
+     "That writers would be imprisoned",
+     "That nobody would want to read books",
+     "That libraries would burn"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "nobody would want to read one",
+    "explain_kk": "Ешкім оқығысы келмейді."
+   },
+   {
+    "prompt": "What is the writer's view of modern parallels with the novel?",
+    "options": [
+     "They prove Huxley predicted the future exactly",
+     "They are interesting but should not be pushed too far",
+     "They are completely irrelevant",
+     "They are only about genetics"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "Such parallels should not be pushed too far",
+    "explain_kk": "Асыра сілтемеу керек."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The drug consumed by adults in the novel is called ___. (1 word)",
+    "accept": [
+     "soma"
+    ],
+    "focus": "vocab",
+    "evidence": "Adults consume 'soma'",
+    "explain_kk": "сома."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The novel's title comes from Miranda's exclamation in 'The ___'. (1 word)",
+    "accept": [
+     "Tempest"
+    ],
+    "focus": "vocab",
+    "evidence": "Miranda's exclamation in 'The Tempest'",
+    "explain_kk": "«Дауыл»."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "tyranny",
+    "ipa": "/ˈtɪrəni/",
+    "pos": "noun",
+    "kk": "озбырлық",
+    "example": "A cruel tyranny."
+   },
+   {
+    "word": "unsettling",
+    "ipa": "/ʌnˈsetlɪŋ/",
+    "pos": "adjective",
+    "kk": "мазасыздандыратын",
+    "example": "An unsettling silence."
+   },
+   {
+    "word": "servitude",
+    "ipa": "/ˈsɜːvɪtjuːd/",
+    "pos": "noun",
+    "kk": "бағыныштылық",
+    "example": "A life of servitude."
+   },
+   {
+    "word": "reverence",
+    "ipa": "/ˈrevərəns/",
+    "pos": "noun",
+    "kk": "қастерлеу",
+    "example": "Deep reverence."
+   },
+   {
+    "word": "hatcheries",
+    "ipa": "/ˈhætʃəriz/",
+    "pos": "noun",
+    "kk": "инкубаторлар",
+    "example": "Fish hatcheries."
+   },
+   {
+    "word": "embryos",
+    "ipa": "/ˈembriəʊz/",
+    "pos": "noun",
+    "kk": "эмбриондар",
+    "example": "Human embryos."
+   },
+   {
+    "word": "castes",
+    "ipa": "/kɑːsts/",
+    "pos": "noun",
+    "kk": "касталар",
+    "example": "The caste system."
+   },
+   {
+    "word": "stunted",
+    "ipa": "/ˈstʌntɪd/",
+    "pos": "adjective",
+    "kk": "өсуі тежелген",
+    "example": "Stunted growth."
+   },
+   {
+    "word": "abolished",
+    "ipa": "/əˈbɒlɪʃt/",
+    "pos": "verb",
+    "kk": "жойылды",
+    "example": "Slavery was abolished."
+   },
+   {
+    "word": "contentment",
+    "ipa": "/kənˈtentmənt/",
+    "pos": "noun",
+    "kk": "қанағат",
+    "example": "A feeling of contentment."
+   },
+   {
+    "word": "prophetic",
+    "ipa": "/prəˈfetɪk/",
+    "pos": "adjective",
+    "kk": "болжамды, көрегендік",
+    "example": "A prophetic book."
+   },
+   {
+    "word": "satire",
+    "ipa": "/ˈsætaɪə/",
+    "pos": "noun",
+    "kk": "сатира",
+    "example": "Political satire."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-228",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Lynn Margulis and the bacteria inside our cells",
+  "minutes": 13,
+  "text": [
+   "In 1967, after being rejected by around fifteen scientific journals, a paper by a young American biologist named Lynn Margulis was finally published. Its argument seemed outrageous to many of her colleagues. Some of the most important structures inside the cells of plants and animals, she proposed, had once been independent bacteria that had been swallowed by other cells and, instead of being digested, had remained inside them and become permanent partners.",
+   "The structures in question are mitochondria, which generate most of the chemical energy that cells use, and chloroplasts, which carry out photosynthesis in plants and algae. The idea that they might have originated as free-living organisms was not entirely new; a Russian botanist, Konstantin Mereschkowski, had suggested something similar for chloroplasts in 1905. But such ideas had been largely forgotten, and the prevailing view in biology emphasised gradual change through mutation and competition rather than cooperation between different species.",
+   "Margulis assembled a wide range of evidence for what became known as the endosymbiotic theory. Mitochondria and chloroplasts are surrounded by two membranes, consistent with one organism having been enclosed by another. They reproduce by dividing in two, much as bacteria do, rather than being produced by the cell from scratch. Most strikingly, they contain their own small, circular DNA, similar to that of bacteria and quite distinct from the DNA in the cell's nucleus. Their ribosomes, the structures that make proteins, also resemble bacterial ribosomes.",
+   "The decisive confirmation came from molecular biology. When scientists in the 1970s and 1980s compared genetic sequences, they found that mitochondrial DNA is most closely related to a particular group of bacteria, while chloroplast DNA closely resembles that of cyanobacteria, photosynthetic bacteria that still live in water today. By the 1980s, the theory had moved from the margins to the textbooks.",
+   "The implications are profound. The complex cells that make up all animals, plants and fungi appear to be the product of an ancient merger, perhaps around two billion years ago. Every time we breathe, we are supplying oxygen to the descendants of bacteria living inside our cells. Since mitochondria are passed on through egg cells, mitochondrial DNA is inherited from the mother, a fact that geneticists now use to trace human ancestry.",
+   "Margulis was not always right. Her claim that other cell structures, such as the tiny hair-like projections some cells use to move, also originated from bacteria has not been supported. She was also an outspoken supporter of the Gaia hypothesis, developed with the British scientist James Lovelock, which views the Earth's living and non-living systems as a self-regulating whole, an idea many scientists regard as more metaphor than theory. Her confrontational style made her enemies.",
+   "Yet her central insight changed how biologists think about evolution. Alongside competition, she showed, cooperation and the merging of different organisms have played a creative role in the history of life."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main subject of the text?",
+    "options": [
+     "Margulis's theory that some cell structures originated as bacteria",
+     "How bacteria cause disease",
+     "The Gaia hypothesis",
+     "The history of microscopes"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "had once been independent bacteria",
+    "explain_kk": "Эндосимбиоз теориясы."
+   },
+   {
+    "prompt": "Margulis's 1967 paper was accepted by the first journal she sent it to.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "15 рет қабылданбаған.",
+    "evidence": "after being rejected by around fifteen scientific journals"
+   },
+   {
+    "prompt": "What are mitochondria responsible for?",
+    "options": [
+     "Photosynthesis",
+     "Storing water",
+     "Cell movement",
+     "Producing most of the cell's chemical energy"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "generate most of the chemical energy that cells use",
+    "explain_kk": "Энергия өндіру."
+   },
+   {
+    "prompt": "Margulis was the first person ever to suggest that chloroplasts were once free-living organisms.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Мережковский бұрын айтқан.",
+    "evidence": "Konstantin Mereschkowski, had suggested something similar for chloroplasts in 1905"
+   },
+   {
+    "prompt": "What did the prevailing view in biology emphasise at that time?",
+    "options": [
+     "Cooperation between species",
+     "Sudden creation",
+     "Gradual change through mutation and competition",
+     "The role of viruses"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "emphasised gradual change through mutation and competition",
+    "explain_kk": "Мутация мен бәсекелестік."
+   },
+   {
+    "prompt": "Which piece of evidence is described as most striking?",
+    "options": [
+     "Two membranes",
+     "Their own circular DNA similar to bacteria",
+     "Division in two",
+     "Their size"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Most strikingly, they contain their own small, circular DNA",
+    "explain_kk": "Өз ДНҚ-сы."
+   },
+   {
+    "prompt": "The word 'decisive' in paragraph 4 is closest in meaning to",
+    "options": [
+     "settling the question",
+     "doubtful",
+     "early",
+     "minor"
+    ],
+    "answer": 0,
+    "focus": "vocab",
+    "evidence": "The decisive confirmation came from molecular biology",
+    "explain_kk": "decisive – шешуші."
+   },
+   {
+    "prompt": "Chloroplast DNA resembles that of cyanobacteria.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "chloroplast DNA closely resembles that of cyanobacteria"
+   },
+   {
+    "prompt": "Why is mitochondrial DNA useful for tracing ancestry?",
+    "options": [
+     "It changes every generation",
+     "It is found only in men",
+     "It is identical in all humans",
+     "It is inherited from the mother"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "mitochondrial DNA is inherited from the mother",
+    "explain_kk": "Анадан беріледі."
+   },
+   {
+    "prompt": "Which of Margulis's claims has NOT been supported?",
+    "options": [
+     "Mitochondria came from bacteria",
+     "Chloroplasts came from bacteria",
+     "Hair-like cell projections came from bacteria",
+     "Complex cells resulted from mergers"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "has not been supported",
+    "explain_kk": "Қылшықтар туралы болжам."
+   },
+   {
+    "prompt": "How does the writer evaluate Margulis overall?",
+    "options": [
+     "Mostly wrong",
+     "Sometimes wrong, but her central insight transformed evolutionary thinking",
+     "Entirely correct on every point",
+     "Unimportant"
+    ],
+    "answer": 1,
+    "focus": "attitude",
+    "evidence": "Yet her central insight changed how biologists think about evolution",
+    "explain_kk": "Негізгі идеясы маңызды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Margulis's idea became known as the ___ theory. (1 word)",
+    "accept": [
+     "endosymbiotic"
+    ],
+    "focus": "vocab",
+    "evidence": "known as the endosymbiotic theory",
+    "explain_kk": "endosymbiotic – эндосимбиоздық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The Gaia hypothesis was developed with the British scientist James ___. (1 word)",
+    "accept": [
+     "Lovelock"
+    ],
+    "focus": "vocab",
+    "evidence": "James Lovelock",
+    "explain_kk": "Лавлок."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "outrageous",
+    "ipa": "/aʊtˈreɪdʒəs/",
+    "pos": "adjective",
+    "kk": "шектен шыққан, сұмдық",
+    "example": "An outrageous claim."
+   },
+   {
+    "word": "digested",
+    "ipa": "/daɪˈdʒestɪd/",
+    "pos": "verb",
+    "kk": "қорытылды",
+    "example": "Food is digested."
+   },
+   {
+    "word": "photosynthesis",
+    "ipa": "/ˌfəʊtəʊˈsɪnθəsɪs/",
+    "pos": "noun",
+    "kk": "фотосинтез",
+    "example": "Plants use photosynthesis."
+   },
+   {
+    "word": "prevailing",
+    "ipa": "/prɪˈveɪlɪŋ/",
+    "pos": "adjective",
+    "kk": "басым, үстем",
+    "example": "The prevailing opinion."
+   },
+   {
+    "word": "mutation",
+    "ipa": "/mjuːˈteɪʃn/",
+    "pos": "noun",
+    "kk": "мутация",
+    "example": "A genetic mutation."
+   },
+   {
+    "word": "membranes",
+    "ipa": "/ˈmembreɪnz/",
+    "pos": "noun",
+    "kk": "мембраналар",
+    "example": "Cell membranes."
+   },
+   {
+    "word": "enclosed",
+    "ipa": "/ɪnˈkləʊzd/",
+    "pos": "verb",
+    "kk": "қоршалған",
+    "example": "Enclosed by walls."
+   },
+   {
+    "word": "decisive",
+    "ipa": "/dɪˈsaɪsɪv/",
+    "pos": "adjective",
+    "kk": "шешуші",
+    "example": "A decisive moment."
+   },
+   {
+    "word": "merger",
+    "ipa": "/ˈmɜːdʒə/",
+    "pos": "noun",
+    "kk": "бірігу",
+    "example": "A company merger."
+   },
+   {
+    "word": "ancestry",
+    "ipa": "/ˈænsestri/",
+    "pos": "noun",
+    "kk": "ата-тек",
+    "example": "Human ancestry."
+   },
+   {
+    "word": "outspoken",
+    "ipa": "/aʊtˈspəʊkən/",
+    "pos": "adjective",
+    "kk": "ашық сөйлейтін",
+    "example": "An outspoken critic."
+   },
+   {
+    "word": "confrontational",
+    "ipa": "/ˌkɒnfrʌnˈteɪʃənl/",
+    "pos": "adjective",
+    "kk": "қақтығысқа бейім",
+    "example": "A confrontational style."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-229",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "John Nash and the logic of strategic choice",
+  "minutes": 13,
+  "text": [
+   "In 1950, a 21-year-old graduate student at Princeton University submitted a doctoral thesis just twenty-seven pages long. Its author, John Nash, introduced a concept that would transform economics and influence fields from political science to evolutionary biology. Decades later, in 1994, it earned him a share of the Nobel Prize in economics.",
+   "Nash's work belongs to game theory, the mathematical study of strategic situations in which the outcome for each participant depends on the choices of others. Such 'games' include not only chess or poker but also price competition between firms, negotiations between countries and decisions about whether to cooperate with colleagues.",
+   "His central idea, now called the Nash equilibrium, describes a situation in which no player can improve their outcome by changing their strategy alone, given what everyone else is doing. Each player's choice is the best response to the choices of the others. A simple example is deciding which side of the road to drive on. If everyone else drives on the right, the best choice for you is also to drive on the right; the same is true if everyone drives on the left. Both arrangements are equilibria, which shows that a game can have more than one.",
+   "Nash's most important mathematical achievement was to prove that every game with a finite number of players and strategies has at least one such equilibrium, provided players are allowed to use 'mixed strategies', in other words, to choose randomly between options with particular probabilities. This may sound abstract, but it has practical relevance. Consider a football penalty kick. If a kicker always shot to the same side, the goalkeeper would learn to dive that way. The best strategy for both is to be unpredictable. Remarkably, a study of thousands of penalty kicks by professional players found that their choices came close to the mixed strategies predicted by theory.",
+   "The concept also explains some disappointing outcomes. In many situations, individually rational choices lead to equilibria that are worse for everyone than what cooperation could achieve. Two competing firms might both spend heavily on advertising simply because the other does, although both would be better off spending less.",
+   "Nash equilibrium has limitations. Real people do not always calculate rationally, many games have several possible equilibria with no clear way of choosing between them, and experiments often show people behaving more generously or more erratically than the theory predicts. Nonetheless, the idea has been applied to designing auctions for radio frequencies, analysing arms races and understanding animal behaviour.",
+   "Nash's personal story became widely known through a biography and the 2001 film 'A Beautiful Mind'. In his early thirties he developed schizophrenia and spent years in and out of hospital before gradually recovering. In 2015 he received another major prize, the Abel Prize in mathematics; days later, he and his wife were killed in a taxi accident. His short thesis remains one of the most influential documents in the history of the social sciences."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main focus of the text?",
+    "options": [
+     "The Nash equilibrium and its significance",
+     "Nash's illness",
+     "The rules of football",
+     "The history of Princeton"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "His central idea, now called the Nash equilibrium",
+    "explain_kk": "Нэш тепе-теңдігі."
+   },
+   {
+    "prompt": "Nash's doctoral thesis was very long.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "27 бет қана.",
+    "evidence": "a doctoral thesis just twenty-seven pages long"
+   },
+   {
+    "prompt": "What does game theory study?",
+    "options": [
+     "Only board games",
+     "Gambling addiction",
+     "Sports training",
+     "Strategic situations where outcomes depend on others' choices"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "in which the outcome for each participant depends on the choices of others",
+    "explain_kk": "Стратегиялық жағдайлар."
+   },
+   {
+    "prompt": "In a Nash equilibrium,",
+    "options": [
+     "everyone gets the best possible outcome",
+     "players always cooperate",
+     "no player can do better by changing strategy alone",
+     "one player always wins"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "no player can improve their outcome by changing their strategy alone",
+    "explain_kk": "Жалғыз өзгерту пайда бермейді."
+   },
+   {
+    "prompt": "What does the road example show?",
+    "options": [
+     "Driving on the right is better",
+     "A game can have more than one equilibrium",
+     "Equilibria are impossible",
+     "Drivers are irrational"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "which shows that a game can have more than one",
+    "explain_kk": "Бірнеше тепе-теңдік болуы мүмкін."
+   },
+   {
+    "prompt": "What is a 'mixed strategy'?",
+    "options": [
+     "Choosing randomly between options with certain probabilities",
+     "Using several players",
+     "Changing teams",
+     "Cheating"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "to choose randomly between options with particular probabilities",
+    "explain_kk": "Ықтималдықпен кездейсоқ таңдау."
+   },
+   {
+    "prompt": "Professional penalty takers' choices were close to the theory's predictions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "their choices came close to the mixed strategies predicted by theory"
+   },
+   {
+    "prompt": "Why does the writer mention advertising firms?",
+    "options": [
+     "To explain how to advertise",
+     "To praise competition",
+     "To describe Nash's job",
+     "To show that equilibria can be worse for everyone than cooperation"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "individually rational choices lead to equilibria that are worse for everyone",
+    "explain_kk": "Ынтымақтастықтан нашар нәтиже."
+   },
+   {
+    "prompt": "The word 'erratically' in paragraph 6 is closest in meaning to",
+    "options": [
+     "generously",
+     "slowly",
+     "unpredictably",
+     "logically"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "more generously or more erratically than the theory predicts",
+    "explain_kk": "erratically – тұрақсыз, болжаусыз."
+   },
+   {
+    "prompt": "The Nash equilibrium has been used in designing auctions.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "applied to designing auctions for radio frequencies"
+   },
+   {
+    "prompt": "Nash wrote the screenplay for 'A Beautiful Mind'.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In 2015 Nash received the ___ Prize in mathematics. (1 word)",
+    "accept": [
+     "Abel"
+    ],
+    "focus": "vocab",
+    "evidence": "the Abel Prize in mathematics",
+    "explain_kk": "Абель сыйлығы."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "In his early thirties Nash developed ___. (1 word)",
+    "accept": [
+     "schizophrenia"
+    ],
+    "focus": "vocab",
+    "evidence": "he developed schizophrenia",
+    "explain_kk": "schizophrenia – шизофрения."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "graduate",
+    "ipa": "/ˈɡrædʒuət/",
+    "pos": "adjective",
+    "kk": "магистрант, аспирант",
+    "example": "A graduate student."
+   },
+   {
+    "word": "thesis",
+    "ipa": "/ˈθiːsɪs/",
+    "pos": "noun",
+    "kk": "диссертация",
+    "example": "A doctoral thesis."
+   },
+   {
+    "word": "strategic",
+    "ipa": "/strəˈtiːdʒɪk/",
+    "pos": "adjective",
+    "kk": "стратегиялық",
+    "example": "A strategic decision."
+   },
+   {
+    "word": "negotiations",
+    "ipa": "/nɪˌɡəʊʃiˈeɪʃnz/",
+    "pos": "noun",
+    "kk": "келіссөздер",
+    "example": "Peace negotiations."
+   },
+   {
+    "word": "equilibrium",
+    "ipa": "/ˌiːkwɪˈlɪbriəm/",
+    "pos": "noun",
+    "kk": "тепе-теңдік",
+    "example": "Market equilibrium."
+   },
+   {
+    "word": "finite",
+    "ipa": "/ˈfaɪnaɪt/",
+    "pos": "adjective",
+    "kk": "шекті",
+    "example": "A finite number."
+   },
+   {
+    "word": "probabilities",
+    "ipa": "/ˌprɒbəˈbɪlətiz/",
+    "pos": "noun",
+    "kk": "ықтималдықтар",
+    "example": "Calculate probabilities."
+   },
+   {
+    "word": "unpredictable",
+    "ipa": "/ˌʌnprɪˈdɪktəbl/",
+    "pos": "adjective",
+    "kk": "болжап болмайтын",
+    "example": "Unpredictable weather."
+   },
+   {
+    "word": "rational",
+    "ipa": "/ˈræʃnəl/",
+    "pos": "adjective",
+    "kk": "ұтымды",
+    "example": "A rational decision."
+   },
+   {
+    "word": "erratically",
+    "ipa": "/ɪˈrætɪkli/",
+    "pos": "adverb",
+    "kk": "ретсіз",
+    "example": "Driving erratically."
+   },
+   {
+    "word": "auctions",
+    "ipa": "/ˈɔːkʃnz/",
+    "pos": "noun",
+    "kk": "аукциондар",
+    "example": "Online auctions."
+   },
+   {
+    "word": "influential",
+    "ipa": "/ˌɪnfluˈenʃl/",
+    "pos": "adjective",
+    "kk": "ықпалды",
+    "example": "An influential book."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-230",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Aristotle on character: virtue, habit and the good life",
+  "minutes": 13,
+  "text": [
+   "What does it mean to live well? For many modern moral theories, ethics is mainly about rules or consequences: which actions are permitted, or which produce the best results. Aristotle, writing in Athens in the fourth century BC, approached the question differently. In the 'Nicomachean Ethics', he asked not primarily 'What should I do?' but 'What kind of person should I be?'",
+   "Aristotle began from the observation that everything we do aims at some good, and that there must be a highest good sought for its own sake. He called it eudaimonia, a word often translated as 'happiness' but better rendered as 'flourishing' or 'living well'. It is not a passing feeling of pleasure but an activity extended over a whole life. As he put it, one swallow does not make a spring, nor does one fine day; similarly, a single moment of joy does not make a person happy.",
+   "To discover what flourishing consists of, Aristotle considered the distinctive function of human beings. Plants grow and animals perceive, but humans alone can reason. A good human life, therefore, is one of activity in accordance with reason, carried out excellently. The Greek word for such excellence, arete, is usually translated as 'virtue'.",
+   "Aristotle's most famous contribution is the doctrine of the mean. Each virtue of character, he argued, lies between two vices, one of excess and one of deficiency. Courage is the mean between cowardice and recklessness; generosity lies between stinginess and wastefulness. Crucially, the mean is not a mathematical midpoint but is 'relative to us': the right amount of anger or generosity depends on the situation, the person and the circumstances. Aristotle also noted that some actions, such as theft or murder, have no mean at all; they are simply wrong.",
+   "How do we become virtuous? Not, Aristotle insisted, by learning definitions, but by practice. We become just by doing just acts, and brave by doing brave acts, in the same way that we become builders by building. Virtues are stable dispositions formed by habit, which is why upbringing and education matter so much. Yet habit alone is insufficient. Acting well in complex situations requires practical wisdom, phronesis, the ability to perceive what a particular situation demands.",
+   "Aristotle also emphasised that humans are social beings, and that a flourishing life requires friendship. He distinguished friendships based on usefulness, on pleasure and, most valuable of all, on mutual appreciation of each other's good character.",
+   "His approach has limitations. Critics argue that it offers little precise guidance in hard cases, and his own views excluded women and slaves from full participation in the good life. Nevertheless, since the mid-twentieth century, virtue ethics has enjoyed a major revival among philosophers, and its emphasis on character, habits and practical judgement has influenced thinking about education, professional ethics and leadership. For teachers in particular, the idea that character is built through repeated practice may sound remarkably familiar."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the text?",
+    "options": [
+     "To describe life in ancient Athens",
+     "To explain Aristotle's virtue ethics and its relevance",
+     "To criticise modern moral theories",
+     "To list Greek words"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "'What kind of person should I be?'",
+    "explain_kk": "Аристотельдің ізгілік этикасы."
+   },
+   {
+    "prompt": "How does Aristotle's approach differ from rule-based theories?",
+    "options": [
+     "It focuses on character rather than rules",
+     "It focuses only on consequences",
+     "It rejects ethics",
+     "It is based on religion"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "'What kind of person should I be?'",
+    "explain_kk": "Мінезге назар."
+   },
+   {
+    "prompt": "Why is 'flourishing' a better translation of eudaimonia than 'happiness'?",
+    "options": [
+     "It refers to a passing pleasant feeling",
+     "It means wealth",
+     "It means good health only",
+     "It refers to living well over a whole life"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "not a passing feeling of pleasure but an activity extended over a whole life",
+    "explain_kk": "Бүкіл өмірдегі белсенділік."
+   },
+   {
+    "prompt": "What does the swallow example illustrate?",
+    "options": [
+     "Birds are happy",
+     "Spring is the best season",
+     "A single good moment does not make a happy life",
+     "Happiness is impossible"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "one swallow does not make a spring",
+    "explain_kk": "Бір сәт жеткіліксіз."
+   },
+   {
+    "prompt": "According to Aristotle, the distinctive human function is reasoning.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "humans alone can reason"
+   },
+   {
+    "prompt": "According to the doctrine of the mean, courage lies between",
+    "options": [
+     "anger and patience",
+     "cowardice and recklessness",
+     "generosity and stinginess",
+     "wisdom and ignorance"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "Courage is the mean between cowardice and recklessness",
+    "explain_kk": "Қорқақтық пен ұшқалақтық."
+   },
+   {
+    "prompt": "For Aristotle, the mean is always an exact mathematical midpoint.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Математикалық орта емес.",
+    "evidence": "the mean is not a mathematical midpoint"
+   },
+   {
+    "prompt": "Aristotle believed every action has a virtuous mean.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбіреуінде жоқ.",
+    "evidence": "some actions, such as theft or murder, have no mean at all"
+   },
+   {
+    "prompt": "How do people become virtuous, according to Aristotle?",
+    "options": [
+     "Through practice and habit",
+     "By memorising definitions",
+     "By birth",
+     "By reading poetry"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "We become just by doing just acts",
+    "explain_kk": "Тәжірибе мен әдет."
+   },
+   {
+    "prompt": "The word 'dispositions' in paragraph 5 is closest in meaning to",
+    "options": [
+     "laws",
+     "emotions that change quickly",
+     "possessions",
+     "settled tendencies of character"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "Virtues are stable dispositions formed by habit",
+    "explain_kk": "disposition – бейімділік."
+   },
+   {
+    "prompt": "What does the writer suggest in the final sentence?",
+    "options": [
+     "Teachers should study Greek",
+     "Virtue ethics is unsuitable for schools",
+     "Aristotle's view of character-building resembles teaching experience",
+     "Teachers disagree with Aristotle"
+    ],
+    "answer": 2,
+    "focus": "attitude",
+    "evidence": "the idea that character is built through repeated practice may sound remarkably familiar",
+    "explain_kk": "Мұғалімдерге таныс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Practical wisdom in Greek is called ___. (1 word)",
+    "accept": [
+     "phronesis"
+    ],
+    "focus": "vocab",
+    "evidence": "practical wisdom, phronesis",
+    "explain_kk": "фронесис."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Aristotle's Greek word for excellence is ___. (1 word)",
+    "accept": [
+     "arete"
+    ],
+    "focus": "vocab",
+    "evidence": "The Greek word for such excellence, arete",
+    "explain_kk": "арете."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "primarily",
+    "ipa": "/praɪˈmerəli/",
+    "pos": "adverb",
+    "kk": "негізінен",
+    "example": "Primarily a teacher."
+   },
+   {
+    "word": "rendered",
+    "ipa": "/ˈrendəd/",
+    "pos": "verb",
+    "kk": "аударылды, берілді",
+    "example": "Rendered into English."
+   },
+   {
+    "word": "distinctive",
+    "ipa": "/dɪˈstɪŋktɪv/",
+    "pos": "adjective",
+    "kk": "ерекше",
+    "example": "A distinctive feature."
+   },
+   {
+    "word": "doctrine",
+    "ipa": "/ˈdɒktrɪn/",
+    "pos": "noun",
+    "kk": "ілім",
+    "example": "Religious doctrine."
+   },
+   {
+    "word": "excess",
+    "ipa": "/ɪkˈses/",
+    "pos": "noun",
+    "kk": "артықтық",
+    "example": "An excess of sugar."
+   },
+   {
+    "word": "deficiency",
+    "ipa": "/dɪˈfɪʃnsi/",
+    "pos": "noun",
+    "kk": "жетіспеушілік",
+    "example": "Vitamin deficiency."
+   },
+   {
+    "word": "recklessness",
+    "ipa": "/ˈrekləsnəs/",
+    "pos": "noun",
+    "kk": "ұшқалақтық",
+    "example": "His recklessness caused the crash."
+   },
+   {
+    "word": "stinginess",
+    "ipa": "/ˈstɪndʒinəs/",
+    "pos": "noun",
+    "kk": "сараңдық",
+    "example": "His stinginess annoyed us."
+   },
+   {
+    "word": "dispositions",
+    "ipa": "/ˌdɪspəˈzɪʃnz/",
+    "pos": "noun",
+    "kk": "бейімділіктер",
+    "example": "Cheerful dispositions."
+   },
+   {
+    "word": "insufficient",
+    "ipa": "/ˌɪnsəˈfɪʃnt/",
+    "pos": "adjective",
+    "kk": "жеткіліксіз",
+    "example": "Insufficient evidence."
+   },
+   {
+    "word": "appreciation",
+    "ipa": "/əˌpriːʃiˈeɪʃn/",
+    "pos": "noun",
+    "kk": "бағалау",
+    "example": "Mutual appreciation."
+   },
+   {
+    "word": "revival",
+    "ipa": "/rɪˈvaɪvl/",
+    "pos": "noun",
+    "kk": "қайта жандану",
+    "example": "A major revival."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]

@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "b2-r-191",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "history",
+  "title": "Ötzi: the iceman who came in from the cold",
+  "minutes": 11,
+  "text": [
+   "In September 1991, two German hikers, Erika and Helmut Simon, were walking in the Ötztal Alps near the border between Austria and Italy when they noticed a brown shape sticking out of the melting ice. At first they assumed it was the body of a climber who had died in a recent accident. It was only when archaeologists examined the find that its true age became clear: the man had died around 5,300 years ago, making him the oldest naturally preserved human body ever found in Europe.",
+   "Nicknamed Ötzi after the valley, the iceman was found with a remarkable collection of equipment: a copper axe, a flint knife, a bow and a quiver of arrows, a backpack frame and a small pouch containing materials for lighting fires. His clothes were made from the skins of several different animals, and he wore shoes stuffed with grass for warmth. The copper axe surprised researchers, because it suggested that metalworking had begun in the region earlier than they had thought.",
+   "For ten years, scientists believed that Ötzi had died of exposure, perhaps caught in a storm. Then, in 2001, an X-ray revealed a flint arrowhead lodged in his left shoulder. The arrow had damaged an important artery, and he probably bled to death within minutes. He also had a head injury, though researchers disagree about whether it came from a blow or a fall. Ötzi, it appears, was the victim of a murder that took place more than five thousand years ago.",
+   "Modern technology has revealed many other details. Analysis of his stomach showed that his last meal, eaten shortly before he died, included the meat of an ibex, a wild mountain goat, along with grain. His body carries 61 tattoos, mostly simple lines placed over joints and the lower back, which may have been a form of pain treatment. His DNA indicates that he had brown eyes and was probably lactose intolerant, unable to digest milk properly as an adult. He was about 45 years old, quite old for the time, and suffered from worn joints and hardened arteries.",
+   "Ötzi is now kept in a specially designed cold chamber at the South Tyrol Museum of Archaeology in Bolzano, Italy, where visitors can see him through a small window. The conditions recreate the glacier's temperature and humidity to prevent decay.",
+   "Inevitably, popular stories have grown around him, including a so-called 'curse' blamed for the deaths of several people connected with the discovery. Scientists dismiss this as coincidence. The real fascination of Ötzi lies elsewhere: in the extraordinary window he offers onto the life, and violent death, of an ordinary person in the Copper Age."
+  ],
+  "questions": [
+   {
+    "prompt": "What did the hikers first think the body was?",
+    "options": [
+     "An ancient mummy",
+     "A climber who had died recently",
+     "An animal",
+     "A statue"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "they assumed it was the body of a climber who had died in a recent accident",
+    "explain_kk": "Жақында қаза тапқан альпинист."
+   },
+   {
+    "prompt": "Ötzi is about 5,300 years old.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "the man had died around 5,300 years ago"
+   },
+   {
+    "prompt": "Why did the copper axe surprise researchers?",
+    "options": [
+     "It suggested metalworking began earlier than thought",
+     "It was made of gold",
+     "It was broken",
+     "It came from Asia"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "metalworking had begun in the region earlier than they had thought",
+    "explain_kk": "Металл өңдеу ертерек басталған."
+   },
+   {
+    "prompt": "Why were his shoes stuffed with grass?",
+    "options": [
+     "For decoration",
+     "To make them lighter",
+     "For religious reasons",
+     "For warmth"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "wore shoes stuffed with grass for warmth",
+    "explain_kk": "Жылу үшін."
+   },
+   {
+    "prompt": "Scientists have always known that Ötzi was murdered.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Он жыл бойы басқаша ойлады.",
+    "evidence": "For ten years, scientists believed that Ötzi had died of exposure"
+   },
+   {
+    "prompt": "What did the 2001 X-ray reveal?",
+    "options": [
+     "A broken leg",
+     "A gold coin",
+     "An arrowhead in his shoulder",
+     "A tumour"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "an X-ray revealed a flint arrowhead lodged in his left shoulder",
+    "explain_kk": "Жебе ұшы."
+   },
+   {
+    "prompt": "Researchers agree that his head injury came from a fall.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Келіспейді.",
+    "evidence": "researchers disagree about whether it came from a blow or a fall"
+   },
+   {
+    "prompt": "What was in Ötzi's last meal?",
+    "options": [
+     "Fish and berries",
+     "Ibex meat and grain",
+     "Only milk",
+     "Nothing"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "included the meat of an ibex",
+    "explain_kk": "Тау ешкісінің еті."
+   },
+   {
+    "prompt": "What might his tattoos have been for?",
+    "options": [
+     "A form of pain treatment",
+     "Decoration only",
+     "A map",
+     "Showing his rank"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "may have been a form of pain treatment",
+    "explain_kk": "Ауырсынуды емдеу."
+   },
+   {
+    "prompt": "What does 'lactose intolerant' mean?",
+    "options": [
+     "Allergic to meat",
+     "Unable to see colours",
+     "Afraid of cold",
+     "Unable to digest milk properly"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "unable to digest milk properly as an adult",
+    "explain_kk": "Сүтті қорыта алмау."
+   },
+   {
+    "prompt": "How do scientists view the 'curse'?",
+    "options": [
+     "As proven",
+     "As a serious danger",
+     "As coincidence",
+     "As a museum trick"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Scientists dismiss this as coincidence",
+    "explain_kk": "Кездейсоқтық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Ötzi's body carries 61 ___. (1 word)",
+    "accept": [
+     "tattoos"
+    ],
+    "focus": "vocab",
+    "evidence": "His body carries 61 tattoos",
+    "explain_kk": "tattoo – татуировка."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "preserved",
+    "ipa": "/prɪˈzɜːvd/",
+    "pos": "adjective",
+    "kk": "сақталған",
+    "example": "A preserved body."
+   },
+   {
+    "word": "flint",
+    "ipa": "/flɪnt/",
+    "pos": "noun",
+    "kk": "шақпақ тас",
+    "example": "A flint knife."
+   },
+   {
+    "word": "quiver",
+    "ipa": "/ˈkwɪvə/",
+    "pos": "noun",
+    "kk": "садақ қорабы",
+    "example": "A quiver of arrows."
+   },
+   {
+    "word": "pouch",
+    "ipa": "/paʊtʃ/",
+    "pos": "noun",
+    "kk": "қалта, дорба",
+    "example": "A leather pouch."
+   },
+   {
+    "word": "exposure",
+    "ipa": "/ɪkˈspəʊʒə/",
+    "pos": "noun",
+    "kk": "суықтан өлу",
+    "example": "Died of exposure."
+   },
+   {
+    "word": "lodged",
+    "ipa": "/lɒdʒd/",
+    "pos": "verb",
+    "kk": "қадалып қалған",
+    "example": "Lodged in his shoulder."
+   },
+   {
+    "word": "artery",
+    "ipa": "/ˈɑːtəri/",
+    "pos": "noun",
+    "kk": "артерия",
+    "example": "A damaged artery."
+   },
+   {
+    "word": "joints",
+    "ipa": "/dʒɔɪnts/",
+    "pos": "noun",
+    "kk": "буындар",
+    "example": "Worn joints."
+   },
+   {
+    "word": "humidity",
+    "ipa": "/hjuːˈmɪdəti/",
+    "pos": "noun",
+    "kk": "ылғалдылық",
+    "example": "High humidity."
+   },
+   {
+    "word": "decay",
+    "ipa": "/dɪˈkeɪ/",
+    "pos": "noun",
+    "kk": "шіру",
+    "example": "Prevent decay."
+   },
+   {
+    "word": "coincidence",
+    "ipa": "/kəʊˈɪnsɪdəns/",
+    "pos": "noun",
+    "kk": "кездейсоқтық",
+    "example": "Pure coincidence."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research on the Tyrolean Iceman"
+  }
+ },
+ {
+  "id": "b2-r-192",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Rosalind Franklin and the secret of DNA",
+  "minutes": 11,
+  "text": [
+   "In April 1953, the journal Nature published a short paper by James Watson and Francis Crick proposing that DNA has the structure of a double helix, two strands twisted around each other like a spiral staircase. The discovery explained how genetic information could be copied and passed on, and it became one of the foundations of modern biology. Yet the story of how it was made has long been surrounded by controversy, centred on a scientist who did not share in the glory: Rosalind Franklin.",
+   "Franklin was a highly skilled chemist and expert in X-ray crystallography, a technique that uses the patterns formed when X-rays pass through a substance to deduce its structure. In 1951 she joined King's College London, where Maurice Wilkins was also studying DNA. Their relationship was difficult from the start, partly because of a misunderstanding about whether she had been hired as his assistant or as an independent researcher.",
+   "In May 1952, Franklin and her PhD student Raymond Gosling produced an exceptionally clear X-ray image of DNA, later known as 'Photo 51'. Its distinctive X-shaped pattern was strong evidence of a helical structure. In January 1953, Wilkins showed the photograph to Watson, apparently without Franklin's knowledge. Watson later wrote that his 'mouth fell open' when he saw it. Crick and Watson also had access to a research report containing Franklin's measurements.",
+   "Watson and Crick's model appeared in Nature alongside papers by Wilkins's group and by Franklin and Gosling, which presented supporting experimental evidence. But the importance of Franklin's data to the model was not clearly acknowledged at the time. Franklin left King's soon afterwards and did important work on the structure of viruses. She died of ovarian cancer in 1958, aged only 37. In 1962 Watson, Crick and Wilkins received the Nobel Prize; the prize is not awarded after death, so she could not have been included.",
+   "For decades, Franklin was portrayed as a victim whose data had been stolen, an image strengthened by Watson's dismissive and sexist description of her in his 1968 memoir 'The Double Helix'. More recently, historians examining archives have suggested a more complex picture. Documents show that Franklin was close to understanding the structure herself and that she was aware of the general direction of the Cambridge work. Some argue that she should be seen not as a wronged assistant but as an equal contributor to a collaborative achievement whose role was undervalued.",
+   "Either way, her case has become a powerful symbol of how credit in science is distributed, and of the obstacles faced by women in research. Today universities, buildings and even a Mars rover bear her name."
+  ],
+  "questions": [
+   {
+    "prompt": "What structure did Watson and Crick propose for DNA?",
+    "options": [
+     "A single straight chain",
+     "A double helix",
+     "A circle",
+     "A triangle"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "has the structure of a double helix",
+    "explain_kk": "Қос спираль."
+   },
+   {
+    "prompt": "What is X-ray crystallography used for?",
+    "options": [
+     "Deducing the structure of a substance from X-ray patterns",
+     "Taking photographs of people",
+     "Treating cancer",
+     "Measuring temperature"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "uses the patterns formed when X-rays pass through a substance to deduce its structure",
+    "explain_kk": "Құрылымды анықтау."
+   },
+   {
+    "prompt": "Why was Franklin's relationship with Wilkins difficult?",
+    "options": [
+     "They disagreed about politics",
+     "They were competitors in sport",
+     "She refused to work",
+     "A misunderstanding about whether she was his assistant"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "a misunderstanding about whether she had been hired as his assistant",
+    "explain_kk": "Рөлі туралы түсінбеушілік."
+   },
+   {
+    "prompt": "Photo 51 was produced by Franklin and Raymond Gosling.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "Franklin and her PhD student Raymond Gosling produced an exceptionally clear X-ray image"
+   },
+   {
+    "prompt": "What did Photo 51's X-shaped pattern suggest?",
+    "options": [
+     "DNA is flat",
+     "DNA is a protein",
+     "DNA has a helical structure",
+     "The camera was broken"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "strong evidence of a helical structure",
+    "explain_kk": "Спиральды құрылым."
+   },
+   {
+    "prompt": "Franklin gave permission for Wilkins to show Watson the photograph.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Білмеген.",
+    "evidence": "apparently without Franklin's knowledge"
+   },
+   {
+    "prompt": "Franklin's paper appeared in the same issue of Nature.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "appeared in Nature alongside papers by Wilkins's group and by Franklin and Gosling"
+   },
+   {
+    "prompt": "Why could Franklin not have received the 1962 Nobel Prize?",
+    "options": [
+     "She was not a scientist",
+     "The prize is not awarded after death",
+     "She refused it",
+     "She worked in the USA"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "the prize is not awarded after death",
+    "explain_kk": "Қайтыс болғандарға берілмейді."
+   },
+   {
+    "prompt": "How did Watson describe Franklin in 'The Double Helix'?",
+    "options": [
+     "In a dismissive and sexist way",
+     "With great respect",
+     "As the main discoverer",
+     "He did not mention her"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Watson's dismissive and sexist description of her",
+    "explain_kk": "Менсінбей, сексистік."
+   },
+   {
+    "prompt": "What do some recent historians argue?",
+    "options": [
+     "Franklin did no useful work",
+     "Watson discovered everything alone",
+     "Photo 51 was fake",
+     "Franklin was an equal contributor whose role was undervalued"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "an equal contributor to a collaborative achievement whose role was undervalued",
+    "explain_kk": "Тең үлес қосқан."
+   },
+   {
+    "prompt": "What does Franklin's case symbolise today?",
+    "options": [
+     "The success of Cambridge",
+     "The danger of X-rays",
+     "How credit in science is distributed and obstacles women face",
+     "The importance of prizes"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "a powerful symbol of how credit in science is distributed",
+    "explain_kk": "Ғылымдағы мойындау мәселесі."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "After leaving King's, Franklin did important work on the structure of ___. (1 word)",
+    "accept": [
+     "viruses"
+    ],
+    "focus": "vocab",
+    "evidence": "the structure of viruses",
+    "explain_kk": "virus – вирус."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "strands",
+    "ipa": "/strændz/",
+    "pos": "noun",
+    "kk": "тізбектер",
+    "example": "Two strands."
+   },
+   {
+    "word": "spiral",
+    "ipa": "/ˈspaɪrəl/",
+    "pos": "adjective",
+    "kk": "бұрандалы",
+    "example": "A spiral staircase."
+   },
+   {
+    "word": "controversy",
+    "ipa": "/ˈkɒntrəvɜːsi/",
+    "pos": "noun",
+    "kk": "дау",
+    "example": "Surrounded by controversy."
+   },
+   {
+    "word": "crystallography",
+    "ipa": "/ˌkrɪstəˈlɒɡrəfi/",
+    "pos": "noun",
+    "kk": "кристаллография",
+    "example": "X-ray crystallography."
+   },
+   {
+    "word": "deduce",
+    "ipa": "/dɪˈdjuːs/",
+    "pos": "verb",
+    "kk": "тұжырым жасау",
+    "example": "Deduce the structure."
+   },
+   {
+    "word": "distinctive",
+    "ipa": "/dɪˈstɪŋktɪv/",
+    "pos": "adjective",
+    "kk": "ерекше",
+    "example": "A distinctive pattern."
+   },
+   {
+    "word": "acknowledged",
+    "ipa": "/əkˈnɒlɪdʒd/",
+    "pos": "verb",
+    "kk": "мойындалды",
+    "example": "Not clearly acknowledged."
+   },
+   {
+    "word": "dismissive",
+    "ipa": "/dɪsˈmɪsɪv/",
+    "pos": "adjective",
+    "kk": "менсінбейтін",
+    "example": "A dismissive tone."
+   },
+   {
+    "word": "memoir",
+    "ipa": "/ˈmemwɑː/",
+    "pos": "noun",
+    "kk": "естелік",
+    "example": "His 1968 memoir."
+   },
+   {
+    "word": "collaborative",
+    "ipa": "/kəˈlæbərətɪv/",
+    "pos": "adjective",
+    "kk": "бірлескен",
+    "example": "A collaborative effort."
+   },
+   {
+    "word": "obstacles",
+    "ipa": "/ˈɒbstəklz/",
+    "pos": "noun",
+    "kk": "кедергілер",
+    "example": "Many obstacles."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on the history of DNA research"
+  }
+ },
+ {
+  "id": "b2-r-193",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "nature",
+  "title": "Tardigrades: the toughest animals on Earth",
+  "minutes": 11,
+  "text": [
+   "If you collect a little wet moss from a wall or tree and look at it under a microscope, you may see a strange creature slowly climbing through the leaves. It is about half a millimetre long, has eight short legs with tiny claws, and moves rather like a bear. In 1773 the German pastor Johann August Ephraim Goeze, who first described it, called it a 'little water bear'. Today scientists call these animals tardigrades, meaning 'slow walkers', and they are famous for being almost impossible to kill.",
+   "Tardigrades live almost everywhere: in moss and soil, in lakes and oceans, from mountain tops to the deep sea and the ice of Antarctica. Around 1,300 species have been described. Like all animals, they need water to be active. What makes them extraordinary is what happens when their environment dries out.",
+   "Instead of dying, many tardigrades enter a state called cryptobiosis. They pull in their legs, lose almost all the water in their bodies and curl into a dry, barrel-shaped form known as a 'tun'. Their metabolism slows to an almost undetectable level. In this condition, they can survive for years, and when water returns, they rehydrate and walk away as if nothing had happened.",
+   "In the tun state, tardigrades can tolerate astonishing extremes. Laboratory experiments have shown that some species survive temperatures close to absolute zero, heating to well above the boiling point of water for short periods, pressures several times greater than those at the bottom of the deepest ocean, and doses of radiation hundreds of times higher than would kill a human. In 2007, tardigrades were taken into orbit on a European satellite mission and exposed to the vacuum of space; some survived and even produced healthy offspring afterwards.",
+   "Scientists are trying to understand how they do it. In 2016, Japanese researchers identified a protein in one species, which they named Dsup, short for 'damage suppressor', that appears to protect DNA from radiation. When human cells in the laboratory were given the gene for this protein, they suffered less radiation damage. Other special proteins seem to form a glass-like substance that protects the tardigrade's cells as they dry.",
+   "It is important not to exaggerate. Tardigrades are not truly immortal, and in their active state they are fairly fragile; they also generally survive extreme conditions only for limited periods. Still, these tiny animals could help researchers develop better ways to preserve vaccines and medicines without refrigeration, or protect astronauts on long space journeys."
+  ],
+  "questions": [
+   {
+    "prompt": "Where can you easily find tardigrades?",
+    "options": [
+     "Only in deserts",
+     "In wet moss",
+     "Only in Antarctica",
+     "In clean drinking water"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "collect a little wet moss",
+    "explain_kk": "Дымқыл мүк."
+   },
+   {
+    "prompt": "What does 'tardigrade' mean?",
+    "options": [
+     "Slow walker",
+     "Water bear",
+     "Tough animal",
+     "Tiny claw"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "tardigrades, meaning 'slow walkers'",
+    "explain_kk": "Баяу жүруші."
+   },
+   {
+    "prompt": "Tardigrades have six legs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Сегіз аяқ.",
+    "evidence": "has eight short legs"
+   },
+   {
+    "prompt": "Tardigrades can be active without water.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белсенді болу үшін су керек.",
+    "evidence": "they need water to be active"
+   },
+   {
+    "prompt": "What is a 'tun'?",
+    "options": [
+     "A tardigrade's egg",
+     "A type of moss",
+     "A laboratory tool",
+     "A dry, barrel-shaped form"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "curl into a dry, barrel-shaped form known as a 'tun'",
+    "explain_kk": "Құрғақ бөшке пішін."
+   },
+   {
+    "prompt": "What happens to their metabolism in cryptobiosis?",
+    "options": [
+     "It speeds up",
+     "It stops forever",
+     "It slows to an almost undetectable level",
+     "It doubles"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "Their metabolism slows to an almost undetectable level",
+    "explain_kk": "Өте баяулайды."
+   },
+   {
+    "prompt": "Some tardigrades survived exposure to the vacuum of space.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "some survived and even produced healthy offspring"
+   },
+   {
+    "prompt": "What does the Dsup protein appear to do?",
+    "options": [
+     "Make tardigrades faster",
+     "Protect DNA from radiation",
+     "Help them see",
+     "Produce water"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "appears to protect DNA from radiation",
+    "explain_kk": "ДНҚ-ны қорғайды."
+   },
+   {
+    "prompt": "What happened when human cells received the Dsup gene?",
+    "options": [
+     "They suffered less radiation damage",
+     "They died",
+     "They grew legs",
+     "Nothing changed"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "they suffered less radiation damage",
+    "explain_kk": "Зақым азайды."
+   },
+   {
+    "prompt": "Why does the writer say 'it is important not to exaggerate'?",
+    "options": [
+     "Tardigrades are dangerous",
+     "Scientists lied",
+     "The experiments failed",
+     "Tardigrades are not immortal and are fragile when active"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "Tardigrades are not truly immortal",
+    "explain_kk": "Мәңгі емес."
+   },
+   {
+    "prompt": "How might tardigrade research help humans?",
+    "options": [
+     "By making food tastier",
+     "By cleaning oceans",
+     "By preserving vaccines without refrigeration",
+     "By replacing medicine"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "preserve vaccines and medicines without refrigeration",
+    "explain_kk": "Вакциналарды сақтау."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The survival state of tardigrades is called ___. (1 word)",
+    "accept": [
+     "cryptobiosis"
+    ],
+    "focus": "vocab",
+    "evidence": "a state called cryptobiosis",
+    "explain_kk": "cryptobiosis – криптобиоз."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "creature",
+    "ipa": "/ˈkriːtʃə/",
+    "pos": "noun",
+    "kk": "жәндік, тіршілік иесі",
+    "example": "A strange creature."
+   },
+   {
+    "word": "claws",
+    "ipa": "/klɔːz/",
+    "pos": "noun",
+    "kk": "тырнақтар",
+    "example": "Tiny claws."
+   },
+   {
+    "word": "pastor",
+    "ipa": "/ˈpɑːstə/",
+    "pos": "noun",
+    "kk": "пастор, діни қызметкер",
+    "example": "A German pastor."
+   },
+   {
+    "word": "barrel",
+    "ipa": "/ˈbærəl/",
+    "pos": "noun",
+    "kk": "бөшке",
+    "example": "A barrel shape."
+   },
+   {
+    "word": "metabolism",
+    "ipa": "/məˈtæbəlɪzəm/",
+    "pos": "noun",
+    "kk": "зат алмасу",
+    "example": "A slow metabolism."
+   },
+   {
+    "word": "undetectable",
+    "ipa": "/ˌʌndɪˈtektəbl/",
+    "pos": "adjective",
+    "kk": "байқалмайтын",
+    "example": "An undetectable level."
+   },
+   {
+    "word": "rehydrate",
+    "ipa": "/ˌriːhaɪˈdreɪt/",
+    "pos": "verb",
+    "kk": "қайта сулану",
+    "example": "They rehydrate quickly."
+   },
+   {
+    "word": "tolerate",
+    "ipa": "/ˈtɒləreɪt/",
+    "pos": "verb",
+    "kk": "төзу",
+    "example": "Tolerate extremes."
+   },
+   {
+    "word": "vacuum",
+    "ipa": "/ˈvækjuːm/",
+    "pos": "noun",
+    "kk": "вакуум",
+    "example": "The vacuum of space."
+   },
+   {
+    "word": "exaggerate",
+    "ipa": "/ɪɡˈzædʒəreɪt/",
+    "pos": "verb",
+    "kk": "асыра айту",
+    "example": "Don't exaggerate."
+   },
+   {
+    "word": "refrigeration",
+    "ipa": "/rɪˌfrɪdʒəˈreɪʃn/",
+    "pos": "noun",
+    "kk": "тоңазыту",
+    "example": "Without refrigeration."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published research on tardigrades"
+  }
+ },
+ {
+  "id": "b2-r-194",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "travel",
+  "title": "Ibn Battuta: the greatest traveller of the Middle Ages",
+  "minutes": 11,
+  "text": [
+   "In June 1325, a 21-year-old law student named Ibn Battuta left his home in Tangier, in present-day Morocco, to make the pilgrimage to Mecca. He expected to be away for perhaps a year and a half. Instead, he did not return home for almost a quarter of a century. By the end of his life, he had travelled an estimated 120,000 kilometres, through Africa, the Middle East, Central Asia, India, South-East Asia and China, a distance far greater than that covered by the more famous Marco Polo.",
+   "What made such journeys possible was the extensive Muslim world of the fourteenth century. A man with legal education could find hospitality, employment and respect in cities from West Africa to Indonesia, where Arabic was the language of religion and learning. Ibn Battuta often worked as a qadi, or judge, and received gifts from rulers who valued the presence of a scholar at their courts.",
+   "His travels took him to the lands of the Golden Horde, where he was received by Özbeg Khan and accompanied one of the khan's wives, a Byzantine princess, on a journey to Constantinople. He described the vast steppe, which travellers crossed in wagons pulled by horses and camels, and was impressed by the respect shown to women among the Turks. He then crossed Central Asia, passing through Bukhara and Samarkand, before reaching India.",
+   "In Delhi he served for several years as a judge under Sultan Muhammad bin Tughluq, a ruler known both for generosity and for terrifying cruelty. Ibn Battuta fell from favour, regained it, and was eventually sent as an ambassador to China. The mission ended in disaster when his ships were wrecked off the Indian coast. He spent time in the Maldives, where he married several times and again worked as a judge, before eventually reaching China by another route.",
+   "After returning to Morocco, he made a final journey across the Sahara to the empire of Mali. In 1355, at the request of the Sultan of Morocco, he dictated his memories to a young scholar, Ibn Juzayy, who turned them into a book usually known as the 'Rihla', meaning 'journey'.",
+   "Historians value the Rihla as a unique source on the fourteenth-century world, but they read it critically. Some passages appear to be borrowed from earlier travel writers, and his descriptions of certain places, particularly parts of China, are vague enough that some scholars doubt he visited them all. Since he wrote from memory decades later, errors of chronology are also common. Even so, his account remains an extraordinary portrait of a connected medieval world."
+  ],
+  "questions": [
+   {
+    "prompt": "Why did Ibn Battuta originally leave Tangier?",
+    "options": [
+     "To trade",
+     "To make the pilgrimage to Mecca",
+     "To study in China",
+     "To escape war"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "to make the pilgrimage to Mecca",
+    "explain_kk": "Қажылыққа."
+   },
+   {
+    "prompt": "He returned home after about a year and a half.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Шамамен 25 жыл.",
+    "evidence": "he did not return home for almost a quarter of a century"
+   },
+   {
+    "prompt": "He travelled further than Marco Polo.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "far greater than that covered by the more famous Marco Polo"
+   },
+   {
+    "prompt": "What made his long journeys possible?",
+    "options": [
+     "The extensive Muslim world offered hospitality and work",
+     "He was very rich",
+     "He had a ship",
+     "He spoke Chinese"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "the extensive Muslim world of the fourteenth century",
+    "explain_kk": "Мұсылман әлемінің кеңдігі."
+   },
+   {
+    "prompt": "What is a qadi?",
+    "options": [
+     "A merchant",
+     "A soldier",
+     "A sailor",
+     "A judge"
+    ],
+    "answer": 3,
+    "focus": "vocab",
+    "evidence": "a qadi, or judge",
+    "explain_kk": "Қазы, судья."
+   },
+   {
+    "prompt": "What impressed him among the Turks of the Golden Horde?",
+    "options": [
+     "Their food",
+     "Their ships",
+     "The respect shown to women",
+     "Their buildings"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "was impressed by the respect shown to women among the Turks",
+    "explain_kk": "Әйелдерге құрмет."
+   },
+   {
+    "prompt": "How was Muhammad bin Tughluq known?",
+    "options": [
+     "Only for kindness",
+     "For both generosity and terrifying cruelty",
+     "As a poet",
+     "As a weak ruler"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "known both for generosity and for terrifying cruelty",
+    "explain_kk": "Жомарт әрі қатыгез."
+   },
+   {
+    "prompt": "What happened to the mission to China?",
+    "options": [
+     "His ships were wrecked off the Indian coast",
+     "It was a great success",
+     "It was cancelled",
+     "He went by land immediately"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "his ships were wrecked off the Indian coast",
+    "explain_kk": "Кемелер апатқа ұшырады."
+   },
+   {
+    "prompt": "Ibn Battuta wrote the Rihla himself.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ибн Джузайға айтып жаздырды.",
+    "evidence": "he dictated his memories to a young scholar, Ibn Juzayy"
+   },
+   {
+    "prompt": "Why do historians read the Rihla critically?",
+    "options": [
+     "It is too short",
+     "It was written in Chinese",
+     "It was lost",
+     "Some passages seem borrowed and some descriptions are vague"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "Some passages appear to be borrowed from earlier travel writers",
+    "explain_kk": "Кейбір бөліктер күмәнді."
+   },
+   {
+    "prompt": "What is the writer's overall view of the Rihla?",
+    "options": [
+     "It is worthless",
+     "It is completely accurate",
+     "Despite problems, it remains an extraordinary portrait of the medieval world",
+     "It is a novel"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "his account remains an extraordinary portrait",
+    "explain_kk": "Кемшілігіне қарамастан құнды."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "The title 'Rihla' means '___'. (1 word)",
+    "accept": [
+     "journey"
+    ],
+    "focus": "vocab",
+    "evidence": "meaning 'journey'",
+    "explain_kk": "journey – саяхат."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pilgrimage",
+    "ipa": "/ˈpɪlɡrɪmɪdʒ/",
+    "pos": "noun",
+    "kk": "қажылық",
+    "example": "A pilgrimage to Mecca."
+   },
+   {
+    "word": "estimated",
+    "ipa": "/ˈestɪmeɪtɪd/",
+    "pos": "adjective",
+    "kk": "шамамен есептелген",
+    "example": "An estimated distance."
+   },
+   {
+    "word": "extensive",
+    "ipa": "/ɪkˈstensɪv/",
+    "pos": "adjective",
+    "kk": "кең ауқымды",
+    "example": "An extensive network."
+   },
+   {
+    "word": "hospitality",
+    "ipa": "/ˌhɒspɪˈtæləti/",
+    "pos": "noun",
+    "kk": "қонақжайлық",
+    "example": "Warm hospitality."
+   },
+   {
+    "word": "wagons",
+    "ipa": "/ˈwæɡənz/",
+    "pos": "noun",
+    "kk": "арбалар",
+    "example": "Horse-drawn wagons."
+   },
+   {
+    "word": "ambassador",
+    "ipa": "/æmˈbæsədə/",
+    "pos": "noun",
+    "kk": "елші",
+    "example": "An ambassador to China."
+   },
+   {
+    "word": "wrecked",
+    "ipa": "/rekt/",
+    "pos": "verb",
+    "kk": "апатқа ұшырады",
+    "example": "The ships were wrecked."
+   },
+   {
+    "word": "dictated",
+    "ipa": "/dɪkˈteɪtɪd/",
+    "pos": "verb",
+    "kk": "айтып жаздырды",
+    "example": "He dictated a letter."
+   },
+   {
+    "word": "critically",
+    "ipa": "/ˈkrɪtɪkli/",
+    "pos": "adverb",
+    "kk": "сыни тұрғыдан",
+    "example": "Read critically."
+   },
+   {
+    "word": "vague",
+    "ipa": "/veɪɡ/",
+    "pos": "adjective",
+    "kk": "бұлыңғыр",
+    "example": "Vague descriptions."
+   },
+   {
+    "word": "chronology",
+    "ipa": "/krəˈnɒlədʒi/",
+    "pos": "noun",
+    "kk": "хронология",
+    "example": "Errors of chronology."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on Ibn Battuta's Rihla and historical scholarship"
+  }
+ },
+ {
+  "id": "b2-r-195",
+  "level": "B2",
+  "skill": "reading",
+  "topic": "health",
+  "title": "The nocebo effect: when expectations make us ill",
+  "minutes": 11,
+  "text": [
+   "Most people have heard of the placebo effect, in which a patient feels better after receiving an inactive treatment simply because they expect it to help. Its lesser-known twin is the nocebo effect, from the Latin for 'I will harm'. Here, negative expectations produce real symptoms: headaches, nausea, tiredness or pain that arise not from the treatment itself but from the belief that it will cause harm.",
+   "Evidence for the nocebo effect comes from many sources. In clinical trials, patients who receive sugar pills frequently report side effects, often the very ones listed in the information leaflet for the real drug. In one well-known study, patients with heart disease were told that a medication might cause sexual problems; those who were warned reported such problems far more often than those who were not, even though everyone received the same drug.",
+   "A striking example involves statins, widely prescribed drugs that lower cholesterol. Many patients stop taking them because of muscle pain and other complaints. In a British trial published in 2021, participants took statins, identical-looking placebo tablets and no tablets at all in different months, without knowing which was which. Around 90 per cent of the symptoms they experienced while taking statins were also experienced while taking the placebo. After learning the results, about half of the participants restarted their statins.",
+   "Similar patterns appeared during the COVID-19 vaccination campaigns. An analysis of vaccine trials found that a large proportion of common complaints after injection, such as headaches and fatigue, were also reported by people who had received a placebo injection, suggesting that expectations played a significant role.",
+   "Nocebo effects are not 'imaginary' in the sense of being invented. The brain's predictions can genuinely change how the body feels, for example by increasing anxiety and attention to normal bodily sensations, which are then interpreted as symptoms. Brain imaging studies have shown that expecting pain can activate the same regions as actual pain.",
+   "This creates a genuine ethical dilemma for doctors. Patients have a right to be informed about possible side effects, yet the way this information is presented may itself cause harm. Researchers are exploring solutions, such as emphasising how many people tolerate a drug well rather than how many experience problems, or explaining the nocebo effect directly to patients. The lesson is that words in medicine are never neutral: what doctors say, and how they say it, can be part of the treatment."
+  ],
+  "questions": [
+   {
+    "prompt": "What is the nocebo effect?",
+    "options": [
+     "Feeling better after a fake treatment",
+     "Negative expectations producing real symptoms",
+     "An allergy to sugar",
+     "A type of vaccine"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "negative expectations produce real symptoms",
+    "explain_kk": "Теріс күтудің салдары."
+   },
+   {
+    "prompt": "What does 'nocebo' mean in Latin?",
+    "options": [
+     "I will harm",
+     "I will please",
+     "I will heal",
+     "I will sleep"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "from the Latin for 'I will harm'",
+    "explain_kk": "Зиян келтіремін."
+   },
+   {
+    "prompt": "What do patients taking sugar pills in trials often report?",
+    "options": [
+     "No effects",
+     "Weight gain",
+     "Better sleep only",
+     "Side effects listed for the real drug"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "often the very ones listed in the information leaflet for the real drug",
+    "explain_kk": "Нұсқаулықтағы жанама әсерлер."
+   },
+   {
+    "prompt": "In the heart disease study, warned and unwarned patients received different drugs.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бірдей дәрі.",
+    "evidence": "even though everyone received the same drug"
+   },
+   {
+    "prompt": "What did the 2021 statin trial find?",
+    "options": [
+     "Statins caused all symptoms",
+     "Placebo caused no symptoms",
+     "Around 90 per cent of symptoms also occurred with placebo",
+     "Statins cured muscle pain"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "were also experienced while taking the placebo",
+    "explain_kk": "90% плацебода да болды."
+   },
+   {
+    "prompt": "About half of the participants restarted statins after learning the results.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Иә.",
+    "evidence": "about half of the participants restarted their statins"
+   },
+   {
+    "prompt": "What did the analysis of COVID-19 vaccine trials suggest?",
+    "options": [
+     "Vaccines caused no complaints",
+     "Expectations played a significant role in common complaints",
+     "Placebo injections were dangerous",
+     "Headaches were impossible"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "suggesting that expectations played a significant role",
+    "explain_kk": "Күтудің рөлі зор."
+   },
+   {
+    "prompt": "According to the writer, nocebo symptoms are simply invented by patients.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Ойдан шығарылмаған.",
+    "evidence": "Nocebo effects are not 'imaginary' in the sense of being invented"
+   },
+   {
+    "prompt": "What have brain imaging studies shown?",
+    "options": [
+     "Expecting pain can activate the same regions as actual pain",
+     "The brain ignores expectations",
+     "Pain is only physical",
+     "Placebos damage the brain"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "expecting pain can activate the same regions as actual pain",
+    "explain_kk": "Күту нақты ауырсыну аймақтарын қоздырады."
+   },
+   {
+    "prompt": "What is the 'ethical dilemma' for doctors?",
+    "options": [
+     "Drugs are expensive",
+     "Patients refuse treatment",
+     "Placebos are illegal",
+     "Informing patients about side effects may itself cause harm"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "the way this information is presented may itself cause harm",
+    "explain_kk": "Ақпарат берудің өзі зиян болуы мүмкін."
+   },
+   {
+    "prompt": "What is the main lesson of the final paragraph?",
+    "options": [
+     "Doctors should say nothing",
+     "Side effects are always fake",
+     "Words in medicine can be part of the treatment",
+     "Patients should not read leaflets"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "words in medicine are never neutral",
+    "explain_kk": "Сөз де ем бола алады."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Statins are drugs that lower ___. (1 word)",
+    "accept": [
+     "cholesterol"
+    ],
+    "focus": "vocab",
+    "evidence": "lower cholesterol",
+    "explain_kk": "cholesterol – холестерин."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "inactive",
+    "ipa": "/ɪnˈæktɪv/",
+    "pos": "adjective",
+    "kk": "белсенді емес",
+    "example": "An inactive pill."
+   },
+   {
+    "word": "symptoms",
+    "ipa": "/ˈsɪmptəmz/",
+    "pos": "noun",
+    "kk": "белгілер",
+    "example": "Real symptoms."
+   },
+   {
+    "word": "nausea",
+    "ipa": "/ˈnɔːziə/",
+    "pos": "noun",
+    "kk": "жүрек айну",
+    "example": "Headaches and nausea."
+   },
+   {
+    "word": "clinical",
+    "ipa": "/ˈklɪnɪkl/",
+    "pos": "adjective",
+    "kk": "клиникалық",
+    "example": "Clinical trials."
+   },
+   {
+    "word": "leaflet",
+    "ipa": "/ˈliːflət/",
+    "pos": "noun",
+    "kk": "нұсқаулық парақ",
+    "example": "An information leaflet."
+   },
+   {
+    "word": "prescribed",
+    "ipa": "/prɪˈskraɪbd/",
+    "pos": "verb",
+    "kk": "тағайындалды",
+    "example": "Widely prescribed."
+   },
+   {
+    "word": "identical",
+    "ipa": "/aɪˈdentɪkl/",
+    "pos": "adjective",
+    "kk": "бірдей",
+    "example": "Identical tablets."
+   },
+   {
+    "word": "fatigue",
+    "ipa": "/fəˈtiːɡ/",
+    "pos": "noun",
+    "kk": "шаршау",
+    "example": "Fatigue and headaches."
+   },
+   {
+    "word": "sensations",
+    "ipa": "/senˈseɪʃnz/",
+    "pos": "noun",
+    "kk": "сезімдер",
+    "example": "Bodily sensations."
+   },
+   {
+    "word": "dilemma",
+    "ipa": "/dɪˈlemə/",
+    "pos": "noun",
+    "kk": "дилемма",
+    "example": "An ethical dilemma."
+   },
+   {
+    "word": "tolerate",
+    "ipa": "/ˈtɒləreɪt/",
+    "pos": "verb",
+    "kk": "көтеру, төзу",
+    "example": "Tolerate a drug."
+   }
+  ],
+  "source": {
+   "type": "original",
+   "note": "Original text based on published medical research on nocebo effects"
+  }
+ }
+]

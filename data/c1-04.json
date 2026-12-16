@@ -1,0 +1,1338 @@
+[
+ {
+  "id": "c1-r-116",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "science",
+  "title": "Why we still cannot predict earthquakes",
+  "minutes": 13,
+  "text": [
+   "Few scientific failures are as frustrating as this one. We can forecast hurricanes days in advance, track asteroids years before they pass the Earth and calculate eclipses centuries ahead. Yet seismologists remain unable to say when and where the next major earthquake will strike with the precision that would allow a city to be evacuated. The reasons reveal a great deal about the limits of prediction in complex natural systems.",
+   "An earthquake occurs when stress that has accumulated along a fault, a fracture between two blocks of rock, is suddenly released. The tectonic plates that make up the Earth's surface move at roughly the speed at which fingernails grow, and the friction between them allows strain to build for decades or centuries. Scientists can measure this slow deformation with satellites and GPS stations. What they cannot measure is the precise strength of the rock kilometres underground, or the tiny irregularities that will determine the exact moment of rupture.",
+   "For a time, researchers hoped that faults would behave with some regularity. In the 1980s, geologists noticed that a section of the San Andreas Fault near the Californian town of Parkfield had produced moderate earthquakes roughly every twenty-two years. They predicted the next one would occur around 1988, give or take five years, and filled the area with instruments. The earthquake eventually arrived in 2004, more than a decade late, and without any of the warning signs scientists had hoped to record.",
+   "Other proposed precursors have proved equally unreliable. Changes in groundwater, unusual animal behaviour, bursts of radon gas and swarms of small tremors have all been reported before some large earthquakes, but they also occur frequently with no large earthquake following. A signal that appears only sometimes, and often without consequence, cannot serve as the basis for public warnings.",
+   "The human cost of this uncertainty became painfully clear after the 2009 earthquake in L'Aquila, Italy, which killed more than three hundred people. Several scientists and an official were convicted of manslaughter for having given the public falsely reassuring information in the days before the disaster. Most were acquitted on appeal, but the case sent a chill through the scientific community, highlighting how difficult it is to communicate risk without causing either panic or complacency.",
+   "What seismology can offer instead is probabilistic forecasting and early warning. Hazard maps estimate the likelihood of strong shaking in a given region over decades, guiding building codes. Almaty, which lies near active faults and was severely damaged by earthquakes in 1887 and 1911, depends on such assessments. Early warning systems, now operating in Japan, Mexico and parts of the United States, detect the first, faster seismic waves and send alerts before the more destructive waves arrive. The warning may last only seconds, but that is enough to stop trains, open fire-station doors and let people take cover.",
+   "The lesson, perhaps, is that prediction is not the only form of preparedness. Strong buildings and practised responses save more lives than any forecast has yet managed to."
+  ],
+  "questions": [
+   {
+    "prompt": "What point does the writer make in the first paragraph?",
+    "options": [
+     "Earthquakes are rarer than hurricanes",
+     "Earthquake prediction lags behind forecasting in other areas",
+     "Asteroids are more dangerous than earthquakes",
+     "Cities should never be evacuated"
+    ],
+    "answer": 1,
+    "focus": "main_idea",
+    "evidence": "Yet seismologists remain unable to say when and where the next major earthquake will strike",
+    "explain_kk": "Басқа салалармен салыстырғанда болжау артта қалған."
+   },
+   {
+    "prompt": "Tectonic plates move very quickly.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Тырнақ өсу жылдамдығымен – өте баяу.",
+    "evidence": "move at roughly the speed at which fingernails grow"
+   },
+   {
+    "prompt": "What can scientists NOT measure, according to the text?",
+    "options": [
+     "The exact strength of deep rock",
+     "The slow deformation of the surface",
+     "The movement of plates",
+     "The location of faults"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "What they cannot measure is the precise strength of the rock kilometres underground",
+    "explain_kk": "Терең жыныстың нақты беріктігі."
+   },
+   {
+    "prompt": "The Parkfield earthquake occurred close to the predicted date.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Он жылдан астам кешікті.",
+    "evidence": "The earthquake eventually arrived in 2004, more than a decade late"
+   },
+   {
+    "prompt": "Scientists recorded clear warning signs before the Parkfield earthquake.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Белгілер тіркелмеген.",
+    "evidence": "without any of the warning signs scientists had hoped to record"
+   },
+   {
+    "prompt": "Why are precursors such as radon gas not used for public warnings?",
+    "options": [
+     "They are too expensive to measure",
+     "They are illegal to monitor",
+     "They only occur in Japan",
+     "They often appear without a large earthquake following"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "they also occur frequently with no large earthquake following",
+    "explain_kk": "Жиі пайда болады, бірақ жер сілкінісі болмайды."
+   },
+   {
+    "prompt": "All the scientists convicted after L'Aquila remained in prison.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көбі ақталған.",
+    "evidence": "Most were acquitted on appeal"
+   },
+   {
+    "prompt": "What does the L'Aquila case illustrate, according to the writer?",
+    "options": [
+     "Scientists are careless",
+     "Italy has poor buildings",
+     "The difficulty of communicating risk",
+     "Earthquakes can be predicted"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "how difficult it is to communicate risk without causing either panic or complacency",
+    "explain_kk": "Тәуекел туралы хабарлау қиындығы."
+   },
+   {
+    "prompt": "What do hazard maps mainly influence?",
+    "options": [
+     "Evacuation times",
+     "Building regulations",
+     "Train schedules",
+     "Tourism"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "guiding building codes",
+    "explain_kk": "Құрылыс нормаларын бағыттайды."
+   },
+   {
+    "prompt": "Almaty has experienced destructive earthquakes in the past.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1887 және 1911 жылдары.",
+    "evidence": "was severely damaged by earthquakes in 1887 and 1911"
+   },
+   {
+    "prompt": "How do early warning systems work?",
+    "options": [
+     "They detect faster waves and alert people before destructive waves arrive",
+     "They predict earthquakes days in advance",
+     "They stop faults from moving",
+     "They use animal behaviour"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "detect the first, faster seismic waves and send alerts before the more destructive waves arrive",
+    "explain_kk": "Жылдам толқындарды анықтап, ескертеді."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Falsely reassuring information can lead to ___, a dangerous lack of concern. (1 word)",
+    "accept": [
+     "complacency"
+    ],
+    "focus": "vocab",
+    "evidence": "either panic or complacency",
+    "explain_kk": "complacency – бейғамдық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A ___ is a sign that comes before an event. (1 word)",
+    "accept": [
+     "precursor",
+     "precursors"
+    ],
+    "focus": "vocab",
+    "evidence": "Other proposed precursors have proved equally unreliable",
+    "explain_kk": "precursor – алдын ала белгі."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "seismologists",
+    "ipa": "/saɪzˈmɒlədʒɪsts/",
+    "pos": "noun",
+    "kk": "сейсмологтар",
+    "example": "Seismologists study earthquakes."
+   },
+   {
+    "word": "evacuated",
+    "ipa": "/ɪˈvækjueɪtɪd/",
+    "pos": "verb",
+    "kk": "эвакуацияланды",
+    "example": "The school was evacuated."
+   },
+   {
+    "word": "accumulated",
+    "ipa": "/əˈkjuːmjəleɪtɪd/",
+    "pos": "verb",
+    "kk": "жиналған",
+    "example": "Dust accumulated on the shelves."
+   },
+   {
+    "word": "fault",
+    "ipa": "/fɔːlt/",
+    "pos": "noun",
+    "kk": "жарылым (геол.)",
+    "example": "The city lies on a fault."
+   },
+   {
+    "word": "friction",
+    "ipa": "/ˈfrɪkʃn/",
+    "pos": "noun",
+    "kk": "үйкеліс",
+    "example": "Friction slows the wheel down."
+   },
+   {
+    "word": "deformation",
+    "ipa": "/ˌdiːfɔːˈmeɪʃn/",
+    "pos": "noun",
+    "kk": "деформация",
+    "example": "The metal showed signs of deformation."
+   },
+   {
+    "word": "rupture",
+    "ipa": "/ˈrʌptʃə/",
+    "pos": "noun",
+    "kk": "үзілу, жарылу",
+    "example": "The rupture spread along the fault."
+   },
+   {
+    "word": "precursors",
+    "ipa": "/priˈkɜːsəz/",
+    "pos": "noun",
+    "kk": "алдын ала белгілер",
+    "example": "Small tremors may be precursors."
+   },
+   {
+    "word": "manslaughter",
+    "ipa": "/ˈmænslɔːtə/",
+    "pos": "noun",
+    "kk": "абайсызда кісі өлтіру",
+    "example": "He was charged with manslaughter."
+   },
+   {
+    "word": "acquitted",
+    "ipa": "/əˈkwɪtɪd/",
+    "pos": "verb",
+    "kk": "ақталды",
+    "example": "The court acquitted her."
+   },
+   {
+    "word": "complacency",
+    "ipa": "/kəmˈpleɪsnsi/",
+    "pos": "noun",
+    "kk": "бейғамдық",
+    "example": "Complacency is dangerous in safety work."
+   },
+   {
+    "word": "probabilistic",
+    "ipa": "/ˌprɒbəbɪˈlɪstɪk/",
+    "pos": "adjective",
+    "kk": "ықтималдық",
+    "example": "Weather forecasts are probabilistic."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-117",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "philosophy",
+  "title": "Moral luck",
+  "minutes": 13,
+  "text": [
+   "Imagine two drivers who leave the same party, each having drunk a little more than they should. Both drive home along similar roads, equally carelessly. The first arrives home without incident. The second, through no greater fault of his own, turns a corner just as a child runs into the road, and the child is killed. Most of us judge the second driver far more harshly than the first. Yet the only difference between them lies in something neither controlled.",
+   "This puzzle was named 'moral luck' in 1976 by two philosophers, Bernard Williams and Thomas Nagel, who explored it in a pair of famous essays. It exposes a tension at the heart of ordinary moral thinking. On the one hand, we tend to accept what is sometimes called the control principle: people should be praised or blamed only for what is within their control. On the other hand, our actual judgements are constantly shaped by outcomes that depend on chance.",
+   "Nagel distinguished several kinds of moral luck. Resultant luck concerns the way our actions turn out, as in the case of the drivers. Circumstantial luck concerns the situations we happen to face: a person living in an ordinary peaceful society may never be tested in the way that citizens of a brutal dictatorship are, and so may never discover whether they would have collaborated or resisted. Constitutive luck concerns the kind of person we are, our temperament, talents and inclinations, which are shaped by genes and upbringing we did not choose.",
+   "Once these categories are laid out, the problem becomes alarming. If we remove everything that depends on luck, very little seems left to judge. Our choices are made by characters we did not select, in circumstances we did not arrange, with consequences we cannot fully foresee.",
+   "Philosophers have responded in different ways. Some insist that the drivers are equally blameworthy, and that our stronger reaction to the second is simply an emotional bias that reason should correct. The law, interestingly, does not follow this view: in most legal systems, causing a death carries a far heavier penalty than reckless driving that harms no one. Others accept that luck genuinely affects responsibility and argue that a theory of morality which ignores outcomes would be unrecognisable to most people. Williams himself pointed to the special feeling he called 'agent-regret', the distinctive pain of someone who has caused harm, even blamelessly, which differs from the sorrow of a mere spectator.",
+   "The debate has practical implications. It bears on how we punish attempted crimes compared with completed ones, how we assess decisions by doctors or managers that turn out badly, and how far we credit successful people for achievements that also depended on fortune. Moral luck does not tell us what to conclude, but it makes it harder to judge others with complete confidence."
+  ],
+  "questions": [
+   {
+    "prompt": "The two drivers in the example drank different amounts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екеуі де бірдей мас.",
+    "evidence": "each having drunk a little more than they should"
+   },
+   {
+    "prompt": "Why does the example create a puzzle?",
+    "options": [
+     "The first driver was more careless",
+     "The child was at fault",
+     "The law treats both drivers equally",
+     "Our judgements differ though the drivers' behaviour was the same"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "the only difference between them lies in something neither controlled",
+    "explain_kk": "Мінез-құлық бірдей, бағалау әртүрлі."
+   },
+   {
+    "prompt": "Williams and Nagel invented the term 'moral luck' in the same year.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "1976 жылы екеуі атаған.",
+    "evidence": "named 'moral luck' in 1976 by two philosophers"
+   },
+   {
+    "prompt": "What does the 'control principle' state?",
+    "options": [
+     "People should control their emotions",
+     "The state should control behaviour",
+     "We should be judged only for what we can control",
+     "Luck controls everything"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "people should be praised or blamed only for what is within their control",
+    "explain_kk": "Тек бақылаудағы нәрсе үшін жауапкершілік."
+   },
+   {
+    "prompt": "Which type of luck does the dictatorship example illustrate?",
+    "options": [
+     "Resultant luck",
+     "Circumstantial luck",
+     "Constitutive luck",
+     "Legal luck"
+    ],
+    "answer": 1,
+    "focus": "inference",
+    "evidence": "Circumstantial luck concerns the situations we happen to face",
+    "explain_kk": "Жағдайға байланысты сәттілік."
+   },
+   {
+    "prompt": "Constitutive luck refers to…",
+    "options": [
+     "the kind of person we are",
+     "the results of our actions",
+     "the situations we face",
+     "the laws of a country"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "evidence": "Constitutive luck concerns the kind of person we are",
+    "explain_kk": "Кім екеніміз – мінез, талант."
+   },
+   {
+    "prompt": "The writer suggests that removing luck leaves a great deal to judge.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бағалайтын аз нәрсе қалады.",
+    "evidence": "very little seems left to judge"
+   },
+   {
+    "prompt": "How does the law usually treat the two drivers?",
+    "options": [
+     "Equally",
+     "It punishes neither",
+     "It punishes the first more",
+     "It punishes the driver who caused a death more heavily"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "causing a death carries a far heavier penalty than reckless driving that harms no one",
+    "explain_kk": "Өлімге әкелгенге ауыр жаза."
+   },
+   {
+    "prompt": "What is 'agent-regret'?",
+    "options": [
+     "Regret felt by a witness",
+     "Regret about missed chances",
+     "The pain of having caused harm, even without blame",
+     "A legal term for punishment"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "the distinctive pain of someone who has caused harm, even blamelessly",
+    "explain_kk": "Кінәсіз болса да зиян келтіргеннің азабы."
+   },
+   {
+    "prompt": "Williams believed agent-regret is identical to a spectator's sorrow.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Көрерменнің қайғысынан өзгеше.",
+    "evidence": "which differs from the sorrow of a mere spectator"
+   },
+   {
+    "prompt": "Nagel later changed his mind about moral luck.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "explain_kk": "Мәтінде бұл туралы ақпарат жоқ."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Some philosophers see our stronger reaction to the second driver as an emotional ___. (1 word)",
+    "accept": [
+     "bias"
+    ],
+    "focus": "vocab",
+    "evidence": "simply an emotional bias that reason should correct",
+    "explain_kk": "bias – біржақтылық."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "A person's temperament and talents are shaped by genes and ___ they did not choose. (1 word)",
+    "accept": [
+     "upbringing"
+    ],
+    "focus": "vocab",
+    "evidence": "shaped by genes and upbringing we did not choose",
+    "explain_kk": "upbringing – тәрбие."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "harshly",
+    "ipa": "/ˈhɑːʃli/",
+    "pos": "adverb",
+    "kk": "қатал түрде",
+    "example": "The critics judged the film harshly."
+   },
+   {
+    "word": "tension",
+    "ipa": "/ˈtenʃn/",
+    "pos": "noun",
+    "kk": "қайшылық, шиеленіс",
+    "example": "There is a tension between freedom and safety."
+   },
+   {
+    "word": "outcomes",
+    "ipa": "/ˈaʊtkʌmz/",
+    "pos": "noun",
+    "kk": "нәтижелер",
+    "example": "We cannot predict all outcomes."
+   },
+   {
+    "word": "dictatorship",
+    "ipa": "/dɪkˈteɪtəʃɪp/",
+    "pos": "noun",
+    "kk": "диктатура",
+    "example": "The country was a dictatorship for decades."
+   },
+   {
+    "word": "collaborated",
+    "ipa": "/kəˈlæbəreɪtɪd/",
+    "pos": "verb",
+    "kk": "ынтымақтасты (жаумен)",
+    "example": "Some people collaborated with the enemy."
+   },
+   {
+    "word": "temperament",
+    "ipa": "/ˈtemprəmənt/",
+    "pos": "noun",
+    "kk": "мінез-құлық, темперамент",
+    "example": "She has a calm temperament."
+   },
+   {
+    "word": "inclinations",
+    "ipa": "/ˌɪnklɪˈneɪʃnz/",
+    "pos": "noun",
+    "kk": "бейімділіктер",
+    "example": "He has artistic inclinations."
+   },
+   {
+    "word": "upbringing",
+    "ipa": "/ˈʌpbrɪŋɪŋ/",
+    "pos": "noun",
+    "kk": "тәрбие",
+    "example": "Her upbringing was strict."
+   },
+   {
+    "word": "foresee",
+    "ipa": "/fɔːˈsiː/",
+    "pos": "verb",
+    "kk": "алдын ала көру",
+    "example": "Nobody could foresee the crisis."
+   },
+   {
+    "word": "blameworthy",
+    "ipa": "/ˈbleɪmwɜːði/",
+    "pos": "adjective",
+    "kk": "кінәлі",
+    "example": "His actions were blameworthy."
+   },
+   {
+    "word": "reckless",
+    "ipa": "/ˈrekləs/",
+    "pos": "adjective",
+    "kk": "байқаусыз, абайсыз",
+    "example": "Reckless driving causes accidents."
+   },
+   {
+    "word": "spectator",
+    "ipa": "/spekˈteɪtə/",
+    "pos": "noun",
+    "kk": "көрермен",
+    "example": "He was only a spectator."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-118",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "money",
+  "title": "Tulip mania and the psychology of bubbles",
+  "minutes": 13,
+  "text": [
+   "In the winter of 1636 to 1637, according to a story repeated in countless economics textbooks, the Dutch lost their minds over flowers. Single tulip bulbs, especially rare varieties with striking streaked petals, were said to change hands for the price of a house in Amsterdam. Then, in February 1637, buyers suddenly vanished, prices collapsed, and the country was plunged into ruin. Tulip mania became the archetype of a speculative bubble.",
+   "Much of this familiar account comes from a book published two centuries later, in 1841, by the Scottish journalist Charles Mackay. His 'Extraordinary Popular Delusions and the Madness of Crowds' was entertaining and enormously influential, but it relied heavily on moralising pamphlets written at the time to warn against greed. In 2007, the historian Anne Goldgar examined Dutch archives and reached a more modest conclusion. Prices of some bulbs certainly rose and fell dramatically, she found, but the trade involved a relatively small circle of wealthy merchants and craftsmen, and she found no evidence of widespread bankruptcies or economic collapse.",
+   "The revision does not make tulip mania irrelevant. On the contrary, it raises a more interesting question: why did a limited episode become the world's favourite cautionary tale? Part of the answer is that it seems to capture, in vivid miniature, a pattern that has recurred many times since, from the South Sea Bubble of 1720 to the dot-com boom of the late 1990s and the American housing bubble that burst in 2007 and 2008.",
+   "Economists still disagree about whether bubbles are irrational. In standard theory, the price of an asset should reflect the value of the income it is expected to generate. During a bubble, however, prices detach from any plausible estimate of that value. Behavioural economists explain this through familiar human tendencies: people extrapolate recent trends into the future, imitate those around them, and fear missing out when neighbours appear to be getting rich. Crucially, a buyer can behave quite rationally by paying an absurd price if they expect to sell to someone else at an even higher one. The problem is that this 'greater fool' strategy works only until the supply of greater fools runs out.",
+   "Other economists are sceptical of the term itself, arguing that bubbles can be identified with confidence only in hindsight. Prices that look insane may reflect genuine uncertainty about a new technology; some dot-com companies collapsed, but others became the most valuable businesses on Earth.",
+   "Perhaps that is the real lesson of the tulips. Bubbles are easy to recognise after they burst and remarkably hard to spot while one is inside them, and the stories we later tell about them may be as exaggerated as the prices themselves."
+  ],
+  "questions": [
+   {
+    "prompt": "According to the traditional story, tulip prices collapsed in February 1637.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ақпан 1637.",
+    "evidence": "in February 1637, buyers suddenly vanished, prices collapsed"
+   },
+   {
+    "prompt": "What was the main source of Mackay's account?",
+    "options": [
+     "Dutch bank records",
+     "Moralising pamphlets from the time",
+     "Interviews with merchants",
+     "Government reports"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "relied heavily on moralising pamphlets written at the time",
+    "explain_kk": "Сол кездегі өнегелі памфлеттер."
+   },
+   {
+    "prompt": "Mackay's book was written during tulip mania.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Екі ғасыр кейін жазылған.",
+    "evidence": "a book published two centuries later, in 1841"
+   },
+   {
+    "prompt": "What did Anne Goldgar conclude?",
+    "options": [
+     "The episode was more limited than commonly believed",
+     "Tulip mania never happened",
+     "The whole Dutch economy collapsed",
+     "Tulips were worth more than houses"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "reached a more modest conclusion",
+    "explain_kk": "Әлдеқайда шектеулі болған."
+   },
+   {
+    "prompt": "Goldgar found many bankruptcies caused by the tulip trade.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Дәлел таппаған.",
+    "evidence": "she found no evidence of widespread bankruptcies"
+   },
+   {
+    "prompt": "According to the writer, why did tulip mania become a popular cautionary tale?",
+    "options": [
+     "It was the largest crash in history",
+     "Mackay was Dutch",
+     "It was the first recorded market",
+     "It seems to capture a pattern that keeps recurring"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "a pattern that has recurred many times since",
+    "explain_kk": "Қайталанатын үлгіні бейнелейді."
+   },
+   {
+    "prompt": "In standard theory, what should an asset's price reflect?",
+    "options": [
+     "Its popularity",
+     "Its age",
+     "The income it is expected to generate",
+     "The buyer's emotions"
+    ],
+    "answer": 2,
+    "focus": "detail",
+    "evidence": "the value of the income it is expected to generate",
+    "explain_kk": "Күтілетін табыс құны."
+   },
+   {
+    "prompt": "Which tendency is NOT mentioned by behavioural economists?",
+    "options": [
+     "Extrapolating recent trends",
+     "Trusting government warnings",
+     "Imitating others",
+     "Fearing missing out"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "imitate those around them, and fear missing out",
+    "explain_kk": "Үкімет ескертуі айтылмаған."
+   },
+   {
+    "prompt": "When can paying an absurd price be rational?",
+    "options": [
+     "When you expect to sell to someone at a higher price",
+     "When the asset is rare",
+     "When prices are falling",
+     "When banks give loans"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "if they expect to sell to someone else at an even higher one",
+    "explain_kk": "Қымбатырақ сатамын деп күткенде."
+   },
+   {
+    "prompt": "Some economists argue bubbles can be confidently identified only afterwards.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Тек кейін анықталады.",
+    "evidence": "bubbles can be identified with confidence only in hindsight"
+   },
+   {
+    "prompt": "All dot-com companies eventually failed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Кейбірі ең бай компанияға айналды.",
+    "evidence": "some dot-com companies collapsed, but others became the most valuable businesses on Earth"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Tulip mania became the ___ of a speculative bubble, meaning its typical example. (1 word)",
+    "accept": [
+     "archetype"
+    ],
+    "focus": "vocab",
+    "evidence": "became the archetype of a speculative bubble",
+    "explain_kk": "archetype – үлгі, архетип."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bubbles are easy to recognise in ___, after they burst. (1 word)",
+    "accept": [
+     "hindsight"
+    ],
+    "focus": "vocab",
+    "evidence": "only in hindsight",
+    "explain_kk": "hindsight – оқиғадан кейінгі түсінік."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "bulbs",
+    "ipa": "/bʌlbz/",
+    "pos": "noun",
+    "kk": "пиязшықтар",
+    "example": "Plant the tulip bulbs in autumn."
+   },
+   {
+    "word": "streaked",
+    "ipa": "/striːkt/",
+    "pos": "adjective",
+    "kk": "жолақты",
+    "example": "Her hair was streaked with grey."
+   },
+   {
+    "word": "speculative",
+    "ipa": "/ˈspekjələtɪv/",
+    "pos": "adjective",
+    "kk": "алыпсатарлық",
+    "example": "Speculative investments are risky."
+   },
+   {
+    "word": "delusions",
+    "ipa": "/dɪˈluːʒnz/",
+    "pos": "noun",
+    "kk": "адасулар, елес",
+    "example": "He suffers from delusions of grandeur."
+   },
+   {
+    "word": "pamphlets",
+    "ipa": "/ˈpæmflɪts/",
+    "pos": "noun",
+    "kk": "кітапшалар, памфлеттер",
+    "example": "They handed out political pamphlets."
+   },
+   {
+    "word": "archives",
+    "ipa": "/ˈɑːkaɪvz/",
+    "pos": "noun",
+    "kk": "мұрағат",
+    "example": "She studied the city archives."
+   },
+   {
+    "word": "cautionary",
+    "ipa": "/ˈkɔːʃənəri/",
+    "pos": "adjective",
+    "kk": "ескертетін, тәлімді",
+    "example": "It is a cautionary tale about greed."
+   },
+   {
+    "word": "asset",
+    "ipa": "/ˈæset/",
+    "pos": "noun",
+    "kk": "актив, құнды мүлік",
+    "example": "A house is a valuable asset."
+   },
+   {
+    "word": "plausible",
+    "ipa": "/ˈplɔːzəbl/",
+    "pos": "adjective",
+    "kk": "ақылға қонымды",
+    "example": "That is a plausible explanation."
+   },
+   {
+    "word": "extrapolate",
+    "ipa": "/ɪkˈstræpəleɪt/",
+    "pos": "verb",
+    "kk": "жалғастыра болжау",
+    "example": "Don't extrapolate from one result."
+   },
+   {
+    "word": "absurd",
+    "ipa": "/əbˈsɜːd/",
+    "pos": "adjective",
+    "kk": "ақылға сыймайтын",
+    "example": "The idea is absurd."
+   },
+   {
+    "word": "hindsight",
+    "ipa": "/ˈhaɪndsaɪt/",
+    "pos": "noun",
+    "kk": "кейін түсіну",
+    "example": "In hindsight, it was a mistake."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-119",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "books",
+  "title": "Deep reading in a distracted age",
+  "minutes": 13,
+  "text": [
+   "Ask a group of avid readers whether they still read books the way they used to, and many will admit to an uncomfortable change. They pick up a novel and find their eyes drifting down the page, hunting for key words, unable to settle into the long, absorbed concentration that once came naturally. The neuroscientist Maryanne Wolf, who has spent decades studying how the brain learns to read, describes experiencing exactly this. Her concern is that the habits we develop online are quietly reshaping the reading brain itself.",
+   "Wolf's argument begins with a fact that is easy to forget: reading is not natural. Unlike spoken language, which children acquire without formal teaching, literacy is a cultural invention only a few thousand years old. There is no gene for reading. Each child's brain must build a new circuit by connecting regions originally devoted to vision, language and thought. Because this circuit is assembled rather than inherited, it reflects the demands placed on it. A brain trained mainly on rapid, fragmented reading may become very good at skimming and less practised at what Wolf calls 'deep reading': the slow processes of inference, critical analysis and empathy that allow us to enter another person's mind.",
+   "There is some empirical support for this concern. A 2018 meta-analysis of studies comparing reading on paper and on screens found that, for informational texts, comprehension was somewhat better on paper, especially when readers were under time pressure. Strikingly, the advantage of paper did not shrink over the years, as one might expect if younger 'digital natives' were simply adapting to screens; if anything, it grew. Researchers suggest that people approach screens with a mindset of speed and superficial scanning, and carry this habit into texts that demand more.",
+   "Not everyone accepts the gloomier interpretations. Critics point out that every new medium, from the printing press to the novel itself, has provoked fears of intellectual decline. They note that the differences in experiments are modest, that they vary with the type of text, and that people today read more words than ever, even if many of them are messages and headlines. The question, these sceptics argue, is not whether screens are harmful but how they are used.",
+   "Wolf herself does not advocate abandoning digital tools. She proposes instead the ideal of a 'bi-literate' brain, capable of switching deliberately between quick digital reading and slow, immersive reading, much as a bilingual person moves between languages. Achieving this requires practice: setting aside time without notifications, reading demanding texts slowly, and, for teachers, explicitly showing students when and why to change speed.",
+   "The stakes, in her view, go beyond literature. A society whose citizens can no longer follow a complex argument to its end, weigh evidence or imagine perspectives unlike their own may find democratic debate increasingly difficult. Deep reading, in short, is not a luxury but a skill that has to be protected."
+  ],
+  "questions": [
+   {
+    "prompt": "What change do many avid readers admit to?",
+    "options": [
+     "They read more novels than before",
+     "They prefer audiobooks",
+     "They read only on paper",
+     "They find it harder to concentrate on long texts"
+    ],
+    "answer": 3,
+    "focus": "detail",
+    "evidence": "unable to settle into the long, absorbed concentration",
+    "explain_kk": "Ұзақ шоғырлана алмайды."
+   },
+   {
+    "prompt": "Children learn to read naturally, without being taught, like speaking.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Оқу – табиғи емес, мәдени өнертабыс.",
+    "evidence": "Unlike spoken language, which children acquire without formal teaching, literacy is a cultural invention"
+   },
+   {
+    "prompt": "Scientists have identified a specific gene for reading.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Оқу гені жоқ.",
+    "evidence": "There is no gene for reading."
+   },
+   {
+    "prompt": "Why does the reading circuit reflect how we read?",
+    "options": [
+     "It is inherited from parents",
+     "It is located in one brain region",
+     "It is built through use rather than inherited",
+     "It never changes after childhood"
+    ],
+    "answer": 2,
+    "focus": "inference",
+    "evidence": "Because this circuit is assembled rather than inherited, it reflects the demands placed on it",
+    "explain_kk": "Тұқым қуаламайды, қолданыс арқылы құрылады."
+   },
+   {
+    "prompt": "Which of these is part of 'deep reading', according to Wolf?",
+    "options": [
+     "Skimming headlines",
+     "Inference and empathy",
+     "Reading many messages",
+     "Scanning for key words"
+    ],
+    "answer": 1,
+    "focus": "vocab",
+    "evidence": "the slow processes of inference, critical analysis and empathy",
+    "explain_kk": "Қорытынды жасау, сыни талдау, эмпатия."
+   },
+   {
+    "prompt": "The 2018 meta-analysis found paper better for informational texts.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Ақпараттық мәтінде қағаз сәл тиімді.",
+    "evidence": "for informational texts, comprehension was somewhat better on paper"
+   },
+   {
+    "prompt": "Why was the trend over time 'striking'?",
+    "options": [
+     "The paper advantage grew instead of shrinking",
+     "The paper advantage disappeared quickly",
+     "Young readers preferred paper",
+     "Screens became cheaper"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "the advantage of paper did not shrink over the years",
+    "explain_kk": "Күтілгендей азаймай, керісінше өскен."
+   },
+   {
+    "prompt": "How do critics respond to Wolf's concerns?",
+    "options": [
+     "They say screens improve concentration",
+     "They want to ban phones",
+     "They agree completely",
+     "They note that new media have always caused similar fears"
+    ],
+    "answer": 3,
+    "focus": "main_idea",
+    "evidence": "every new medium, from the printing press to the novel itself, has provoked fears",
+    "explain_kk": "Әр жаңа құрал осындай қорқыныш тудырған."
+   },
+   {
+    "prompt": "People today read fewer words than in the past.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бұрынғыдан көп сөз оқиды.",
+    "evidence": "people today read more words than ever"
+   },
+   {
+    "prompt": "What does Wolf mean by a 'bi-literate' brain?",
+    "options": [
+     "A brain that reads two languages",
+     "A brain trained only on paper",
+     "A brain that can switch between fast and slow reading",
+     "A brain that avoids screens"
+    ],
+    "answer": 2,
+    "focus": "vocab",
+    "evidence": "capable of switching deliberately between quick digital reading and slow, immersive reading",
+    "explain_kk": "Жылдам және терең оқуды ауыстыра алу."
+   },
+   {
+    "prompt": "Wolf believes deep reading matters for democracy.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "explain_kk": "Демократиялық пікірталасқа маңызды.",
+    "evidence": "may find democratic debate increasingly difficult"
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Researchers say people approach screens with a mindset of speed and ___ scanning. (1 word)",
+    "accept": [
+     "superficial"
+    ],
+    "focus": "vocab",
+    "evidence": "a mindset of speed and superficial scanning",
+    "explain_kk": "superficial – үстірт."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Wolf does not ___ abandoning digital tools. (1 word)",
+    "accept": [
+     "advocate"
+    ],
+    "focus": "vocab",
+    "evidence": "does not advocate abandoning digital tools",
+    "explain_kk": "advocate – жақтау, ұсыну."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "avid",
+    "ipa": "/ˈævɪd/",
+    "pos": "adjective",
+    "kk": "құмар, ынталы",
+    "example": "He is an avid reader."
+   },
+   {
+    "word": "absorbed",
+    "ipa": "/əbˈzɔːbd/",
+    "pos": "adjective",
+    "kk": "берілген, бойлаған",
+    "example": "She was absorbed in her book."
+   },
+   {
+    "word": "literacy",
+    "ipa": "/ˈlɪtərəsi/",
+    "pos": "noun",
+    "kk": "сауаттылық",
+    "example": "Reading literacy is tested by PISA."
+   },
+   {
+    "word": "circuit",
+    "ipa": "/ˈsɜːkɪt/",
+    "pos": "noun",
+    "kk": "тізбек, желі",
+    "example": "The brain forms a new circuit."
+   },
+   {
+    "word": "fragmented",
+    "ipa": "/fræɡˈmentɪd/",
+    "pos": "adjective",
+    "kk": "бөлшектенген",
+    "example": "Our attention is fragmented."
+   },
+   {
+    "word": "inference",
+    "ipa": "/ˈɪnfərəns/",
+    "pos": "noun",
+    "kk": "қорытынды жасау",
+    "example": "Reading requires inference."
+   },
+   {
+    "word": "empathy",
+    "ipa": "/ˈempəθi/",
+    "pos": "noun",
+    "kk": "эмпатия, жанашырлық",
+    "example": "Good teachers show empathy."
+   },
+   {
+    "word": "empirical",
+    "ipa": "/ɪmˈpɪrɪkl/",
+    "pos": "adjective",
+    "kk": "эмпирикалық, тәжірибелік",
+    "example": "We need empirical evidence."
+   },
+   {
+    "word": "superficial",
+    "ipa": "/ˌsuːpəˈfɪʃl/",
+    "pos": "adjective",
+    "kk": "үстірт",
+    "example": "His knowledge is superficial."
+   },
+   {
+    "word": "gloomier",
+    "ipa": "/ˈɡluːmiə/",
+    "pos": "adjective",
+    "kk": "түнерген, пессимистік",
+    "example": "The forecast became gloomier."
+   },
+   {
+    "word": "immersive",
+    "ipa": "/ɪˈmɜːsɪv/",
+    "pos": "adjective",
+    "kk": "бойлататын",
+    "example": "It is an immersive game."
+   },
+   {
+    "word": "deliberately",
+    "ipa": "/dɪˈlɪbərətli/",
+    "pos": "adverb",
+    "kk": "әдейі, саналы түрде",
+    "example": "She deliberately read slowly."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ },
+ {
+  "id": "c1-r-120",
+  "level": "C1",
+  "skill": "reading",
+  "topic": "health",
+  "title": "Antibiotic resistance: the slow pandemic",
+  "minutes": 13,
+  "text": [
+   "When Alexander Fleming accepted the Nobel Prize in 1945 for discovering penicillin, he used part of his lecture to deliver a warning. Bacteria, he explained, could easily be made resistant to the drug in the laboratory by exposing them to doses too small to kill them, and he feared that careless use by the public would do the same in the human body. Eight decades later, his prediction has become one of the most serious threats to modern medicine.",
+   "The mechanism is a straightforward case of natural selection. In any large population of bacteria, a few individuals may carry mutations that allow them to survive a particular antibiotic. When the drug is used, susceptible bacteria die and the resistant ones multiply. Bacteria can also exchange genes directly, passing resistance between species. Every unnecessary prescription, every course of treatment stopped too early and every dose given to healthy farm animals to promote growth adds selective pressure in favour of the survivors.",
+   "The scale of the problem is difficult to grasp because it is spread across countless individual cases rather than concentrated in a single dramatic outbreak. A major study published in 2022 estimated that, in 2019, about 1.27 million deaths worldwide were directly caused by bacterial infections resistant to treatment, more than were caused by HIV or malaria. Infections once easily cured, such as certain forms of pneumonia, tuberculosis and urinary tract infections, are becoming harder and more expensive to treat. Routine procedures that depend on preventing infection, from caesarean sections to chemotherapy and joint replacements, would become far riskier if effective antibiotics were lost.",
+   "One might expect the pharmaceutical industry to respond with a stream of new drugs. Yet relatively few new classes of antibiotics have reached patients in recent decades. The reason is largely economic. Developing a new antibiotic can cost over a billion dollars, but doctors are rightly encouraged to keep any new drug in reserve, using it only when older ones fail. A medicine designed to be used as rarely as possible makes a poor commercial product, and several small companies that brought new antibiotics to market have gone bankrupt.",
+   "Governments are experimenting with solutions. The United Kingdom has tested a subscription model, in which the health service pays a fixed annual fee for access to new antibiotics regardless of how much is used, separating profit from sales volume. Researchers are also exploring alternatives, including bacteriophages, viruses that infect and kill specific bacteria, and vaccines that prevent infections from occurring in the first place.",
+   "Ultimately, however, antibiotics are a shared resource, like clean air or fishing stocks. Each individual decision to use them seems harmless, but together those decisions determine how long the drugs will work for everyone. Protecting them requires better diagnosis, stricter rules in agriculture and, above all, a public that understands why an antibiotic is not always the answer."
+  ],
+  "questions": [
+   {
+    "prompt": "Fleming warned about resistance in his Nobel lecture.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Нобель дәрісінде ескерткен.",
+    "evidence": "he used part of his lecture to deliver a warning"
+   },
+   {
+    "prompt": "According to Fleming, how could bacteria become resistant?",
+    "options": [
+     "By being kept in cold conditions",
+     "By being exposed to doses too small to kill them",
+     "By mixing with viruses",
+     "By being exposed to sunlight"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "by exposing them to doses too small to kill them",
+    "explain_kk": "Өлтіруге жетпейтін дозалар."
+   },
+   {
+    "prompt": "What does the writer call the mechanism of resistance?",
+    "options": [
+     "A case of natural selection",
+     "A genetic accident",
+     "A result of pollution",
+     "A laboratory error"
+    ],
+    "answer": 0,
+    "focus": "main_idea",
+    "evidence": "The mechanism is a straightforward case of natural selection.",
+    "explain_kk": "Табиғи сұрыпталу."
+   },
+   {
+    "prompt": "Bacteria can pass resistance genes to other species.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Түраралық гендер алмасуы.",
+    "evidence": "passing resistance between species"
+   },
+   {
+    "prompt": "Why is the problem 'difficult to grasp'?",
+    "options": [
+     "It affects only animals",
+     "It is very rare",
+     "It is hidden by governments",
+     "It is spread across many separate cases"
+    ],
+    "answer": 3,
+    "focus": "inference",
+    "evidence": "spread across countless individual cases rather than concentrated in a single dramatic outbreak",
+    "explain_kk": "Көптеген жеке жағдайларға бөлінген."
+   },
+   {
+    "prompt": "In 2019, resistant infections caused more deaths than malaria.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0,
+    "focus": "detail",
+    "explain_kk": "Безгектен көп.",
+    "evidence": "more than were caused by HIV or malaria"
+   },
+   {
+    "prompt": "Resistance only matters for rare diseases.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Күнделікті операцияларға да қауіп.",
+    "evidence": "Routine procedures that depend on preventing infection"
+   },
+   {
+    "prompt": "Why have few new antibiotics been developed?",
+    "options": [
+     "Scientists have lost interest",
+     "Governments have banned research",
+     "They are not profitable because they are used sparingly",
+     "Bacteria no longer change"
+    ],
+    "answer": 2,
+    "focus": "main_idea",
+    "evidence": "A medicine designed to be used as rarely as possible makes a poor commercial product",
+    "explain_kk": "Сирек қолданылатын дәрі пайда әкелмейді."
+   },
+   {
+    "prompt": "How does the UK subscription model work?",
+    "options": [
+     "Patients pay monthly",
+     "The health service pays a fixed fee regardless of use",
+     "Companies receive payment per pill",
+     "Doctors buy drugs directly"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "evidence": "pays a fixed annual fee for access to new antibiotics regardless of how much is used",
+    "explain_kk": "Қолданыс көлеміне қарамай тұрақты төлем."
+   },
+   {
+    "prompt": "Bacteriophages are a type of antibiotic made from plants.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1,
+    "focus": "detail",
+    "explain_kk": "Бактерияны өлтіретін вирустар.",
+    "evidence": "bacteriophages, viruses that infect and kill specific bacteria"
+   },
+   {
+    "prompt": "Why does the writer compare antibiotics to fishing stocks?",
+    "options": [
+     "Individual use affects a resource shared by everyone",
+     "Both are found in water",
+     "Both are cheap",
+     "Both are controlled by farmers"
+    ],
+    "answer": 0,
+    "focus": "inference",
+    "evidence": "Each individual decision to use them seems harmless, but together those decisions determine how long the drugs will work for everyone",
+    "explain_kk": "Ортақ ресурс."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Bacteria that die when exposed to the drug are described as ___. (1 word)",
+    "accept": [
+     "susceptible"
+    ],
+    "focus": "vocab",
+    "evidence": "susceptible bacteria die",
+    "explain_kk": "susceptible – сезімтал, бейім."
+   },
+   {
+    "type": "write",
+    "gap": true,
+    "prompt": "Doctors are encouraged to keep new antibiotics in ___, using them only when older ones fail. (1 word)",
+    "accept": [
+     "reserve"
+    ],
+    "focus": "vocab",
+    "evidence": "keep any new drug in reserve",
+    "explain_kk": "in reserve – қорда, сақтықта."
+   }
+  ],
+  "glossary": [
+   {
+    "word": "resistant",
+    "ipa": "/rɪˈzɪstənt/",
+    "pos": "adjective",
+    "kk": "төзімді",
+    "example": "These bacteria are resistant to penicillin."
+   },
+   {
+    "word": "doses",
+    "ipa": "/ˈdəʊsɪz/",
+    "pos": "noun",
+    "kk": "дозалар",
+    "example": "Take two doses a day."
+   },
+   {
+    "word": "mutations",
+    "ipa": "/mjuːˈteɪʃnz/",
+    "pos": "noun",
+    "kk": "мутациялар",
+    "example": "Some mutations are harmful."
+   },
+   {
+    "word": "susceptible",
+    "ipa": "/səˈseptəbl/",
+    "pos": "adjective",
+    "kk": "сезімтал, бейім",
+    "example": "Children are susceptible to colds."
+   },
+   {
+    "word": "prescription",
+    "ipa": "/prɪˈskrɪpʃn/",
+    "pos": "noun",
+    "kk": "рецепт",
+    "example": "You need a prescription for this medicine."
+   },
+   {
+    "word": "outbreak",
+    "ipa": "/ˈaʊtbreɪk/",
+    "pos": "noun",
+    "kk": "індеттің тұтануы",
+    "example": "There was an outbreak of flu."
+   },
+   {
+    "word": "routine",
+    "ipa": "/ruːˈtiːn/",
+    "pos": "adjective",
+    "kk": "күнделікті, әдеттегі",
+    "example": "It was a routine check-up."
+   },
+   {
+    "word": "pharmaceutical",
+    "ipa": "/ˌfɑːməˈsuːtɪkl/",
+    "pos": "adjective",
+    "kk": "фармацевтикалық",
+    "example": "She works for a pharmaceutical company."
+   },
+   {
+    "word": "bankrupt",
+    "ipa": "/ˈbæŋkrʌpt/",
+    "pos": "adjective",
+    "kk": "банкрот",
+    "example": "The company went bankrupt."
+   },
+   {
+    "word": "subscription",
+    "ipa": "/səbˈskrɪpʃn/",
+    "pos": "noun",
+    "kk": "жазылым",
+    "example": "I pay a monthly subscription."
+   },
+   {
+    "word": "diagnosis",
+    "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+    "pos": "noun",
+    "kk": "диагноз",
+    "example": "An early diagnosis saves lives."
+   },
+   {
+    "word": "reserve",
+    "ipa": "/rɪˈzɜːv/",
+    "pos": "noun",
+    "kk": "қор",
+    "example": "Keep some money in reserve."
+   }
+  ],
+  "source": {
+   "type": "original"
+  }
+ }
+]
