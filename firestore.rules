@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each person's own progress: only they can read or write it.
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['s', 'at'])
+        && request.resource.data.s is string && request.resource.data.s.size() < 900000;
+    }
+    // Leaderboard: any signed-in user can read; each writes only their own row.
+    match /leaderboard/{uid} {
+      allow read: if request.auth != null;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['nick', 'total', 'week', 'wk', 'level', 'tasks'])
+        && request.resource.data.nick is string && request.resource.data.nick.size() <= 24
+        && request.resource.data.total is number && request.resource.data.week is number
+        && request.resource.data.wk is string && request.resource.data.level is string
+        && request.resource.data.tasks is number;
+    }
+  }
+}

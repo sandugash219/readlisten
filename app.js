@@ -25,6 +25,7 @@ const I = {
     stats: 'Статистика', tasksDone: 'тапсырма орындалды', acc: 'дұрыс жауап', byType: 'Сұрақ түрлері бойынша',
     focus: { detail: 'Нақты ақпарат', main_idea: 'Негізгі ой', inference: 'Жасырын ой (inference)', vocab: 'Сөз мағынасы', attitude: 'Автордың көзқарасы' },
     settings: 'Баптаулар', myLevel: 'Менің деңгейім', speed: 'Дауыс жылдамдығы', voice: 'Акцент',
+    fbIn: 'Google арқылы кіру', fbInSub: 'Прогресің бұлтта сақталады, кез келген құрылғыдан жалғастырасың', fbAcc: 'Аккаунт', fbAs: n => `Кірдің: ${n}`, fbOut: 'Шығу', fbErr: 'Кіру сәтсіз болды. Сілтемені Chrome не Safari браузерінде ашып көр.', fbWait: 'Жүктеліп жатыр, сәл күте тұр…', fbSynced: 'Прогресс бұлтқа сақталып тұр ✓', fbNeed: 'Рейтинг тақтасын көру үшін аккаунтпен кір.',
     pts: 'ұпай', ptsShort: 'ұпай', leaders: 'Көшбасшылар тақтасы', leadersSub: 'Достарыңмен ұпай жарысы', week: 'Осы апта', allTime: 'Барлық уақыт',
     nick: 'Тақтадағы атың (лақап ат)', join: 'Тақтаға қосылу', leave: 'Тақтадан шығу', onBoard: n => `Сен тақтадасың: ${n}`, you: 'сен',
     noBoard: 'Ортақ тақта тек Claude-тағы сайтта жұмыс істейді: Claude аккаунтыңмен кіріп аш. Ұпайларың бәрібір осы құрылғыда жиналады.',
@@ -58,6 +59,7 @@ const I = {
     stats: 'Statistics', tasksDone: 'tasks done', acc: 'correct answers', byType: 'By question type',
     focus: { detail: 'Detail', main_idea: 'Main idea', inference: 'Inference', vocab: 'Word meaning', attitude: "Writer's attitude" },
     settings: 'Settings', myLevel: 'My level', speed: 'Voice speed', voice: 'Accent',
+    fbIn: 'Sign in with Google', fbInSub: 'Your progress is saved in the cloud, continue on any device', fbAcc: 'Account', fbAs: n => `Signed in: ${n}`, fbOut: 'Sign out', fbErr: 'Sign-in failed. Try opening the link in Chrome or Safari.', fbWait: 'Loading, please wait…', fbSynced: 'Progress is synced to the cloud ✓', fbNeed: 'Sign in to see the leaderboard.',
     pts: 'points', ptsShort: 'pts', leaders: 'Leaderboard', leadersSub: 'Compete with your friends', week: 'This week', allTime: 'All time',
     nick: 'Your name on the board (nickname)', join: 'Join the board', leave: 'Leave the board', onBoard: n => `You are on the board as ${n}`, you: 'you',
     noBoard: 'The shared board works only in the Claude version of the site: open it signed in to Claude. Your points are still counted on this device.',
@@ -85,7 +87,8 @@ const def = () => ({ lang: 'kk', level: 'A2', rate: 0.95, accent: 'gb', vM: '', 
 let S;
 try { S = Object.assign(def(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = def(); }
 if (!['A2', 'B1', 'B2', 'C1'].includes(S.level)) S.level = 'A2';
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+var FBON = !!document.querySelector('script[src^="firebase.js"]'), CLOUD_OK = false, CLOUD_T = null, CLOUD_DIRTY = false;
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} cloudPush(); };
 const t = () => I[S.lang];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -127,6 +130,54 @@ const BOARD = { rows: null, state: 'idle', tab: 'week', denied: false };
     syncBoard();
   } catch (e) { DB = null; }
 })();
+const homeish = () => /^#?(home|progress|leaders)?$/.test(location.hash);
+function onFb() {
+  const F = window.FB; if (!F || window.claude) return;
+  const u = F.user;
+  if (u && UID !== u.uid) { if (unsubB) { try { unsubB(); } catch (e) {} unsubB = null; } BOARD.rows = null; BOARD.denied = false; DB = F.db; UID = u.uid; CLOUD_OK = false; cloudPull(); }
+  else if (!u && UID) { if (unsubB) { try { unsubB(); } catch (e) {} unsubB = null; } DB = null; UID = null; CLOUD_OK = false; BOARD.rows = null; }
+  if (homeish()) render();
+}
+window.addEventListener('fbauth', onFb);
+async function cloudPull() {
+  const uid = UID;
+  try {
+    const s = await DB.doc('users/' + uid).get();
+    if (uid !== UID) return;
+    if (s.exists) { let c = null; try { c = JSON.parse((s.data() || {}).s || 'null'); } catch (e) {} if (c && typeof c === 'object') mergeCloud(c); }
+    CLOUD_OK = true; save(); cloudPush(true); syncBoard();
+  } catch (e) { console.warn('cloud pull', e); }
+  if (homeish()) render();
+}
+function mergeCloud(c) {
+  const lt = (a, b) => String(a || '') < String(b || '');
+  for (const k of ['results', 'tests']) for (const [id, r] of Object.entries(c[k] || {})) {
+    const m = S[k][id]; if (!r) continue;
+    if (!m) S[k][id] = r;
+    else if (k === 'tests') S[k][id] = Object.assign({}, lt(m.at, r.at) ? r : m, { best: Math.max(m.best || 0, r.best || 0) });
+    else if (lt(m.at, r.at)) S[k][id] = r;
+  }
+  for (const [w, v] of Object.entries(c.vocab || {})) { const m = S.vocab[w]; if (v && (!m || lt(m.due, v.due))) S.vocab[w] = v; }
+  S.days = [...new Set([...(S.days || []), ...(c.days || [])])].sort().slice(-400);
+  S.pts = Math.max(+S.pts || 0, +c.pts || 0);
+  if (c.wk && lt(S.wk, c.wk)) { S.wk = c.wk; S.wpts = +c.wpts || 0; } else if (c.wk && c.wk === S.wk) S.wpts = Math.max(+S.wpts || 0, +c.wpts || 0);
+  if (Array.isArray(c.rev) && (lt(S.rev[0], c.rev[0]) || (c.rev[0] === S.rev[0] && c.rev[1] > S.rev[1]))) S.rev = c.rev;
+  if (!S.nick && c.nick) S.nick = String(c.nick).slice(0, 24);
+  if (c.board && S.nick) S.board = true;
+}
+function cloudPush(now) {
+  if (!CLOUD_OK || !DB || !UID || window.claude) return;
+  CLOUD_DIRTY = true; clearTimeout(CLOUD_T);
+  const go = () => { if (!CLOUD_DIRTY || !CLOUD_OK || !DB || !UID) return; CLOUD_DIRTY = false; const st = Object.assign({}, S, { tRun: null }); DB.doc('users/' + UID).set({ s: JSON.stringify(st), at: Date.now() }).catch(e => { CLOUD_DIRTY = true; console.warn('cloud push', e); }); };
+  if (now) go(); else CLOUD_T = setTimeout(go, 2500);
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && CLOUD_DIRTY) cloudPush(true); });
+function fbBox(compact) {
+  if (!FBON) return '';
+  const u = window.FB && window.FB.user;
+  if (u && UID) return compact ? '' : `<section class="sec"><h2>${t().fbAcc}</h2><div class="mute">${esc(t().fbAs(u.name || u.email || ''))}</div><p class="note" style="margin:0">${CLOUD_OK ? t().fbSynced : t().fbWait}</p><button class="btn alt" id="fbout">${t().fbOut}</button></section>`;
+  return `<section class="sec"><button class="btn" id="fbin" style="width:100%">${t().fbIn}</button><p class="note" style="margin:6px 0 0">${t().fbInSub}</p></section>`;
+}
 function syncBoard() {
   if (!S.board || !S.nick || !DB || !UID || BOARD.denied) return;
   clearTimeout(syncT);
@@ -135,7 +186,7 @@ function syncBoard() {
     syncing = true;
     try {
       await DB.doc('leaderboard/' + UID).set({ nick: S.nick.slice(0, 24), total: S.pts, week: weekPts(), wk: weekKey(), level: S.level, tasks: Object.keys(S.results).length });
-    } catch (e) { if (e && e.code === 'invalid_argument') { BOARD.denied = true; updBoard(); } }
+    } catch (e) { if (e && (e.code === 'invalid_argument' || e.code === 'permission-denied')) { BOARD.denied = true; updBoard(); } }
     syncing = false;
   }, 1200);
 }
@@ -152,7 +203,7 @@ function subBoard() {
   } catch (e) { clearTimeout(tm); BOARD.state = 'err'; }
 }
 function boardList() {
-  if (!DB) return `<p class="note">${t().noBoard}</p>`;
+  if (!DB) return FBON ? `<p class="note">${t().fbNeed}</p><button class="btn" id="fbin">${t().fbIn}</button>` : `<p class="note">${t().noBoard}</p>`;
   if (BOARD.state === 'err') return `<p class="note">${t().boardErr}</p>`;
   if (!BOARD.rows) return `<p class="mute">${BOARD.state === 'slow' ? t().boardSlow : '…'}</p>`;
   const wk = BOARD.tab === 'week';
@@ -343,8 +394,9 @@ function home() {
     <div class="stats"><div><b>${streak()}</b><span>${t().streak}</span></div><div><b>${S.pts}</b><span>${t().pts}</span></div><div><b>${Object.keys(S.vocab).length}</b><span>${t().words}</span></div></div>
   </div></header>
   <main class="wrap">
+    ${fbBox(true)}
     <section class="sec"><h2>${t().today}</h2>
-      ${window.claude ? `      <a class="item" href="#leaders"><div class="ic v">🏆</div><div class="t"><b>${t().leaders}</b><span>${t().week}: ${weekPts()} ${t().ptsShort}</span></div><span class="go">›</span></a>` : ''}
+      ${window.claude || FBON ? `      <a class="item" href="#leaders"><div class="ic v">🏆</div><div class="t"><b>${t().leaders}</b><span>${t().week}: ${weekPts()} ${t().ptsShort}</span></div><span class="go">›</span></a>` : ''}
       ${itm(r, '', 'read')}
       <a class="item rev" href="#${due ? 'review' : 'vocab'}"><div class="ic v">${ic('voc')}</div><div class="t"><b>${due ? t().reviewN(due) : t().noReview}</b><span>${t().flash}</span></div><span class="go">${t().review}</span></a>
     </section>
@@ -585,6 +637,7 @@ function progress() {
   const res = Object.values(S.results), c = res.reduce((a, r) => a + r.score, 0), n = res.reduce((a, r) => a + r.total, 0);
   const fs = focusStats();
   return `<main class="wrap"><div class="head" style="border:0;margin:0"><div class="t"><b style="font:800 26px Manrope,sans-serif">${t().progress}</b></div></div>
+    ${fbBox(false)}
     <section class="sec"><div class="stats" style="color:var(--ink)">${[[res.length, t().tasksDone], [n ? Math.round(c / n * 100) + '%' : '—', t().acc], [streak(), t().streak]].map(([a, b]) => `<div style="background:var(--soft)"><b>${a}</b><span>${b}</span></div>`).join('')}</div></section>
     <section class="sec"><h2>${t().byLevel}</h2>${levelRows()}</section>
     <section class="sec"><h2>${t().byType}</h2><div class="rows">${fs.length ? fs.map(f => `<div class="row"><span style="width:150px;font-weight:500">${esc(t().focus[f.f])}</span><div class="track"><i style="width:${f.p}%;background:${f.p < 60 ? 'var(--bad)' : f.p < 80 ? '#d97706' : 'var(--ok)'}"></i></div><span>${f.p}%</span></div>`).join('') : '<span class="mute">—</span>'}</div></section>
@@ -615,7 +668,7 @@ function render() {
   else if (h === 'vocab') html = vocabView();
   else if (h === 'review') { html = review(); cur = 'vocab'; }
   else if (h === 'progress') html = progress();
-  else if (h === 'leaders' && window.claude) { html = leaders(); cur = 'home'; }
+  else if (h === 'leaders' && (window.claude || FBON)) { html = leaders(); cur = 'home'; }
   else if (h === 'tests') html = testsView();
   else if (h.startsWith('x-')) { html = testView(h.slice(2)); cur = 'tests'; }
   else { html = home(); cur = 'home'; }
@@ -654,6 +707,8 @@ document.addEventListener('click', e => {
     case 'tstart': tStartRun(location.hash.slice(3)); break;
     case 'tsubmit': if (!tConfirm) { tConfirm = true; const m = document.getElementById('tsure'); if (m) m.textContent = t().tSure; } else tFinish(false); break;
     case 'tretry': S.tRun = null; save(); render(); break;
+    case 'fbin': { if (!window.FB) { toast(t().fbWait); break; } el.disabled = true; window.FB.signIn().catch(err => { console.warn(err); if (!err || err.code !== 'auth/popup-closed-by-user' && err.code !== 'auth/cancelled-popup-request') toast(t().fbErr); }).finally(() => { el.disabled = false; }); break; }
+    case 'fbout': { if (window.FB) { cloudPush(true); window.FB.signOut(); } break; }
     case 'bjoin': { const n = (document.getElementById('nick').value || '').trim().slice(0, 24); if (!n) break; S.nick = n; S.board = true; save(); BOARD.denied = false; syncBoard(); render(); break; }
     case 'bleave': { S.board = false; save(); if (DB && UID) DB.doc('leaderboard/' + UID).delete().catch(() => {}); render(); break; }
     case 'again': CUR.answers = {}; render(); break;
