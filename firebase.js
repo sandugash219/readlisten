@@ -3,7 +3,14 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebas
 import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithRedirect, signOut, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js';
 import { getFirestore, doc, getDoc, setDoc, deleteDoc, collection, query, orderBy, limit, onSnapshot } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js';
 
-const firebaseConfig = __CONFIG__;
+const firebaseConfig = {
+  apiKey: "AIzaSyDRF3fat_zGWpEX_uoiEDTujCmsPPYB8h8",
+  authDomain: "readlisten-32d38.firebaseapp.com",
+  projectId: "readlisten-32d38",
+  storageBucket: "readlisten-32d38.firebasestorage.app",
+  messagingSenderId: "1076967139339",
+  appId: "1:1076967139339:web:a18361c9a85e096f0b7f0e"
+};
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
